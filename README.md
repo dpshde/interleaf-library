@@ -99,6 +99,7 @@ leaf query leaf/catena/ 'notes where ref in MRK.1 and by = source:jerome'
   - `interleaf-library-v2026.12-public-domain.tar.gz` — 12 Public Domain packs only (`70,261` notes, `4,918` xrefs, `1,550` chains)
   - `interleaf-library-v2026.12-full-works.tar.gz` — 15 assembled single-file works (one `.leaf` per commentary)
   - `SHA256SUMS.txt` — checksums for all release tarballs
+- **Hugging Face Datasets (Parquet + raw `.leaf`):** [`dpshade22/open-bible-commentaries`](https://huggingface.co/datasets/dpshade22/open-bible-commentaries) (`load_dataset("dpshade22/open-bible-commentaries", "notes")`)
 - **Live edge mirror (Brotli-11 / Gzip-9):** `https://interleaf.bible/library/catalog.json`
 - **Interactive web reader:** [interleaf.bible](https://interleaf.bible)
 
