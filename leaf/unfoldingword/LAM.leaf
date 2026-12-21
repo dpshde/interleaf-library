@@ -1,0 +1,1686 @@
+# Source: unfoldingWord Translation Notes (LAM)
+# Upstream: https://git.door43.org/unfoldingWord/en_tn/raw/branch/master/tn_LAM.tsv
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "unfoldingWord Translation Notes — Lamentations"
+v11n eng
+by source:unfoldingword-tn
+
+@LAM
+  note: #introduction #translation-note
+    Introduction to Lamentations
+
+    Part 1: General Introduction
+
+    Outline of Lamentations
+
+    1. First poem: Lament over the desolation of Jerusalem (1:1–22)
+    2. Second poem: Yahweh has punished Zion (2:1–22)
+    3. Third poem: Suffering and hope in Yahweh’s faithfulness (3:1–66)
+    4. Fourth poem: The destruction of Jerusalem’s people and leaders (4:1–22)
+    5. Fifth poem: A communal prayer for restoration (5:1–22)
+
+    What is the book of Lamentations about?
+
+    The Babylonians destroyed Jerusalem in 586 B.C., burned the temple, and took most of the people into exile. Lamentations is a collection of five poems responding to this catastrophe. The poems express deep grief over the loss of the city and its people, confess that the destruction came as divine judgment for sin, and close with a prayer for Yahweh to restore his people. Central to the book is the declaration in chapter 3 that Yahweh’s covenant faithfulness never ends.
+
+    Who wrote the book of Lamentations?
+
+    The book does not name its author. The traditional view, held by Jewish and early Christian interpreters, is that the prophet Jeremiah wrote it. The writer appears to have been an eyewitness to the fall of Jerusalem, and the tone of mourning resembles portions of the book of Jeremiah. However, the book itself does not make this claim. Translators may follow the traditional attribution or leave the authorship unspecified.
+
+    How should the title of this book be translated?
+
+    This book is traditionally called “Lamentations.” Translators may use a descriptive title such as “Poems of Grief” or “Songs of Mourning.” If translators follow the tradition that Jeremiah wrote it, a title like “The Laments of Jeremiah” is also possible.
+
+    Part 2: Important Religious and Cultural Concepts
+
+    Did God abandon his people?
+
+    The poems often describe Yahweh as having rejected or abandoned Jerusalem. This is part of the honest expression of suffering under divine judgment, not a final theological conclusion. The author also affirms that Yahweh’s covenant faithfulness never ends and is renewed each morning ([[LAM.3.22-23]]). Unlike the gods of other ancient Near Eastern nations, who were thought to abandon their cities because they were too weak to protect them, Yahweh abandoned Jerusalem because his people sinned against him.
+
+    What is a lament?
+
+    A lament is a poem or song of grief and mourning. In the ancient Near East, people composed laments after the destruction of cities. The five poems in Lamentations are in this tradition, but they address Yahweh directly, confess sin, and express hope for restoration. Some scholars think the slow heavy rhythm of the Hebrew verse in this book reflects the weight of mourning.
+
+    Part 3: Important Translation Issues
+
+    The acrostic structure
+
+    Four of the five poems in Lamentations use an acrostic pattern based on the Hebrew alphabet of 22 letters. In chapters 1, 2, and 4 each verse begins with a successive letter of the Hebrew alphabet. In chapter 3, groups of three consecutive verses share each letter, creating 66 verses in total. Chapter 5 has 22 verses matching the alphabet count but does not follow alphabetic order. This structure cannot be reproduced in most languages. Translators do not need to create an equivalent; a brief explanatory note may help readers appreciate the literary craftsmanship of the original.
+
+    The personification of Jerusalem as a woman
+
+    Throughout Lamentations, the city of Jerusalem is addressed and described as a woman — a widow, a grieving mother, a disgraced princess. Neighboring nations are addressed the same way (for example, “the daughter of Edom” in [[LAM.4.21]]). This literary technique helps readers feel the personal anguish of destruction. Translators should use feminine pronouns consistently when the text addresses the city in this way.
+
+    “let” and “may”
+
+    The ULT uses the English helping verbs “let” and “may” to show that a speaker is expressing a desire that something happen or that someone do something. It uses the verb “let” for more assertive expressions, and it uses the verb “may” for more deferential expressions. For example, when Jeremiah says in 3:28, “Let him sit alone and be silent,” he means “I want him to sit alone and be silent.” Languages that do not have a volitional form might say “He ought to sit alone and be silent,” or they might use an imperative, “Sit alone and be silent!” Translate this volitional form in the most natural way in your language to indicate that the speaker is expressing what he wants someone to do or what he wishes someone would do.
+
+    Yahweh and the Lord
+    Jeremiah refers to God as both Yahweh and the Lord somewhat interchangeably throughout this book. Unlike many other Bible the ULT and UST do not substitute the LORD for Yahweh, so where “Lord” appears, that is translating the actual Hebrew word for lord. Translate these terms according to your team’s policy.
+
+@LAM.1
+  note: #chapter-intro #translation-note
+    Lamentations 1 Chapter Introduction
+
+    Structure and Formatting
+
+    This chapter is a lament over the destruction of Jerusalem and the exile of Judah’s people to Babylon. The narrator and personified Jerusalem alternate as speakers, mourning her desolation.
+
+    Religious and Cultural Concepts in This Chapter
+
+    Jerusalem personified as a woman
+
+    Throughout this chapter, Jerusalem is addressed as a woman — a widow, a princess, a grieving mother. Translators should use feminine pronouns consistently for the city.
+
+    Translation Issues in This Chapter
+
+    Acrostic structure
+
+    Each of the 22 verses begins with a successive letter of the Hebrew alphabet. Most languages cannot reproduce this pattern; a brief footnote may inform readers of this literary feature.
+
+@LAM.1.1
+  note: #figs-personification #translation-note
+    Quote: אֵיכָ֣ה ׀ יָשְׁבָ֣ה בָדָ֗ד הָ⁠עִיר֙ רַבָּ֣תִי עָ֔ם
+    The author is speaking of the city of Jerusalem as if it were a woman who could **sit alone** in mourning. If it would be helpful in your language, you could state the meaning plainly. See the Introduction to Lamentations for further discussion of the term and how to translate it here and throughout this book. Alternate translation: [How the city that was great with people is now deserted]
+  note: #figs-simile #translation-note
+    Quote: הָיְתָ֖ה כְּ⁠אַלְמָנָ֑ה רַּבָּ֣תִי בַ⁠גּוֹיִ֗ם
+    The point of this comparison is that just as **a widow** is alone, unprotected, and grieving, so is Jerusalem now without allies or support. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [She has become alone and unprotected, though she was once great among the nations]
+  note: #figs-metaphor #translation-note
+    Quote: שָׂרָ֨תִי֙ בַּ⁠מְּדִינ֔וֹת הָיְתָ֖ה לָ⁠מַֽס
+    Here the author is speaking as if Jerusalem were a **princess** who has been reduced to slavery. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [The city that once ruled over the provinces now serves them]
+
+@LAM.1.2
+  note: #figs-personification #translation-note
+    Quote: בָּכ֨וֹ תִבְכֶּ֜ה בַּ⁠לַּ֗יְלָה וְ⁠דִמְעָתָ⁠הּ֙ עַ֣ל לֶֽחֱיָ֔⁠הּ
+    The author is speaking of the city of Jerusalem as if it were a woman who **weeps** and has **tears on her cheeks**. See the note on verse one. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The people of Jerusalem weep bitterly in the night, and their tears are on their cheeks]
+  note: #figs-parallelism #translation-note
+    Quote: כָּל־רֵעֶ֨י⁠הָ֙ בָּ֣גְדוּ בָ֔⁠הּ הָ֥יוּ לָ֖⁠הּ לְ⁠אֹיְבִֽים
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. Hebrew poetry was based on this kind of repetition, and you may want to show this to your readers by including both phrases in your translation. If it is helpful, you could connect the phrases in a way that shows that the second phrase is repeating the first one, not saying something additional. Alternate translation: [All her companions have betrayed her; yes, they have become her enemies]
+
+@LAM.1.3
+  note: #figs-metaphor #translation-note
+    Quote: בֵּ֥ין הַ⁠מְּצָרִֽים
+    Here the author is speaking as if being trapped with no escape were being caught **between the narrow passes** of a mountain gorge. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [in a place where they were trapped]
+  note: #figs-rpronouns #translation-note
+    Quote: הִ֚יא יָשְׁבָ֣ה בַ⁠גּוֹיִ֔ם
+    The word **herself** indicates that the object of the verb is the same as the subject of the verb. Use a way that is natural in your language to indicate that the same person fills two roles in the sentence. Alternate translation: [She has settled among the nations]
+  note: #figs-metaphor #translation-note
+    Quote: לֹ֥א מָצְאָ֖ה מָנ֑וֹחַ
+    The author is speaking of having a secure and peaceful home as if it were a **resting place** that Judah could find. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [she finds no safe place to rest] or [she has found no peace and security]
+  note: #figs-abstractnouns #translation-note
+    Quote: מֵ⁠עֹ֨נִי֙ וּ⁠מֵ⁠רֹ֣ב עֲבֹדָ֔ה
+    If your language does not use abstract nouns for the ideas of **affliction** and **greatness**, you could express the same ideas in other ways. Alternate translation: [where she suffers greatly under forced labor]
+
+@LAM.1.4
+  note: #figs-personification #translation-note
+    Quote: דַּרְכֵ֨י צִיּ֜וֹן אֲבֵל֗וֹת
+    The author is speaking of **the roads of Zion** as if they were a person who could mourn. He means that the roads are empty and unused. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The roads of Zion are empty and unused]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: דַּרְכֵ֨י צִיּ֜וֹן אֲבֵל֗וֹת מִ⁠בְּלִי֙ בָּאֵ֣י מוֹעֵ֔ד כָּל
+    If it would be more natural in your language, you could reverse the order of these phrases, since the second phrase gives the reason for the result that the first phrase (and the whole rest of the verse) describes. Alternate translation: [No one is coming to the appointed feast, so the roads of Zion are mourning. Also all]
+
+@LAM.1.5
+  note: #figs-metaphor #translation-note
+    Quote: הָי֨וּ צָרֶ֤י⁠הָ לְ⁠רֹאשׁ֙
+    Here Jeremiah is speaking as if Jerusalem’s adversaries had become the **head** of a body. It means that her enemies have become her rulers and are now in a position of authority over her. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Her adversaries have become her rulers] or [Her adversaries have taken control over her]
+  note: #figs-abstractnouns #translation-note
+    Quote: עַ֣ל רֹב־פְּשָׁעֶ֑י⁠הָ
+    If your language does not use abstract nouns for the ideas of **greatness** and **transgressions**, you could express the same ideas in other ways. Alternate translation: [because she transgressed so greatly against him]
+
+@LAM.1.6
+  note: #figs-abstractnouns #translation-note
+    Quote: בְ⁠לֹא־כֹ֖חַ
+    If your language does not use an abstract noun for the idea of **strength**, you could express the same idea in another way. Alternate translation: [being completely weak]
+  note: #figs-simile #translation-note
+    Quote: הָי֣וּ שָׂרֶ֗י⁠הָ כְּ⁠אַיָּלִים֙ לֹא־מָצְא֣וּ מִרְעֶ֔ה
+    The point of this comparison is that just as **deer that have found no pasture** are weak and helpless, so are **Her princes** without strength or resources. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Her princes have become weak and helpless, like deer that have found no pasture]
+  note: #figs-metaphor #translation-note
+    Quote: כָּל־הֲדָרָ֑⁠הּ
+    Here the author is speaking as if Jerusalem’s **majesty** were a person or thing that could depart from her. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [all her honor has been lost]
+  note: #figs-abstractnouns #translation-note
+    Quote: כָּל־הֲדָרָ֑⁠הּ
+    If your language does not use an abstract noun for the idea of **majesty**, you could express the same idea in another way. Alternate translation: [everything that made her majestic is gone]
+  note: #figs-metaphor #translation-note
+    Quote: מן־בת־צִיּ֖וֹן
+    The author is speaking of Jerusalem and its people as if the city were a **daughter**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [from Jerusalem] or [from the people of Zion]
+
+@LAM.1.7
+  note: #figs-idiom #translation-note
+    Quote: בִּ⁠נְפֹ֧ל עַמָּ֣⁠הּ בְּ⁠יַד־צָ֗ר
+    The author is using **fell into the hand of** as a common expression of the culture to mean “came under the power of.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [When her people came under the power of the adversary]
+  note: #figs-abstractnouns #translation-note
+    Quote: יְמֵ֤י עָנְיָ⁠הּ֙ וּ⁠מְרוּדֶ֔י⁠הָ
+    If your language does not use abstract nouns for the ideas of **affliction** and **wanderings**, you could express the same ideas in other ways. Alternate translation: [in the days when she was afflicted and displaced]
+
+@LAM.1.8
+  note: #translate-symaction #translation-note
+    Quote: וַ⁠תָּ֥שָׁב אָחֽוֹר
+    Turning backward was a symbolic action by which Jerusalem showed her shame and disgrace before those who saw her. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [and retreated in shame]
+  note: #figs-metaphor #translation-note
+    Quote: לְ⁠נִידָ֣ה הָיָ֑תָה
+    Here the author is speaking as if Jerusalem were an object of ritual **abhorrence**, something that people treat as defiling and avoid. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [she has become something people avoid]
+  note: #figs-explicit #translation-note
+    Quote: עֶרְוָתָ֔⁠הּ
+    By **her nakedness**, the author means her naked body is being exposed to shame before her enemies. You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [how shamefully exposed she is]
+
+@LAM.1.9
+  note: #figs-abstractnouns #translation-note
+    Quote: אַחֲרִיתָ֔⁠הּ
+    If your language does not use an abstract noun for the idea of **her end**, you could express the same idea in another way. Alternate translation: [what would happen to her as a result]
+  note: #figs-rpronouns #translation-note
+    Quote: הִגְדִּ֖יל אוֹיֵֽב
+    The word **himself** indicates that the object of the verb is the same as the subject of the verb. Use a way that is natural in your language to indicate that the enemy is the one doing the action to himself. Alternate translation: [the enemy has boasted greatly]
+  note: #figs-metaphor #translation-note
+    Quote: וַ⁠תֵּ֣רֶד פְּלָאִ֔ים
+    The author is speaking of Jerusalem’s ruin as if she were going **down** to a lower place. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [And she was brought to ruin in an astonishing way]
+  note: #figs-abstractnouns #translation-note
+    Quote: טֻמְאָתָ֣⁠הּ
+    If your language does not use an abstract noun for the idea of **uncleanness**, you could express the same idea in another way. Alternate translation: [The way she has made herself impure]
+  note: #figs-euphemism #translation-note
+    Quote: טֻמְאָתָ֣⁠הּ בְּ⁠שׁוּלֶ֗י⁠הָ
+    The author is referring to menstrual impurity in a polite way by using the phrase **Her uncleanness is in her skirts**. He uses this image to characterize Jerusalem’s profound defilement before God. Depending on what is helpful for your readers, you could use a polite way of referring to this in your language, or you could state this plainly. Alternate translation: [She is as unclean as a woman in her menstrual impurity] or [She is deeply defiled by her sin]
+  note: #translation-note #writing-quotations
+    Quote: רְאֵ֤ה
+    This is the beginning of what the city said. If it would be helpful to your readers, you could mark that this is a direct quote of the city. Alternate translation: [They said, “See]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: רְאֵ֤ה יְהוָה֙ אֶת־עָנְיִ֔⁠י כִּ֥י הִגְדִּ֖יל אוֹיֵֽב
+    The word translated as **for** indicates that what follows is a reason for what came before. Use a connector in your language that makes it clear that what follows is a reason for what came before. Alternate translation: [because]
+
+@LAM.1.10
+  note: #figs-idiom #translation-note
+    Quote: יָד⁠וֹ֙ פָּ֣רַשׂ צָ֔ר עַ֖ל כָּל־מַחֲמַדֶּ֑י⁠הָ
+    The author is using **spread out his hand over** as a common expression of the culture to mean “seized and took possession of.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [The adversary has seized all her precious things]
+
+@LAM.1.11
+  note: #figs-abstractnouns #translation-note
+    Quote: לְ⁠הָשִׁ֣יב נָ֑פֶשׁ
+    If your language does not use an abstract noun for the idea of **life**, you could express the same idea in another way. Alternate translation: [to keep themselves alive]
+  note: #figs-synecdoche #translation-note
+    Quote: מְבַקְּשִׁ֣ים לֶ֔חֶם
+    The author is using one kind of food, **bread**, to mean food in general. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [seeking food]
+  note: #translation-note #writing-quotations
+    Quote: רְאֵ֤ה
+    This is the beginning of what the city of Jerusalem said. If it would be helpful to your readers, you could mark that this is a direct quote of Jerusalem. Alternate translation: [She said, “See]
+
+@LAM.1.12
+  note: #figs-activepassive #translation-note
+    Quote: אֲשֶׁ֥ר עוֹלַ֖ל לִ֑⁠י אֲשֶׁר֙ הוֹגָ֣ה יְהוָ֔ה
+    The expression **that has been done to me** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. If you need to say who does the action, the context indicates that it is Yahweh. Alternate translation: [that Yahweh has inflicted on me]
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠י֖וֹם חֲר֥וֹן אַפּֽ⁠וֹ
+    The speaker is using **the day of his burning nose** as a common expression of the culture to mean the time when Yahweh expressed his fierce anger in judgment. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [at the time when he was fiercely angry]
+  note: #figs-apostrophe #translation-note
+    Quote: ל֣וֹא אֲלֵי⁠כֶם֮ כָּל־עֹ֣בְרֵי דֶרֶךְ֒
+    Jerusalem is speaking to **all you who pass along the way**, people who are not in conversation with her. She is doing this to communicate to the people listening to her that she feels very strongly about her suffering. If it would be helpful in your language, you could translate these words as if she were speaking directly to the people about the passers–by. It would be good to present verse12 through verse16 as a direct quotation, if possible, to show that Jerusalem is speaking to the people. Alternate translation: [Is it nothing to all those who pass along the way]
+  note: #figs-rquestion #translation-note
+    Quote: ל֣וֹא אֲלֵי⁠כֶם֮ כָּל־עֹ֣בְרֵי דֶרֶךְ֒
+    Jerusalem is using the question form to emphasize that the passers–by should pay attention to its suffering. If a speaker of your language would not use the question form for that purpose, you could translate this question as a statement or as an exclamation. Alternate translation: [You who pass along the way should care deeply about what has happened to me.]
+
+@LAM.1.13
+  note: #figs-metaphor #translation-note
+    Quote: מִ⁠מָּר֛וֹם שָֽׁלַח־אֵ֥שׁ בְּ⁠עַצְמֹתַ֖⁠י וַ⁠יִּרְדֶּ֑⁠נָּה
+    Jerusalem is speaking as if God’s judgment were **fire** that **he sent** from heaven into her **bones** and that **ruled over them**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [From on high he sent suffering deep inside me, and it overwhelmed me]
+  note: #figs-metaphor #translation-note
+    Quote: פָּרַ֨שׂ רֶ֤שֶׁת לְ⁠רַגְלַ⁠י֙ הֱשִׁיבַ֣⁠נִי אָח֔וֹר
+    Here Jerusalem is speaking as if God were a hunter who **spread a net** to catch prey and **turned** her **back** so she could not escape. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He trapped me and kept me from going forward]
+
+@LAM.1.14
+  note: #figs-abstractnouns #translation-note
+    Quote: כֹּחִ֑⁠י
+    If your language does not use an abstract noun for the idea of **strength**, you could express the same idea in another way. Alternate translation: [me to become weak]
+  note: #figs-idiom #translation-note
+    Quote: נְתָנַ֣⁠נִי & בִּ⁠ידֵ֖י
+    See how you translated the same/similar expression “fell into the hand of” in [[LAM.1.7]].
+  note: #figs-activepassive #translation-note
+    Quote: נִשְׂקַד֩ עֹ֨ל פְּשָׁעַ֜⁠י
+    The expression **The yoke of my transgressions was bound fast** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. If you need to say who does the action, the context indicates that it is Yahweh. Alternate translation: [He bound fast the yoke of my transgressions]
+  note: #figs-metaphor #translation-note
+    Quote: נִשְׂקַד֩ עֹ֨ל פְּשָׁעַ֜⁠י בְּ⁠יָד֗⁠וֹ יִשְׂתָּֽרְג֛וּ עָל֥וּ עַל־צַוָּארִ֖⁠י
+    Here Jerusalem is speaking as if her sins were **a yoke** that was **bound fast** and **intertwined** and placed on her **neck**, like the wooden frame placed on the neck of a draft animal to control it. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [My sins have completely overpowered me] or [Yahweh has made my sins control me completely]
+  note: #figs-abstractnouns #translation-note
+    Quote: פְּשָׁעַ֜⁠י
+    If your language does not use an abstract noun for the idea of **transgressions**, you could express the same idea in another way. Alternate translation: [of the ways I transgressed]
+  note: #figs-metaphor #translation-note
+    Quote: קֽוּם
+    Jerusalem is speaking as if she could not **rise against** someone, as if she stood up to oppose them. It means that the people are not able to resist or defeat their enemies. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [to withstand]
+
+@LAM.1.15
+  note: #figs-metaphor #translation-note
+    Quote: גַּ֚ת דָּרַ֣ךְ אֲדֹנָ֔⁠י לִ⁠בְתוּלַ֖ת בַּת־יְהוּדָֽה
+    Here Jerusalem is speaking as if the Lord were a person who has **trodden the winepress**, crushing grapes underfoot. She means that the Lord has crushed the people of Judah in judgment. If this image communicates well in your language, please use it. If not, you could express this as a comparison. Alternate translation: [The Lord has crushed the virgin daughter of Judah like grapes in a winepress]
+  note: #figs-metaphor #translation-note
+    Quote: לִ⁠בְתוּלַ֖ת בַּת־יְהוּדָֽה
+    Jerusalem is speaking of the people of Judah as if they were a **virgin daughter**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [for the people of Judah]
+
+@LAM.1.16
+  note: #figs-doublet #translation-note
+    Quote: אֲנִ֣י בוֹכִיָּ֗ה עֵינִ֤⁠י ׀ עֵינִ⁠י֙ יֹ֣רְדָה מַּ֔יִם
+    The repetition of the phrases, **I, I am weeping** and **my eye, my eye** is an emphatic form. Jerusalem is using the repetition for emphasis to express the intensity of her weeping. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [I am weeping; my eye is continually running down with water]
+  note: #figs-genericnoun #translation-note
+    Quote: מְנַחֵ֖ם
+    Jerusalem is not referring to a specific **comforter**. She means anyone in general who could comfort. If it would be helpful to your readers, you could use an expression that would be more natural in your language. Alternate translation: [anyone to comfort me]
+  note: #figs-metaphor #translation-note
+    Quote: מֵשִׁ֣יב נַפְשִׁ֑⁠י
+    Jerusalem is speaking of her **life** as if it were something that could be restored and given back to her. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [who could revive my strength]
+
+@LAM.1.17
+  note: #figs-metaphor #translation-note
+    Quote: הָיְתָ֧ה יְרוּשָׁלִַ֛ם לְ⁠נִדָּ֖ה בֵּינֵי⁠הֶֽם
+    Here the author is speaking as if Jerusalem were an object of ritual **abhorrence**, something that the surrounding nations treat as defiling and avoid. See the note on verse 8. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Jerusalem has become something all the surrounding nations consider filthy]
+  note: #figs-personification #translation-note
+    Quote: פֵּֽרְשָׂ֨ה צִיּ֜וֹן בְּ⁠יָדֶ֗י⁠הָ
+    The author is speaking of **Zion** as if it were a woman who could **spread out her hands** in a gesture of pleading. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The people of Zion plead for help]
+  note: #translation-note #writing-participants
+    Quote: צִיּ֜וֹן & לְ⁠יַעֲקֹ֖ב & יְרוּשָׁלִַ֛ם
+    **Zion**, **Jacob**, and **Jerusalem** all refer to the Israelites.
+
+@LAM.1.18
+  note: #figs-apostrophe #translation-note
+    Quote: כָל־עמים
+    Jerusalem is speaking to **all peoples** that she knows cannot hear her. She is doing this because of her great pain due to her rebellion. If it would be helpful in your language, you could translate these words as if he were speaking directly to the people about the consequences of rebellion.
+  note: #figs-metonymy #translation-note
+    Quote: כִּ֣י פִ֣י⁠הוּ מָרִ֑יתִי
+    Here, **his mouth** represents his commands. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [for I have rebelled against his commands]
+  note: #translation-note #writing-quotations
+    Quote: צַדִּ֥יק ה֛וּא יְהוָ֖ה
+    This is the beginning of what Jerusalem’s people said. If it would be helpful to your readers, you could mark that this is a direct quote of Jerusalem’s people. Alternate translation: [They said, “Yahweh is righteous]
+
+@LAM.1.19
+  note: #figs-euphemism #translation-note
+    Quote: גָּוָ֑עוּ
+    Jerusalem is referring to death in a polite way by using the word **expired**. Depending on what is helpful for your readers, you could use a polite way of referring to this in your language, or you could state this plainly. Alternate translation: [passed away] or [died]
+  note: #figs-doublet #translation-note
+    Quote: הֵ֣מָּה רִמּ֔וּ⁠נִי
+    The repetition of the pronoun **they, they** is an emphatic form. Jerusalem is using the repetition for emphasis to express the depth of betrayal. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [they completely deceived me]
+
+@LAM.1.20
+  note: #figs-personification #translation-note
+    Quote: מִ⁠ח֥וּץ שִׁכְּלָה־חֶ֖רֶב
+    Jerusalem is speaking of **the sword** as if it were a living thing that could bereave people of their children. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [Outside, enemy soldiers slaughter people’s children]
+  note: #figs-merism #translation-note
+    Quote: מִ⁠ח֥וּץ שִׁכְּלָה־חֶ֖רֶב בַּ⁠בַּ֥יִת כַּ⁠מָּֽוֶת
+    Jerusalem is referring to all of the destruction by naming two extremes, **Outside** and **inside**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Everywhere there is death, both outside in the streets and inside the buildings]
+  note: #figs-metonymy #translation-note
+    Quote: מֵעַ֣⁠י חֳמַרְמָ֔רוּ
+    Here, **my inward parts** represent deep emotions. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [I am deeply distressed]
+  note: #figs-metaphor #translation-note
+    Quote: נֶהְפַּ֤ךְ לִבִּ⁠י֙ בְּ⁠קִרְבִּ֔⁠י
+    Here Jerusalem is speaking as if her **heart** had been physically **overturned within** her. She means that she is in complete emotional anguish. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [I am in total anguish within myself]
+  note: #figs-activepassive #translation-note
+    Quote: נֶהְפַּ֤ךְ לִבִּ⁠י֙ בְּ⁠קִרְבִּ֔⁠י
+    The expression **my heart has been overturned** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. If you need to say who does the action, the context indicates that it is Yahweh. Alternate translation: [Yahweh has overturned my heart within me]
+  note: #figs-imperative #translation-note
+    Quote: רְאֵ֨ה יְהוָ֤ה כִּֽי־צַר־לִ⁠י֙
+    This is an imperative, but it communicates a polite request rather than a command. Jerusalem is urgently appealing to Yahweh to observe her suffering. If the imperative does not communicate a polite request for your readers, then use a form in your language that communicates a polite request. Alternate translation: [Please see, Yahweh, that I am in distress]
+
+@LAM.1.21
+  note: #figs-genericnoun #translation-note
+    Quote: אֵ֤ין מְנַחֵם֙ לִ֔⁠י
+    Jerusalem is not referring to a specific **comforter**. She means, in a general sense, someone who is willing or able to comfort her. See how you translated the same word in verse 16. Alternate translation: [there is no one able to comfort me] or [there is no one willing to comfort me]
+  note: #figs-imperative3p #translation-note
+    Quote: וְ⁠יִֽהְי֥וּ כָמֽוֹ⁠נִי
+    When Jerusalem says **and let them be like me**, she is saying what she wants Yahweh to do. Alternate translation: [and I desire that our enemies will suffer as we have] or [and Yahweh, you should require our enemies to experience the same]
+  note: #figs-abstractnouns #translation-note
+    Quote: רָֽעָתִ⁠י֙
+    If your language does not use an abstract noun for the idea of **calamity**, you could express the same idea in another way. Alternate translation: [the tragic events that we have experienced]
+
+@LAM.1.22
+  note: #figs-abstractnouns #translation-note
+    Quote: פְּשָׁעָ֑⁠י
+    If your language does not use an abstract noun for the idea of **transgressions**, you could express the same idea in another way. Alternate translation: [the wrong actions I have done]
+
+@LAM.2
+  note: #chapter-intro #translation-note
+    Lamentations 2 Chapter Introduction
+
+    Structure and Formatting
+
+    Lamentations 2 is a 22–verse acrostic poem; each verse begins with a successive letter of the Hebrew alphabet. The poet portrays Yahweh himself as a warrior and enemy who has brought destruction on Jerusalem and her people.
+
+    Religious and Cultural Concepts in This Lament
+
+    The daughter of Zion
+
+    The phrase “daughter of Zion” is an idiom, a common expression in the original language for referring to a city and its inhabitants. Translators should render this in a way that is clear and natural in their language.
+
+    The footstool of God
+
+    The temple in Jerusalem was spoken of as the footstool of God, the place where his presence rested on earth. This image makes the destruction of the temple especially shocking.
+
+    Translation Issues in This Chapter
+
+    Acrostic structure
+
+    Each verse begins with a successive Hebrew letter (aleph through taw). Most languages cannot reproduce this pattern; a brief note explaining the acrostic to readers is sufficient.
+
+    Personification
+    Throughout this chapter the Lord is pictured like a huge being that could eat Jerusalem, and Jerusalem is pictured as a living object whose parts could experience emotions and pain. Translate these consistently throughout according to your teams decisions about this type of imagery.
+
+@LAM.2.1
+  note: #figs-exclamations #translation-note
+    Quote: אֵיכָה֩ יָעִ֨יב בְּ⁠אַפּ֤⁠וֹ ׀ אֲדֹנָ⁠י֙ אֶת־בַּת־צִיּ֔וֹן
+    The exclamation **How** indicates that Jeremiah is expressing his grief and sorrow over what the Lord has done to Jerusalem. Your language may have its own way of expressing feelings of grief and sorrow. Alternate translation: [Woe to us! The Lord has covered the daughter of Zion with a cloud in his anger]
+  note: #figs-idiom #translation-note
+    Quote: אֶת־בַּת־צִיּ֔וֹן
+    The writer is speaking of the people of Jerusalem as if they were a **daughter** of the city, represented by Zion. This is a common expression in the original language for referring to a city and its inhabitants. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly here and elsewhere in this lament. See the Lamentations 2 Introduction for more information. Alternate translation: [the people of Jerusalem]
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠אַפּ֤⁠וֹ
+    The writer is using the phrase **in his nose** as a common expression of the culture to mean that the Lord is angry. If this phrase does not have that meaning for your readers, use a comparable expression from your language that does have that meaning or state the meaning plainly. Alternate translation: [in his wrath]
+  note: #figs-metonymy #translation-note
+    Quote: בְּ⁠י֥וֹם אַפּֽ⁠וֹ
+    Here, **on the day of his nose** represents the time or occasion when God acted in judgment. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [on the occasion of his wrath]
+  note: #figs-metonymy #translation-note
+    Quote: הֲדֹם־רַגְלָ֖י⁠ו
+    Here, **the footstool of his feet** represents the temple in Jerusalem, since the temple was considered the place where God’s presence rested on earth, as a king rests his feet on a footstool. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [his temple]
+  note: #figs-possession #translation-note
+    Quote: הֲדֹם־רַגְלָ֖י⁠ו
+    The writer is using the possessive form to describe a **footstool** that belongs to God, that is, the place where God rests his feet. This refers to the temple or the ark of the covenant. If a speaker of your language would not use the possessive form for this, you could express the idea in another way. Alternate translation: [the footstool where he rests his feet]
+  note: #figs-metaphor #translation-note
+    Quote: הִשְׁלִ֤יךְ מִ⁠שָּׁמַ֨יִם֙ אֶ֔רֶץ תִּפְאֶ֖רֶת יִשְׂרָאֵ֑ל
+    The writer is speaking of the Lord removing Israel’s honor as if the Lord had **cast down from heaven to earth the splendor of Israel**. The image of heaven represents a high and honored position, while earth represents a low and disgraced position. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly. Alternate translation: [He has taken away the honor of Israel and made it a disgrace]
+  note: #figs-metaphor #translation-note
+    Quote: יָעִ֨יב
+    The writer is speaking of the Lord bringing judgment on Jerusalem as if the Lord **covered with a cloud** the city, that is, as if he brought darkness and gloom upon it. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly. Alternate translation: [has darkened]
+  note: #figs-abstractnouns #translation-note
+    Quote: תִּפְאֶ֖רֶת יִשְׂרָאֵ֑ל
+    If your language does not use an abstract noun for the idea of **splendor**, you could express the same idea in another way. Alternate translation: [everything that made Israel splendid]
+
+@LAM.2.2
+  note: #figs-metonymy #translation-note
+    Quote: אֵ֚ת כָּל־נְא֣וֹת יַעֲקֹ֔ב
+    Here, **all the pastures of Jacob** represents the dwelling places of the people of Israel, since pastures were the places where people lived and kept their flocks. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [all the dwelling places of the descendants of Jacob]
+  note: #figs-idiom #translation-note
+    Quote: בַת־יְהוּדָ֖ה
+    Jeremiah is speaking of the people of Judah as if they were a **daughter** of the patriarch. This is a common expression in the original language for referring to a nation descended from a particular man. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly here and elsewhere in this lament. See the Lamentations 2 Introduction for more information. Alternate translation: [the people descended from Judah] or [the tribe of Judah]
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠עֶבְרָת֛⁠וֹ
+    If your language does not use an abstract noun for the idea of **wrath**, you could express the same idea in another way. Alternate translation: [very angrily]
+  note: #figs-metaphor #translation-note
+    Quote: בִּלַּ֨ע אֲדֹנָ֜⁠י
+    The writer is speaking of the Lord completely destroying the settlements of Jacob as if the Lord has **swallowed** them **up**, as a person might consume food. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly. Alternate translation: [The Lord has completely destroyed]
+  note: #figs-metaphor #translation-note
+    Quote: הִגִּ֣יעַ לָ⁠אָ֑רֶץ
+    The writer is speaking of the Lord destroying the fortifications as if **he has brought them to the ground**, that is, knocked them flat. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly. Alternate translation: [he has completely destroyed them]
+  note: #figs-metaphor #translation-note
+    Quote: חִלֵּ֥ל מַמְלָכָ֖ה וְ⁠שָׂרֶֽי⁠הָ
+    The writer is speaking of the Lord stripping the kingdom and its rulers of their honor and dignity as if they were sacred things that the Lord had made common and unclean. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly. Alternate translation: [He has dishonored the kingdom and its princes]
+
+@LAM.2.3
+  note: #figs-metaphor #translation-note
+    Quote: אָכְלָ֖ה סָבִֽיב
+    The writer is continuing the image of fire, speaking of God’s judgment as a flame that destroys everything in its path. The word **consuming** pictures the fire burning to nothing everything it touches. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly. Alternate translation: [destroying everything on every side]
+  note: #figs-idiom #translation-note
+    Quote: בָּֽ⁠חֳרִי אַ֗ף
+    Here, **nose** represents the emotion of wrath, since the nostrils flare when a person is angry. If it would be helpful in your language, you could use a comparable expression that has the same meaning or state the meaning plainly. Alternate translation: [in burning wrath] or [angrily]
+  note: #figs-metaphor #translation-note
+    Quote: גָּדַ֣ע בָּֽ⁠חֳרִי אַ֗ף כֹּ֚ל קֶ֣רֶן יִשְׂרָאֵ֔ל
+    The writer is speaking of God removing the power of Israel as if God **cut off** every **horn**, since a horn represents the strength and power of an animal. If your language has a comparable expression, you could use it. If not, you could state the meaning plainly. Alternate translation: [He has destroyed in fierce anger all the power of Israel]
+  note: #figs-metonymy #translation-note
+    Quote: הֵשִׁ֥יב אָח֛וֹר יְמִינ֖⁠וֹ
+    Here, **his right hand** represents God’s power to help and protect his people, since the right hand was associated with strength and action. The writer says that God **turned back** this power, meaning he withdrew his protection. If it would be helpful in your language, you could use a comparable expression or state the meaning plainly. Alternate translation: [He has withdrawn his protective power]
+  note: #figs-simile #translation-note
+    Quote: וַ⁠יִּבְעַ֤ר בְּ⁠יַעֲקֹב֙ כְּ⁠אֵ֣שׁ לֶֽהָבָ֔ה
+    The writer uses this comparison to say that God’s judgment was as destructive to Israel as **a fire of flame** is to whatever it burns. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [and he has destroyed Jacob with devastating force]
+  note: #figs-idiom #translation-note
+    Quote: מִ⁠פְּנֵ֣י אוֹיֵ֑ב
+    Jeremiah is using **from the face of** as a common expression to mean “from before” or “away from the direction of.” He means that God withdrew his right hand away from facing the enemy, leaving Israel unprotected. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language or state the meaning plainly. Alternate translation: [from before the enemy] or [from the enemy’s advance]
+
+@LAM.2.4
+  note: #figs-metaphor #translation-note
+    Quote: בְּ⁠אֹ֨הֶל֙ בַּת־צִיּ֔וֹן
+    Here Jeremiah is speaking of Jerusalem as if it were a **tent** in which people lived, and of the city’s people as if they were a daughter. It means that Yahweh poured out his anger on the city and the people who lived in it. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Among the people of Zion]
+  note: #figs-simile #translation-note
+    Quote: דָּרַ֨ךְ קַשְׁתּ֜⁠וֹ כְּ⁠אוֹיֵ֗ב נִצָּ֤ב יְמִינ⁠וֹ֙ כְּ⁠צָ֔ר
+    The writer uses comparisons to describe God’s hostility toward his own people. He says that God **has bent his bow like an enemy; his right hand is stationed like an adversary**, meaning that God has prepared to attack his people the way an enemy would and has taken the stance of one ready to fight against them. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [He has prepared to attack us as an enemy would; he has positioned himself to fight against us like an adversary]
+  note: #figs-metonymy #translation-note
+    Quote: יְמִינ⁠וֹ֙
+    Here, **his right hand** represents God’s power and ability to act. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [his power]
+  note: #figs-metonymy #translation-note
+    Quote: כֹּ֖ל מַחֲמַדֵּי־עָ֑יִן
+    Here, **the eye** represents sight. The phrase **the delights of the eye** refers to everything people treasured and found beautiful. Some understand this as referring specifically to the fine young men of Judah. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [everything they treasured] or [all the finest young men]
+  note: #figs-abstractnouns #translation-note
+    Quote: שָׁפַ֥ךְ כָּ⁠אֵ֖שׁ חֲמָתֽ⁠וֹ
+    If your language does not use an abstract noun for the idea of **anger**, you could express the same idea in another way. Alternate translation: [he has shown how angry he is by burning things like fire]
+  note: #figs-simile #translation-note
+    Quote: שָׁפַ֥ךְ כָּ⁠אֵ֖שׁ חֲמָתֽ⁠וֹ
+    The writer uses a comparison to describe God’s anger. He says that God **has poured out his anger like fire**, meaning that God’s anger has been destructive and consuming. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [his anger has been as destructive as fire]
+
+@LAM.2.5
+  note: #figs-metaphor #translation-note
+    Quote: בִּלַּ֣ע יִשְׂרָאֵ֔ל בִּלַּע֙
+    The writer is speaking of the Lord’s destruction of Israel as if the Lord had **swallowed** the nation like a beast consuming its prey. This emphasizes the completeness of the destruction. Your language may have a comparable expression you can use in your translation, or you could state the meaning plainly. Alternate translation: [he has completely destroyed Israel. He has completely destroyed]
+  note: #figs-parallelism #translation-note
+    Quote: בִּלַּ֣ע יִשְׂרָאֵ֔ל בִּלַּע֙ כָּל־אַרְמְנוֹתֶ֔י⁠הָ שִׁחֵ֖ת מִבְצָרָ֑י⁠ו
+    These three phrases mean basically the same thing. Each one emphasizes the totality of God’s destruction by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Another approach would be to connect the phrases with words that show that the second and third phrases are repeating the first one, not saying something additional. See how you as a team have decided to translate the parallel phrases in Lamentations, and follow that approach here and throughout this chapter. Alternate translation: [He has utterly destroyed Israel, all her citadels, and all his fortifications]
+  note: #figs-simile #translation-note
+    Quote: הָיָ֨ה אֲדֹנָ֤⁠י ׀ כְּ⁠אוֹיֵב֙
+    The writer uses a comparison to describe how God has treated his own people. He says that **The Lord has become like an enemy**, meaning that God has acted against his people as an enemy would. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [The Lord has acted as though he were an enemy]
+  note: #figs-abstractnouns #translation-note
+    Quote: תַּאֲנִיָּ֖ה וַ⁠אֲנִיָּֽה
+    If your language does not use abstract nouns for the ideas of **mourning** and **groaning**, you could express the same ideas in another way. Alternate translation: [and caused people to mourn and lament greatly]
+  note: #figs-doublet #translation-note
+    Quote: תַּאֲנִיָּ֖ה וַ⁠אֲנִיָּֽה
+    The terms **mourning** and **groaning** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [great grief]
+
+@LAM.2.6
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠זַֽעַם־אַפּ֖⁠וֹ
+    Jeremiah is using **in the indignation of his nose** as a common expression of the culture to mean that Yahweh is very angry. If this phrase does not have that meaning for your readers, use a comparable expression from your language that does have that meaning or state the meaning plainly. Alternate translation: [in the heat of his anger] or [in his fierce anger]
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠זַֽעַם־אַפּ֖⁠וֹ
+    If your language does not use an abstract noun for the idea of **indignation**, you could express the same idea in another way. Alternate translation: [because he was indignantly angry]
+  note: #figs-simile #translation-note
+    Quote: וַ⁠יַּחְמֹ֤ס כַּ⁠גַּן֙ שֻׂכּ֔⁠וֹ שִׁחֵ֖ת מוֹעֲד֑⁠וֹ
+    The writer is comparing the Lord’s destruction of his sanctuary to the tearing down of **his garden booth**, a temporary seasonal shelter. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [He violently tore down his sanctuary as if it were a temporary shelter]
+  note: #figs-merism #translation-note
+    Quote: מֶ֥לֶךְ וְ⁠כֹהֵֽן
+    The writer is referring to all of Israel’s leadership by naming two major components, **king** and **priest**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [all their leaders]
+  note: #figs-merism #translation-note
+    Quote: מוֹעֵ֣ד וְ⁠שַׁבָּ֔ת
+    The writer is referring to all of Israel’s sacred worship occasions by naming two major components, **appointed festival** and **Sabbath**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [all their sacred worship occasions]
+
+@LAM.2.7
+  note: #figs-metonymy #translation-note
+    Quote: הִסְגִּיר֙ בְּ⁠יַד־אוֹיֵ֔ב חוֹמֹ֖ת אַרְמְנוֹתֶ֑י⁠הָ
+    Here, **the hand of the enemy** represents the power and control of the enemy. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [He has given the walls of her palaces over to the enemy’s control]
+  note: #figs-metonymy #translation-note
+    Quote: חוֹמֹ֖ת אַרְמְנוֹתֶ֑י⁠הָ
+    Here, **the walls of her palaces** represents the palaces themselves, including the whole city that the walls protected. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [her fortified palaces]
+  note: #figs-metonymy #translation-note
+    Quote: מִזְבְּח⁠וֹ֙
+    Here, **his altar** represents the entire sacrificial worship system of Israel. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [the Israelites’ worship] or [the place where people offered sacrifices to him]
+  note: #figs-simile #translation-note
+    Quote: ק֛וֹל נָתְנ֥וּ בְּ⁠בֵית־יְהוָ֖ה כְּ⁠י֥וֹם מוֹעֵֽד
+    The writer compares the shouts of the enemies in the house of Yahweh to the shouts of worshipers on **an appointed festival** day. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [They shouted in the house of Yahweh the way worshipers used to shout on a festival day]
+
+@LAM.2.8
+  note: #figs-personification #translation-note
+    Quote: וַ⁠יַּֽאֲבֶל־חֵ֥ל וְ⁠חוֹמָ֖ה יַחְדָּ֥ו אֻמְלָֽלוּ
+    The writer speaks of **the rampart** and **wall** as if they were people who could **mourn** and languish. He says this because they lie in ruins. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [And he caused the rampart and wall to fall into ruins]
+  note: #figs-merism #translation-note
+    Quote: חֵ֥ל וְ⁠חוֹמָ֖ה
+    The writer is referring to all of Jerusalem’s defensive structures by naming two major components, **the rampart** and the **wall**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [all of Jerusalem’s defenses]
+  note: #figs-metaphor #translation-note
+    Quote: לֹא־הֵשִׁ֥יב יָד֖⁠וֹ מִ⁠בַּלֵּ֑עַ
+    The writer is speaking of God’s destructive action as if God were **swallowing up** the city, consuming it completely. The phrase **his hand** represents God’s active power. If your language does not use this image, you could express the same idea in another way. Alternate translation: [he did not hold back from completely destroying it]
+  note: #figs-metaphor #translation-note
+    Quote: נָ֣טָה קָ֔ו
+    The writer is speaking of Yahweh’s careful planning for destruction as if Yahweh had **stretched out the measuring line** like a builder measuring before construction. However, Yahweh measured not to build but to tear down. If your language does not use this image, you could express the same idea in another way. Alternate translation: [He carefully planned the destruction]
+
+@LAM.2.9
+  note: #figs-doublet #translation-note
+    Quote: אִבַּ֥ד וְ⁠שִׁבַּ֖ר בְּרִיחֶ֑י⁠הָ
+    The terms **destroyed** and **shattered** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [he has completely destroyed the bars of her gates]
+  note: #figs-metonymy #translation-note
+    Quote: אֵ֣ין תּוֹרָ֔ה
+    Here, **law** represents the entire instruction and guidance of God. Without their land and temple, the people have no access to God’s teaching. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [No one teaches them God’s law]
+  note: #figs-metaphor #translation-note
+    Quote: גַּם־נְבִיאֶ֕י⁠הָ לֹא־מָצְא֥וּ חָז֖וֹן מֵ⁠יְהוָֽה
+    The writer is speaking of receiving **a vision from Yahweh** as if it were something that could be found through searching. He means that Yahweh has ceased communicating with the prophets. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Also, her prophets have received no vision from Yahweh]
+  note: #figs-metaphor #translation-note
+    Quote: טָבְע֤וּ בָ⁠אָ֨רֶץ֙ שְׁעָרֶ֔י⁠הָ
+    The writer is speaking of the complete destruction of **Her gates** as if they had **sunk into the ground**. If your language does not use this image, you could express the same idea in another way. Alternate translation: [Her gates have been completely destroyed]
+
+@LAM.2.10
+  note: #figs-merism #translation-note
+    Quote: יִדְּמוּ֙ זִקְנֵ֣י בַת־צִיּ֔וֹן הֶֽעֱל֤וּ עָפָר֙ עַל־רֹאשָׁ֔⁠ם חָגְר֖וּ שַׂקִּ֑ים הוֹרִ֤ידוּ לָ⁠אָ֨רֶץ֙ רֹאשָׁ֔⁠ן בְּתוּלֹ֖ת יְרוּשָׁלִָֽם
+    The writer is referring to all of the people of Jerusalem by naming two extremes, **the elders** (the oldest) and **The virgins** (the youngest women). If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Everyone in Jerusalem, both old and young, has silently thrown dust on their heads and put on sackcloth and bowed their heads to the ground]
+  note: #translate-symaction #translation-note
+    Quote: יֵשְׁב֨וּ לָ⁠אָ֤רֶץ יִדְּמוּ֙ זִקְנֵ֣י בַת־צִיּ֔וֹן הֶֽעֱל֤וּ עָפָר֙ עַל־רֹאשָׁ֔⁠ם חָגְר֖וּ שַׂקִּ֑ים הוֹרִ֤ידוּ לָ⁠אָ֨רֶץ֙ רֹאשָׁ֔⁠ן בְּתוּלֹ֖ת יְרוּשָׁלִָֽם
+    Sitting on **the ground** in **silence**, throwing up **dust on their heads**, and putting **on sackcloth** (rough goat-hair cloth) were mourning customs expressing grief too deep for words. Bowing the head **to the ground** was a symbolic action expressing utter humiliation and grief. If it would be helpful to your readers, you could explain the significance of these actions in the text of your translation or in a footnote. Alternate translation: [The elders of the daughter of Zion sit on the ground in silence to show that they are overwhelmed with grief. They have thrown up dust on their heads; they have put on sackcloth. The virgins of Jerusalem bowed their heads to the ground to show their utter humiliation and grief]
+
+@LAM.2.11
+  note: #figs-metonymy #translation-note
+    Quote: חֳמַרְמְר֣וּ מֵעַ֔⁠י
+    Here, **my inner parts** represent deep emotional anguish. Jeremiah uses the internal organs as a way of referring to intense grief. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [I am deeply troubled within]
+  note: #figs-idiom #translation-note
+    Quote: כָּל֨וּ בַ⁠דְּמָע֤וֹת עֵינַ⁠י֙
+    The writer is using the expression **My eyes have failed with tears** as a common expression of the culture to mean that one has wept so much that the eyes are exhausted and can no longer produce tears. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [I have cried until my eyes are exhausted]
+  note: #figs-metaphor #translation-note
+    Quote: נִשְׁפַּ֤ךְ לָ⁠אָ֨רֶץ֙ כְּבֵדִ֔⁠י
+    The writer is speaking of his emotional anguish as if his **liver** had been **poured out to the ground**, like liquid spilling from a container. He means that he is completely overwhelmed. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [I am completely overwhelmed with grief]
+  note: #figs-doublet #translation-note
+    Quote: עוֹלֵל֙ וְ⁠יוֹנֵ֔ק
+    The terms **child** and **infant** are paired to represent the very youngest and most vulnerable members of the community. If it would be clearer for your readers, you could express this with a single phrase. Alternate translation: [the young children]
+
+@LAM.2.12
+  note: #figs-simile #translation-note
+    Quote: בְּ⁠הִֽתְעַטְּפָ֤⁠ם כֶּֽ⁠חָלָל֙ בִּ⁠רְחֹב֣וֹת עִ֔יר
+    The writer compares the children to **the slain** collapsing in the streets, meaning the children fall as though they have been mortally wounded, but from hunger rather than the sword. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [when they collapse and die in the city streets]
+  note: #figs-metaphor #translation-note
+    Quote: בְּ⁠הִשְׁתַּפֵּ֣ךְ נַפְשָׁ֔⁠ם אֶל־חֵ֖יק אִמֹּתָֽ⁠ם
+    The writer is speaking of the children’s lives slowly draining away as if their souls were **poured out** like liquid from a container. He means that the children die slowly in their mothers’ arms. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [as they slowly die while their mothers hold them]
+
+@LAM.2.13
+  note: #figs-simile #translation-note
+    Quote: כִּֽי־גָד֥וֹל כַּ⁠יָּ֛ם שִׁבְרֵ֖⁠ךְ
+    The writer uses a comparison to describe Jerusalem’s destruction. He compares it to the greatness of **the sea**, meaning that the **brokenness** is immeasurable and overwhelming in its vastness. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Your destruction is as vast and deep as the ocean]
+  note: #figs-rquestion #translation-note
+    Quote: מִ֥י יִרְפָּא־לָֽ⁠ךְ
+    The writer uses another rhetorical question to express the idea that no one can remedy Jerusalem’s suffering. If you would not use a rhetorical question for this purpose in your language, you could translate this as a statement. Alternate translation: [no one can heal you.]
+  note: #figs-rquestion #translation-note
+    Quote: מָֽה־אֲעִידֵ֞⁠ךְ מָ֣ה אֲדַמֶּה־לָּ֗⁠ךְ הַ⁠בַּת֙ יְר֣וּשָׁלִַ֔ם מָ֤ה אַשְׁוֶה־לָּ⁠ךְ֙ וַ⁠אֲנַֽחֲמֵ֔⁠ךְ בְּתוּלַ֖ת בַּת־צִיּ֑וֹן
+    The writer uses a series of rhetorical questions to express the idea that he cannot find anything adequate to say about Jerusalem’s suffering, to express the idea that nothing compares to her suffering, and that no comparison is adequate to bring comfort. If you would not use rhetorical questions for this purpose in your language, you could translate this as a statement. Alternate translation: [I do not know what I could say to you. Nothing can be compared to your suffering, O daughter of Jerusalem. There is nothing I can say to bring you comfort, O virgin daughter of Zion.]
+  note: #figs-abstractnouns #translation-note
+    Quote: שִׁבְרֵ֖⁠ךְ
+    If your language does not use an abstract noun for the idea of **brokenness**, you could express the same idea in another way. Alternate translation: [how broken you are]
+
+@LAM.2.14
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: וְ⁠לֹֽא־גִלּ֥וּ עַל־עֲוֺנֵ֖⁠ךְ לְ⁠הָשִׁ֣יב שבית⁠ך
+    Exposure of **iniquity**, leading to repentance, reading to restoration of **fortunes** should be the goal or purpose of what the **prophets have seen for you.** Use a connector in your language that makes it clear that this is the purpose. Alternate translation: [instead of exposing your iniquity so you might repent and restore your fortunes]
+  note: #figs-doublet #translation-note
+    Quote: מַשְׂא֥וֹת שָׁ֖וְא וּ⁠מַדּוּחִֽים
+    The terms **falsehood** and **enticement** are paired to characterize the prophets’ deceptive messages as both untrue and misleadingly appealing. If it would be clearer for your readers, you could express this with a single phrase. Alternate translation: [utterly false visions]
+  note: #figs-abstractnouns #translation-note
+    Quote: עֲוֺנֵ֖⁠ךְ
+    If your language does not use an abstract noun for the idea of **iniquity**, you could express the same idea in another way. Alternate translation: [the ways you sinned]
+  note: #figs-doublet #translation-note
+    Quote: שָׁ֣וְא וְ⁠תָפֵ֔ל
+    The terms **falsehood** and **worthlessness** mean similar things. The writer is using the two terms together to emphasize that what the prophets claimed to see had no truth or value. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [things that were completely misleading]
+
+@LAM.2.15
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠זֹ֣את הָ⁠עִ֗יר שֶׁ⁠יֹּֽאמְרוּ֙ כְּלִ֣ילַת יֹ֔פִי מָשׂ֖וֹשׂ לְ⁠כָל־הָ⁠אָֽרֶץ
+    The passers-by use a rhetorical question to express their disbelief that the once-glorious city has fallen to such ruin. If you would not use a rhetorical question for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [This cannot be the city that people used to call the most beautiful, the joy of the entire earth!]
+  note: #figs-quotesinquotes #translation-note
+    Quote: הֲ⁠זֹ֣את הָ⁠עִ֗יר שֶׁ⁠יֹּֽאמְרוּ֙ כְּלִ֣ילַת יֹ֔פִי מָשׂ֖וֹשׂ לְ⁠כָל־הָ⁠אָֽרֶץ
+    This is a quotation within a quotation. The passers-by are quoting a title that others previously gave to Jerusalem. If your language does not allow quotations within quotations, you could express the inner quotation as indirect speech as in the UST.
+  note: #figs-doublet #translation-note
+    Quote: כְּלִ֣ילַת יֹ֔פִי מָשׂ֖וֹשׂ לְ⁠כָל־הָ⁠אָֽרֶץ
+    The expressions **the perfection of beauty** and **the joy of all the earth** are paired to express the former glory of Jerusalem. If it would be clearer for your readers, you could express this with a single phrase. Alternate translation: [the pride and joy of all the earth]
+  note: #translate-symaction #translation-note
+    Quote: סָֽפְק֨וּ עָלַ֤יִ⁠ךְ כַּפַּ֨יִם֙ & שָֽׁרְקוּ֙ וַ⁠יָּנִ֣עוּ רֹאשָׁ֔⁠ם
+    Clapping hands, hissing, and shaking the head were symbolic gestures by which they showed scorn, mockery, and contempt. This is not applause. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [mock you by clapping their hands. They express their contempt by hissing and shaking their heads]
+
+@LAM.2.16
+  note: #figs-metaphor #translation-note
+    Quote: בִּלָּ֑עְנוּ
+    The enemies are speaking of their destruction of Jerusalem as if they had **swallowed her up** like an animal consuming its prey. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [We have completely destroyed her]
+  note: #figs-parallelism #translation-note
+    Quote: מָצָ֥אנוּ רָאִֽינוּ
+    The expressions **we have found** and **we have seen** mean similar things. The enemies are using the two expressions together to express their satisfaction at finally witnessing the destruction they longed for. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [we have seen what we had been hoping to see]
+  note: #translate-symaction #translation-note
+    Quote: פָּצ֨וּ עָלַ֤יִ⁠ךְ פִּי⁠הֶם֙
+    Opening the mouth wide against someone was a symbolic action by which someone showed hostility, scorn, and readiness to devour. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [mocked you openly]
+  note: #translate-symaction #translation-note
+    Quote: שָֽׁרְקוּ֙ וַ⁠יַּֽחַרְקוּ־שֵׁ֔ן
+    Hissing and gnashing the teeth were symbolic gestures expressing hatred, rage, and contempt. If it would be helpful to your readers, you could add a short explanation.
+
+@LAM.2.17
+  note: #figs-metaphor #translation-note
+    Quote: הֵרִ֖ים קֶ֥רֶן צָרָֽיִ⁠ךְ
+    The writer is speaking of God increasing the power of the enemies as if he had **lifted up** their **horn**, since a horn represents the strength of a powerful animal. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [he has made your enemies powerful]
+  note: #figs-abstractnouns #translation-note
+    Quote: חָמָ֑ל
+    If your language does not use an abstract noun for the idea of **compassion**, you could express the same idea in another way. Alternate translation: [spared them]
+
+@LAM.2.18
+  note: #figs-idiom #translation-note
+    Quote: בַּת־עֵינֵֽ⁠ךְ
+    The expression **the daughter of your eye** was a common expression meaning the pupil of the eye. In this context it means that one should not let the eyes stop weeping. If it would be helpful to your readers, you could use a comparable expression or state the meaning plainly. Alternate translation: [the pupil of your eye] or [your eyes]
+  note: #figs-simile #translation-note
+    Quote: הוֹרִ֨ידִי כַ⁠נַּ֤חַל דִּמְעָה֙ יוֹמָ֣ם וָ⁠לַ֔יְלָה
+    The writer uses a comparison to describe how abundant and continuous the weeping should be. He compares the flow of tears to **a river**, meaning the weeping should be constant and unceasing. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Let your tears flow abundantly and continuously, day and night without stopping]
+  note: #figs-personification #translation-note
+    Quote: חוֹמַ֣ת בַּת־צִ֠יּוֹן
+    The writer speaks of the **wall of the daughter of Zion** as if it were a person who could weep. He says this because the wall lies in ruins and he urges it to mourn. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [Let the people of Zion cry out and weep]
+  note: #figs-merism #translation-note
+    Quote: יוֹמָ֣ם וָ⁠לַ֔יְלָה
+    The writer is referring to all the time without stopping by naming two extremes, **day** and **night**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [continually without stopping]
+
+@LAM.2.19
+  note: #figs-explicit #translation-note
+    Quote: בְּ⁠רֹ֥אשׁ כָּל־חוּצֽוֹת
+    By the expression **at the head of every street**, the writer means that children are fainting from hunger everywhere. You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [everywhere]
+  note: #figs-explicit #translation-note
+    Quote: לְ⁠רֹאשׁ֙ אַשְׁמֻר֔וֹת
+    The writer assumes that his readers will know that the night watches were the periods into which the night was divided for keeping guard. You could say this explicitly if that would be helpful to your readers. Alternate translation: [at the start of each period of the night]
+  note: #figs-metonymy #translation-note
+    Quote: נֹ֖כַח פְּנֵ֣י אֲדֹנָ֑⁠י
+    Here, **the face of the Lord** represents God’s presence. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [in the presence of the Lord]
+  note: #figs-simile #translation-note
+    Quote: שִׁפְכִ֤י כַ⁠מַּ֨יִם֙ לִבֵּ֔⁠ךְ נֹ֖כַח פְּנֵ֣י אֲדֹנָ֑⁠י
+    The writer uses a comparison to describe complete, unreserved prayer. He compares pouring out the heart to pouring out **water**, meaning one should hold nothing back and empty oneself completely before God. If it would be helpful in your language, you could express the comparison plainly. Alternate translation: [Open your heart completely to the Lord]
+  note: #figs-metonymy #translation-note
+    Quote: שְׂאִ֧י אֵלָ֣י⁠ו כַּפַּ֗יִ⁠ךְ
+    Here, **lift up your hands** represents the act of praying and pleading with God. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Pray earnestly to him]
+
+@LAM.2.20
+  note: #figs-merism #translation-note
+    Quote: כֹּהֵ֥ן וְ⁠נָבִֽיא
+    The writer is referring to all of Israel’s religious leaders by naming two representative roles, **priest** and **prophet**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [all their religious leaders]
+  note: #figs-rquestion #translation-note
+    Quote: לְ⁠מִ֖י עוֹלַ֣לְתָּ כֹּ֑ה אִם־תֹּאכַ֨לְנָה נָשִׁ֤ים פִּרְיָ⁠ם֙ עֹלֲלֵ֣י טִפֻּחִ֔ים אִם־יֵהָרֵ֛ג בְּ⁠מִקְדַּ֥שׁ אֲדֹנָ֖⁠י כֹּהֵ֥ן וְ⁠נָבִֽיא
+    The writer uses rhetorical questions to express grief that God would allow his own people to suffer so terribly, to express outrage that women have been driven to eat their own children, and to express shock that religious leaders have been killed in the very place that was meant to be holy and safe. The expected answer to all these questions is “No!” If you would not use rhetorical questions for these purposes in your language, you could translate these as statements or exclamations. Alternate translation: [You have never dealt with anyone else this way! It is terrible that women are eating their own children! It is horrible that priests and prophets have been killed in the sanctuary of the Lord!]
+  note: #figs-idiom #translation-note
+    Quote: פִּרְיָ⁠ם֙
+    The expression **their fruit** was a common expression meaning their children or offspring. If this phrase does not have that meaning for your readers, use an equivalent expression or state the meaning plainly. Alternate translation: [their children]
+  note: #figs-imperative #translation-note
+    Quote: רְאֵ֤ה יְהוָה֙ וְֽ⁠הַבִּ֔יטָ⁠ה
+    The imperatives **See** and **look** communicate a plea or request to God, not a command. If this does not communicate a polite request for your readers, you could use a form in your language that communicates a polite request. It may be helpful to add an expression such as “please” to make this clear. Alternate translation: [Please see this, Yahweh, and pay attention]
+
+@LAM.2.21
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠י֣וֹם אַפֶּ֔⁠ךָ
+    Jeremiah is using **on the day of your nose** as a common expression of the culture to mean “when you were angry.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [at the time of your fierce anger] or [when you were angry]
+  note: #figs-merism #translation-note
+    Quote: בְּתוּלֹתַ֥⁠י וּ⁠בַחוּרַ֖⁠י
+    Jeremiah is referring to all the young people of the community by naming both groups, **my young women** and **my young men**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [All the young among my people]
+  note: #figs-ellipsis #translation-note
+    Quote: הָרַ֨גְתָּ֙ בְּ⁠י֣וֹם אַפֶּ֔⁠ךָ טָבַ֖חְתָּ
+    Jeremiah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [You have slain them on the day of your anger; you have slaughtered them]
+  note: #figs-abstractnouns #translation-note
+    Quote: חָמָֽלְתָּ
+    If your language does not use an abstract noun for the idea of **compassion**, you could express the same idea in another way. Alternate translation: [spared anyone]
+  note: #figs-merism #translation-note
+    Quote: נַ֣עַר וְ⁠זָקֵ֔ן
+    The writer is referring to people of every age by naming two extremes, **Young** and **old**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [People of all ages]
+  note: #figs-idiom #translation-note
+    Quote: נָפְל֣וּ בֶ⁠חָ֑רֶב
+    The expression **have fallen by the sword** was a common expression meaning to be killed in battle. If this phrase does not have that meaning for your readers, you could use an equivalent expression or state the meaning plainly. Alternate translation: [have been killed in battle]
+  note: #figs-euphemism #translation-note
+    Quote: שָׁכְב֨וּ לָ⁠אָ֤רֶץ חוּצוֹת֙ נַ֣עַר וְ⁠זָקֵ֔ן
+    Jeremiah is referring to death in a polite way by using the phrase **lie down on the ground in the streets**. Depending on what is helpful for your readers, you could use a polite way of referring to this in your language, or you could state this plainly. Alternate translation: [Young and old rest on the ground in the streets] or [Young and old lie dead on the ground in the streets]
+
+@LAM.2.22
+  note: #figs-doublet #translation-note
+    Quote: אֲשֶׁר־טִפַּ֥חְתִּי וְ⁠רִבִּ֖יתִי
+    The terms **carried** and **multiplied** are paired to express the full cycle of motherhood, both bearing and nurturing children. The writer speaks as a mother figure who carried and raised these people. If it would be clearer for your readers, you could express this with a single phrase. Alternate translation: [All those whom I lovingly reared]
+  note: #figs-metaphor #translation-note
+    Quote: אֹיְבִ֥⁠י כִלָּֽ⁠ם
+    The writer is speaking of the enemy’s total destruction of the people as if the enemy had **consumed** them like food. Your language may have a comparable expression you can use in your translation, or you could state the meaning plainly. Alternate translation: [my enemy has completely destroyed them]
+  note: #figs-metonymy #translation-note
+    Quote: בְּ⁠י֥וֹם אַף־יְהוָ֖ה
+    The writer is using the expression **the day of the nose of Yahweh** to refer to the time of divine judgment. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [when Yahweh was angry and executed his judgment]
+  note: #figs-abstractnouns #translation-note
+    Quote: מְגוּרַ⁠י֙ מִ⁠סָּבִ֔יב
+    If your language does not use an abstract noun for the idea of **terrors**, you could express the same idea in another way. Alternate translation: [enemies who terrify me from every side]
+  note: #figs-doublet #translation-note
+    Quote: פָּלִ֣יט וְ⁠שָׂרִ֑יד
+    The terms **an escapee** and **a survivor** mean similar things. The writer is using the two terms together to emphasize that absolutely no one got away. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [any one at all who escaped]
+  note: #figs-simile #translation-note
+    Quote: תִּקְרָא֩ כְ⁠י֨וֹם מוֹעֵ֤ד מְגוּרַ⁠י֙ מִ⁠סָּבִ֔יב
+    The point of this comparison is that just as guests are invited to **an appointed festival**, so has God **summoned** numerous **terrors from all around**. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [You have invited terrors to attack me from all around, as if calling guests to a festival]
+
+@LAM.3
+  note: #chapter-intro #translation-note
+    Lamentations 3 Chapter Introduction
+
+    Structure and Formatting
+
+    Lamentations 3 is a 66–verse acrostic poem; every third verse begins with a successive letter of the Hebrew alphabet. However, it is essentially the same length as chapters 1-2, because in those chapters most verses have three stanzas that are one or two lines in length. The verses in this chapter simply break those three stanzas up into separate verses. It moves from sustained suffering to hope in Yahweh’s faithfulness, then to communal lament.
+
+    Religious and Cultural Concepts in This Chapter
+
+    Covenant faithfulness
+
+    Verses 22–23 form the theological center of the book, declaring that Yahweh’s covenant faithfulness never ends and is renewed each morning. Translators should use a consistent term for this concept throughout Lamentations.
+
+@LAM.3.1
+  note: #figs-metaphor #translation-note
+    Quote: בְּ⁠שֵׁ֖בֶט עֶבְרָתֽ⁠וֹ
+    Here the writer is speaking of God’s punishment as if it were a **rod** used to strike someone. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [by his angry punishment]
+  note: #figs-abstractnouns #translation-note
+    Quote: עֳנִ֔י
+    If your language does not use an abstract noun for the idea of **affliction**, you could express the same idea in another way. Alternate translation: [how he has afflicted me]
+  note: #figs-abstractnouns #translation-note
+    Quote: עֶבְרָתֽ⁠וֹ
+    If your language does not use an abstract noun for the idea of **wrath**, you could express the same idea in another way. Alternate translation: [his wrathful punishment]
+  note: #translation-note #writing-pronouns
+    Quote: עֶבְרָתֽ⁠וֹ
+    The pronoun **his** refers to God. It may be helpful to clarify this for your readers. Alternate translation: [God’s wrath]
+  note: #figs-metaphor #translation-note
+    Quote: רָאָ֣ה עֳנִ֔י
+    The writer is speaking of the experience of **affliction** as if it were something he could see. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [experiencing affliction] or [suffering affliction]
+
+@LAM.3.2
+  note: #translation-note #writing-pronouns
+    Quote: אוֹתִ֥⁠י נָהַ֛ג
+    The pronoun **He** refers to God. It may be helpful to clarify this for your readers. Alternate translation: [God drove me]
+  note: #figs-metaphor #translation-note
+    Quote: חֹ֥שֶׁךְ וְ⁠לֹא־אֽוֹר
+    Here the writer is speaking of suffering as if it were **darkness** and of well-being as if it were **light**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [in suffering and not relief]
+
+@LAM.3.3
+  note: #figs-metonymy #translation-note
+    Quote: יַהֲפֹ֥ךְ יָד֖⁠וֹ
+    Here, **his hand** represents God’s power and action. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [he directs his power against me]
+  note: #figs-hyperbole #translation-note
+    Quote: כָּל־הַ⁠יּֽוֹם
+    The writer is saying **all the day** as a generalization for emphasis. If it would be clearer in your language, you could express the emphasis in a different way. Alternate translation: [continually]
+
+@LAM.3.4
+  note: #figs-doublet #translation-note
+    Quote: בְשָׂרִ⁠י֙ וְ⁠עוֹרִ֔⁠י
+    The terms **my flesh** and **my skin** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [my whole body]
+
+@LAM.3.5
+  note: #figs-metaphor #translation-note
+    Quote: בָּנָ֥ה עָלַ֛⁠י וַ⁠יַּקַּ֖ף
+    Here the writer is speaking of God’s opposition as if God built siege works **against** him and **surrounded** him like an army besieging a city. Your language may have comparable expressions that you can use in your translation, or you could state the meaning plainly. Alternate translation: [He set himself against me and hemmed me in]
+  note: #figs-doublet #translation-note
+    Quote: רֹ֥אשׁ וּ⁠תְלָאָֽה
+    The terms **poison** and **hardship** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [with bitter suffering]
+
+@LAM.3.6
+  note: #figs-metaphor #translation-note
+    Quote: בְּ⁠מַחֲשַׁכִּ֥ים הוֹשִׁיבַ֖⁠נִי
+    Here the writer is speaking as if God had placed him in **dark places**, the realm where the forgotten dead dwell without hope. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He has made me dwell in a place of utter despair]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠מֵתֵ֥י עוֹלָֽם
+    The point of this comparison is that just as **the dead of long ago** are forgotten and have no hope, so the writer feels completely hopeless, as though no one remembers him. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [as if I were among those who have been dead and forgotten for a long time]
+
+@LAM.3.7
+  note: #figs-explicit #translation-note
+    Quote: גָּדַ֧ר בַּעֲדִ֛⁠י וְ⁠לֹ֥א אֵצֵ֖א
+    By **He walled me in, and I cannot go out**, the writer means that God caused him to be imprisoned so that he could not leave (see [[JER.37.15-16]]). You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [He caused me to be confined so that I cannot escape]
+  note: #figs-explicit #translation-note
+    Quote: הִכְבִּ֥יד נְחָשְׁתִּֽ⁠י
+    By **he made my chains heavy**, the writer means that God caused him to be bound in heavy chains (see [[JER.40.1]]). You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [he caused me to be bound with heavy chains]
+
+@LAM.3.8
+  note: #figs-doublet #translation-note
+    Quote: אֶזְעַק֙ וַ⁠אֲשַׁוֵּ֔עַ
+    The terms **I cry out** and **call for help** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [I desperately plead for help]
+  note: #figs-metaphor #translation-note
+    Quote: שָׂתַ֖ם תְּפִלָּתִֽ⁠י
+    Here the writer is speaking of his **prayer** as if it were a physical object that God **shuts out** or blocks. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [he refuses to hear my plea]
+
+@LAM.3.9
+  note: #figs-metaphor #translation-note
+    Quote: גָּדַ֤ר דְּרָכַ⁠י֙ בְּ⁠גָזִ֔ית
+    Here the writer is speaking of his life direction as if it were a way or path, and of God blocking his progress as if God had **walled up** those **ways** with **hewn stone**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [He has blocked every direction I try to go with solid obstacles]
+  note: #figs-parallelism #translation-note
+    Quote: גָּדַ֤ר דְּרָכַ⁠י֙ בְּ⁠גָזִ֔ית נְתִיבֹתַ֖⁠י עִוָּֽה
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [He has thoroughly blocked every path I try to take]
+  note: #figs-metaphor #translation-note
+    Quote: נְתִיבֹתַ֖⁠י עִוָּֽה
+    Here the writer is speaking of his life direction as if it were **paths**, and of God confusing his plans as if God had made those paths **crooked**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [he has confused every direction I try to go]
+
+@LAM.3.10
+  note: #figs-metaphor #translation-note
+    Quote: אריה בְּ⁠מִסְתָּרִֽים
+    Here the writer is speaking of God as if he were **a lion in hiding places**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [like a lion hiding and waiting to pounce]
+  note: #figs-ellipsis #translation-note
+    Quote: אריה בְּ⁠מִסְתָּרִֽים
+    The writer is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [he is like a lion waiting to attack me in hiding places]
+  note: #figs-metaphor #translation-note
+    Quote: דֹּ֣ב אֹרֵ֥ב הוּא֙ לִ֔⁠י
+    Here the writer is speaking of God as if he were **a bear lying in ambush**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He waits to attack me like a bear]
+  note: #figs-parallelism #translation-note
+    Quote: דֹּ֣ב אֹרֵ֥ב הוּא֙ לִ֔⁠י אריה בְּ⁠מִסְתָּרִֽים
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [He lies in wait to attack me like a dangerous wild animal]
+
+@LAM.3.11
+  note: #figs-metaphor #translation-note
+    Quote: דְּרָכַ֥⁠י סוֹרֵ֛ר
+    Here the writer is speaking of his life as if it were paths or **ways** that God **turned aside**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [He diverted my course]
+
+@LAM.3.12
+  note: #figs-metaphor #translation-note
+    Quote: דָּרַ֤ךְ קַשְׁת⁠וֹ֙ וַ⁠יַּצִּיבֵ֔⁠נִי
+    Here the writer is speaking of God as if he were an archer who **bent his bow** and aimed at him as a target. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He prepared to attack me and made me]
+  note: #figs-simile #translation-note
+    Quote: כַּ⁠מַּטָּרָ֖א לַ⁠חֵֽץ
+    The point of this comparison is that just as a **target** is set up to be struck by arrows, so God has set the writer up to receive his arrows of affliction. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [as something to be struck by the arrow]
+
+@LAM.3.13
+  note: #figs-metaphor #translation-note
+    Quote: בְּנֵ֖י אַשְׁפָּתֽ⁠וֹ
+    The writer is speaking of the arrows as if they were **sons of his quiver**. If your language has a comparable expression, you can use it. If not, you could state the meaning plainly. Alternate translation: [the arrows from his quiver]
+  note: #figs-metaphor #translation-note
+    Quote: הֵבִיא֙ בְּ⁠כִלְיוֹתָ֔⁠י
+    Here the writer is speaking of God’s affliction as if God were an archer whose arrows pierced his **kidneys**, representing deep inner pain. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He shot deep into my body]
+
+@LAM.3.14
+  note: #figs-metaphor #translation-note
+    Quote: הָיִ֤יתִי שְּׂחֹק֙ לְ⁠כָל־עַמִּ֔⁠י
+    Here the writer is speaking of becoming an object of ridicule as if he literally **became a laughingstock**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [I became an object of mockery to all my people]
+  note: #figs-parallelism #translation-note
+    Quote: הָיִ֤יתִי שְּׂחֹק֙ לְ⁠כָל־עַמִּ֔⁠י נְגִינָתָ֖⁠ם כָּל־הַ⁠יּֽוֹם
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [I have become a constant source of ridicule to my people]
+  note: #figs-hyperbole #translation-note
+    Quote: לְ⁠כָל־עַמִּ֔⁠י
+    The writer is saying **all my people** as a generalization for emphasis. If it would be clearer in your language, you could express the emphasis in a different way. Alternate translation: [to my people]
+
+@LAM.3.15
+  note: #figs-metaphor #translation-note
+    Quote: הִשְׂבִּיעַ֥⁠נִי בַ⁠מְּרוֹרִ֖ים הִרְוַ֥⁠נִי לַעֲנָֽה
+    The writer is speaking of God imposing bitter suffering on him as if God had literally **filled** him **with bitter herbs** and **saturated** him **with wormwood**. Your language may have comparable expressions that you can use in your translation, or you could state the meaning plainly. Alternate translation: [He has filled my life with bitter and overwhelming experiences]
+  note: #figs-parallelism #translation-note
+    Quote: הִשְׂבִּיעַ֥⁠נִי בַ⁠מְּרוֹרִ֖ים הִרְוַ֥⁠נִי לַעֲנָֽה
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [He has completely filled me with bitter suffering]
+  note: #translate-unknown #translation-note
+    Quote: לַעֲנָֽה
+    Here, **wormwood** refers to a plant that tastes very bitter. If your readers would not be familiar with this plant, you could use the name of a bitter-tasting plant in your area, or you could use a more general term. Alternate translation: [with a bitter-tasting plant]
+
+@LAM.3.16
+  note: #figs-metaphor #translation-note
+    Quote: הִכְפִּישַׁ֖⁠נִי בָּ⁠אֵֽפֶר
+    The writer is speaking of being brought low in mourning and shame as if God had literally **pressed** him **down in the ashes**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [he has brought me low in shame]
+  note: #figs-metaphor #translation-note
+    Quote: וַ⁠יַּגְרֵ֤ס בֶּֽ⁠חָצָץ֙ שִׁנָּ֔⁠י
+    Here the writer is speaking of his degrading humiliation as if God had literally made his **teeth grind on gravel**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He has humiliated me in a degrading way]
+
+@LAM.3.17
+  note: #figs-activepassive #translation-note
+    Quote: וַ⁠תִּזְנַ֧ח מִ⁠שָּׁל֛וֹם נַפְשִׁ֖⁠י
+    The phrase **was deprived** is a passive verbal form. If it would be helpful to your readers, you could express this in active form or in another way that is natural in your language. Alternate translation: [God deprived my soul of peace] or [God deprived me of peace]
+  note: #figs-abstractnouns #translation-note
+    Quote: טוֹבָֽה
+    If your language does not use an abstract noun for the idea of **good**, you could express the same idea in another way. Alternate translation: [what is good]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִ⁠שָּׁל֛וֹם
+    If your language does not use an abstract noun for the idea of **peace**, you could express the same idea in another way. Alternate translation: [of anything peaceful]
+
+@LAM.3.18
+  note: #figs-metaphor #translation-note
+    Quote: אָבַ֣ד נִצְחִ֔⁠י וְ⁠תוֹחַלְתִּ֖⁠י מֵ⁠יְהוָֽה
+    Here the writer is speaking of his **endurance** and **hope** as if they were living things that could **perish**. Your language may have comparable expressions that you can use in your translation, or you could state the meaning plainly. Alternate translation: [My ability to endure is gone and my expectation that Yahweh would help me]
+  note: #figs-quotations #translation-note
+    Quote: וָ⁠אֹמַר֙ אָבַ֣ד נִצְחִ֔⁠י וְ⁠תוֹחַלְתִּ֖⁠י מֵ⁠יְהוָֽה
+    If it would be helpful to your readers, you could translate this so that there is not a direct quotation but an indirect one. Alternate translation: [And I said that my endurance has perished, as has my hope from Yahweh]
+  note: #figs-abstractnouns #translation-note
+    Quote: נִצְחִ֔⁠י וְ⁠תוֹחַלְתִּ֖⁠י
+    If your language does not use abstract nouns for the ideas of **endurance** and **hope**, you could express the same ideas in other ways. Alternate translation: [My ability to endure … and my reason to hope]
+
+@LAM.3.19
+  note: #figs-abstractnouns #translation-note
+    Quote: זְכָר־עָנְיִ֥⁠י וּ⁠מְרוּדִ֖⁠י
+    If your language does not use abstract nouns for the ideas of **affliction** and **wandering**, you could express the same ideas in other ways. Alternate translation: [Remember how I have been afflicted and how I have wandered]
+  note: #figs-imperative #translation-note
+    Quote: זְכָר־עָנְיִ֥⁠י וּ⁠מְרוּדִ֖⁠י
+    The writer is using the imperative form **Remember** to make a request to God, but it communicates a polite request rather than a command. If the imperative does not communicate a polite request for your readers, then use a form in your language that communicates a polite request. It may be helpful to add an expression such as “please” to make this clear. Alternate translation: [Please remember my affliction and my wandering]
+  note: #figs-metaphor #translation-note
+    Quote: לַעֲנָ֥ה וָ⁠רֹֽאשׁ
+    Here the writer speaks of his bitter suffering as if it were **wormwood** and **poison** that he was forced to taste. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the overwhelming bitterness of my experience]
+  note: #figs-doublet #translation-note
+    Quote: לַעֲנָ֥ה וָ⁠רֹֽאשׁ
+    The terms **the wormwood** and **the poison** mean similar things. The writer again is using the two terms together for emphasis and here also you could express the emphasis with a single phrase. Alternate translation: [the overwhelming bitterness]
+  note: #figs-doublet #translation-note
+    Quote: עָנְיִ֥⁠י וּ⁠מְרוּדִ֖⁠י
+    The terms **my affliction** and **my wandering** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [my great distress]
+
+@LAM.3.20
+  note: #figs-personification #translation-note
+    Quote: ו⁠תשיח עָלַ֖⁠י נַפְשִֽׁ⁠י
+    The writer speaks of his **soul** as if it were a person who **bows down**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [and I am bowed down]
+  note: #figs-reduplication #translation-note
+    Quote: זָכ֣וֹר תִּזְכּ֔וֹר
+    The writer is repeating forms of the verb **remembering, it remembers** in order to intensify his expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [It certainly remembers]
+  note: #translation-note #writing-pronouns
+    Quote: תִּזְכּ֔וֹר
+    The subject of the verb translated **it remembers** is ambiguous. This likely refers to the writer’s soul continuing to remember the suffering described in the previous verse. It may be helpful to clarify this for your readers. Alternate translation: [my soul remembers] or [I remember]
+
+@LAM.3.21
+  note: #figs-metaphor #translation-note
+    Quote: אָשִׁ֥יב אֶל־לִבִּ֖⁠י
+    Here the **heart** represents where the writer’s thoughts and emotions exist. He is speaking of recalling something as if he were physically bringing it **back to** his **heart**. You may have a comparable expression in your language, or you could state the meaning plainly. Alternate translation: [I recall in my mind]
+  note: #figs-explicit #translation-note
+    Quote: זֹ֛את אָשִׁ֥יב אֶל־לִבִּ֖⁠י
+    Here, **This** refers forward to what the writer is about to say, not back to what he has just described. Alternate translation: [This is what I recall]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: עַל־כֵּ֥ן אוֹחִֽיל
+    The word translated as **therefore** indicates that what follows is a result of what the writer has just brought back to mind. Use a word or phrase that makes this relationship clear. Alternate translation: [and so I will hope]
+
+@LAM.3.22
+  note: #figs-abstractnouns #translation-note
+    Quote: חַֽסְדֵ֤י יְהוָה֙ & רַחֲמָֽי⁠ו
+    If your language does not use abstract nouns for the ideas of **covenant faithfulness** and **compassions**, you could express the same ideas in other ways. Alternate translation: [Because Yahweh is faithful to his covenant … his compassionate actions continue and]
+  note: #translate-textvariants #translation-note
+    Quote: כִּ֣י לֹא־תָ֔מְנוּ
+    Many ancient manuscripts read **for we have not been consumed**, with the writer and the people as the subject. The ULT follows that reading. Other ancient manuscripts read “his steadfast love has not ceased,” with the steadfast love of Yahweh as the subject. If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+
+@LAM.3.23
+  note: #translation-note #writing-pronouns
+    Quote: חֲדָשִׁים֙ לַ⁠בְּקָרִ֔ים
+    The pronoun **They** refers to “the compassionate actions” of Yahweh. It may be helpful to clarify this for your readers. Alternate translation: [His compassion renews every morning]
+  note: #figs-abstractnouns #translation-note
+    Quote: רַבָּ֖ה אֱמוּנָתֶֽ⁠ךָ
+    If your language does not use an abstract noun for the idea of **faithfulness**, you could express the same idea in another way. Alternate translation: [you are always faithful]
+
+@LAM.3.24
+  note: #figs-metonymy #translation-note
+    Quote: אָמְרָ֣ה נַפְשִׁ֔⁠י
+    Here, **my soul** represents the writer himself from the perspective of his inner being. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [I said to myself]
+  note: #figs-metaphor #translation-note
+    Quote: חֶלְקִ֤⁠י יְהוָה֙
+    Here the writer is speaking of Yahweh as if he were an inherited **portion** of land. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Yahweh is like my inheritance]
+  note: #figs-quotations #translation-note
+    Quote: חֶלְקִ֤⁠י יְהוָה֙ אָמְרָ֣ה נַפְשִׁ֔⁠י
+    If it would be helpful to your readers, you could translate this so that there is not a direct quotation but an indirect one. Alternate translation: [I realized that Yahweh is all I need]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: עַל־כֵּ֖ן אוֹחִ֥יל לֽ⁠וֹ
+    The word **therefore** here indicates that what follows is a result of Yahweh being his portion. If it would be helpful in your language, you could use a word or phrase that makes this relationship clear. Alternate translation: [and so I will hope in him]
+
+@LAM.3.25
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠נֶ֖פֶשׁ תִּדְרְשֶֽׁ⁠נּוּ
+    Here, **the soul** represents the person who seeks God. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [to the person who seeks him]
+
+@LAM.3.26
+  note: #figs-abstractnouns #translation-note
+    Quote: לִ⁠תְשׁוּעַ֖ת
+    If your language does not use an abstract noun for the idea of **salvation**, you could express the same idea in another way. Alternate translation: [for the saving act of]
+
+@LAM.3.27
+  note: #figs-metaphor #translation-note
+    Quote: כִּֽי־יִשָּׂ֥א עֹ֖ל בִּ⁠נְעוּרָֽי⁠ו
+    Here the writer is speaking of discipline and suffering as if they were a **yoke** placed on a person’s shoulders. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [if he endures discipline in his youth]
+  note: #grammar-connect-condition-hypothetical #translation-note
+    Quote: כִּֽי־יִשָּׂ֥א עֹ֖ל בִּ⁠נְעוּרָֽי⁠ו
+    Here, **that he bears a yoke in his youth** introduces a possible condition. It is good for a man only if this happens. Use a natural form in your language for introducing a condition that could happen. Alternate translation: [when he bears a yoke in his youth]
+  note: #figs-gendernotations #translation-note
+    Quote: לַ⁠גֶּ֔בֶר
+    Here the masculine term **man** has a generic sense that includes both men and women. If it would be helpful to your readers, you could use language in your translation that is clearly inclusive of both men and women. Alternate translation: [for anyone]
+
+@LAM.3.28
+  note: #figs-imperative3p #translation-note
+    Quote: יֵשֵׁ֤ב בָּדָד֙ וְ⁠יִדֹּ֔ם
+    The writer is using the third-person imperative form **Let him sit** to give instruction about what a person should do. See the discussion in the introduction to this book about “let” and “may” and follow the decision of your team here and elsewhere in this lament. If it would be helpful in your language, you could express this with a different form that communicates instruction or exhortation. Alternate translation: [He should sit alone and be silent] or [I desire that he sit alone and be silent]
+  note: #translation-note #writing-pronouns
+    Quote: נָטַ֖ל עָלָֽי⁠ו
+    The pronoun **he** in **he has laid** refers to God, while the pronoun **him** refers to the suffering person. It may be helpful to clarify this for your readers. Alternate translation: [God has laid it upon him]
+
+@LAM.3.29
+  note: #translate-symaction #translation-note
+    Quote: יִתֵּ֤ן בֶּֽ⁠עָפָר֙ פִּ֔י⁠הוּ
+    In the writer’s culture, putting one’s **mouth in the dust** was a symbolic action that signified extreme humility and submission before God. If it would be helpful in your language, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [Let him humble himself completely before God]
+  note: #figs-abstractnouns #translation-note
+    Quote: תִּקְוָֽה
+    If your language does not use an abstract noun for the idea of **hope**, you could express the same idea in another way. Alternate translation: [something to hope for]
+
+@LAM.3.30
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠חֶרְפָּֽה
+    If your language does not use an abstract noun for the idea of **reproach**, you could express the same idea in another way. Alternate translation: [with insults]
+  note: #translate-symaction #translation-note
+    Quote: יִתֵּ֧ן לְ⁠מַכֵּ֛⁠הוּ לֶ֖חִי
+    In the writer’s culture, giving one’s **cheek to the one striking him** was a symbolic action that signified patient acceptance of suffering and willingness to endure insult without retaliation. If it would be helpful in your language, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [Let him patiently accept the blows of the one who strikes him]
+
+@LAM.3.31
+  note: #grammar-connect-logic-result #translation-note
+    Quote: כִּ֣י לֹ֥א יִזְנַ֛ח לְ⁠עוֹלָ֖ם אֲדֹנָֽ⁠י
+    The word **For** here indicates that what follows is the reason for the exhortation in the preceding verses. Use a word or phrase in your language that makes it clear that what follows is the reason for what came before. Alternate translation: [The reason is that the Lord will not reject forever]
+
+@LAM.3.32
+  note: #figs-abstractnouns #translation-note
+    Quote: אִם־הוֹגָ֔ה וְ⁠רִחַ֖ם כְּ⁠רֹ֥ב חסד⁠ו
+    If your language does not use abstract nouns for the ideas of **grief**, **compassion**, and **covenant faithfulness**, you could express the same ideas in other ways. Alternate translation: [even though he grieves people, he will show them that he is compassionate because he is faithful to his covenant]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: כִּ֣י אִם־הוֹגָ֔ה וְ⁠רִחַ֖ם
+    The words **For though** introduce a contrast between what God does temporarily and what he will do ultimately. In your translation, indicate this contrast in a way that is natural in your language. Alternate translation: [Even though he causes grief, he will still have compassion]
+
+@LAM.3.33
+  note: #figs-gendernotations #translation-note
+    Quote: בְנֵי־אִֽישׁ
+    Although the writer uses the masculine term **the sons of man**, he means this to apply to people in general, both men and women. If it would be helpful in your language, you could include language that is clearly inclusive of both men and women. Alternate translation: [people]
+  note: #figs-metaphor #translation-note
+    Quote: לֹ֤א עִנָּה֙ מִ⁠לִּבּ֔⁠וֹ
+    Here the **heart** represents God’s true desire and will. The writer is saying that God does not afflict people because he desires to do so. You may have a comparable expression in your language, or you could state the meaning plainly. Alternate translation: [he does not willingly afflict]
+
+@LAM.3.34
+  note: #figs-infostructure #translation-note
+    Quote: לְ⁠דַכֵּא֙ תַּ֣חַת רַגְלָ֔י⁠ו כֹּ֖ל אֲסִ֥ירֵי אָֽרֶץ
+    The infinitive phrases in this verse and the following verses list actions that precede the main statement in verse 36. If it would be helpful in your language, you could restructure this so that the relationship between these actions and the main statement is clear. Alternate translation: [When anyone crushes under his feet all the prisoners of the earth]
+  note: #figs-metonymy #translation-note
+    Quote: תַּ֣חַת רַגְלָ֔י⁠ו
+    Here, **under his feet** represents dominion and oppressive power. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [under his authority]
+
+@LAM.3.35
+  note: #figs-abstractnouns #translation-note
+    Quote: מִשְׁפַּט
+    If your language does not use an abstract noun for the idea of **justice**, you could express the same idea in another way. Alternate translation: [the right to be judged justly]
+  note: #figs-metonymy #translation-note
+    Quote: נֶ֖גֶד פְּנֵ֥י עֶלְיֽוֹן
+    Here, **before the face of the Most High** represents being in the presence of the Most High. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [in the presence of the Most High]
+
+@LAM.3.36
+  note: #figs-explicit #translation-note
+    Quote: אֲדֹנָ֖⁠י לֹ֥א רָאָֽה
+    This could mean: (1) that the Lord does not regard with approval the wrong actions described in verses 34–36. Alternate translation: [the Lord does not approve]; or (2) that the author is using the question form for emphasis. Alternate translation: [does the Lord not see it?] or [the Lord certainly sees it!]
+  note: #figs-metaphor #translation-note
+    Quote: לְ⁠עַוֵּ֤ת אָדָם֙ בְּ⁠רִיב֔⁠וֹ
+    The writer is speaking of acting unjustly toward someone as if it were physically twisting or distorting him, using the same image as “turn aside” in the previous verse. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [to deal unjustly with a man in his legal case]
+
+@LAM.3.37
+  note: #figs-rquestion #translation-note
+    Quote: מִ֣י זֶ֤ה אָמַר֙ וַ⁠תֶּ֔הִי אֲדֹנָ֖⁠י לֹ֥א צִוָּֽה
+    The writer is using these questions to emphasize that no one can speak something into existence apart from God. If it would be helpful in your language, you could express these questions as statements here and in verses 38–39. Alternate translation: [No one can speak and make it happen unless God has ordained it.]
+
+@LAM.3.38
+  note: #figs-merism #translation-note
+    Quote: הָ⁠רָע֖וֹת וְ⁠הַ⁠טּֽוֹב
+    Jeremiah is referring to everything that happens by naming two extremes, **the evil things** and **the good**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [all things, whether bad or good]
+  note: #figs-metonymy #translation-note
+    Quote: מִ⁠פִּ֤י עֶלְיוֹן֙
+    Here, **the mouth of the Most High** represents the decrees and commands of God. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [From the decree of the Most High]
+
+@LAM.3.39
+  note: #figs-gendernotations #translation-note
+    Quote: אָדָ֣ם חָ֔י גֶּ֖בֶר
+    Although the writer uses the masculine terms **a living man** and **a man**, he means these to apply to people in general, both men and women. If it would be helpful in your language, you could use language in your translation that is clearly inclusive of both men and women. Alternate translation: [a living person … a person]
+  note: #figs-explicit #translation-note
+    Quote: עַל־חטא⁠ו
+    By **about his sins**, the writer means “about the punishment he receives for his sins.” You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [about his punishment for sin]
+
+@LAM.3.40
+  note: #figs-exclusive #translation-note
+    Quote: נַחְפְּשָׂ֤ה דְרָכֵ֨י⁠נוּ֙
+    Here the pronouns **us** and **our** do not include God, whom the community is addressing. The writer is speaking on behalf of himself and the people but not God, so use the exclusive form of the word if your language marks that distinction.
+  note: #figs-metaphor #translation-note
+    Quote: נַחְפְּשָׂ֤ה דְרָכֵ֨י⁠נוּ֙ וְֽ⁠נַחְקֹ֔רָה
+    Here the writer is speaking of examining conduct and behavior as if it were **ways** or paths that a person could **search**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [Let us carefully examine our conduct]
+  note: #figs-doublet #translation-note
+    Quote: נַחְפְּשָׂ֤ה דְרָכֵ֨י⁠נוּ֙ וְֽ⁠נַחְקֹ֔רָה
+    The terms **search** and **examine** mean similar things. Jeremiah is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [Let us carefully examine our conduct]
+
+@LAM.3.41
+  note: #figs-metonymy #translation-note
+    Quote: אֶל־כַּפָּ֔יִם
+    Here, **hands** represents the gesture of prayer. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [with our hands raised in prayer]
+  note: #figs-exclusive #translation-note
+    Quote: לְבָבֵ֨⁠נוּ֙ אֶל־כַּפָּ֔יִם
+    Here the pronouns **our** do not include God, whom the community is addressing. The writer is speaking on behalf of himself and the people. If it would be helpful in your language, you could make this distinction.
+  note: #figs-metaphor #translation-note
+    Quote: נִשָּׂ֤א לְבָבֵ֨⁠נוּ֙
+    Here the **heart** represents the inner being and affections. The writer is speaking of directing his heart toward God as if it were something he could **lift up**. You may have a comparable expression in your language, or you could state the meaning plainly. Alternate translation: [Let us direct our innermost being in prayer]
+
+@LAM.3.42
+  note: #translation-note #writing-pronouns
+    Quote: נַ֤חְנוּ פָשַׁ֨עְנוּ֙
+    The writer is stating the pronoun **We** separately for emphasis, to highlight the community’s guilt. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [It is we who have transgressed]
+  note: #figs-doublet #translation-note
+    Quote: פָשַׁ֨עְנוּ֙ וּ⁠מָרִ֔ינוּ
+    The terms **transgressed** and **rebelled** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [have sinned greatly against you]
+
+@LAM.3.43
+  note: #figs-abstractnouns #translation-note
+    Quote: לֹ֥א חָמָֽלְתָּ
+    If your language does not use an abstract noun for the idea of **pity**, you could express the same idea in other ways. Alternate translation: [you did not show that you pitied us]
+  note: #figs-metaphor #translation-note
+    Quote: סַכֹּ֤תָה בָ⁠אַף֙
+    Here the writer is speaking of God’s **nose** as if it were a garment that God **covered** himself with. The nose refers to anger. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [You were completely consumed by anger]
+
+@LAM.3.44
+  note: #figs-metaphor #translation-note
+    Quote: מֵ⁠עֲב֖וֹר תְּפִלָּֽה
+    Here the writer is speaking of **prayer** as if it were a physical object that could be blocked from traveling through a barrier. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [so that you would not hear any prayer]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: מֵ⁠עֲב֖וֹר תְּפִלָּֽה
+    The phrase **from a prayer passing through** indicates the result of God covering himself in a cloud. If it would be helpful in your language, you could use a word or phrase that makes it clear that this is a result of God covering himself in a cloud. Alternate translation: [with the result that no prayer reached you]
+  note: #figs-metaphor #translation-note
+    Quote: סַכּ֤וֹתָה בֶֽ⁠עָנָן֙ לָ֔⁠ךְ
+    Here the writer is speaking of a barrier to communication with God as if God had **covered** himself **in a cloud**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [You made yourself unreachable]
+
+@LAM.3.45
+  note: #figs-doublet #translation-note
+    Quote: סְחִ֧י וּ⁠מָא֛וֹס
+    The terms **Offscouring** and **refuse** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [Worthless waste]
+  note: #figs-metaphor #translation-note
+    Quote: סְחִ֧י וּ⁠מָא֛וֹס תְּשִׂימֵ֖⁠נוּ
+    Here the writer is speaking of the people as if they were **offscouring and refuse**, that is, filth and garbage that others discard. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [You have made us despised and rejected]
+  note: #figs-infostructure #translation-note
+    Quote: סְחִ֧י וּ⁠מָא֛וֹס תְּשִׂימֵ֖⁠נוּ
+    In this verse the object **Offscouring and refuse** comes before the subject and verb **you make** for emphasis. If it would be more natural in your language, you could restructure this to put the subject and verb first. Alternate translation: [You make us offscouring and refuse]
+
+@LAM.3.46
+  note: #figs-idiom #translation-note
+    Quote: פָּצ֥וּ עָלֵ֛י⁠נוּ פִּי⁠הֶ֖ם
+    The expression **opened their mouth against us** was a common expression meaning “spoke against us with hostility.” If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [spoke against us with hostility]
+
+@LAM.3.47
+  note: #figs-ellipsis #translation-note
+    Quote: הַ⁠שֵּׁ֥את וְ⁠הַ⁠שָּֽׁבֶר
+    The writer is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [desolation and destruction have come to us] or [utter ruin has come to us]
+  note: #figs-doublet #translation-note
+    Quote: פַּ֧חַד וָ⁠פַ֛חַת & הַ⁠שֵּׁ֥את וְ⁠הַ⁠שָּֽׁבֶר
+    The terms **Terror** and **the pit** mean similar things. Also, the terms **the desolation** and **the destruction** mean similar things. The writer is using two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [Overwhelming danger … utter ruin]
+  note: #figs-abstractnouns #translation-note
+    Quote: פַּ֧חַד וָ⁠פַ֛חַת הָ֥יָה לָ֖⁠נוּ הַ⁠שֵּׁ֥את וְ⁠הַ⁠שָּֽׁבֶר
+    If your language does not use abstract nouns for the ideas of **Terror**, **desolation**, and **destruction**, you could express the same ideas in other ways. Alternate translation: [Terrifying things have come to us, what makes us desolate and what destroys us]
+  note: #figs-parallelism #translation-note
+    Quote: פַּ֧חַד וָ⁠פַ֛חַת הָ֥יָה לָ֖⁠נוּ הַ⁠שֵּׁ֥את וְ⁠הַ⁠שָּֽׁבֶר
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [We have experienced overwhelming terror and utter ruin]
+
+@LAM.3.48
+  note: #figs-metaphor #translation-note
+    Quote: בַּת־עַמִּֽ⁠י
+    Here the writer is speaking of his people as if they were a **daughter**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [my beloved people]
+  note: #figs-abstractnouns #translation-note
+    Quote: עַל־שֶׁ֖בֶר בַּת־עַמִּֽ⁠י
+    If your language does not use an abstract noun for the idea of **destruction**, you could express the same idea in another way. Alternate translation: [because my people have been destroyed]
+  note: #figs-metonymy #translation-note
+    Quote: פַּלְגֵי־מַ֨יִם֙ תֵּרַ֣ד עֵינִ֔⁠י
+    Here, **my eye** represents the writer himself as the one who is weeping. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [I weep profusely]
+  note: #figs-hyperbole #translation-note
+    Quote: פַּלְגֵי־מַ֨יִם֙ תֵּרַ֣ד עֵינִ֔⁠י
+    The writer says **Streams of water go down from my eye** as an extreme statement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [Many tears flow from my eye]
+
+@LAM.3.49
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠לֹ֥א תִדְמֶ֖ה מֵ⁠אֵ֥ין הֲפֻגֽוֹת
+    The writer says **does not cease, without stopping** as an overstatement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [does not cease for any relief]
+  note: #figs-personification #translation-note
+    Quote: עֵינִ֧⁠י נִגְּרָ֛ה וְ⁠לֹ֥א תִדְמֶ֖ה
+    The writer speaks of his **eye** as if it were a person who could **pour out** tears on its own. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [I pour out tears and do not cease]
+
+@LAM.3.50
+  note: #grammar-connect-time-sequential #translation-note
+    Quote: עַד־יַשְׁקִ֣יף
+    The word **until** marks the endpoint of the writer’s weeping. If it would be helpful in your language, you could use a word or phrase that makes this temporal relationship clear. Alternate translation: [until the time when Yahweh looks down]
+
+@LAM.3.51
+  note: #figs-metaphor #translation-note
+    Quote: בְּנ֥וֹת עִירִֽ⁠י
+    Here the writer is speaking of the women of his city as **the daughters of my city**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the women of my city]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠נַפְשִׁ֔⁠י
+    Here, **my soul** represents the writer himself from the perspective of his inner being. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [to me]
+  note: #figs-metonymy #translation-note
+    Quote: עֵינִ⁠י֙ עֽוֹלְלָ֣ה לְ⁠נַפְשִׁ֔⁠י
+    The writer is using the term **eye** to mean what he sees. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [What I see brings grief to my soul]
+
+@LAM.3.52
+  note: #figs-reduplication #translation-note
+    Quote: צ֥וֹד צָד֛וּ⁠נִי
+    The writer is repeating the verb **Hunting** before the main verb for emphasis, to show the relentless and determined nature of the pursuit. If your language can repeat words for intensification, it would be appropriate to do so here. If not, your language may have a comparable way to express emphasis. Alternate translation: [They hunted me relentlessly]
+  note: #figs-simile #translation-note
+    Quote: צ֥וֹד צָד֛וּ⁠נִי כַּ⁠צִּפּ֖וֹר
+    The point of this comparison is that just as a **bird** is helpless and easily caught by hunters, so the writer’s enemies pursued him relentlessly. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [I was helpless before their pursuit]
+
+@LAM.3.53
+  note: #figs-explicit #translation-note
+    Quote: צָֽמְת֤וּ בַ⁠בּוֹר֙ חַיָּ֔⁠י
+    By **They silenced my life in the pit**, the writer means that his enemies threw him into a cistern intending to kill him (see [[JER.38.6]]). You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [They threw me into a cistern to kill me]
+
+@LAM.3.54
+  note: #figs-quotations #translation-note
+    Quote: נִגְזָֽרְתִּי
+    If it would be helpful to your readers, you could translate this so that there is not a direct quotation but an indirect one. Alternate translation: [that I was cut off]
+  note: #figs-activepassive #translation-note
+    Quote: נִגְזָֽרְתִּי
+    The expression **I am cut off** is a passive verbal form. If it would be helpful in your language, you could state this with an active form or in another way that is natural in your language. Alternate translation: [They have cut me off]
+  note: #figs-idiom #translation-note
+    Quote: נִגְזָֽרְתִּי
+    The expression **I am cut off** was a common expression meaning I am about to die or I am separated from the living. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [I am about to die]
+  note: #figs-explicit #translation-note
+    Quote: צָֽפוּ־מַ֥יִם עַל־רֹאשִׁ֖⁠י
+    By **Waters flowed over my head**, the writer means that water in the cistern rose up around him and he was in danger of drowning (see [[JER.38.6]]). You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [The water in the cistern rose over my head]
+
+@LAM.3.55
+  note: #figs-explicit #translation-note
+    Quote: מִ⁠בּ֖וֹר תַּחְתִּיּֽוֹת
+    By **the pit of the depths**, Jeremiah means the deepest part of the cistern where his enemies had thrown him (see [[JER.38.6]]). You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [from the deepest part of the cistern]
+  note: #figs-metonymy #translation-note
+    Quote: קָרָ֤אתִי שִׁמְ⁠ךָ֙
+    Here, **your name** represents God himself and his character. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [I called on you]
+
+@LAM.3.56
+  note: #figs-metonymy #translation-note
+    Quote: אַל־תַּעְלֵ֧ם אָזְנְ⁠ךָ֛
+    Here, **your ear** represents God’s hearing and attention. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [do not refuse to listen]
+  note: #figs-imperative #translation-note
+    Quote: אַל־תַּעְלֵ֧ם אָזְנְ⁠ךָ֛ לְ⁠רַוְחָתִ֖⁠י
+    The writer is using the imperative form **do not hide** to make a request to God rather than to give a command. If it would be helpful in your language, you could express this with a form that communicates a request. Alternate translation: [please do not refuse to hear and come to my aid, and listen]
+  note: #figs-abstractnouns #translation-note
+    Quote: לְ⁠רַוְחָתִ֖⁠י לְ⁠שַׁוְעָתִֽ⁠י
+    If your language does not use an abstract noun for the idea of **relief**, you could express the same idea in another way. Alternate translation: [when I ask you to relieve my pain and cry out for you to help me]
+  note: #figs-doublet #translation-note
+    Quote: לְ⁠רַוְחָתִ֖⁠י לְ⁠שַׁוְעָתִֽ⁠י
+    The terms **my relief** and **my cry for help** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [to my desperate plea]
+  note: #figs-metonymy #translation-note
+    Quote: קוֹלִ֖⁠י שָׁמָ֑עְתָּ
+    Here, **my voice** represents the words the writer spoke in prayer. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [You heard my prayer]
+
+@LAM.3.57
+  note: #figs-quotations #translation-note
+    Quote: אַל־תִּירָֽא
+    If it would be helpful to your readers, you could translate this so that there is not a direct quotation but an indirect one. Alternate translation: [not to be afraid]
+
+@LAM.3.58
+  note: #figs-metonymy #translation-note
+    Quote: רִיבֵ֥י נַפְשִׁ֖⁠י
+    Here, **my soul** represents the writer himself. If it would be helpful to your readers, you could use an equivalent expression or plain language. Alternate translation: [my case]
+  note: #figs-metaphor #translation-note
+    Quote: רַ֧בְתָּ אֲדֹנָ֛⁠י רִיבֵ֥י נַפְשִׁ֖⁠י
+    Here the writer is speaking of God defending him as if God were a legal advocate who **pleaded** his **cases** in a courtroom. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Lord, you were my legal advocate]
+
+@LAM.3.59
+  note: #figs-abstractnouns #translation-note
+    Quote: עַוָּ֣תָתִ֔⁠י
+    If your language does not use an abstract noun for the idea of **my wrong**, you could express the same idea in another way. Alternate translation: [how they have wronged me]
+  note: #figs-imperative #translation-note
+    Quote: שָׁפְטָ֖⁠ה מִשְׁפָּטִֽ⁠י
+    The writer is using the imperative form **judge** to make a request to God rather than to give a command. If it would be helpful in your language, you could express this with a different form that communicates a polite request. Alternate translation: [please judge my case]
+
+@LAM.3.60
+  note: #figs-abstractnouns #translation-note
+    Quote: כָּל־נִקְמָתָ֔⁠ם כָּל־מַחְשְׁבֹתָ֖⁠ם
+    If your language does not use abstract nouns for the ideas of **vengeance** and **plans**, you could express the same ideas in other ways. Alternate translation: [all the ways they have tried to harm me and how they scheme against me]
+
+@LAM.3.61
+  note: #figs-abstractnouns #translation-note
+    Quote: חֶרְפָּתָ⁠ם֙ יְהוָ֔ה כָּל־מַחְשְׁבֹתָ֖⁠ם
+    If your language does not use abstract nouns for the ideas of **reproach** and **plans**, you could express the same ideas in other ways. Alternate translation: [how they reproach me and everything they plan against me]
+
+@LAM.3.62
+  note: #figs-metonymy #translation-note
+    Quote: שִׂפְתֵ֤י קָמַ⁠י֙
+    Here, **the lips of those rising against me** represents the hostile speech of the writer’s enemies. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [the words of those who oppose]
+
+@LAM.3.63
+  note: #figs-merism #translation-note
+    Quote: שִׁבְתָּ֤⁠ם וְ⁠קִֽימָתָ⁠ם֙
+    The writer is referring to everything his enemies do by naming two major components, **their sitting** and **their rising**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [everything they do]
+  note: #figs-imperative #translation-note
+    Quote: שִׁבְתָּ֤⁠ם וְ⁠קִֽימָתָ⁠ם֙ הַבִּ֔יטָ⁠ה
+    The writer is using the imperative form **Look** to make a polite request to God rather than to give a command. If it would be helpful in your language, you could express this with a different form that communicates a polite request. Alternate translation: [Please observe their sitting and their rising]
+
+@LAM.3.64
+  note: #figs-abstractnouns #translation-note
+    Quote: גְּמ֛וּל
+    If your language does not use an abstract noun for the idea of **recompense**, you could express the same idea in another way. Alternate translation: [what they deserve]
+  note: #figs-metonymy #translation-note
+    Quote: כְּ⁠מַעֲשֵׂ֥ה יְדֵי⁠הֶֽם
+    Here, **their hands** represents the actions and deeds of the writer’s enemies. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [according to their evil actions]
+
+@LAM.3.65
+  note: #figs-idiom #translation-note
+    Quote: מְגִנַּת־לֵ֔ב
+    The expression **a covering of heart** was a common expression meaning spiritual stubbornness or obstinacy of mind. If it would be helpful in your language, you could use a comparable expression or state the meaning plainly. Alternate translation: [stubborn minds]
+
+@LAM.3.66
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠אַף֙
+    The writer is using the phrase **in nose** as a common expression of the culture to mean in anger. If this phrase does not have that meaning for your readers, use a comparable expression from your language that does have that meaning, or state the meaning plainly. Alternate translation: [in your fury] or [because you are angry]
+  note: #figs-metaphor #translation-note
+    Quote: מִ⁠תַּ֖חַת שְׁמֵ֥י יְהוָֽה
+    Here the writer is speaking of the realm of the living as being **under the heavens of Yahweh**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [from the face of the earth]
+
+@LAM.4
+  note: #chapter-intro #translation-note
+    Lamentations 4 Chapter Introduction
+
+    Structure and Formatting
+
+    Lamentations 4 is a 22–verse acrostic poem, with each verse beginning with a successive letter of the Hebrew alphabet. The poem moves from vivid images of degradation — tarnished gold, starving children, cannibalism — to the fall of Jerusalem’s prophets, priests, and king, closing with a warning to Edom and a word of hope that Zion’s punishment is complete.
+
+    Religious and Cultural Concepts in This Chapter
+
+    The anointed of Yahweh
+
+    Verse 20 calls the king “the anointed of Yahweh” and “the breath of our nostrils.” This royal language expresses the deep trust the people placed in the king as God’s appointed ruler. Translators should use a term for “anointed” consistent with how it is used elsewhere, since the same concept applies to priests and, ultimately, to the Messiah.
+
+    Daughter of Edom and daughter of Zion
+
+    The chapter closes by addressing “daughter of Edom” and “daughter of Zion” as if they were women. This is a common Hebrew way of personifying a city or nation.
+
+    Translation Issues in This Chapter
+
+    Iniquity as sin or punishment
+
+    In verses 6 and 22, the word “iniquity” can mean either the sin itself or the punishment for sin. Translators should choose one reading and apply it consistently within each verse, since the two clauses in each verse are parallel.
+
+@LAM.4.1
+  note: #translation-note #writing-poetry
+    Quote: אֵיכָה֙
+    The word **How** introduces an exclamation of sorrow which expresses strong feelings of shock and grief at the way the people of Zion are now treated. This is poetic language and begins the lament for the destruction of Jerusalem and its people. If there is an equivalent word or phrase in your language that you can use in your translation, you could use it here and in verse 2.
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠רֹ֖אשׁ כָּל־חוּצֽוֹת
+    The writer is using **at the head of every street** as a common expression of the culture to mean at the beginning or top of every street. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [on every street corner] or [at the top of every street]
+  note: #figs-metaphor #translation-note
+    Quote: יוּעַ֣ם זָהָ֔ב יִשְׁנֶ֖א הַ⁠כֶּ֣תֶם הַ⁠טּ֑וֹב
+    Here the writer is speaking as if the people of Jerusalem were **gold** that has lost its luster and **fine gold** that has been altered. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the people have lost their value; the most honored people have changed]
+  note: #figs-metaphor #translation-note
+    Quote: תִּשְׁתַּפֵּ֨כְנָה֙ אַבְנֵי־קֹ֔דֶשׁ
+    Here the writer is speaking as if the people of the city were **The stones of holiness** and liquid that has been **poured out** and scattered. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [The holy stones lie scattered] or [The people lie scattered]
+
+@LAM.4.2
+  note: #figs-simile #translation-note
+    Quote: אֵיכָ֤ה נֶחְשְׁבוּ֙ לְ⁠נִבְלֵי־חֶ֔רֶשׂ
+    The point of this comparison is that just as **jars of clay** are cheap and easily broken, so the sons of Zion are now treated as worthless. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [how people regard them as worthless, like jars of clay]
+  note: #figs-metaphor #translation-note
+    Quote: בְּנֵ֤י צִיּוֹן֙ הַ⁠יְקָרִ֔ים הַ⁠מְסֻלָּאִ֖ים בַּ⁠פָּ֑ז
+    Here the writer is speaking as if the people of Jerusalem were precious metal that could be **weighed against fine gold**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [The precious sons of Zion, as valuable as fine gold]
+  note: #figs-activepassive #translation-note
+    Quote: הַ⁠מְסֻלָּאִ֖ים בַּ⁠פָּ֑ז
+    The expression **weighed against fine gold** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [whose value equaled fine gold]
+
+@LAM.4.3
+  note: #figs-personification #translation-note
+    Quote: בַּת־עַמִּ֣⁠י לְ⁠אַכְזָ֔ר
+    The writer is speaking of **the daughter of my people** as if the people group were one woman. If it would be helpful in your language, you could state the meaning plainly here and in verse 10. Alternate translation: [But my people have become cruel]
+  note: #figs-simile #translation-note
+    Quote: כי ענים בַּ⁠מִּדְבָּֽר
+    The point of this comparison is that just as **ostriches in the wilderness** abandon their eggs and neglect their young, so the people have become cruel to their children. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [like ostriches in the wilderness that abandon their young]
+
+@LAM.4.4
+  note: #figs-metaphor #translation-note
+    Quote: חכּ֖⁠וֹ
+    Here, the writer is speaking of the top of the infant’s mouth as if it were a **roof**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the top of his mouth] or [his palate]
+
+@LAM.4.5
+  note: #figs-activepassive #translation-note
+    Quote: הָ⁠אֱמֻנִים֙ עֲלֵ֣י תוֹלָ֔ע
+    Here, **scarlet** represents expensive dyed clothing. The expression **The ones reared on scarlet** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Those whose parents raised them in fine clothes]
+
+@LAM.4.6
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠לֹא־חָ֥לוּ בָ֖⁠הּ יָדָֽיִם
+    This could mean: (1) no one expressed grief for Sodom, that is, no one wrung their hands in anguish over its destruction. Alternate translation: [and no one grieved for her]; or (2) no human hands were involved in its destruction because God destroyed it suddenly. Alternate translation: [and no hands helped her]
+  note: #figs-metonymy #translation-note
+    Quote: וַ⁠יִּגְדַּל֙ עֲוֺ֣ן בַּת־עַמִּ֔⁠י מֵֽ⁠חַטַּ֖את סְדֹ֑ם
+    Here, **iniquity** could represent: (1) the sin itself, meaning the sinfulness of the people is worse than the sinfulness of Sodom. Alternate translation: [the wickedness of the daughter of my people is greater than the wickedness of Sodom]; or (2) the punishment for sin, meaning God has punished the people more severely than he punished Sodom. The UST follows this reading. Alternate translation: [the punishment of the daughter of my people is greater than the punishment of Sodom]
+  note: #figs-abstractnouns #translation-note
+    Quote: וַ⁠יִּגְדַּל֙ עֲוֺ֣ן בַּת־עַמִּ֔⁠י מֵֽ⁠חַטַּ֖את סְדֹ֑ם
+    If your language does not use abstract nouns for the ideas of **iniquity** and **sin**, you could express the same idea in another way. Alternate translation: [And the way the daughter of my people has acted wickedly is worse than the way Sodom sinned]
+
+@LAM.4.7
+  note: #figs-simile #translation-note
+    Quote: אָ֤דְמוּ עֶ֨צֶם֙ מִ⁠פְּנִינִ֔ים סַפִּ֖יר גִּזְרָתָֽ⁠ם
+    The point of this comparison is that just as **corals** have a rich red color and **sapphire** is very precious, so the Nazirites’ bodies had a healthy, ruddy complexion and fine form. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Their complexion was as healthy-looking as coral; their form was as beautiful as sapphire]
+  note: #figs-simile #translation-note
+    Quote: זַכּ֤וּ & מִ⁠שֶּׁ֔לֶג צַח֖וּ מֵ⁠חָלָ֑ב
+    The point of this comparison is that just as **snow** and **milk** are bright and clean, so the Nazirites had a pure appearance. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [were as clean looking as snow; their appearance was as bright as milk]
+  note: #translate-unknown #translation-note
+    Quote: נְזִירֶ֨י⁠הָ֙
+    This could mean: (1) **Nazirites** refers to people who had taken a special vow of dedication to God, as described in [[NUM.6.1-21]]. Their pure appearance would reflect their consecrated life. Alternate translation: [Her consecrated ones]; or (2) the word refers more generally to nobles, leaders, or people who were set apart by their high position. The UST follows this reading. Alternate translation: [Her nobles]
+
+@LAM.4.8
+  note: #figs-simile #translation-note
+    Quote: חָשַׁ֤ךְ מִ⁠שְּׁחוֹר֙
+    The point of this comparison is that just as **soot** is very dark, so the appearance of the people has become extremely dark because of starvation and suffering. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [is extremely dark]
+  note: #figs-simile #translation-note
+    Quote: יָבֵ֖שׁ הָיָ֥ה כָ⁠עֵֽץ
+    The point of this comparison is that just as **wood** is dry and lifeless, so the skin of the starving people has become dried out. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [it has become dry and lifeless like a piece of wood]
+
+@LAM.4.9
+  note: #figs-metonymy #translation-note
+    Quote: חַלְלֵי־חֶ֔רֶב
+    Here, **the slain of the sword** represents those who died in battle. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [those who died by the sword in battle]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: שֶׁ֣⁠הֵ֤ם יָז֨וּבוּ֙ מְדֻקָּרִ֔ים מִ⁠תְּנוּבֹ֖ת שָׂדָֽי
+    If it would be more natural in your language, you could reverse the order of these phrases, since the second phrase gives the reason for the result that the first phrase describes. Alternate translation: [because there was no food from the fields, they wasted away, pierced by hunger]
+
+@LAM.4.10
+  note: #translation-note #writing-pronouns
+    Quote: הָי֤וּ לְ⁠בָרוֹת֙ לָ֔⁠מוֹ
+    The pronoun **they** refers to the children, while the pronoun **them** refers to the women.
+  note: #figs-metonymy #translation-note
+    Quote: יְדֵ֗י נָשִׁים֙ רַחֲמָ֣נִיּ֔וֹת
+    Here, **The hands of compassionate women** represents the women themselves and their actions. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Compassionate women themselves]
+
+@LAM.4.11
+  note: #figs-idiom #translation-note
+    Quote: חֲר֣וֹן אַפּ֑⁠וֹ
+    The writer is using **the burning of his nose** as a common expression of the culture to mean that Yahweh is angry. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [his fierce anger] or [his burning anger]
+
+@LAM.4.12
+  note: #figs-metonymy #translation-note
+    Quote: בְּ⁠שַׁעֲרֵ֖י יְרוּשָׁלִָֽם
+    Here, **the gates of Jerusalem** represents the city itself and its defenses. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [the city of Jerusalem]
+
+@LAM.4.13
+  note: #figs-metonymy #translation-note
+    Quote: הַ⁠שֹּׁפְכִ֥ים & דַּ֥ם צַדִּיקִֽים
+    Here, **pouring out the blood of the righteous** represents killing innocent people. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [killing righteous people]
+  note: #figs-parallelism #translation-note
+    Quote: מֵֽ⁠חַטֹּ֣את נְבִיאֶ֔י⁠הָ עֲוֺנ֖וֹת כֹּהֲנֶ֑י⁠הָ
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. The pronoun **her** in the phrases **her prophets** and **her priests** refers to Jerusalem. Alternate translation: [Because of the great wickedness of her religious leaders]
+
+@LAM.4.14
+  note: #figs-metonymy #translation-note
+    Quote: נְגֹֽאֲל֖וּ בַּ⁠דָּ֑ם
+    Here, **blood** represents the guilt of having murdered innocent people. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [they were guilty of shedding innocent blood] or [the blood of their victims defiled them]
+  note: #figs-metaphor #translation-note
+    Quote: נָע֤וּ עִוְרִים֙ בַּֽ⁠חוּצ֔וֹת
+    Here the writer is speaking as if the prophets and priests were physically **blind**. He means that they had no moral or spiritual discernment, and now after Jerusalem’s destruction they wander helplessly through the streets. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [They wandered through the streets without direction, unable to see what they had done]
+
+@LAM.4.15
+  note: #figs-quotations #translation-note
+    Quote: אָֽמְרוּ֙ בַּ⁠גּוֹיִ֔ם לֹ֥א יוֹסִ֖יפוּ לָ⁠גֽוּר
+    If it would be more natural in your language, you could express this as an indirect quotation. The first **They** refers to the people of the nations while the second **They** refers to the priests and prophets. Alternate translation: [They said among the nations that those priests and prophets could not continue to live there]
+  note: #figs-quotations #translation-note
+    Quote: ס֣וּרוּ טָמֵ֞א קָ֣רְאוּ לָ֗⁠מוֹ ס֤וּרוּ ס֨וּרוּ֙ אַל־תִּגָּ֔עוּ
+    If it would be more natural in your language, you could express these as indirect quotations. The verse contains direct quotations of what people shouted at the defiled priests and prophets. The first pronoun **they** refers to the people of the city, while the pronoun **them** refers to the priests and prophets. Alternate translation: [People shouted at them to turn aside because they were unclean, and told them to go away and not to touch anyone]
+
+@LAM.4.16
+  note: #figs-idiom #translation-note
+    Quote: לֹ֥א חָנָֽנוּ
+    The writer is using **show grace** as a common expression meaning to show kindness or mercy. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [they did not show them any mercy]
+  note: #figs-explicit #translation-note
+    Quote: לֹ֥א יוֹסִ֖יף לְ⁠הַבִּיטָ֑⁠ם
+    By saying Yahweh will **not continue to look at them**, the writer means that Yahweh will no longer watch over or care for the priests and prophets he has scattered. You could indicate this explicitly in your translation if that would be helpful to your readers. The pronoun **he** refers to Yahweh, while the pronoun **them** refers to the priests and prophets. Alternate translation: [he will no longer watch over them]
+  note: #figs-metonymy #translation-note
+    Quote: פְּנֵ֤י יְהוָה֙ חִלְּקָ֔⁠ם
+    Here, **The face of Yahweh** represents Yahweh’s presence and active attention. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Yahweh himself scattered them]
+  note: #figs-idiom #translation-note
+    Quote: פְּנֵ֤י כֹהֲנִים֙ לֹ֣א נָשָׂ֔אוּ
+    The writer is using **The face of the priests they did not lift up** as a common expression of the culture to mean they did not show respect to the priests. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. The pronoun **they** in the phrases **they did not lift up** and **they did not show grace** refers to the people of the nations. Alternate translation: [They did not show respect to the priests] or [They did not honor the priests]
+
+@LAM.4.17
+  note: #translation-note #writing-pronouns
+    Quote: עֵינֵ֔י⁠נוּ
+    In this verse, the writer shifts from speaking about the people of Jerusalem in the third person (as in verses 1–16) to speaking in the first-person plural, identifying himself with them. If it would be helpful to your readers, you could note this shift or make it natural in your language.
+  note: #figs-metaphor #translation-note
+    Quote: עֶזְרָתֵ֖⁠נוּ הָ֑בֶל
+    Here the writer is speaking of the help they hoped for as if it were **a vapor**, something that appears but quickly vanishes. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [our help was worthless] or [our help amounted to nothing]
+  note: #figs-metonymy #translation-note
+    Quote: עוד⁠ינה תִּכְלֶ֣ינָה עֵינֵ֔י⁠נוּ אֶל
+    Here the writer is using **Our eyes** to represent the act of watching and hoping. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [We still grew weary looking for]
+
+@LAM.4.18
+  note: #figs-metaphor #translation-note
+    Quote: צָד֣וּ צְעָדֵ֔י⁠נוּ
+    Here the writer is speaking as if the enemies were hunters and the people of Judah were prey that they **hunted** and **our steps** represents the people’s movements and daily activities. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [They tracked our every movement]
+  note: #translation-note #writing-poetry
+    Quote: קָרַ֥ב קִצֵּ֛י⁠נוּ מָלְא֥וּ יָמֵ֖י⁠נוּ כִּי־בָ֥א קִצֵּֽי⁠נוּ
+    Jeremiah uses three phrases that build on each other to express the same idea with increasing intensity. **Our end** represents the time of their destruction, and **our days** represents the time they had left. The first phrase says it was approaching, the second that their time had run out, and the third confirms it had arrived. If your language has a natural way to build this kind of repetition, use it. If not, you could combine these and express the emphasis in another way. Alternate translation: [The time of our destruction was at hand—our days had run out, for our end had finally come]
+
+@LAM.4.19
+  note: #figs-merism #translation-note
+    Quote: עַל־הֶ⁠הָרִ֣ים & בַּ⁠מִּדְבָּ֖ר
+    The writer is referring to all places by naming two extremes, **On the mountains** and **in the wilderness**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Everywhere, whether on the mountains … in the wilderness]
+
+@LAM.4.20
+  note: #figs-quotations #translation-note
+    Quote: אֲשֶׁ֣ר אָמַ֔רְנוּ בְּ⁠צִלּ֖⁠וֹ נִֽחְיֶ֥ה בַ⁠גּוֹיִֽם
+    If it would be more natural in your language, you could express this as an indirect quotation. Alternate translation: [of whom we said that we would live under his protection among the nations]
+  note: #figs-metaphor #translation-note
+    Quote: בְּ⁠צִלּ֖⁠וֹ נִֽחְיֶ֥ה
+    Here the writer is speaking as if the king’s protection were a **shadow** that shelters from the heat. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Under his protection we will live]
+  note: #figs-metaphor #translation-note
+    Quote: נִלְכַּ֖ד בִּ⁠שְׁחִיתוֹתָ֑⁠ם
+    Here the writer is speaking as if the king were an animal **captured in their pits**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [fell into the traps they set] or [the enemies captured him in their pits]
+  note: #figs-metaphor #translation-note
+    Quote: ר֤וּחַ אַפֵּ֨י⁠נוּ֙
+    Here the writer is speaking as if the king were **The breath of our nostrils**, that is, as essential to the people’s lives as breathing. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [The one who was essential to our life]
+
+@LAM.4.21
+  note: #figs-metaphor #translation-note
+    Quote: גַּם־עָלַ֨יִ⁠ךְ֙ תַּעֲבָר־כּ֔וֹס
+    Here the writer is speaking as if God’s judgment were a **cup** of wine being passed to Edom to drink. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Yahweh will also judge you]
+  note: #figs-irony #translation-note
+    Quote: שִׂ֤ישִׂי וְ⁠שִׂמְחִי֙ בַּת־אֱד֔וֹם
+    The writer actually means to communicate the opposite of the literal meaning of what he is saying here. He is not genuinely urging Edom to celebrate but is sarcastically warning that judgment is coming for them as well. If a speaker of your language would not do that, you could translate the meaning plainly. Alternate translation: [You may be celebrating now, people of Edom]
+  note: #figs-apostrophe #translation-note
+    Quote: שִׂ֤ישִׂי וְ⁠שִׂמְחִי֙ בַּת־אֱד֔וֹם יושבתי בְּ⁠אֶ֣רֶץ ע֑וּץ
+    The writer is speaking to the people of Edom, who are not present. He is doing this to communicate to the people listening to him that he feels very strongly about the judgment that will come on Edom as well. If it would be helpful in your language, you could translate these words as if he were speaking directly to his own people about Edom. Alternate translation: [The people of Edom who live in the land of Uz may rejoice and be glad now]
+  note: #figs-metaphor #translation-note
+    Quote: תִּשְׁכְּרִ֖י וְ⁠תִתְעָרִֽי
+    Here the writer is speaking as if experiencing God’s judgment were becoming **drunk** and the resulting public humiliation were making **yourself naked**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [you will stagger under his judgment and will be exposed in your shame]
+
+@LAM.4.22
+  note: #figs-metaphor #translation-note
+    Quote: גִּלָּ֖ה עַל־חַטֹּאתָֽיִ⁠ךְ
+    Here the writer is speaking as if Edom’s sins were hidden things that Yahweh will **uncover** for all to see. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [he will expose your sins for all to see]
+  note: #figs-idiom #translation-note
+    Quote: פָּקַ֤ד עֲוֺנֵ⁠ךְ֙
+    The writer is using **He will visit your iniquity** as a common expression of the culture to mean that Yahweh will punish Edom for their wrongdoing. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [He will punish you for your iniquity] or [He will hold you accountable for your wrongdoing]
+  note: #figs-metonymy #translation-note
+    Quote: תַּם־עֲוֺנֵ⁠ךְ֙ בַּת־צִיּ֔וֹן
+    As in [[LAM.4.6]], the word **iniquity** here could represent either the sin itself or the punishment for it. In this context, the sense is most likely that Zion’s **punishment** is complete—Yahweh has finished disciplining his people and will not send them into exile again. Alternate translation: [Your punishment is complete, daughter of Zion] or [You have finished serving your sentence, people of Zion]
+
+@LAM.5
+  note: #chapter-intro #translation-note
+    Lamentations 5 Chapter Introduction
+
+    Structure and Formatting
+
+    This chapter is a communal prayer to Yahweh, cataloging the people’s suffering (vv. 1–18), affirming God’s eternal throne (v. 19), and closing with petitions and rhetorical questions (vv. 20–22). Unlike chapters 1–4, it is not an acrostic, though it retains 22 verses matching the Hebrew alphabet.
+
+    Religious and Cultural Concepts in This Chapter
+
+    Inherited guilt
+
+    The community confesses that their fathers sinned and died, yet the current generation bears their iniquity (v. 7), reflecting communal covenant accountability.
+
+    Translation Issues in This Chapter
+
+    Recurring synonymous parallelism
+
+    Many verses pair synonymous lines, requiring translators to preserve the parallel structure while keeping each line distinct.
+
+@LAM.5.1
+  note: #figs-doublet #translation-note
+    Quote: הביט וּ⁠רְאֵ֥ה
+    The terms **look** and **see** mean similar things. The writer is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [look carefully at]
+  note: #figs-imperative #translation-note
+    Quote: זְכֹ֤ר יְהוָה֙ מֶֽה־הָ֣יָה לָ֔⁠נוּ הביט וּ⁠רְאֵ֥ה אֶת־חֶרְפָּתֵֽ⁠נוּ
+    This is an imperative, but it communicates a polite request rather than a command. If the imperative does not communicate a polite request for your readers, then use a form in your language that communicates a polite request. It may be helpful to add an expression such as “please” to make this clear. Alternate translation: [Please remember, Yahweh, what has happened to us; please look and see our reproach]
+
+@LAM.5.2
+  note: #figs-parallelism #translation-note
+    Quote: נַחֲלָתֵ֨⁠נוּ֙ נֶֽהֶפְכָ֣ה לְ⁠זָרִ֔ים בָּתֵּ֖י⁠נוּ לְ⁠נָכְרִֽים
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [Our inheritance and our houses have been taken from us and given to people who are not from our land]
+
+@LAM.5.3
+  note: #figs-simile #translation-note
+    Quote: אִמֹּתֵ֖י⁠נוּ כְּ⁠אַלְמָנֽוֹת
+    The point of this comparison is that just as **widows** are without husbands to care for them, so are **our mothers** without anyone to support them. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [our mothers have no one to support them]
+
+@LAM.5.4
+  note: #figs-infostructure #translation-note
+    Quote: מֵימֵ֨י⁠נוּ֙ בְּ⁠כֶ֣סֶף שָׁתִ֔ינוּ
+    If it would be more natural in your language, you could change the order of the words so that the subject comes before the object. Alternate translation: [We drink our water for silver]
+
+@LAM.5.5
+  note: #figs-abstractnouns #translation-note
+    Quote: לא
+    If your language does not use an abstract noun for the idea of **rest**, you could express the same idea in another way. Alternate translation: [and we are not allowed to rest]
+  note: #figs-idiom #translation-note
+    Quote: עַ֤ל צַוָּארֵ֨⁠נוּ֙ נִרְדָּ֔פְנוּ
+    The writer is using **pursued on our necks** as a common expression of the culture to mean “our enemies chase us relentlessly and are close behind us.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [We are chased relentlessly by our enemies]
+
+@LAM.5.6
+  note: #figs-explicit #translation-note
+    Quote: אַשּׁ֖וּר
+    The implication is that the people also submitted to Assyria, just as they submitted to Egypt. You could include this information if that would be helpful to your readers. Alternate translation: [to Assyria also]
+  note: #figs-idiom #translation-note
+    Quote: מִצְרַ֨יִם֙ נָתַ֣נּוּ יָ֔ד
+    The writer is using **given a hand** as a common expression of the culture to mean “submitted” or “surrendered.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [We have submitted to Egypt]
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: מִצְרַ֨יִם֙ נָתַ֣נּוּ יָ֔ד אַשּׁ֖וּר לִ⁠שְׂבֹּ֥עַֽ לָֽחֶם
+    Here, **to be satisfied with bread** marks getting food as the goal or purpose of submitting to Egypt and Assyria. Use a connector in your language that makes it clear that this is the purpose.
+
+@LAM.5.7
+  note: #figs-euphemism #translation-note
+    Quote: אינ⁠ם
+    The writer is referring to death in a polite way by using the phrase **they are no more**. Depending on what is helpful for your readers, you could use a polite way of referring to this in your language, or you could state this plainly. Alternate translation: [they have died]
+  note: #translation-note #writing-pronouns
+    Quote: אנחנו עֲוֺנֹתֵי⁠הֶ֥ם סָבָֽלְנוּ
+    The pronoun **we** refers to the current generation of the people of Jerusalem, in contrast with their **fathers** who sinned and died. It may be helpful to clarify this for your readers. Alternate translation: [and we, the current generation, bear their iniquities]
+  note: #figs-metaphor #translation-note
+    Quote: אנחנו עֲוֺנֹתֵי⁠הֶ֥ם סָבָֽלְנוּ
+    The writer is speaking as if the consequences of sin were a physical burden that people **bear**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and we, we suffer the consequences of what they did wrong]
+
+@LAM.5.8
+  note: #figs-metonymy #translation-note
+    Quote: מִ⁠יָּדָֽ⁠ם
+    Here, **their hand** represents “their control.” If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [from their control]
+
+@LAM.5.9
+  note: #figs-metonymy #translation-note
+    Quote: חֶ֥רֶב הַ⁠מִּדְבָּֽר
+    Here, **the sword of the wilderness** represents “the violent dangers in the wilderness.” If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [the violent dangers of the wilderness]
+  note: #figs-idiom #translation-note
+    Quote: מִ⁠פְּנֵ֖י
+    The writer is using **from the face of** as a common expression of the culture to mean “because of.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly here and in verse 10. Alternate translation: [because of]
+
+@LAM.5.10
+  note: #figs-simile #translation-note
+    Quote: עוֹרֵ֨⁠נוּ֙ כְּ⁠תַנּ֣וּר נִכְמָ֔רוּ
+    The point of this comparison is that just as **an oven** is extremely hot, so the people’s **skin** is burning with intense heat from fever. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Our skin burns as hot as an oven]
+
+@LAM.5.11
+  note: #figs-euphemism #translation-note
+    Quote: נָשִׁים֙ & עִנּ֔וּ
+    The writer is referring to sexual assault in a polite way by using the word **violate**. Depending on what is helpful for your readers, you could use a polite way of referring to this in your language, or you could state this plainly. Alternate translation: [They sexually assault women]
+
+@LAM.5.12
+  note: #figs-metonymy #translation-note
+    Quote: פְּנֵ֥י זְקֵנִ֖ים
+    Here, **the faces of elders** represents the elders themselves. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [the elders themselves]
+
+@LAM.5.14
+  note: #figs-metonymy #translation-note
+    Quote: זְקֵנִים֙ מִ⁠שַּׁ֣עַר שָׁבָ֔תוּ
+    Here, **the gate** represents the place where civic leaders gathered to make decisions and administer justice. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Elders have ceased from making decisions]
+  note: #figs-merism #translation-note
+    Quote: זְקֵנִים֙ מִ⁠שַּׁ֣עַר שָׁבָ֔תוּ בַּחוּרִ֖ים
+    The writer is referring to all of the people by naming two major components, **Elders** and **young men**. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Everyone has stopped gathering at the gates, all the people have withdrawn]
+
+@LAM.5.15
+  note: #figs-metaphor #translation-note
+    Quote: לִבֵּ֔⁠נוּ
+    The writer is speaking of the people’s emotions as if they were located in the **heart**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [our emotions]
+
+@LAM.5.16
+  note: #figs-exclamations #translation-note
+    Quote: אֽוֹי־נָ֥א לָ֖⁠נוּ
+    The writer is using a phrase that expresses a strong feeling of grief and despair. There may be an equivalent word or phrase in your language that you can use in your translation to convey this feeling. Alternate translation: [We are now in great misery]
+  note: #figs-metaphor #translation-note
+    Quote: נָֽפְלָה֙ עֲטֶ֣רֶת רֹאשֵׁ֔⁠נוּ
+    The writer is speaking of the people’s honor and dignity as if it were a **crown** that could fall from their head. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [We have lost our honor and dignity]
+
+@LAM.5.17
+  note: #figs-metaphor #translation-note
+    Quote: הָיָ֤ה דָוֶה֙ לִבֵּ֔⁠נוּ
+    The writer is speaking of the people’s grief as if their **heart** had become physically **sick**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [our heart is filled with grief]
+
+@LAM.5.19
+  note: #figs-metonymy #translation-note
+    Quote: כִּסְאֲ⁠ךָ֖
+    Here, **your throne** represents “your royal authority.” If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [your royal authority is]
+  note: #figs-idiom #translation-note
+    Quote: לְ⁠דֹ֥ר וָ⁠דֽוֹר
+    The writer is using **to generation and generation** as a common expression of the culture to mean “throughout every generation” or “forever.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [throughout every generation]
+  note: #figs-metaphor #translation-note
+    Quote: לְ⁠עוֹלָ֣ם תֵּשֵׁ֔ב
+    The writer uses the word **sit** to speak of Yahweh’s rule as if he were a king on a throne. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [reign forever]
+
+@LAM.5.20
+  note: #figs-idiom #translation-note
+    Quote: לְ⁠אֹ֥רֶךְ יָמִֽים
+    The writer is using **for the length of days** as a common expression of the culture to mean “for a long time.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [for a very long time]
+  note: #figs-rquestion #translation-note
+    Quote: לָ֤⁠מָּה לָ⁠נֶ֨צַח֙ תִּשְׁכָּחֵ֔⁠נוּ תַּֽעַזְבֵ֖⁠נוּ לְ⁠אֹ֥רֶךְ יָמִֽים
+    The writer is using the question form to express anguish over feeling abandoned by God. If a speaker of your language would not use the question form for that purpose, you could translate these as statements or as exclamations. Alternate translation: [Surely you have forgotten us forever, you have forsaken us for so long]
+
+@LAM.5.21
+  note: #figs-imperative #translation-note
+    Quote: הֲשִׁיבֵ֨⁠נוּ יְהוָ֤ה ׀ אֵלֶ֨י⁠ךָ֙ ו⁠נשוב חַדֵּ֥שׁ יָמֵ֖י⁠נוּ כְּ⁠קֶֽדֶם
+    These phrases are imperatives, but they communicate polite requests rather than commands. If the imperative does not communicate a polite request for your readers, then use a form in your language that communicates a polite request. It may be helpful to add an expression such as “please” to make this clear. Alternate translation: [Please bring us back to yourself, Yahweh, and please let us return; please make our days as they were in times past]
+
+@LAM.5.22
+  note: #figs-rquestion #translation-note
+    Quote: כִּ֚י אִם־מָאֹ֣ס מְאַסְתָּ֔⁠נוּ
+    The writer is using the question form to express fear and anguish about the possibility that God has completely rejected his people. If a speaker of your language would not use the question form for that purpose, you could translate these as statements or as exclamations. Alternate translation: [For you have completely rejected us! You have been angry against us beyond measure!]
+  note: #figs-reduplication #translation-note
+    Quote: מָאֹ֣ס מְאַסְתָּ֔⁠נוּ
+    The writer is repeating forms of the verb **rejected** in order to intensify his expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [have you rejected, yes, rejected us]
+  note: #figs-hyperbole #translation-note
+    Quote: עַד־מְאֹֽד
+    The writer says **beyond measure** as an extreme statement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [so greatly]

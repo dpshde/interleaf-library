@@ -1,0 +1,2588 @@
+# Source: Scripture Passages Quoting Scripture
+# Upstream: https://bible.helloao.org/api/c/quotingpassages/complete.simple.json
+# License: Public Domain / Open (see upstream licenseUrl) (https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=QuotingPassages)
+title "Scripture Passages Quoting Scripture"
+v11n eng
+by source:quotingpassages
+
+@EXO.15.2
+  xref -> PSA.118.14, ISA.12.2 [rel quotes]
+
+@EXO.22.2
+  xref <-> MAT.24.43 [rel parallel]
+
+@DEU.27.5
+  xref -> JOS.8.31 [rel quotes]
+
+@JOS.8.31
+  xref -> DEU.27.5 [rel quotes]
+
+@2SA.22.50
+  xref -> PSA.18.49 [rel quotes]
+
+@2CH.6.42
+  xref -> PSA.132.10 [rel quotes]
+
+@PSA.40.8
+  xref <-> JER.31.33-34, JHN.6.45, ROM.11.27 [rel parallel]
+
+@PSA.44.22
+  xref <-> EZK.34.8-10, ZEC.11.7 [rel parallel]
+
+@PSA.118.14
+  xref -> EXO.15.2, ISA.12.2 [rel quotes]
+
+@PSA.147.20
+  xref <-> AMO.3.2 [rel parallel]
+
+@ISA.12.2
+  xref -> EXO.15.2, PSA.118.14 [rel quotes]
+
+@ISA.14.8-9
+  xref <-> EZK.31.16-17 [rel parallel]
+
+@ISA.28.17-18
+  xref <-> ROM.8.22 [rel parallel]
+
+@ISA.42.6
+  xref -> ISA.49.6 [rel quotes]
+
+@ISA.49.6
+  xref -> ISA.42.6 [rel quotes]
+
+@EZK.21.27
+  xref -> GEN.49.10 [rel quotes]
+
+@EZK.32.7
+  xref -> JOL.2.10 [rel quotes]
+
+@EZK.34.8-10
+  xref <-> ZEC.11.7, LUK.11.49-50 [rel parallel]
+
+@EZK.36.25-27
+  xref <-> JHN.3.5 [rel parallel]
+
+@EZK.36.35
+  xref -> JOL.2.3 [rel quotes]
+
+@EZK.39.28-29
+  xref -> JOL.2.27 [rel quotes]
+
+@DAN.9.2
+  xref -> JER.25.11-12, JER.29.10 [rel quotes]
+
+@JOL.2.3
+  xref -> EZK.36.35 [rel quotes]
+
+@JOL.2.10
+  xref -> EZK.32.7 [rel quotes]
+
+@JOL.2.27
+  xref -> EZK.39.28-29 [rel quotes]
+
+@ZEC.11.7
+  xref <-> LUK.11.49-50 [rel parallel]
+
+@MAT.1.3-6
+  xref -> RUT.4.18-22 [rel quotes]
+
+@MAT.1.23
+  xref -> ISA.7.14, ISA.8.8, ISA.8.10 [rel quotes]
+
+@MAT.2.6
+  xref -> 2SA.5.2, MIC.5.2, MIC.5.4 [rel quotes]
+
+@MAT.2.15
+  xref -> HOS.11.1 [rel quotes]
+
+@MAT.2.18
+  xref -> JER.31.15 [rel quotes]
+
+@MAT.2.23
+  xref -> JDG.13.5, ISA.11.1 [rel quotes]
+
+@MAT.3.3
+  xref -> ISA.40.3 [rel quotes]
+
+@MAT.3.17
+  xref -> GEN.22.2, PSA.2.7, ISA.42.1 [rel quotes]
+
+@MAT.4.4
+  xref -> DEU.8.3 [rel quotes]
+
+@MAT.4.6
+  xref -> PSA.91.11-12 [rel quotes]
+
+@MAT.4.7
+  xref -> DEU.6.16 [rel quotes]
+
+@MAT.4.10
+  xref -> DEU.6.13, DEU.10.20 [rel quotes]
+
+@MAT.4.15-16
+  xref -> ISA.9.1-2, ISA.42.7 [rel quotes]
+
+@MAT.5.5
+  xref -> PSA.37.11 [rel quotes]
+
+@MAT.5.21
+  xref -> EXO.20.13-14, DEU.5.17 [rel quotes]
+
+@MAT.5.27
+  xref -> DEU.5.18 [rel quotes]
+  xref -> EXO.20.14
+
+@MAT.5.31
+  xref -> DEU.24.1, DEU.24.3 [rel quotes]
+
+@MAT.5.33
+  xref -> EXO.20.7, LEV.19.12, NUM.30.2 [rel quotes]
+
+@MAT.5.34-35
+  xref -> ISA.66.1 [rel quotes]
+
+@MAT.5.35
+  xref -> ISA.66.1 [rel alludes]
+  xref -> PSA.48.1-2 [rel quotes]
+
+@MAT.5.38
+  xref -> EXO.21.24, LEV.24.20, DEU.19.21 [rel quotes]
+
+@MAT.5.43
+  xref -> LEV.19.18 [rel quotes]
+
+@MAT.5.48
+  xref -> GEN.17.1 [rel quotes]
+
+@MAT.7.23
+  xref -> PSA.6.8 [rel quotes]
+
+@MAT.8.4
+  xref -> LEV.14.2-3 [rel quotes]
+
+@MAT.8.17
+  xref -> ISA.53.4 [rel quotes]
+
+@MAT.9.13
+  xref -> HOS.6.6 [rel quotes]
+
+@MAT.9.36
+  xref -> NUM.27.17, 2CH.18.16 [rel quotes]
+
+@MAT.10.35-36
+  xref -> MIC.7.6 [rel quotes]
+
+@MAT.11.5
+  xref -> ISA.26.19, ISA.29.18, ISA.35.5, ISA.42.18, ISA.61.1-2 [rel quotes]
+
+@MAT.11.10
+  xref -> EXO.23.20, MAL.3.1 [rel quotes]
+
+@MAT.11.14
+  xref -> MAL.4.5 [rel quotes]
+
+@MAT.11.23
+  xref -> ISA.14.13, ISA.14.15 [rel quotes]
+
+@MAT.11.29
+  xref -> JER.6.16 [rel quotes]
+
+@MAT.12.3
+  xref -> 1SA.21.6 [rel quotes]
+
+@MAT.12.5
+  xref -> NUM.28.9-10 [rel quotes]
+
+@MAT.12.7
+  xref -> HOS.6.6 [rel quotes]
+
+@MAT.12.18-21
+  xref -> ISA.42.1-4 [rel quotes]
+
+@MAT.12.40
+  xref -> JON.1.17 [rel quotes]
+
+@MAT.12.42
+  xref -> 1KI.10.1 [rel quotes]
+
+@MAT.13.14-15
+  xref -> ISA.6.9-10 [rel quotes]
+
+@MAT.13.32
+  xref -> PSA.104.12 [rel quotes]
+
+@MAT.13.35
+  xref -> PSA.78.2-3 [rel quotes]
+
+@MAT.13.42
+  xref -> DAN.3.6 [rel quotes]
+
+@MAT.13.50
+  xref -> DAN.3.6 [rel quotes]
+
+@MAT.14.29
+  xref -> JOB.9.8 [rel quotes]
+
+@MAT.15.4
+  xref -> EXO.20.12, EXO.21.17, LEV.20.9, DEU.5.16, PRO.20.20 [rel quotes]
+
+@MAT.15.8-9
+  xref -> ISA.29.13 [rel quotes]
+
+@MAT.16.4
+  xref -> JON.1.17 [rel quotes]
+
+@MAT.16.27
+  xref -> PSA.62.12, PRO.24.12 [rel quotes]
+
+@MAT.17.5
+  xref -> GEN.22.2, DEU.18.15, PSA.2.7, ISA.42.1 [rel quotes]
+
+@MAT.17.10
+  xref -> MAL.4.5 [rel quotes]
+
+@MAT.18.15
+  xref -> LEV.19.17 [rel quotes]
+
+@MAT.18.16
+  xref -> LEV.19.15, DEU.19.15 [rel quotes]
+
+@MAT.19.4
+  xref -> GEN.1.27, GEN.5.2 [rel quotes]
+
+@MAT.19.5
+  xref -> GEN.2.24 [rel quotes]
+
+@MAT.19.7
+  xref -> DEU.24.1, DEU.24.3 [rel quotes]
+
+@MAT.19.18-19
+  xref -> EXO.20.12-16, DEU.5.16-20 [rel quotes]
+
+@MAT.19.19
+  xref -> DEU.5.16 [rel alludes]
+  xref -> LEV.19.18 [rel quotes]
+
+@MAT.19.26
+  xref -> JER.32.17 [rel quotes]
+
+@MAT.21.5
+  xref -> ISA.62.11, ZEC.9.9 [rel quotes]
+
+@MAT.21.9
+  xref -> JOB.16.19, PSA.118.25-26, PSA.148.1 [rel quotes]
+
+@MAT.21.13
+  xref -> ISA.56.7, JER.7.11 [rel quotes]
+
+@MAT.21.16
+  xref -> PSA.8.2 [rel quotes]
+
+@MAT.21.33
+  xref -> ISA.5.1 [rel alludes]
+  xref -> ISA.5.1-2 [rel quotes]
+
+@MAT.21.42
+  xref -> PSA.118.22-23 [rel quotes]
+
+@MAT.21.44
+  xref -> ISA.8.14, DAN.2.34-35, DAN.2.44, ZEC.12.3 [rel quotes]
+
+@MAT.22.24
+  xref -> GEN.38.8, DEU.25.5 [rel quotes]
+
+@MAT.22.32
+  xref -> EXO.3.6, EXO.3.15 [rel quotes]
+
+@MAT.22.37
+  xref -> DEU.6.5, JOS.22.5 [rel quotes]
+
+@MAT.22.39
+  xref -> LEV.19.18 [rel quotes]
+
+@MAT.22.44
+  xref -> PSA.8.6, PSA.110.1 [rel quotes]
+
+@MAT.23.35
+  xref -> GEN.4.8, 2CH.24.21-22 [rel quotes]
+
+@MAT.23.38
+  xref -> PSA.69.25, JER.12.7, JER.22.5 [rel quotes]
+
+@MAT.23.39
+  xref -> PSA.118.26 [rel quotes]
+
+@MAT.24.15
+  xref -> DAN.8.13, DAN.9.27, DAN.11.31, DAN.12.11 [rel quotes]
+
+@MAT.24.21
+  xref -> JER.30.7 [rel quotes]
+
+@MAT.24.29
+  xref -> ISA.13.9-10, ISA.34.4, EZK.32.7, JOL.2.10, JOL.3.15 [rel quotes]
+
+@MAT.24.30
+  xref -> DAN.7.13 [rel quotes]
+
+@MAT.24.35
+  xref -> ISA.51.16 [rel quotes]
+
+@MAT.24.37
+  xref -> GEN.7.4 [rel quotes]
+
+@MAT.24.43
+  xref -> EXO.22.2 [rel alludes]
+
+@MAT.25.41
+  xref -> PSA.6.8 [rel quotes]
+
+@MAT.26.15
+  xref -> ZEC.11.12-13 [rel quotes]
+
+@MAT.26.24
+  xref -> PSA.22.1-31, PSA.41.9 [rel quotes]
+
+@MAT.26.31
+  xref -> ZEC.13.7 [rel quotes]
+
+@MAT.26.38
+  xref -> PSA.42.5, PSA.42.11 [rel quotes]
+
+@MAT.26.60
+  xref -> PSA.35.11 [rel quotes]
+
+@MAT.26.64
+  xref -> PSA.110.1, DAN.7.13 [rel quotes]
+
+@MAT.26.67
+  xref -> ISA.50.6 [rel quotes]
+
+@MAT.27.9-10
+  xref -> JER.32.6-9, ZEC.11.12-13 [rel quotes]
+
+@MAT.27.35
+  xref -> PSA.22.18 [rel quotes]
+
+@MAT.27.43
+  xref -> PSA.22.7-9 [rel quotes]
+
+@MAT.27.46
+  xref -> PSA.22.1 [rel quotes]
+
+@MAT.27.48
+  xref -> PSA.69.21 [rel quotes]
+
+@MAT.28.18
+  xref -> DAN.7.14 [rel quotes]
+
+@MRK.1.2
+  xref -> EXO.23.20, MAL.3.1 [rel quotes]
+
+@MRK.1.2-3
+  xref -> ISA.40.3 [rel quotes]
+
+@MRK.1.11
+  xref -> GEN.22.2, PSA.2.7, ISA.42.1 [rel quotes]
+
+@MRK.1.44
+  xref -> LEV.14.2 [rel quotes]
+
+@MRK.2.25-26
+  xref -> 1SA.21.6 [rel quotes]
+
+@MRK.3.32-35
+  xref -> EZK.33.30-33 [rel fulfills]
+
+@MRK.4.12
+  xref -> ISA.6.9-10 [rel quotes]
+
+@MRK.4.29
+  xref -> JOL.3.13 [rel quotes]
+
+@MRK.4.32
+  xref -> PSA.104.12 [rel quotes]
+
+@MRK.6.34
+  xref -> NUM.27.17, 1KI.22.17, 2CH.18.16, EZK.34.5 [rel quotes]
+
+@MRK.7.6-7
+  xref -> ISA.29.13 [rel quotes]
+
+@MRK.7.10
+  xref -> EXO.20.12, EXO.21.17, LEV.20.9, DEU.5.16, PRO.20.20 [rel quotes]
+
+@MRK.8.18
+  xref -> JER.5.21, EZK.12.2 [rel quotes]
+
+@MRK.9.7
+  xref -> GEN.22.2, DEU.18.15, PSA.2.7 [rel quotes]
+
+@MRK.9.11
+  xref -> MAL.4.5 [rel quotes]
+
+@MRK.9.44
+  xref -> ISA.66.24 [rel quotes]
+
+@MRK.9.46
+  xref -> ISA.66.24 [rel quotes]
+
+@MRK.9.48
+  xref -> ISA.66.24 [rel quotes]
+
+@MRK.10.4
+  xref -> DEU.24.1, DEU.24.3 [rel quotes]
+
+@MRK.10.6
+  xref -> GEN.1.27, GEN.5.2 [rel quotes]
+
+@MRK.10.7-8
+  xref -> GEN.2.24 [rel quotes]
+
+@MRK.10.19
+  xref -> EXO.20.12-16, DEU.5.16-20 [rel quotes]
+
+@MRK.11.9-10
+  xref -> PSA.118.25-26 [rel quotes]
+
+@MRK.11.10
+  xref -> JOB.16.19, PSA.148.1 [rel quotes]
+
+@MRK.11.17
+  xref -> ISA.56.7, JER.7.11 [rel quotes]
+
+@MRK.12.1
+  xref -> ISA.5.1-2 [rel quotes]
+
+@MRK.12.10-11
+  xref -> PSA.118.22-23 [rel quotes]
+
+@MRK.12.19
+  xref -> GEN.38.8, DEU.25.5 [rel quotes]
+
+@MRK.12.26
+  xref -> EXO.3.6, EXO.3.15 [rel quotes]
+
+@MRK.12.29-30
+  xref -> DEU.6.4-5 [rel quotes]
+
+@MRK.12.30
+  xref -> JOS.22.5 [rel quotes]
+
+@MRK.12.31
+  xref -> LEV.19.18 [rel quotes]
+
+@MRK.12.32
+  xref -> DEU.4.35, DEU.6.4, ISA.45.21 [rel quotes]
+
+@MRK.12.33
+  xref -> LEV.19.18, DEU.6.5, JOS.22.5, 1SA.15.22 [rel quotes]
+
+@MRK.12.36
+  xref -> PSA.110.1 [rel quotes]
+
+@MRK.13.5
+  xref -> JER.29.8 [rel quotes]
+
+@MRK.13.12
+  xref -> MIC.7.6 [rel quotes]
+
+@MRK.13.14
+  xref -> DAN.8.13, DAN.9.27, DAN.11.31, DAN.12.11 [rel quotes]
+
+@MRK.13.24
+  xref -> ISA.34.4, JOL.3.15 [rel quotes]
+
+@MRK.13.24-25
+  xref -> ISA.13.9-10 [rel quotes]
+
+@MRK.13.26
+  xref -> DAN.7.13 [rel quotes]
+
+@MRK.13.31
+  xref -> ISA.40.8 [rel quotes]
+
+@MRK.14.21
+  xref -> PSA.41.9 [rel quotes]
+
+@MRK.14.27
+  xref -> ZEC.13.7 [rel quotes]
+
+@MRK.14.34
+  xref -> PSA.42.5, PSA.42.11, PSA.43.5 [rel quotes]
+
+@MRK.14.62
+  xref -> PSA.110.1, DAN.7.13 [rel quotes]
+
+@MRK.15.24
+  xref -> PSA.22.18 [rel quotes]
+
+@MRK.15.28
+  xref -> ISA.53.12 [rel quotes]
+
+@MRK.15.34
+  xref -> PSA.22.1 [rel quotes]
+
+@MRK.15.36
+  xref -> PSA.69.21 [rel quotes]
+
+@MRK.16.19
+  xref -> PSA.110.1 [rel quotes]
+
+@LUK.1.10
+  xref -> LEV.16.17 [rel quotes]
+
+@LUK.1.15
+  xref -> LEV.10.9, NUM.6.3 [rel quotes]
+
+@LUK.1.17
+  xref -> MAL.4.5-6 [rel quotes]
+
+@LUK.1.32
+  xref -> PSA.132.11 [rel quotes]
+
+@LUK.1.33
+  xref -> DAN.4.3, MIC.4.7 [rel quotes]
+
+@LUK.1.48
+  xref -> 1SA.1.11 [rel quotes]
+
+@LUK.1.50
+  xref -> PSA.103.17 [rel quotes]
+
+@LUK.1.55
+  xref -> GEN.17.19, GEN.22.18 [rel quotes]
+
+@LUK.1.73
+  xref -> GEN.12.3, GEN.22.16 [rel quotes]
+
+@LUK.1.76
+  xref -> MAL.3.1 [rel quotes]
+
+@LUK.1.78
+  xref -> NUM.24.17, MAL.4.2 [rel quotes]
+
+@LUK.1.79
+  xref -> ISA.9.2 [rel quotes]
+
+@LUK.2.21-22
+  xref -> LEV.12.3-4 [rel quotes]
+
+@LUK.2.23
+  xref -> EXO.13.2, EXO.13.12, EXO.13.15 [rel quotes]
+
+@LUK.2.24
+  xref -> LEV.12.8 [rel quotes]
+
+@LUK.2.34
+  xref -> ISA.8.14-15 [rel quotes]
+
+@LUK.2.52
+  xref -> 1SA.2.26 [rel quotes]
+
+@LUK.3.4-6
+  xref -> ISA.40.3-5 [rel quotes]
+
+@LUK.3.10
+  xref -> MAL.3.7 [rel quotes]
+
+@LUK.3.22
+  xref -> GEN.22.2, PSA.2.7, ISA.42.1 [rel quotes]
+
+@LUK.4.4
+  xref -> DEU.8.3 [rel quotes]
+
+@LUK.4.8
+  xref -> DEU.6.13, DEU.10.20 [rel quotes]
+
+@LUK.4.10-11
+  xref -> PSA.91.11-12 [rel quotes]
+
+@LUK.4.12
+  xref -> DEU.6.16 [rel quotes]
+
+@LUK.4.18
+  xref -> ISA.58.6 [rel quotes]
+
+@LUK.4.18-19
+  xref -> ISA.61.1-2 [rel quotes]
+
+@LUK.4.25-26
+  xref -> 1KI.17.1, 1KI.17.9, 1KI.18.1-2 [rel quotes]
+
+@LUK.4.27
+  xref -> 2KI.5.14 [rel quotes]
+
+@LUK.5.14
+  xref -> LEV.14.2 [rel quotes]
+
+@LUK.6.3-4
+  xref -> 1SA.21.6 [rel quotes]
+
+@LUK.6.24
+  xref -> AMO.6.1 [rel quotes]
+
+@LUK.7.22
+  xref -> ISA.26.19, ISA.29.18, ISA.35.5-6, ISA.42.18, ISA.61.1-2 [rel quotes]
+
+@LUK.7.27
+  xref -> EXO.23.20, MAL.3.1 [rel quotes]
+
+@LUK.8.10
+  xref -> ISA.6.9 [rel quotes]
+
+@LUK.9.25
+  xref -> PSA.2.7 [rel quotes]
+
+@LUK.9.35
+  xref -> PSA.2.7 [rel alludes]
+  xref -> DEU.18.15, ISA.42.1 [rel quotes]
+
+@LUK.9.54
+  xref -> 2KI.1.10, 2KI.1.12 [rel quotes]
+
+@LUK.10.4
+  xref -> 2KI.4.29 [rel quotes]
+
+@LUK.10.7
+  xref -> DEU.25.4 [rel quotes]
+
+@LUK.10.15
+  xref -> ISA.14.13, ISA.14.15 [rel quotes]
+
+@LUK.10.27
+  xref -> LEV.19.18, DEU.6.5, JOS.22.5 [rel quotes]
+
+@LUK.10.28
+  xref -> LEV.18.5 [rel quotes]
+
+@LUK.11.30
+  xref -> JON.1.17, JON.3.1-10, JON.4.1-11 [rel quotes]
+
+@LUK.11.31
+  xref -> 1KI.10.1 [rel quotes]
+
+@LUK.11.49-50
+  xref -> EZK.34.8-10, ZEC.11.7 [rel alludes]
+  xref -> PSA.44.22 [rel quotes]
+
+@LUK.11.51
+  xref -> GEN.4.8, 2CH.24.21-22 [rel quotes]
+
+@LUK.12.53
+  xref -> MIC.7.6 [rel quotes]
+
+@LUK.13.19
+  xref -> PSA.104.12 [rel quotes]
+
+@LUK.13.27
+  xref -> PSA.6.8 [rel quotes]
+
+@LUK.13.35
+  xref -> PSA.118.26, JER.12.7, JER.22.5 [rel quotes]
+
+@LUK.14.8
+  xref -> PRO.25.6 [rel quotes]
+
+@LUK.14.26
+  xref -> MIC.7.6 [rel quotes]
+
+@LUK.17.3
+  xref -> LEV.19.17 [rel quotes]
+
+@LUK.17.27
+  xref -> GEN.7.7 [rel quotes]
+
+@LUK.17.29
+  xref -> GEN.19.16 [rel quotes]
+
+@LUK.17.32
+  xref -> GEN.19.26 [rel quotes]
+
+@LUK.18.20
+  xref -> EXO.20.12-16, DEU.5.16-20 [rel quotes]
+
+@LUK.19.38
+  xref -> PSA.118.26 [rel quotes]
+
+@LUK.19.46
+  xref -> ISA.56.7, JER.7.11 [rel quotes]
+
+@LUK.20.9
+  xref -> ISA.5.1 [rel quotes]
+
+@LUK.20.17
+  xref -> PSA.118.22-23 [rel quotes]
+
+@LUK.20.18
+  xref -> ISA.8.14, DAN.2.44, ZEC.12.3 [rel quotes]
+
+@LUK.20.28
+  xref -> GEN.38.8, DEU.25.5 [rel quotes]
+
+@LUK.20.37
+  xref -> EXO.3.6, EXO.3.15 [rel quotes]
+
+@LUK.20.42-43
+  xref -> PSA.110.1 [rel quotes]
+
+@LUK.21.26
+  xref -> ISA.34.4 [rel quotes]
+
+@LUK.21.27
+  xref -> DAN.7.13 [rel quotes]
+
+@LUK.21.35
+  xref -> ISA.24.17 [rel quotes]
+
+@LUK.22.37
+  xref -> ISA.53.12 [rel quotes]
+
+@LUK.22.69
+  xref -> PSA.110.1, DAN.7.13 [rel quotes]
+
+@LUK.23.29
+  xref -> ISA.54.1 [rel quotes]
+
+@LUK.23.30
+  xref -> HOS.10.8 [rel quotes]
+
+@LUK.23.34
+  xref -> PSA.22.18 [rel quotes]
+
+@LUK.23.46
+  xref -> PSA.31.5 [rel quotes]
+
+@LUK.24.46
+  xref -> PSA.16.8-11, ISA.53.5, HOS.6.2 [rel quotes]
+
+@JHN.1.14
+  xref -> GEN.22.2 [rel quotes]
+
+@JHN.1.23
+  xref -> ISA.40.3 [rel quotes]
+
+@JHN.1.51
+  xref -> GEN.28.12 [rel quotes]
+
+@JHN.2.17
+  xref -> PSA.69.9 [rel quotes]
+
+@JHN.3.5
+  xref -> EZK.36.25-27 [rel alludes]
+
+@JHN.3.14
+  xref -> NUM.21.8-9 [rel quotes]
+
+@JHN.4.37
+  xref -> MIC.6.15 [rel quotes]
+
+@JHN.6.31
+  xref -> EXO.16.4, EXO.16.15, PSA.78.24 [rel quotes]
+
+@JHN.6.45
+  xref -> ISA.54.13, JER.31.33-34 [rel quotes]
+
+@JHN.6.49
+  xref -> EXO.16.15 [rel quotes]
+
+@JHN.7.22
+  xref -> LEV.12.3 [rel quotes]
+
+@JHN.7.38
+  xref -> PRO.18.4, ISA.12.3, ISA.55.1, ISA.58.11, ZEC.13.1, ZEC.14.8 [rel quotes]
+
+@JHN.7.38-39
+  xref -> ISA.44.3 [rel quotes]
+
+@JHN.7.42
+  xref -> 2SA.7.12, PSA.89.4, PSA.132.11, MIC.5.1-2 [rel quotes]
+
+@JHN.8.5
+  xref -> LEV.20.10, DEU.22.21 [rel quotes]
+
+@JHN.8.17
+  xref -> DEU.19.15 [rel quotes]
+
+@JHN.9.31
+  xref -> PSA.82.6 [rel quotes]
+
+@JHN.10.34
+  xref -> PSA.82.6 [rel quotes]
+
+@JHN.12.13
+  xref -> PSA.118.25-26 [rel quotes]
+
+@JHN.12.14-15
+  xref -> ZEC.9.9 [rel quotes]
+
+@JHN.12.15
+  xref -> ISA.35.4, ISA.40.9 [rel quotes]
+
+@JHN.12.27
+  xref -> PSA.6.3 [rel quotes]
+
+@JHN.12.34
+  xref -> 2SA.7.13, PSA.89.30, PSA.89.36-37, PSA.110.4, ISA.9.7 [rel quotes]
+
+@JHN.12.38
+  xref -> ISA.53.1 [rel quotes]
+
+@JHN.12.40
+  xref -> ISA.6.9-10 [rel quotes]
+
+@JHN.12.49
+  xref -> DEU.18.18 [rel quotes]
+
+@JHN.13.18
+  xref -> PSA.41.9 [rel quotes]
+
+@JHN.15.25
+  xref -> PSA.35.19, PSA.69.4, PSA.109.3 [rel quotes]
+
+@JHN.16.22
+  xref -> ISA.66.14 [rel quotes]
+
+@JHN.17.12
+  xref -> PSA.41.10, PSA.109.8, PSA.109.17 [rel quotes]
+
+@JHN.19.24
+  xref -> PSA.22.18 [rel quotes]
+
+@JHN.19.28-29
+  xref -> PSA.69.21 [rel quotes]
+
+@JHN.19.36
+  xref -> EXO.12.46, NUM.9.12, PSA.34.20 [rel quotes]
+
+@JHN.19.37
+  xref -> ZEC.12.10 [rel quotes]
+
+@JHN.20.9
+  xref -> PSA.16.10 [rel quotes]
+
+@JHN.20.17
+  xref -> PSA.22.22 [rel quotes]
+
+@ACT.1.20
+  xref -> PSA.69.25, PSA.109.8 [rel quotes]
+
+@ACT.2.17-21
+  xref -> JOL.2.28-32 [rel quotes]
+
+@ACT.2.25-28
+  xref -> PSA.16.8-11 [rel quotes]
+
+@ACT.2.30
+  xref -> 2SA.7.12, PSA.89.3-4, PSA.132.11 [rel quotes]
+
+@ACT.2.31
+  xref -> PSA.16.10 [rel quotes]
+
+@ACT.2.34-35
+  xref -> PSA.110.1 [rel quotes]
+
+@ACT.3.13
+  xref -> EXO.3.6, EXO.3.15 [rel quotes]
+
+@ACT.3.22
+  xref -> DEU.18.15 [rel quotes]
+
+@ACT.3.22-23
+  xref -> LEV.23.29, DEU.18.18-19 [rel quotes]
+
+@ACT.3.25
+  xref -> GEN.12.3, GEN.22.18, GEN.26.4, GEN.28.14 [rel quotes]
+
+@ACT.4.11
+  xref -> PSA.118.22-23, ISA.28.16 [rel quotes]
+
+@ACT.4.24
+  xref -> EXO.20.11, 2KI.19.15, 2CH.2.12, PSA.146.6, ISA.37.16 [rel quotes]
+
+@ACT.4.25-26
+  xref -> PSA.2.1-2 [rel quotes]
+
+@ACT.7.2
+  xref -> GEN.15.7, NEH.9.7 [rel quotes]
+
+@ACT.7.3
+  xref -> GEN.12.1 [rel quotes]
+
+@ACT.7.4
+  xref -> GEN.11.31, GEN.12.4-5 [rel quotes]
+
+@ACT.7.5
+  xref -> GEN.12.7, GEN.13.15, GEN.17.8, GEN.48.4 [rel quotes]
+
+@ACT.7.6
+  xref -> EXO.2.22 [rel quotes]
+
+@ACT.7.6-7
+  xref -> GEN.15.13-14 [rel quotes]
+
+@ACT.7.7
+  xref -> EXO.3.12 [rel quotes]
+
+@ACT.7.8
+  xref -> GEN.17.10, GEN.21.3-4, GEN.25.26, GEN.42.13 [rel quotes]
+
+@ACT.7.9
+  xref -> GEN.37.4, GEN.37.11, GEN.37.28, GEN.39.1-2, GEN.39.21 [rel quotes]
+
+@ACT.7.10
+  xref -> GEN.41.37, GEN.41.40 [rel quotes]
+
+@ACT.7.11
+  xref -> GEN.41.54 [rel quotes]
+
+@ACT.7.12
+  xref -> GEN.42.2 [rel quotes]
+
+@ACT.7.13
+  xref -> GEN.45.1, GEN.45.9 [rel quotes]
+
+@ACT.7.14
+  xref -> GEN.46.27, EXO.1.5 [rel quotes]
+
+@ACT.7.15
+  xref -> GEN.49.33 [rel quotes]
+
+@ACT.7.16
+  xref -> JOS.24.32 [rel quotes]
+
+@ACT.7.17
+  xref -> EXO.1.7 [rel quotes]
+
+@ACT.7.18
+  xref -> EXO.1.8 [rel quotes]
+
+@ACT.7.19
+  xref -> EXO.1.10, EXO.1.22 [rel quotes]
+
+@ACT.7.20
+  xref -> EXO.2.2 [rel quotes]
+
+@ACT.7.21
+  xref -> EXO.2.3-10 [rel quotes]
+
+@ACT.7.24
+  xref -> EXO.2.11 [rel quotes]
+
+@ACT.7.26
+  xref -> EXO.2.13-14 [rel quotes]
+
+@ACT.7.27-29
+  xref -> EXO.2.13-15 [rel quotes]
+
+@ACT.7.29
+  xref -> EXO.18.3 [rel quotes]
+
+@ACT.7.30
+  xref -> EXO.3.2 [rel quotes]
+
+@ACT.7.32
+  xref -> EXO.3.6, EXO.3.15 [rel quotes]
+
+@ACT.7.33
+  xref -> EXO.3.5 [rel quotes]
+
+@ACT.7.34
+  xref -> EXO.2.24, EXO.3.7-10 [rel quotes]
+
+@ACT.7.35
+  xref -> EXO.2.14, EXO.3.15-18 [rel quotes]
+
+@ACT.7.36
+  xref -> EXO.12.41, EXO.14.21, EXO.15.23, EXO.16.1 [rel quotes]
+
+@ACT.7.37
+  xref -> DEU.18.15 [rel quotes]
+
+@ACT.7.38
+  xref -> EXO.19.3 [rel quotes]
+
+@ACT.7.40
+  xref -> EXO.32.1, EXO.32.23 [rel quotes]
+
+@ACT.7.41
+  xref -> EXO.32.19 [rel quotes]
+
+@ACT.7.42-43
+  xref -> AMO.5.25-27 [rel quotes]
+
+@ACT.7.44
+  xref -> EXO.25.40, EXO.26.30 [rel quotes]
+
+@ACT.7.45
+  xref -> JOS.3.14, JOS.18.1 [rel quotes]
+
+@ACT.7.46
+  xref -> 2SA.7.2, PSA.132.5 [rel quotes]
+
+@ACT.7.47
+  xref -> 1KI.8.13 [rel quotes]
+
+@ACT.7.49-50
+  xref -> ISA.66.1-2 [rel quotes]
+
+@ACT.8.32-33
+  xref -> ISA.53.7-8 [rel quotes]
+
+@ACT.10.34
+  xref -> DEU.10.17, JOB.34.19 [rel quotes]
+
+@ACT.13.17
+  xref -> EXO.12.37, ISA.1.2 [rel quotes]
+
+@ACT.13.18
+  xref -> NUM.14.33, DEU.1.31, PSA.95.10 [rel quotes]
+
+@ACT.13.19
+  xref -> DEU.7.1, JOS.14.2 [rel quotes]
+
+@ACT.13.20
+  xref -> JDG.2.16, 1SA.3.20 [rel quotes]
+
+@ACT.13.21
+  xref -> 1SA.8.5, 1SA.10.21 [rel quotes]
+
+@ACT.13.22
+  xref -> 1SA.13.14, 1CH.10.14, PSA.89.20, ISA.44.28 [rel quotes]
+
+@ACT.13.33
+  xref -> PSA.2.7 [rel quotes]
+
+@ACT.13.34
+  xref -> ISA.55.3 [rel quotes]
+
+@ACT.13.35
+  xref -> PSA.16.10 [rel quotes]
+
+@ACT.13.36
+  xref -> 1KI.2.10 [rel quotes]
+
+@ACT.13.41
+  xref -> HAB.1.5 [rel quotes]
+
+@ACT.13.47
+  xref -> ISA.42.6, ISA.49.6 [rel quotes]
+
+@ACT.14.15
+  xref -> EXO.20.11, PSA.146.6 [rel quotes]
+
+@ACT.15.16
+  xref -> JER.12.15 [rel quotes]
+
+@ACT.15.16-17
+  xref -> AMO.9.11-12 [rel quotes]
+
+@ACT.15.18
+  xref -> ISA.45.21 [rel quotes]
+
+@ACT.17.31
+  xref -> PSA.9.8-9, PSA.96.13, PSA.98.9 [rel quotes]
+
+@ACT.23.5
+  xref -> EXO.22.28 [rel quotes]
+
+@ACT.28.26-27
+  xref -> ISA.6.9-10 [rel quotes]
+
+@ACT.28.28
+  xref -> PSA.98.2 [rel quotes]
+
+@ROM.1.17
+  xref -> HAB.2.4 [rel quotes]
+
+@ROM.1.22
+  xref -> JER.10.14 [rel quotes]
+  xref -> PSA.26.12
+
+@ROM.1.23
+  xref -> GEN.1.26, PSA.106.20 [rel quotes]
+
+@ROM.2.6
+  xref -> PSA.62.12, PRO.24.12 [rel quotes]
+
+@ROM.2.11
+  xref -> DEU.10.17, JOB.34.19 [rel quotes]
+
+@ROM.2.24
+  xref -> ISA.52.5, EZK.36.21 [rel quotes]
+
+@ROM.3.4
+  xref -> PSA.51.4, PSA.116.11 [rel quotes]
+
+@ROM.3.8
+  xref -> JER.17.6 [rel quotes]
+
+@ROM.3.10-12
+  xref -> PSA.14.1-3, PSA.53.1-3, ECC.7.20 [rel quotes]
+
+@ROM.3.13
+  xref -> EXO.3.6, PSA.5.9, PSA.140.3 [rel quotes]
+
+@ROM.3.14
+  xref -> PSA.10.7 [rel quotes]
+
+@ROM.3.15-17
+  xref -> ISA.59.7-8 [rel quotes]
+
+@ROM.3.18
+  xref -> PSA.36.1 [rel quotes]
+
+@ROM.3.20
+  xref -> PSA.143.2 [rel quotes]
+
+@ROM.4.3
+  xref -> GEN.15.6 [rel quotes]
+
+@ROM.4.7-8
+  xref -> PSA.32.1-2 [rel quotes]
+
+@ROM.4.9
+  xref -> GEN.15.6 [rel quotes]
+
+@ROM.4.11
+  xref -> GEN.17.10 [rel quotes]
+
+@ROM.4.17-18
+  xref -> GEN.17.5 [rel quotes]
+
+@ROM.4.18
+  xref -> GEN.15.5 [rel quotes]
+
+@ROM.4.22
+  xref -> GEN.15.6 [rel quotes]
+
+@ROM.7.7
+  xref -> EXO.20.17, DEU.5.21 [rel quotes]
+
+@ROM.7.22
+  xref -> JER.31.33, JHN.6.45 [rel alludes]
+  xref -> PSA.40.8 [rel quotes]
+  xref -> HEB.8.10, HEB.10.5-7, HEB.10.16-17
+
+@ROM.8.22
+  xref -> ISA.28.17-18 [rel alludes]
+
+@ROM.8.36
+  xref -> PSA.44.22 [rel quotes]
+
+@ROM.9.7
+  xref -> GEN.21.12 [rel quotes]
+
+@ROM.9.9
+  xref -> GEN.18.10, GEN.18.14 [rel quotes]
+
+@ROM.9.12
+  xref -> GEN.25.23 [rel quotes]
+
+@ROM.9.13
+  xref -> MAL.1.2-3 [rel quotes]
+
+@ROM.9.15
+  xref -> EXO.33.19 [rel quotes]
+
+@ROM.9.17
+  xref -> EXO.9.16 [rel quotes]
+
+@ROM.9.20
+  xref -> ISA.29.16, ISA.45.9 [rel quotes]
+
+@ROM.9.21
+  xref -> JER.18.6 [rel quotes]
+
+@ROM.9.25
+  xref -> HOS.2.23 [rel quotes]
+
+@ROM.9.26-27
+  xref -> HOS.1.10, HOS.2.1 [rel quotes]
+
+@ROM.9.27
+  xref -> HOS.1.10 [rel alludes]
+
+@ROM.9.27-28
+  xref -> ISA.10.22-23 [rel quotes]
+
+@ROM.9.29
+  xref -> ISA.1.9 [rel quotes]
+
+@ROM.9.33
+  xref -> ISA.8.14, ISA.28.16 [rel quotes]
+
+@ROM.10.5
+  xref -> LEV.18.5, EZK.20.11 [rel quotes]
+
+@ROM.10.6
+  xref -> DEU.9.4, DEU.30.12 [rel quotes]
+
+@ROM.10.7
+  xref -> DEU.30.13, PSA.107.26 [rel quotes]
+
+@ROM.10.8
+  xref -> DEU.30.14 [rel quotes]
+
+@ROM.10.11
+  xref -> ISA.28.16 [rel quotes]
+
+@ROM.10.13
+  xref -> JOL.2.31-32 [rel quotes]
+
+@ROM.10.15
+  xref -> ISA.52.7, NAM.1.15 [rel quotes]
+
+@ROM.10.16
+  xref -> ISA.53.1 [rel quotes]
+
+@ROM.10.18
+  xref -> PSA.19.4 [rel quotes]
+
+@ROM.10.19
+  xref -> DEU.32.21 [rel quotes]
+
+@ROM.10.20
+  xref -> ISA.65.1 [rel quotes]
+
+@ROM.10.21
+  xref -> ISA.65.2 [rel quotes]
+
+@ROM.11.1-2
+  xref -> PSA.94.14 [rel quotes]
+
+@ROM.11.2
+  xref -> 1SA.12.22 [rel quotes]
+
+@ROM.11.3
+  xref -> 1KI.19.10, 1KI.19.14 [rel quotes]
+
+@ROM.11.4
+  xref -> 1KI.19.18 [rel quotes]
+
+@ROM.11.8
+  xref -> DEU.29.4, ISA.6.9, ISA.29.10 [rel quotes]
+
+@ROM.11.9-10
+  xref -> PSA.69.22-23 [rel quotes]
+
+@ROM.11.25
+  xref -> GEN.17.4-5, GEN.48.19 [rel quotes]
+
+@ROM.11.26
+  xref -> ISA.2.3, ISA.46.13 [rel quotes]
+
+@ROM.11.26-27
+  xref -> ISA.59.20-21 [rel quotes]
+
+@ROM.11.27
+  xref -> ISA.27.9, JER.31.33-34 [rel quotes]
+
+@ROM.11.34
+  xref -> ISA.40.13 [rel quotes]
+
+@ROM.11.35
+  xref -> JOB.41.11 [rel quotes]
+
+@ROM.12.9
+  xref -> AMO.5.15 [rel quotes]
+
+@ROM.12.16
+  xref -> PRO.3.7, ISA.5.21 [rel quotes]
+
+@ROM.12.17
+  xref -> PRO.3.4 [rel quotes]
+
+@ROM.12.19
+  xref -> LEV.19.18, DEU.32.35 [rel quotes]
+
+@ROM.12.20
+  xref -> PRO.25.21-22 [rel quotes]
+
+@ROM.13.9
+  xref -> EXO.20.13-17, LEV.19.18, DEU.5.16-21 [rel quotes]
+
+@ROM.14.11
+  xref -> ISA.45.23, ISA.49.18 [rel quotes]
+
+@ROM.15.3
+  xref -> PSA.69.9 [rel quotes]
+
+@ROM.15.9
+  xref -> 2SA.22.50, PSA.18.49 [rel quotes]
+
+@ROM.15.10
+  xref -> DEU.32.43 [rel quotes]
+
+@ROM.15.11
+  xref -> PSA.117.1 [rel quotes]
+
+@ROM.15.12
+  xref -> ISA.11.1, ISA.11.10 [rel quotes]
+
+@ROM.15.21
+  xref -> ISA.52.15 [rel quotes]
+
+@1CO.1.19
+  xref -> ISA.29.14 [rel quotes]
+
+@1CO.1.20
+  xref -> ISA.33.18, ISA.44.25 [rel quotes]
+
+@1CO.1.31
+  xref -> JER.9.23-24 [rel quotes]
+
+@1CO.2.9
+  xref -> ISA.52.15, ISA.64.4, JER.3.16 [rel quotes]
+
+@1CO.2.16
+  xref -> ISA.40.13 [rel quotes]
+
+@1CO.3.8
+  xref -> PSA.62.12 [rel quotes]
+
+@1CO.3.19
+  xref -> JOB.5.12-13 [rel quotes]
+
+@1CO.3.20
+  xref -> PSA.94.11 [rel quotes]
+
+@1CO.5.13
+  xref -> DEU.17.7, DEU.17.9, DEU.19.19, DEU.24.7 [rel quotes]
+
+@1CO.6.16-17
+  xref -> GEN.2.24 [rel quotes]
+
+@1CO.9.9
+  xref -> DEU.25.4 [rel quotes]
+
+@1CO.10.1
+  xref -> EXO.13.21, EXO.14.22, NUM.9.18 [rel quotes]
+
+@1CO.10.3
+  xref -> EXO.16.15, EXO.17.6, NUM.11.4, NUM.20.11, NUM.26.64-65 [rel quotes]
+
+@1CO.10.5
+  xref -> NUM.14.16 [rel quotes]
+
+@1CO.10.7
+  xref -> EXO.32.6, PSA.106.19 [rel quotes]
+
+@1CO.10.8
+  xref -> NUM.25.1, NUM.25.9, PSA.106.14 [rel quotes]
+
+@1CO.10.9
+  xref -> NUM.21.6 [rel quotes]
+
+@1CO.10.10
+  xref -> NUM.14.2, NUM.14.36, NUM.21.5 [rel quotes]
+
+@1CO.10.20
+  xref -> DEU.32.17 [rel quotes]
+
+@1CO.10.22
+  xref -> DEU.32.21 [rel quotes]
+
+@1CO.10.26
+  xref -> PSA.24.1 [rel quotes]
+
+@1CO.11.7
+  xref -> GEN.1.26 [rel quotes]
+
+@1CO.14.21
+  xref -> ISA.28.11-12 [rel quotes]
+
+@1CO.14.25
+  xref -> ISA.45.14 [rel quotes]
+
+@1CO.14.34
+  xref -> GEN.3.16 [rel quotes]
+
+@1CO.15.3
+  xref -> PSA.22.1-31, PSA.40.1-17, ISA.53.8-9 [rel quotes]
+
+@1CO.15.4
+  xref -> PSA.16.10 [rel quotes]
+
+@1CO.15.25
+  xref -> PSA.110.1 [rel quotes]
+
+@1CO.15.27
+  xref -> PSA.8.6 [rel quotes]
+
+@1CO.15.32
+  xref -> ISA.22.13 [rel quotes]
+
+@1CO.15.45
+  xref -> GEN.2.7 [rel quotes]
+
+@1CO.15.47
+  xref -> GEN.2.7 [rel quotes]
+
+@1CO.15.49
+  xref -> GEN.1.26 [rel quotes]
+
+@1CO.15.54
+  xref -> ISA.25.8 [rel quotes]
+
+@1CO.15.55
+  xref -> HOS.13.14 [rel quotes]
+
+@2CO.3.7
+  xref -> EXO.34.35 [rel quotes]
+
+@2CO.3.13
+  xref -> EXO.34.33 [rel quotes]
+
+@2CO.3.16
+  xref -> EXO.34.34 [rel quotes]
+
+@2CO.3.18
+  xref -> GEN.1.26 [rel quotes]
+
+@2CO.4.4
+  xref -> GEN.1.26 [rel quotes]
+
+@2CO.4.6
+  xref -> GEN.1.3-4 [rel quotes]
+
+@2CO.4.13
+  xref -> PSA.116.10 [rel quotes]
+
+@2CO.5.17
+  xref -> ISA.43.18-19 [rel quotes]
+
+@2CO.6.2
+  xref -> ISA.49.8 [rel quotes]
+
+@2CO.6.11
+  xref -> PSA.119.32 [rel quotes]
+
+@2CO.6.16
+  xref -> LEV.26.11-12, EZK.37.27 [rel quotes]
+
+@2CO.6.16-18
+  xref -> ISA.52.11-12, JER.31.9 [rel quotes]
+
+@2CO.6.17
+  xref -> JER.51.45, EZK.20.34 [rel quotes]
+
+@2CO.6.18
+  xref -> 2SA.7.8, 2SA.7.14, ISA.43.6 [rel quotes]
+
+@2CO.8.15
+  xref -> EXO.16.18 [rel quotes]
+
+@2CO.8.21
+  xref -> PRO.3.4 [rel quotes]
+
+@2CO.9.7
+  xref -> PRO.22.8 [rel quotes]
+
+@2CO.9.9
+  xref -> PSA.112.9 [rel quotes]
+
+@2CO.9.10
+  xref -> ISA.55.10 [rel quotes]
+
+@2CO.10.17
+  xref -> JER.9.23-24 [rel quotes]
+
+@2CO.13.1
+  xref -> DEU.19.15 [rel quotes]
+
+@GAL.1.15
+  xref -> ISA.49.1, JER.1.5 [rel quotes]
+
+@GAL.2.6
+  xref -> DEU.10.17 [rel quotes]
+
+@GAL.2.16
+  xref -> PSA.143.2 [rel quotes]
+
+@GAL.3.6
+  xref -> GEN.15.6 [rel quotes]
+
+@GAL.3.8
+  xref -> GEN.12.3, GEN.18.18, GEN.22.18 [rel quotes]
+
+@GAL.3.10
+  xref -> DEU.27.26 [rel quotes]
+
+@GAL.3.11
+  xref -> HAB.2.4 [rel quotes]
+
+@GAL.3.12
+  xref -> LEV.18.5 [rel quotes]
+
+@GAL.3.13
+  xref -> DEU.21.23, DEU.27.26 [rel quotes]
+
+@GAL.3.16
+  xref -> GEN.12.7, GEN.13.15, GEN.22.18 [rel quotes]
+
+@GAL.3.16-17
+  xref -> GEN.17.7-8 [rel quotes]
+
+@GAL.3.17
+  xref -> EXO.12.40 [rel quotes]
+
+@GAL.4.22
+  xref -> GEN.16.15, GEN.21.2, GEN.21.9 [rel quotes]
+
+@GAL.4.27
+  xref -> ISA.54.1 [rel quotes]
+
+@GAL.4.30
+  xref -> GEN.21.10 [rel quotes]
+
+@GAL.5.14
+  xref -> LEV.19.18 [rel quotes]
+
+@EPH.1.20
+  xref -> PSA.110.1 [rel quotes]
+
+@EPH.1.22
+  xref -> PSA.8.6 [rel quotes]
+
+@EPH.2.17
+  xref -> ISA.57.19 [rel quotes]
+
+@EPH.4.8
+  xref -> PSA.68.18 [rel quotes]
+
+@EPH.4.25
+  xref -> ZEC.8.16 [rel quotes]
+
+@EPH.4.26
+  xref -> PSA.4.4 [rel quotes]
+
+@EPH.5.18
+  xref -> PRO.23.31 [rel quotes]
+
+@EPH.5.31
+  xref -> GEN.2.24 [rel quotes]
+
+@EPH.6.2-3
+  xref -> EXO.20.12, DEU.5.16 [rel quotes]
+
+@EPH.6.3
+  xref -> DEU.5.16 [rel alludes]
+
+@EPH.6.9
+  xref -> DEU.10.17, JOB.34.19 [rel quotes]
+
+@EPH.6.14
+  xref -> ISA.11.5, ISA.59.17 [rel quotes]
+
+@EPH.6.15
+  xref -> ISA.52.7 [rel quotes]
+
+@EPH.6.17
+  xref -> ISA.11.4, ISA.49.2, ISA.59.17, HOS.6.5 [rel quotes]
+
+@PHP.1.19
+  xref -> JOB.13.16 [rel quotes]
+
+@PHP.2.10-11
+  xref -> ISA.45.23 [rel quotes]
+
+@PHP.4.5
+  xref -> PSA.119.1, PSA.141.1, PSA.145.18 [rel quotes]
+
+@COL.2.11
+  xref -> DEU.10.16 [rel quotes]
+
+@COL.2.22
+  xref -> ISA.29.13 [rel quotes]
+
+@COL.3.1
+  xref -> PSA.110.1 [rel quotes]
+
+@COL.3.10
+  xref -> GEN.1.26 [rel quotes]
+
+@COL.3.25
+  xref -> DEU.10.17, JOB.34.19 [rel quotes]
+
+@1TH.3.13
+  xref -> ZEC.14.5 [rel quotes]
+
+@1TH.5.8
+  xref -> ISA.59.17 [rel quotes]
+
+@1TH.5.15
+  xref -> PRO.17.13 [rel quotes]
+
+@2TH.1.8
+  xref -> PSA.79.6, ISA.66.15, JER.10.25 [rel quotes]
+
+@2TH.1.9
+  xref -> ISA.2.19 [rel quotes]
+
+@2TH.2.4
+  xref -> EZK.28.2, DAN.11.36 [rel quotes]
+
+@2TH.2.8
+  xref -> ISA.11.4 [rel quotes]
+
+@1TI.2.13
+  xref -> GEN.1.17, GEN.2.7, GEN.2.21-22 [rel quotes]
+
+@1TI.2.14
+  xref -> GEN.3.6, GEN.3.12 [rel quotes]
+
+@1TI.5.18
+  xref -> DEU.25.4, LUK.10.7 [rel quotes]
+
+@1TI.5.19
+  xref -> DEU.19.15 [rel quotes]
+
+@1TI.6.7
+  xref -> JOB.1.21, PSA.49.18, ECC.5.14 [rel quotes]
+
+@2TI.2.19
+  xref -> NUM.16.5, ISA.26.13 [rel quotes]
+
+@2TI.3.8
+  xref -> EXO.7.11-22 [rel quotes]
+
+@2TI.4.14
+  xref -> PSA.62.12, PRO.24.12 [rel quotes]
+
+@TIT.2.14
+  xref -> DEU.14.2, PSA.130.8, EZK.37.23 [rel quotes]
+
+@HEB.1.3
+  xref -> PSA.110.1 [rel quotes]
+
+@HEB.1.5
+  xref -> 2SA.7.14, 1CH.17.13, PSA.2.7 [rel quotes]
+
+@HEB.1.6
+  xref -> DEU.32.43, PSA.97.7 [rel quotes]
+
+@HEB.1.7
+  xref -> PSA.104.4 [rel quotes]
+
+@HEB.1.8-9
+  xref -> PSA.45.6-7 [rel quotes]
+
+@HEB.1.10-12
+  xref -> PSA.102.25-27 [rel quotes]
+
+@HEB.1.13
+  xref -> PSA.110.1 [rel quotes]
+
+@HEB.2.6-8
+  xref -> PSA.8.4-6 [rel quotes]
+
+@HEB.2.12
+  xref -> PSA.22.22 [rel quotes]
+
+@HEB.2.13
+  xref -> EXO.15.2, 2SA.22.2-3, PSA.18.2, PSA.118.14, ISA.8.17-18, ISA.12.2 [rel quotes]
+
+@HEB.2.16
+  xref -> ISA.41.8-9 [rel quotes]
+
+@HEB.3.2
+  xref -> NUM.12.7 [rel quotes]
+
+@HEB.3.5
+  xref -> NUM.12.7 [rel quotes]
+
+@HEB.3.7-11
+  xref -> PSA.95.7-11 [rel quotes]
+
+@HEB.3.15
+  xref -> PSA.95.7-11 [rel quotes]
+
+@HEB.3.17
+  xref -> NUM.14.35-36 [rel quotes]
+
+@HEB.3.18
+  xref -> PSA.95.11 [rel quotes]
+
+@HEB.4.3
+  xref -> PSA.95.11 [rel quotes]
+
+@HEB.4.4
+  xref -> GEN.2.2-3 [rel quotes]
+
+@HEB.4.5
+  xref -> PSA.95.11 [rel quotes]
+
+@HEB.4.7
+  xref -> PSA.95.7-8 [rel quotes]
+
+@HEB.4.10
+  xref -> GEN.2.2, PSA.95.11 [rel quotes]
+
+@HEB.5.4
+  xref -> 1CH.23.13 [rel quotes]
+
+@HEB.5.5
+  xref -> PSA.2.7 [rel quotes]
+
+@HEB.5.6
+  xref -> PSA.110.4 [rel quotes]
+
+@HEB.6.8
+  xref -> GEN.3.18 [rel quotes]
+
+@HEB.6.13-14
+  xref -> GEN.22.16-17 [rel quotes]
+
+@HEB.6.19
+  xref -> LEV.16.12 [rel quotes]
+
+@HEB.7.1-2
+  xref -> GEN.14.17-20 [rel quotes]
+
+@HEB.7.17
+  xref -> PSA.110.4 [rel quotes]
+
+@HEB.7.21
+  xref -> PSA.110.4 [rel quotes]
+
+@HEB.8.1
+  xref -> PSA.110.1 [rel quotes]
+
+@HEB.8.5
+  xref -> EXO.25.40 [rel quotes]
+
+@HEB.8.8-12
+  xref -> PSA.40.8, JER.31.31-34 [rel quotes]
+
+@HEB.9.2
+  xref -> EXO.25.23, EXO.26.36, EXO.40.3, NUM.17.10 [rel quotes]
+
+@HEB.9.7
+  xref -> EXO.30.10 [rel quotes]
+
+@HEB.9.13
+  xref -> LEV.16.14 [rel quotes]
+
+@HEB.9.14
+  xref -> NUM.14.36 [rel quotes]
+
+@HEB.9.20
+  xref -> EXO.24.8 [rel quotes]
+
+@HEB.9.28
+  xref -> ISA.53.12 [rel quotes]
+
+@HEB.10.5-7
+  xref -> PSA.40.6-8 [rel quotes]
+
+@HEB.10.9
+  xref -> PSA.40.7 [rel quotes]
+
+@HEB.10.11
+  xref -> EXO.29.38 [rel quotes]
+
+@HEB.10.12-13
+  xref -> PSA.110.1 [rel quotes]
+
+@HEB.10.16-17
+  xref -> PSA.40.8, JER.31.33-34 [rel quotes]
+
+@HEB.10.27
+  xref -> ISA.26.11, ISA.64.1 [rel quotes]
+
+@HEB.10.28
+  xref -> DEU.17.6, DEU.19.15 [rel quotes]
+
+@HEB.10.30
+  xref -> DEU.32.35-36, PSA.135.14 [rel quotes]
+
+@HEB.10.37
+  xref -> ISA.26.20 [rel quotes]
+
+@HEB.10.37-38
+  xref -> HAB.2.3-4 [rel quotes]
+
+@HEB.11.3
+  xref -> GEN.1.1 [rel quotes]
+
+@HEB.11.4
+  xref -> GEN.4.4 [rel quotes]
+
+@HEB.11.5
+  xref -> GEN.5.24 [rel quotes]
+
+@HEB.11.7
+  xref -> GEN.6.8, GEN.6.14 [rel quotes]
+
+@HEB.11.8
+  xref -> GEN.12.1-2 [rel quotes]
+
+@HEB.11.9
+  xref -> GEN.12.5, GEN.27.11-12, GEN.27.14 [rel quotes]
+
+@HEB.11.12
+  xref -> GEN.22.17 [rel quotes]
+
+@HEB.11.13
+  xref -> GEN.23.4, GEN.47.9, PSA.39.13 [rel quotes]
+
+@HEB.11.14
+  xref -> HOS.14.2 [rel quotes]
+
+@HEB.11.17
+  xref -> GEN.22.1 [rel quotes]
+
+@HEB.11.18
+  xref -> GEN.21.12 [rel quotes]
+
+@HEB.11.20
+  xref -> GEN.27.28 [rel quotes]
+
+@HEB.11.21
+  xref -> GEN.47.31, GEN.48.15 [rel quotes]
+
+@HEB.11.22
+  xref -> GEN.50.24 [rel quotes]
+
+@HEB.11.23
+  xref -> EXO.2.2 [rel quotes]
+
+@HEB.11.25
+  xref -> EXO.2.11 [rel quotes]
+
+@HEB.11.27
+  xref -> EXO.2.15 [rel quotes]
+
+@HEB.11.28
+  xref -> EXO.12.11, EXO.12.18 [rel quotes]
+
+@HEB.11.29
+  xref -> EXO.14.22 [rel quotes]
+
+@HEB.11.30
+  xref -> JOS.6.20 [rel quotes]
+
+@HEB.11.31
+  xref -> JOS.2.1, JOS.6.17, JOS.6.23 [rel quotes]
+
+@HEB.11.32
+  xref -> JDG.6.4, JDG.6.11, JDG.6.15, 1SA.7.1-17 [rel quotes]
+
+@HEB.11.33
+  xref -> DAN.6.22 [rel quotes]
+
+@HEB.11.35
+  xref -> 1KI.19.1, 2KI.4.20 [rel quotes]
+
+@HEB.12.2
+  xref -> PSA.110.1 [rel quotes]
+
+@HEB.12.5-6
+  xref -> PRO.3.11-12 [rel quotes]
+
+@HEB.12.9
+  xref -> NUM.27.16 [rel quotes]
+
+@HEB.12.12
+  xref -> ISA.35.3 [rel quotes]
+
+@HEB.12.13
+  xref -> PRO.4.26 [rel quotes]
+
+@HEB.12.15
+  xref -> DEU.29.18 [rel quotes]
+
+@HEB.12.16
+  xref -> GEN.25.31 [rel quotes]
+
+@HEB.12.18
+  xref -> EXO.19.16 [rel quotes]
+
+@HEB.12.20
+  xref -> EXO.19.12-13 [rel quotes]
+
+@HEB.12.21
+  xref -> DEU.9.19 [rel quotes]
+
+@HEB.12.26
+  xref -> HAG.2.6, HAG.2.21 [rel quotes]
+
+@HEB.12.29
+  xref -> DEU.4.24, DEU.9.3 [rel quotes]
+
+@HEB.13.2
+  xref -> GEN.18.2 [rel quotes]
+
+@HEB.13.5
+  xref -> DEU.31.6, DEU.31.8, JOS.1.5 [rel quotes]
+
+@HEB.13.6
+  xref -> PSA.118.6 [rel quotes]
+
+@HEB.13.11
+  xref -> LEV.4.12, LEV.4.21, LEV.16.27, NUM.19.3 [rel quotes]
+
+@HEB.13.14
+  xref -> MIC.2.10 [rel quotes]
+
+@JAS.1.10
+  xref -> JOB.14.2 [rel quotes]
+
+@JAS.1.10-11
+  xref -> ISA.40.6-7 [rel quotes]
+
+@JAS.1.19
+  xref -> PRO.17.27 [rel quotes]
+
+@JAS.2.1
+  xref -> LEV.19.15, PRO.24.23 [rel quotes]
+
+@JAS.2.8
+  xref -> LEV.19.18 [rel quotes]
+
+@JAS.2.11
+  xref -> EXO.20.13-14, DEU.5.17-18 [rel quotes]
+
+@JAS.2.21
+  xref -> GEN.22.9 [rel quotes]
+
+@JAS.2.23
+  xref -> GEN.15.6, ISA.41.8 [rel quotes]
+
+@JAS.2.25
+  xref -> JOS.2.1, JOS.6.17, JOS.6.23 [rel quotes]
+
+@JAS.3.9
+  xref -> GEN.1.26, GEN.5.2, GEN.9.6 [rel quotes]
+
+@JAS.4.6
+  xref -> PRO.3.34 [rel quotes]
+
+@JAS.5.3
+  xref -> PRO.16.27 [rel quotes]
+
+@JAS.5.4
+  xref -> DEU.24.15, ISA.5.9 [rel quotes]
+
+@JAS.5.5
+  xref -> JER.12.3 [rel quotes]
+
+@JAS.5.11
+  xref -> JOB.1.21-22, JOB.42.10, PSA.103.8 [rel quotes]
+
+@JAS.5.17-18
+  xref -> 1KI.17.1, 1KI.18.41 [rel quotes]
+
+@JAS.5.20
+  xref -> PRO.10.12 [rel quotes]
+
+@1PE.1.16
+  xref -> LEV.11.44, LEV.19.2, LEV.20.7 [rel quotes]
+
+@1PE.1.24-25
+  xref -> ISA.40.6-8 [rel quotes]
+
+@1PE.2.3
+  xref -> PSA.34.8 [rel quotes]
+
+@1PE.2.4
+  xref -> PSA.118.22 [rel quotes]
+
+@1PE.2.6
+  xref -> ISA.28.16 [rel quotes]
+
+@1PE.2.7
+  xref -> PSA.118.22 [rel quotes]
+
+@1PE.2.8
+  xref -> ISA.8.14 [rel quotes]
+
+@1PE.2.9
+  xref -> EXO.19.5-6, EXO.23.22, DEU.10.15, ISA.42.12, ISA.43.20-21, MAL.3.17 [rel quotes]
+
+@1PE.2.10
+  xref -> HOS.1.6, HOS.1.9, HOS.2.23 [rel quotes]
+
+@1PE.2.12
+  xref -> ISA.10.3 [rel quotes]
+
+@1PE.2.17
+  xref -> PRO.24.21 [rel quotes]
+
+@1PE.2.22
+  xref -> ISA.53.9 [rel quotes]
+
+@1PE.2.24
+  xref -> ISA.53.4-5, ISA.53.12 [rel quotes]
+
+@1PE.2.25
+  xref -> ISA.53.6 [rel quotes]
+
+@1PE.3.6
+  xref -> GEN.18.12 [rel quotes]
+
+@1PE.3.7
+  xref -> PRO.17.13 [rel quotes]
+
+@1PE.3.10-12
+  xref -> PSA.34.12-16 [rel quotes]
+
+@1PE.3.14
+  xref -> ISA.8.12 [rel quotes]
+
+@1PE.3.15
+  xref -> ISA.8.13 [rel quotes]
+
+@1PE.3.20
+  xref -> GEN.6.3, GEN.6.12 [rel quotes]
+
+@1PE.4.8
+  xref -> PRO.10.12 [rel quotes]
+
+@1PE.4.14
+  xref -> ISA.11.2 [rel quotes]
+
+@1PE.4.18
+  xref -> PRO.11.31 [rel quotes]
+
+@1PE.5.5
+  xref -> PRO.3.34 [rel quotes]
+
+@1PE.5.7
+  xref -> PSA.55.22 [rel quotes]
+
+@1PE.5.8
+  xref -> PSA.22.13 [rel quotes]
+
+@2PE.1.17
+  xref -> GEN.22.2, PSA.2.7, ISA.42.1 [rel quotes]
+
+@2PE.2.5
+  xref -> GEN.7.23, GEN.8.1 [rel quotes]
+
+@2PE.2.6
+  xref -> GEN.19.29 [rel quotes]
+
+@2PE.2.15-16
+  xref -> NUM.22.28 [rel quotes]
+
+@2PE.2.22
+  xref -> PRO.26.11 [rel quotes]
+
+@2PE.3.4
+  xref -> EZK.12.22 [rel quotes]
+
+@2PE.3.5-6
+  xref -> GEN.1.1-2, GEN.1.6, GEN.7.21 [rel quotes]
+
+@2PE.3.8
+  xref -> PSA.90.4 [rel quotes]
+
+@2PE.3.10
+  xref -> PSA.102.26-27 [rel quotes]
+
+@2PE.3.13
+  xref -> ISA.65.17, ISA.66.22 [rel quotes]
+
+@1JN.1.8
+  xref -> PRO.20.9 [rel quotes]
+
+@1JN.3.5
+  xref -> ISA.53.4 [rel quotes]
+
+@1JN.3.12
+  xref -> GEN.4.8, NUM.16.1, NUM.16.31, NUM.22.41 [rel quotes]
+
+@JUD.1.5
+  xref -> EXO.12.41, NUM.14.32 [rel quotes]
+
+@JUD.1.7
+  xref -> GEN.19.13 [rel quotes]
+
+@JUD.1.9
+  xref -> DEU.34.5-6, ZEC.3.2 [rel quotes]
+
+@JUD.1.11
+  xref -> GEN.4.8, NUM.16.32, NUM.22.7 [rel quotes]
+
+@JUD.1.14
+  xref -> GEN.5.18 [rel quotes]
+
+@REV.1.6
+  xref -> EXO.19.6 [rel quotes]
+
+@REV.1.7
+  xref -> GEN.12.3, GEN.28.14, ISA.40.5, DAN.7.13, ZEC.12.10-14 [rel quotes]
+
+@REV.1.8
+  xref -> ISA.41.4, ISA.44.6 [rel quotes]
+
+@REV.1.12
+  xref -> ZEC.4.2 [rel quotes]
+
+@REV.1.13
+  xref -> DAN.7.13 [rel quotes]
+
+@REV.1.14-15
+  xref -> EZK.1.27, EZK.8.2, EZK.43.2, DAN.7.9, DAN.10.5-6 [rel quotes]
+
+@REV.1.16
+  xref -> ISA.49.2 [rel quotes]
+
+@REV.1.17
+  xref -> ISA.44.6, DAN.8.17, DAN.10.8 [rel quotes]
+
+@REV.2.1
+  xref -> DEU.23.14 [rel quotes]
+
+@REV.2.7
+  xref -> GEN.2.9 [rel quotes]
+
+@REV.2.14
+  xref -> NUM.25.2, NUM.31.16 [rel quotes]
+
+@REV.2.20
+  xref -> 1KI.16.31, 1KI.21.23, 2KI.9.33 [rel quotes]
+
+@REV.2.23
+  xref -> JER.17.10 [rel quotes]
+
+@REV.2.26
+  xref -> PSA.2.8 [rel quotes]
+
+@REV.2.27
+  xref -> PSA.2.9 [rel quotes]
+
+@REV.3.7
+  xref -> JOB.12.14, ISA.22.22 [rel quotes]
+
+@REV.3.9
+  xref -> ISA.60.14 [rel quotes]
+
+@REV.3.17
+  xref -> HOS.12.8 [rel quotes]
+
+@REV.3.19
+  xref -> PRO.3.11-12 [rel quotes]
+
+@REV.3.21
+  xref -> PSA.110.1 [rel quotes]
+
+@REV.4.2-3
+  xref -> EZK.1.26, EZK.1.28 [rel quotes]
+
+@REV.4.5
+  xref -> EXO.19.16, ISA.6.2, EZK.1.4, EZK.11.22 [rel quotes]
+
+@REV.4.6
+  xref -> EXO.24.10, EZK.1.5, EZK.1.22, EZK.10.12 [rel quotes]
+
+@REV.4.7
+  xref -> EZK.1.10 [rel quotes]
+
+@REV.4.8
+  xref -> ISA.6.2-3 [rel quotes]
+
+@REV.5.1
+  xref -> EZK.2.2 [rel quotes]
+
+@REV.5.6
+  xref -> 2CH.16.9, ISA.53.7, ZEC.4.10 [rel quotes]
+
+@REV.5.8
+  xref -> PSA.141.2 [rel quotes]
+
+@REV.5.10
+  xref -> EXO.19.6 [rel quotes]
+
+@REV.5.11
+  xref -> DAN.7.10 [rel quotes]
+
+@REV.6.8
+  xref -> EZK.14.21 [rel quotes]
+
+@REV.6.12-13
+  xref -> ISA.13.13, ISA.24.18, ISA.24.23, JOL.2.31, HAG.2.6 [rel quotes]
+
+@REV.6.12-14
+  xref -> ISA.34.4 [rel quotes]
+
+@REV.6.14
+  xref -> PSA.102.26 [rel quotes]
+
+@REV.6.15-16
+  xref -> PSA.110.5, ISA.2.9, ISA.2.19, ISA.13.13, HOS.10.8, JOL.2.11 [rel quotes]
+
+@REV.7.2-3
+  xref -> EZK.9.2 [rel quotes]
+
+@REV.7.16
+  xref -> ISA.49.10 [rel quotes]
+
+@REV.7.17
+  xref -> ISA.25.8 [rel quotes]
+
+@REV.8.3
+  xref -> EXO.30.8, LEV.16.12, PSA.141.2 [rel quotes]
+
+@REV.8.5
+  xref -> EZK.10.2 [rel quotes]
+
+@REV.8.7
+  xref -> EXO.9.23, JOL.2.30 [rel quotes]
+
+@REV.8.8
+  xref -> EXO.7.20 [rel quotes]
+
+@REV.8.11
+  xref -> JER.9.15 [rel quotes]
+
+@REV.8.12
+  xref -> EZK.32.7 [rel quotes]
+
+@REV.9.4
+  xref -> EZK.9.6 [rel quotes]
+
+@REV.9.6
+  xref -> JER.8.3 [rel quotes]
+
+@REV.9.7-9
+  xref -> JOL.1.6, JOL.2.4-5 [rel quotes]
+
+@REV.9.20
+  xref -> PSA.115.4, PSA.135.15, DAN.5.23 [rel quotes]
+
+@REV.10.2
+  xref -> EZK.2.9 [rel quotes]
+
+@REV.10.3
+  xref -> JER.25.30 [rel quotes]
+
+@REV.10.4
+  xref -> DAN.7, DAN.9 [rel alludes]
+  xref -> DAN.8.26 [rel quotes]
+
+@REV.10.4-5
+  xref -> DAN.8.26, DAN.12.4 [rel alludes]
+
+@REV.10.5
+  xref -> DAN.12.4 [rel quotes]
+
+@REV.10.6
+  xref -> EXO.20.11, PSA.146.6 [rel quotes]
+
+@REV.10.8-11
+  xref -> EZK.2.8 [rel quotes]
+
+@REV.10.11
+  xref -> JER.1.9 [rel quotes]
+
+@REV.11.1
+  xref -> EZK.40.3, EZK.40.47, EZK.41.13 [rel quotes]
+
+@REV.11.2
+  xref -> DAN.7.25 [rel quotes]
+
+@REV.11.4
+  xref -> ZEC.4.3, ZEC.4.11 [rel quotes]
+
+@REV.11.5
+  xref -> 2KI.1.9-12 [rel quotes]
+
+@REV.11.6
+  xref -> EXO.7.20, 1KI.17.1 [rel quotes]
+
+@REV.11.7
+  xref -> DAN.7.21 [rel quotes]
+
+@REV.11.10
+  xref -> EST.9.22 [rel quotes]
+
+@REV.11.11
+  xref -> EZK.37.5, EZK.37.10 [rel quotes]
+
+@REV.11.15
+  xref -> DAN.2.44, DAN.7.14 [rel quotes]
+
+@REV.11.18
+  xref -> PSA.2.1-5, PSA.46.6, PSA.115.13, DAN.7.10, DAN.7.22, DAN.11.44 [rel quotes]
+
+@REV.12.1-2
+  xref -> ISA.66.7, MIC.4.9-10 [rel quotes]
+
+@REV.12.3
+  xref -> DAN.7.7 [rel quotes]
+
+@REV.12.4
+  xref -> DAN.8.10 [rel quotes]
+
+@REV.12.5
+  xref -> PSA.2.10, ISA.66.7 [rel quotes]
+
+@REV.12.6
+  xref -> DAN.7.25 [rel quotes]
+
+@REV.12.7
+  xref -> DAN.10.13, DAN.10.21, DAN.12.1 [rel quotes]
+
+@REV.12.14
+  xref -> DAN.7.25, DAN.12.7 [rel quotes]
+
+@REV.13.1
+  xref -> DAN.7.3, DAN.7.7 [rel quotes]
+
+@REV.13.2
+  xref -> DAN.7.5-6 [rel quotes]
+
+@REV.13.5-6
+  xref -> DAN.7.8, DAN.7.25 [rel quotes]
+
+@REV.13.7
+  xref -> DAN.2.27 [rel alludes]
+  xref -> DAN.2.37, DAN.5.19, DAN.7.21, DAN.8.10, DAN.8.24 [rel quotes]
+
+@REV.13.10
+  xref -> GEN.9.6, ISA.14.2 [rel quotes]
+
+@REV.13.14
+  xref -> DAN.3.3 [rel quotes]
+
+@REV.14.1
+  xref -> PSA.2.6, ISA.59.20 [rel quotes]
+
+@REV.14.5
+  xref -> PSA.32.2, ISA.53.9, ZEP.3.13 [rel quotes]
+
+@REV.14.7
+  xref -> EXO.20.11, PSA.146.6 [rel quotes]
+
+@REV.14.8
+  xref -> ISA.21.9, JER.51.8, DAN.4.27 [rel quotes]
+
+@REV.14.10
+  xref -> PSA.75.9, ISA.51.22, JER.25.15 [rel quotes]
+
+@REV.14.11
+  xref -> ISA.34.10 [rel quotes]
+
+@REV.14.14
+  xref -> ISA.19.1, DAN.7.13 [rel quotes]
+
+@REV.14.15
+  xref -> JOL.3.13 [rel quotes]
+
+@REV.14.19-20
+  xref -> ISA.63.3, LAM.1.15, JOL.3.13 [rel quotes]
+
+@REV.15.2
+  xref -> EZK.1.22 [rel quotes]
+
+@REV.15.3
+  xref -> EXO.15.11, DEU.32.4, PSA.111.2, PSA.139.14, PSA.145.17 [rel quotes]
+
+@REV.15.3-4
+  xref -> JER.10.6-7 [rel quotes]
+
+@REV.15.4
+  xref -> PSA.86.9 [rel quotes]
+
+@REV.15.7
+  xref -> EZK.10.7 [rel quotes]
+
+@REV.15.8
+  xref -> 1KI.8.11, ISA.6.4, EZK.10.4 [rel quotes]
+
+@REV.16.2
+  xref -> EXO.9.10, EZK.10.2 [rel quotes]
+
+@REV.16.3-4
+  xref -> EXO.7.19-20 [rel quotes]
+
+@REV.16.6
+  xref -> EXO.7.21, EZK.16.38 [rel quotes]
+
+@REV.16.10
+  xref -> EXO.10.22 [rel quotes]
+
+@REV.16.12
+  xref -> ISA.11.15-16, JER.50.38 [rel quotes]
+
+@REV.16.14
+  xref -> JOL.3.2, ZEP.3.8, ZEC.14.2 [rel quotes]
+
+@REV.16.16
+  xref -> JOL.3.2, ZEP.3.8, ZEC.14.2 [rel quotes]
+
+@REV.16.21
+  xref -> EXO.9.24, EXO.9.34 [rel quotes]
+
+@REV.17.1
+  xref -> JER.51.13 [rel quotes]
+
+@REV.17.2
+  xref -> JER.51.7 [rel quotes]
+
+@REV.17.3
+  xref -> DAN.7.7-8, DAN.7.25 [rel quotes]
+
+@REV.17.4
+  xref -> JER.51.7 [rel quotes]
+
+@REV.17.8
+  xref -> DAN.7.11 [rel quotes]
+
+@REV.17.12
+  xref -> DAN.7.20, DAN.7.24 [rel quotes]
+
+@REV.17.14
+  xref -> DAN.8.25 [rel quotes]
+
+@REV.17.15
+  xref -> ISA.8.7, JER.51.42 [rel quotes]
+
+@REV.18.2
+  xref -> ISA.13.21, ISA.21.9, JER.51.8 [rel quotes]
+
+@REV.18.3
+  xref -> JER.51.7, NAM.3.4 [rel quotes]
+
+@REV.18.4
+  xref -> ISA.52.11, JER.50.8, JER.51.6, JER.51.9, JER.51.45 [rel quotes]
+
+@REV.18.6
+  xref -> PSA.137.8, JER.50.15, JER.50.29 [rel quotes]
+
+@REV.18.7-8
+  xref -> ISA.47.7, JER.50.31 [rel quotes]
+
+@REV.18.11
+  xref -> ISA.23.8, EZK.27.3 [rel quotes]
+
+@REV.18.18
+  xref -> ISA.34.10 [rel quotes]
+
+@REV.18.20
+  xref -> ISA.44.23, JER.51.48 [rel quotes]
+
+@REV.18.21
+  xref -> JER.51.63-64 [rel quotes]
+
+@REV.18.22
+  xref -> ISA.24.8, JER.7.34, JER.25.10 [rel quotes]
+
+@REV.18.23
+  xref -> ISA.23.8 [rel quotes]
+
+@REV.18.24
+  xref -> JER.51.49 [rel quotes]
+
+@REV.19.2
+  xref -> DEU.32.4, DEU.32.43 [rel quotes]
+
+@REV.19.3
+  xref -> ISA.34.10 [rel quotes]
+
+@REV.19.5
+  xref -> PSA.115.13, PSA.135.1, PSA.135.20 [rel quotes]
+
+@REV.19.8
+  xref -> PSA.45.14, ISA.61.10 [rel quotes]
+
+@REV.19.11
+  xref -> PSA.72.2 [rel quotes]
+
+@REV.19.12
+  xref -> DAN.10.6 [rel quotes]
+
+@REV.19.13
+  xref -> ISA.63.1 [rel quotes]
+
+@REV.19.15
+  xref -> PSA.2.9, ISA.63.3, LAM.1.15 [rel quotes]
+
+@REV.19.17-18
+  xref -> ISA.34.6, EZK.39.17-20 [rel quotes]
+
+@REV.19.19
+  xref -> PSA.2.2 [rel quotes]
+
+@REV.19.20
+  xref -> ISA.30.33, DAN.7.11, DAN.7.26 [rel quotes]
+
+@REV.20.4
+  xref -> DAN.9.22, DAN.9.27 [rel quotes]
+
+@REV.20.9
+  xref -> 2KI.1.10, 2KI.1.12 [rel quotes]
+
+@REV.21.1
+  xref -> ISA.65.17 [rel quotes]
+
+@REV.21.2
+  xref -> EZK.40.1, EZK.48.1 [rel quotes]
+
+@REV.21.3
+  xref -> EZK.37.27 [rel quotes]
+
+@REV.21.4
+  xref -> ISA.25.8, ISA.65.19 [rel quotes]
+
+@REV.21.5
+  xref -> ISA.43.19 [rel quotes]
+
+@REV.21.6
+  xref -> ISA.55.1 [rel quotes]
+
+@REV.21.7
+  xref -> 2SA.7.14, 1CH.17.13, EZK.11.20 [rel quotes]
+
+@REV.21.10
+  xref -> EZK.40.2 [rel quotes]
+
+@REV.21.12
+  xref -> EZK.48.31 [rel quotes]
+
+@REV.21.15
+  xref -> EZK.40.3, ZEC.2.1 [rel quotes]
+
+@REV.21.19
+  xref -> ISA.54.11-12 [rel quotes]
+
+@REV.21.23
+  xref -> ISA.60.19, EZK.48.35 [rel quotes]
+
+@REV.21.24-25
+  xref -> ISA.60.3, ISA.60.11, ISA.60.20 [rel quotes]
+
+@REV.21.27
+  xref -> ISA.52.1, EZK.44.9 [rel quotes]
+
+@REV.22.1-2
+  xref -> EZK.47.1, EZK.47.7, EZK.47.12, ZEC.14.8 [rel quotes]
+
+@REV.22.3
+  xref -> ZEC.14.11 [rel quotes]
+
+@REV.22.5
+  xref -> ISA.24.23, ISA.60.19, EZK.48.35 [rel quotes]
+
+@REV.22.10
+  xref -> DAN.8.26, DAN.12.4 [rel quotes]
+
+@REV.22.12
+  xref -> ISA.40.10 [rel quotes]
+
+@REV.22.13
+  xref -> ISA.41.4, ISA.44.6 [rel quotes]
+
+@REV.22.16
+  xref -> ISA.11.1, ISA.11.10 [rel quotes]
+
+@REV.22.17
+  xref -> ISA.55.1 [rel quotes]
+
+@REV.22.18
+  xref -> DEU.4.2, DEU.12.32 [rel quotes]
+
+@REV.22.20
+  xref -> HAB.2.3 [rel quotes]

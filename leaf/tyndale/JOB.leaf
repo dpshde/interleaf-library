@@ -1,0 +1,1612 @@
+# Source: Tyndale Open Study Notes (Job)
+# Upstream: https://bible.helloao.org/api/c/tyndale/complete.simple.json
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Tyndale Open Study Notes — Job"
+v11n eng
+by source:tyndale
+
+@JOB
+  note: #introduction
+    When suffering comes to us, we often ask why. People sometimes say it’s because the sufferer did something wrong. The book of Job examines the suffering of one man who suffered precisely because he was blameless. Job’s friends supposed that he was guilty of some unknown sin. They tried to persuade him to repent, but Job knew he hadn’t sinned, so he questioned God. Finally, God appeared, but he did not give Job the answers he sought. Instead, God confronted Job, changed his perspective, and blessed him.
+
+    Setting
+
+    The book of Job unfolds early in the patriarchal age, before Israel became a nation. Job’s wealth, like Abraham’s, was in livestock and slaves (1:3; 42:12; see [[GEN.12.16]]; [[GEN.32.5]]). He was his family’s priest, as was a common practice before the law of Moses (1:5; 42:8; see [[GEN.4.4]]; [[GEN.8.20]]; [[GEN.12.7-8]]; [[GEN.13.18]]; [[GEN.15.9-10]]; [[GEN.26.25]]; [[GEN.33.20]]; [[GEN.35.1-6]]; [[GEN.46.1]]). During Job’s time, the Sabeans and Chaldeans were nomadic raiders (1:15, 17), not important political and economic powers as in the late monarchical period (cp. [[ISA.45.14]]; [[JOL.3.8]]). The money used by Job and his relatives was called the kesitah, which was used during the patriarchal age (42:11; see [[GEN.33.19]]; [[JOS.24.32]]). Only those who lived before the flood (Gen 1–6) and the patriarchs (Abraham, Isaac, and Jacob) matched or exceeded Job’s longevity (42:16; see [[GEN.5.3-32]]; [[GEN.25.7]]; [[GEN.35.28]]; [[GEN.47.28]]; [[GEN.50.26]]). With Job, we return to the beginning of history, when mortals first struggled to know God and understand the world.
+
+    Summary
+
+    The prose introduction to the book of Job (chs 1–2) provides the heavenly perspective on Job’s suffering and sets the context for the human dialogue that forms most of the work. Job was a righteous man whom God allowed Satan to test. In the heavenly courtroom, Satan argued that if God removed his blessings from Job, he would “surely curse you to your face” (1:11). Instead, Job responded, “Praise the name of the Lord!” (1:21), and, “Should we accept only good things from the hand of God and never anything bad?” (2:10). God’s praise for Job was vindicated.
+
+    The reader then leaves the court of heaven and enters the council of humans as three of Job’s friends come to sympathize with him. Their silent, seven-day vigil is apparently a genuine attempt to console Job (2:11-13). However, when Job breaks his silence with a bitter complaint (ch 3), his counselors begin to criticize and condemn him. In three rounds of debate (chs 4–27), their rhetoric varies from innuendo to blatant accusation. Job’s friends argue a tight theological case: Since God is righteous, he rewards each person according to what that person has done; therefore, Job’s suffering must be the just punishment for some evil he has committed. Job responds to each of their speeches by insisting that he is innocent and that his suffering is undeserved and unfair.
+
+    After the three rounds of dialogue between Job and his friends, a poetic interlude praises God as the sole source of wisdom (ch 28). When Job then makes his final statement about both his misery and his righteousness (chs 29–31), his three friends give up on him (32:1). Elihu, a new voice, then renews the human struggle to explain Job’s suffering (chs 32–37). Finally, God arrives to challenge Job (chs 38–41). Instead of hearing Job’s case, God demands answers and poses questions that demonstrate his own power and sovereignty. Job responds with repentance and acknowledges that he does not have the right to question God (42:1-6).
+
+    In the final prose section (42:7-17), God reaffirms Job’s righteousness and faithfulness, pronounces judgment on Job’s friends, and pours out tremendous blessings on Job.
+
+    Job as History
+
+    The heavenly setting of the book’s opening and the manifestation of the supernatural at its closing tempt the modern reader to cast the book of Job as a fictional parable. The poetic dialogues also suggest that it is something more than just a dry historical record. But history can be described in flights of poetry just as well as in detailed narrative (cp. [[EXO.14.21-31]]; [[EXO.15.1-12]]; Pss 78; 105). The biblical record elsewhere suggests that the account of Job is historical. Both Ezekiel and James referred to Job as an example of righteousness and endurance ([[EZK.14.14]], 20; [[JAS.5.11]]).
+
+    Author and Date of Composition
+
+    The authorship and composition of Job is a riddle. Although the story has a patriarchal setting (around 2000 BC), the date of its composition appears to be much later. Commentators have suggested dates that range from the era of Israel’s wilderness wanderings (Exodus—Numbers) to the era following the return from exile (Ezra—Nehemiah). The final composition of Job probably took place during the monarchy (1–2 Kings), when other wisdom materials such as Proverbs and Ecclesiastes were being accumulated.
+
+    Even if we accept that Job was a historical character, we still do not know who the author was, where he lived, or what level of society he came from. The author appears to have been a sage who was skilled in the use of proverbs (e.g., 4:2; 6:5-6), rhetorical questions (e.g., 21:29), and the art of eloquence. He also knew about plant and animal life, foreign culture, and antiquity, including the patriarchal period.
+
+    The book cannot be dated with certainty by reference to (1) events or people mentioned or implied in the book (the earliest reference to Job is during the Exile, [[EZK.14.14]], 20); (2) theological ideas in the book that point to distinct dates; or (3) its textual relationship to other material in the Old Testament (e.g., cp. 3:3-10; [[JER.20.14-18]]). Job may even have been edited over a period of time by a number of different people.
+
+    Literary Characteristics
+
+    Ancient Parallels to Job. The book of Job has several parallels in ancient Near Eastern literature (The following list of parallels is based on James B. Pritchard, ed., Ancient Near Eastern Texts Relating to the Old Testament , 3rd ed. [Princeton: Princeton University Press, 1969]):
+
+    • The Canaanite “Legend of King Keret” tells of a king who loses his family in a series of natural disasters; his god El restores his family.
+
+    • The Egyptian document “Dispute over Suicide” (2000s BC) tells of a man who considers suicide and hopes that someone will take up his case with the heavenly council. (Job wishes he had never been born, but he never considers suicide.)
+
+    • Also from Egypt, “Protests of the Eloquent Peasant” (2200s BC) tells the story of a robbery victim who is not treated justly and appeals to local authorities. At first he is polite, but as he keeps presenting his case, his language becomes increasingly strident.
+
+    • From Babylonia, the story “I Will Praise the Lord of Wisdom” tells of a pious man of high rank who is struck with illness and mocked by friends. Unlike Job, this man believes that he has committed some accidental sin, perhaps something that he never thought was wrong. Rather than maintain his innocence, he acknowledges his guilt and begs for mercy. After a series of exorcisms that bring healing, his god restores his fortunes. In gratitude, he concludes with a long hymn of praise to his god.
+
+    • Also from Babylonia, the “Babylonian Theodicy” follows the same dialogue form that the book of Job uses: The sufferer complains, and his friends respond with rebukes. The arguments on both sides are remarkably similar to those in Job. Yet we also see key differences: (1) The “Babylonian Theodicy” is polytheistic, whereas Job is monotheistic; (2) its sufferer threatens to abandon his faith and give up obedience, even as he ends with a petition to his god and goddess. Job remains committed to the Lord throughout (e.g., [[JOB.13.15-16]]).
+
+    Relationship to Israel’s Wisdom Literature. The book of Job has the flavor of other works of Old Testament wisdom literature. Job’s friends follow lines of thought spelled out in Deuteronomy, Chronicles, and Proverbs. They argue that wisdom and righteousness lead to life and prosperity, while folly and wickedness lead to death and failure. Job joins the author of Ecclesiastes in questioning the simplistic, universal application of this doctrine.
+
+    Meaning and Message
+
+    The book of Job does not explain suffering. That is not its purpose. But it does demonstrate that suffering is not necessarily God’s retribution for sin. Job does not get an answer as to why bad things happen to good people, and neither do we.
+
+    The central conflict of the book is between the integrity of the Creator and the integrity of a man. Heaven and earth appear to be at odds. It is too easy simply to line up with Job’s three friends in denying Job’s innocence, as we can appeal to various New Testament passages that deny that any human is righteous (e.g., [[ROM.3.10]], 23; [[LUK.18.19]]). Job’s righteousness is genuine and thorough, though his obsession with his own rectitude sometimes borders on self-righteousness. He grows so adamant in defending his integrity that he seems ready to defy God. Job’s three friends set out a view of God that is more orthodox, at least on the surface. These counselors are more than weak, imaginary straw men; they accurately develop most of the biblical ways of explaining suffering. But their presumptuous applications go sour. They insist on a quid pro quo view of retribution, in which all the good and evil that people experience is directly related to what they have earned or deserved.
+
+    The book works within the basic commitments of Old Testament Israel’s faith. Job and all of the other speakers take seriously the covenantal ideas of blessing and cursing (Lev 26; Deut 28) and of sowing and reaping in this life ([[PSA.34.11-22]]; see also [[GAL.6.7]]; [[1PE.3.10]]). They don’t even consider solutions to the problem of why God permits the righteous to suffer (theodicy) from outside the scope of biblical revelation (e.g., metaphysical dualism, polytheistic tensions, or materialistic naturalism). Instead, the book’s speakers explore only biblical answers. They explain the meaning of suffering as (1) punishment for sin (e.g., [[JOB.4.7-9]]); (2) the inevitable lot of mortals, who tend toward sin (e.g., 15:14-16); (3) God’s discipline (e.g., 5:17-18; 33:15-28; 36:8-15; see [[PRO.3.11]]; [[HEB.12.2-13]]); (4) part of God’s mysterious plan (e.g., [[JOB.11.7-8]]; [[JOB.37.19]], 23); or (5) a test imposed on earth to satisfy a heavenly dispute (e.g., 1:6-12).
+
+    Since life “under the sun” (see Ecclesiastes) is an arena too small to provide answers to all the great questions, the writer looks to the courts of heaven for a divine dimension to what takes place on earth. But the answer is not disclosed even there. Why did God entertain Satan’s challenge in the first place?
+
+    In the end, the book of Job shows God defending Job’s innocence and rejecting easy explanations of suffering. God also rejects Job’s demands for an explanation. Since Job could not possibly understand the whole universe, he should not demand an explanation of how his suffering fits into that order. The world cannot be explained in terms that humans can fully understand.
+
+    The book of Job thus offers a complex picture of God. He could have rejected Satan’s suggestion, having nothing to prove; yet he chose to allow the test, ultimately demonstrating his power and bringing defeat to Satan through the human Job. God never explains to Job what is happening behind the scenes. Instead, God challenges Job’s right to question the integrity of divine justice (40:8).
+
+    The way to live through calamities is not just to keep a stiff upper lip but to bow reverently before God and trust his sovereign goodness. In a day of calamity, humans can respond to God by worshiping him and acknowledging the wisdom and justice of his ways, regardless of how harsh the pain or dark the confusion. God’s holy purposes for human suffering are sometimes hidden. In the end, Job draws closer to God through his suffering: “I had only heard about you before, but now I have seen you with my own eyes” (42:5).
+
+@JOB.1.1
+  note:
+    1:1 The opening phrase, There once was a man, can introduce either a parable ([[2SA.12.1]]) or history ([[1SA.25.2]]). • Job is also mentioned in [[EZK.14.14]], 20 and [[JAS.5.11]]. • Uz is east of the Jordan, either in Edom to the south ([[GEN.36.28]]; [[1CH.1.42]]; [[JER.25.19-20]]; [[LAM.4.21]]) or in Aram to the north ([[GEN.10.23]]; [[GEN.22.21]]; [[1CH.1.17]], 42). Job was not an Israelite—he lived before the nation was born and outside its later territory. • Job was morally blameless—a man of complete integrity ([[JOB.1.8]]; [[JOB.2.3]]; see [[PSA.25.21]]; [[PSA.37.37]]; [[PRO.2.7]]; [[PRO.20.11]]; [[PRO.29.10]]). He did not claim to be perfect or sinless ([[JOB.6.24]]; [[JOB.7.21]]; see also [[ECC.7.20]]; [[ROM.3.23]]; [[1JN.1.8]]), but he was righteous; his suffering did not result from guilt. He feared God (see [[PSA.111.10]]; [[PRO.1.7]]; [[PRO.9.10]]; [[2CO.7.1]]) and did not appeal to any of the ancient Near Eastern gods ([[JOB.9.8]]; [[JOB.23.13]]; [[JOB.31.26-28]]).
+
+@JOB.1.2-3
+  note:
+    1:2-3 Job was prosperous in sons, daughters, livestock, and servants (cp. [[GEN.30.43]]; [[DEU.7.13]]; [[PSA.107.38]]). • Numbers such as seven and three (and 7,000 and 3,000) indicate the completeness of the blessing Job experienced (see [[JOB.42.13]]; see also [[PSA.127.3-5]]; [[PSA.128.3]]). • the richest person in that entire area: The figures that catalogue Job’s wealth might not be exact, but they are realistic for a wealthy man of that time (cp. Nabal’s wealth, [[1SA.25.2]]).
+
+@JOB.1.5
+  note:
+    1:5 Ritual washing and changing garments were common ways for individuals to purify themselves before offering a sacrifice ([[GEN.35.2]]; [[EXO.19.10]], 14). • The common time for conscientious piety was early in the morning (see [[GEN.22.3]]; [[PSA.5.3]]; [[MRK.1.35]]). • cursed: The Hebrew term barak (literally blessed) is used here as a euphemism for cursing (cp. [[JOB.1.11]]; [[JOB.2.5]], 9; [[1KI.21.10]], 13; [[PSA.10.3]]). Job was concerned that his children might have committed this capital crime ([[LEV.24.10-16]]; [[1KI.21.9-13]]; cp. [[JOB.1.11]]; [[JOB.2.5]], 9). Job understood that sinful attitudes in people’s hearts constitute sin ([[JER.17.9-10]]; [[MRK.7.21-23]]).
+
+@JOB.1.6
+  note:
+    1:1–2:13 God and Satan agree to a test that would bring about Job’s troubles and confirm his integrity (1:20-21; 2:10). None of the book’s characters ever learn of this heavenly council.1:6-7 The members of the heavenly court are heavenly beings; they may be either holy angels or rebellious demons ([[GEN.6.2]], 4). They join God in his deliberations, including at creation ([[GEN.1.26]]) and in his rule over creation ([[JOB.1.6]]; [[GEN.3.22]]; [[GEN.2.1]]; [[1KI.22.19-22]]; [[PSA.82.1]]; [[PSA.89.5]], 7-8; [[DAN.3.13]], 17, 23, 25; 7:9-14). • The account remains unclear as to whether Satan usually came with other members of the heavenly court to make a report or whether he was intruding as Job’s adversary. • Where have you come from? The question was God’s sovereign demand for a report from a subordinate (see [[GEN.3.9]]). • Satan was not patrolling to implement God’s judgments (cp. [[1CH.21.1-14]]; [[2KI.19.35]] // [[ISA.37.36]]; [[EZK.1.5-9]]) but to oppose God’s purposes ([[2TI.2.26]]; [[1PE.5.8]]).
+
+@JOB.1.8
+  note:
+    1:8 my servant: This title was used for the patriarchs ([[GEN.26.24]]; [[EXO.32.13]]), the prophets ([[2KI.17.13]]; [[JER.7.25]]; [[ZEC.1.6]]), and David (e.g., [[2SA.7.1-29]]; [[PSA.18.1]]; [[PSA.36.1]]).
+
+@JOB.1.9-11
+  note:
+    1:9-11 Job has good reason (Hebrew khinnam; see study note on 2:3) to fear God: The wisdom tradition links piety with prosperity. Satan went a step further by suggesting that Job’s piety was contingent upon his affluence.
+
+@JOB.1.10
+  note:
+    1:10 wall of protection: See [[1SA.25.16]]; [[PSA.5.12]]; [[PSA.34.7]]; [[ZEC.2.5]]; cp. [[ISA.5.5]].
+
+@JOB.1.11-12
+  note:
+    1:11-12 reach out . . . test him . . . Do whatever you want: Satan was God’s agent; the hand he put forth was the Lord’s as well as Satan’s, for here they acted against everything Job possessed and later against Job himself (2:5-6). • Job later cursed the day of his birth (3:1, 8), but he did not curse God (31:30), even when his distraught wife urged him to do so (2:9). • God allowed Satan to test Job to prove that Satan’s cynicism was incorrect ([[1CO.10.11]]; see [[JAS.1.13]]; cp. [[LUK.22.31-32]]; [[JHN.19.11]]).
+
+@JOB.1.13-19
+  note:
+    1:13-19 These attacks destroyed the blessings enumerated in 1:2-3; Job was left alone with the four ominous messengers who came to report and a wife who offered misguided counsel. • The repetition of while he was still speaking emphasizes the relentlessness of the attacks (see [[JER.51.31]]). The repetition of I am the only one who escaped to tell you emphasizes the total obliteration of Job’s resources.
+
+@JOB.1.15
+  note:
+    1:15 The Sabeans were marauding bandit tribes from the desert (cp. [[JDG.6.3]]). By the 700s BC, the southern Sabeans would become a national power that traded in gold, precious stones, perfume, and slaves ([[PSA.72.10]]; [[ISA.43.3]]; [[ISA.45.14]]; [[ISA.60.6]]; [[JER.6.20]]).
+
+@JOB.1.16
+  note:
+    1:16 The fire of God . . . from heaven (20:26) might have been lightning ([[LEV.10.2]]; [[1KI.18.38]]; [[2KI.1.10-14]]), wildfire ([[NUM.11.1-3]]), or volcanic activity ([[GEN.19.24]]).
+
+@JOB.1.19
+  note:
+    1:19 That the wind . . . hit the house on all sides suggests that Job and his children were settled farmers living in houses rather than nomads living in tents.
+
+@JOB.1.20
+  note:
+    1:20 Job tore his robe and shaved his head; both were common Near East rituals that demonstrated grief. These actions sometimes substituted for self-mutilation as a physical response to shock, horror, or bad news (2:12; [[GEN.37.29]], 34; [[JDG.11.35]]; [[JER.16.6]]; [[EZK.7.18]]; [[AMO.8.10]]). • He fell to the ground, not to wail in despair, but to worship in hope ([[1PE.5.6]]).
+
+@JOB.2.1-3
+  note:
+    2:1-3 This scene is an exact repetition of the scene presented in 1:6-8.
+
+@JOB.2.3
+  note:
+    2:3 The phrase without cause (Hebrew khinnam) is a wordplay on Satan’s question in 1:9.
+
+@JOB.2.5
+  note:
+    2:5 take away his health (literally strike his flesh and bones): Bones were thought to be the seat of health.
+
+@JOB.2.6
+  note:
+    2:6 spare (literally guard/watch over): God ironically made Satan responsible for guarding Job’s life (cp. 10:13-14; 13:27; 33:11).
+
+@JOB.2.7
+  note:
+    2:7 This term for terrible boils was used for any inflamed, running sores ([[EXO.9.10]]; [[LEV.13.18-20]]; [[DEU.28.27]], 35).
+
+@JOB.2.8
+  note:
+    2:8 Job might have scraped his skin to relieve itching; the Greek Old Testament says that it was “to scrape away the pus.” • The ashes might refer to a place where lepers were quarantined, but Job was probably demonstrating his grief and dismay (30:19; [[GEN.18.27]]; [[2SA.13.19]]; [[ISA.58.5]]; [[JON.3.6]]).
+
+@JOB.2.9
+  note:
+    2:9 Job’s wife first summarized the essence of Job’s temptation by echoing God’s words (2:3); Job was trying to maintain his integrity. In her frustration and anguish, however, she then counseled Job to curse God and thus unknowingly fulfill Satan’s prediction (1:11; 2:5).
+
+@JOB.2.10
+  note:
+    2:10 Job’s acceptance of bad as well as good things from God’s hand demonstrates his righteousness and faith (cp. 1:21; [[2SA.12.16-20]]; [[LUK.22.42]]). • By saying nothing wrong, Job controlled his tongue ([[PRO.13.3]]; [[PRO.21.23]]; see [[JAS.3.2]]).
+
+@JOB.2.11
+  note:
+    2:11 It might have taken several months for Job’s friends (see study note on 6:14-27) to hear of his afflictions (see 7:3). • The text implies that Job’s friends were Edomites, a people who were famous for their wisdom ([[JER.49.7]]; [[OBA.1.8]]). • Eliphaz the Temanite was probably a descendant of Esau’s grandson Teman ([[GEN.36.10-11]], 15); his land was located in Edom ([[EZK.25.13]]; [[AMO.1.11-12]]). • The Bil- element in Bildad would remind Hebrew readers of names like Bilhan, a descendant of Esau ([[GEN.36.27]]; [[1CH.1.42]]). The -dad element would remind them of names like Bedad, father of the Edomite king Hadad ([[GEN.36.35]]; [[1CH.1.46]]). • Shuhite: No place named Shuah is known, but Abraham’s son Shuah was sent to “a land in the east” ([[GEN.25.1]], 6; [[1CH.1.32]]). • The Greek Old Testament lists Zophar instead of Zepho as one of Esau’s grandsons ([[GEN.36.11]], 15; [[1CH.1.36]]). A Naamathite might reside in a town named Naamah, but no such location is known. Two Old Testament women are named Naamah, but neither is a likely ancestor of Zophar ([[GEN.4.22]]; [[1KI.14.21]]).
+
+@JOB.2.12
+  note:
+    2:12 they scarcely recognized him: This expression indicates the extreme suffering Job had experienced (cp. [[ISA.52.14]]; [[ISA.53.3]]). • Job’s friends mourned by wailing loudly, just as they would have done for a dead man. • Throwing dust sometimes expressed anger or disdain (see [[2SA.16.13]]; [[ACT.22.23]]), but here it signaled mourning (see [[JOS.7.6]]; [[1SA.4.12]]; [[NEH.9.1]]; [[LAM.2.10]]).
+
+@JOB.2.13
+  note:
+    2:13 Job’s friends sat on the ground to identify with Job’s suffering (see 2:8). • The standard period for mourning the death of a notable person or for acknowledging other disastrous news was seven days and nights ([[GEN.50.10]]; [[1SA.31.13]]; see also [[EZK.3.14-15]]).
+
+@JOB.3.1-26
+  note:
+    3:1-26 Job’s outburst did not mean that his integrity had cracked under the strain (42:7-8; [[JAS.5.11]]). Elijah and Jeremiah, both godly men, used the same hyperbolic language ([[1KI.19.4]]; [[JER.20.14-18]]).3:1-10 Job spoke and thus put at risk his refusal to sin with his mouth (1:21; 2:10). • Job cursed the day of his birth in great detail. However, his words sound more like pitiful complaints. Job didn’t curse God as his creator, but he lamented the conditions of his existence.
+
+@JOB.3.5
+  note:
+    3:5 Job longed for the sinister darkness of the underworld ([[EXO.10.22]]; [[PRO.4.19]]; [[JOL.2.2]]) and the gloom of death ([[JOB.10.21-22]]; [[JOB.38.17]]) to claim the day of his birth.
+
+@JOB.3.8
+  note:
+    3:8 The expression experts at cursing refers to professional cursers such as Balaam (Num 22–24).
+
+@JOB.3.9
+  note:
+    3:9 Venus and Mercury, the morning stars, herald the dawn (38:7).
+
+@JOB.3.10
+  note:
+    3:10 shut my mother’s womb: Closing or opening the womb sometimes refers to conception ([[GEN.16.2]]; [[GEN.20.18]]; [[GEN.29.31]]; [[GEN.30.22]]; [[1SA.1.5-6]]), but here it refers to birth (see also [[JOB.38.8]]).
+
+@JOB.3.11-24
+  note:
+    3:11-24 Job’s language turns from curse to lamentation. Job alternates between repugnance for life and a romance with death. Seven times, Job laments his situation by asking why (3:11, 12, 16, 20, 23; see [[PSA.10.1]]; [[PSA.22.1]]; [[JER.20.18]]; [[LAM.5.20]]).
+
+@JOB.3.14
+  note:
+    3:14 The dead were thought to continue their identities and social status after death. Perhaps Job wanted the world’s kings and prime ministers to acknowledge his own princely status (1:3).
+
+@JOB.3.15
+  note:
+    3:15 rich in gold, whose palaces were filled with silver: This might refer to treasure-filled tombs, but it more likely refers to the futile hoarding of wealth that ends in death (as in 3:14).
+
+@JOB.3.20
+  note:
+    3:20 Job equated light with life (33:30; see [[JHN.1.4]]; [[JHN.8.12]]). • Bitter might mean “short-tempered” ([[JDG.18.25]]), “enraged” ([[2SA.17.8]]), “anguish” ([[JOB.7.11]]), “distress” ([[PRO.31.6]]), or “discontented” ([[1SA.1.10]]; [[1SA.22.2]]).
+
+@JOB.3.21
+  note:
+    3:21 People in misery long for death with the desperation of those who dig for hidden treasure.
+
+@JOB.4.1-14
+  note:
+    4:1–14:22 This section begins three rounds of speeches by each of Job’s three comforters, each with a response from Job (4:1–27:23). In this first round, Job’s friends exhort him to seek God so that he can again enjoy prosperity.4:1-2 Eliphaz the Temanite (see study note on 2:11) was the most prominent and probably the oldest of Job’s friends; his speeches are longer and more ornate than the others. • who could keep from speaking out? Eliphaz mimicked the urgency of a prophetic revelation (4:12-16; see [[JER.20.9]]; [[AMO.3.8]]).
+
+@JOB.4.3-4
+  note:
+    4:3-4 People . . . who were weak were depressed and suffered from low morale ([[ISA.13.7]]; [[ISA.35.3]]; [[EZK.7.17]]).
+
+@JOB.4.7
+  note:
+    4:7 Job probably counted his children among the innocent dead (1:5), and even Eliphaz must have known that innocent blood is sometimes shed (cp. [[DEU.19.10]]; [[PRO.6.17]]; [[JER.7.6]]).
+
+@JOB.4.8
+  note:
+    4:8 The harvest metaphor illustrates the scriptural principle that behavior merits judgment ([[PRO.22.8]]; [[HOS.8.7]]; [[ROM.2.9-11]]; [[GAL.6.7-8]]). The New Testament describes the final judgment as a harvest ([[MAT.13.39]]). Jesus rejected simplistic attempts to analyze people’s lives by this principle ([[LUK.13.4]]; [[JHN.9.1-3]]).
+
+@JOB.4.9
+  note:
+    4:9 They vanish in a blast of his anger: Eliphaz understood the wind of 1:19 as divine judgment (cp. [[ISA.40.7]]; [[HOS.13.15]]).
+
+@JOB.4.12-16
+  note:
+    4:12-16 Eliphaz posed as a prophet, implying that God spoke to him in secret ([[NUM.12.6]]); later God did speak to him, but not to affirm his counsel ([[JOB.42.7]]).
+
+@JOB.4.13
+  note:
+    4:13 Eliphaz probably referred to the God-induced sleep associated with prophetic vision (33:15; [[GEN.15.12]]; [[NUM.12.6]]; [[ISA.29.10]]).
+
+@JOB.4.14
+  note:
+    4:14 Fear is common in God’s presence ([[GEN.15.12]]; [[DAN.8.17-18]]; [[DAN.10.8-10]]), but God tells his people not to be afraid ([[GEN.15.1]]; [[GEN.26.24]]; [[ISA.40.9]]; [[ISA.44.8]]). • Eliphaz’s bones trembled like those of a prophet with terrible news to deliver ([[JER.23.9]]; [[HAB.3.16]]).
+
+@JOB.4.15
+  note:
+    4:15 A spirit (or wind) swept past my face: Wind is a physical display of God’s powerful presence (38:1; [[NAM.1.3]]; [[ACT.2.2]]; cp. [[1KI.19.11]]).
+
+@JOB.4.17
+  note:
+    4:17 As the characters in the book repeatedly acknowledge, no one is truly innocent or pure (see 9:2; 15:14; 25:4; 35:7) because all are depraved ([[PSA.14.3]]; [[PSA.53.3]]; [[ROM.3.10-11]]). Eliphaz used these terms to mean that human beings are sinful creatures and God is the sinless Creator. Job and God used them to mean that Job had faithfully carried out the duties inherent in his relationship with God. Job and Eliphaz never agreed on the meaning of these terms. Later, God said that Eliphaz had spoken inaccurately ([[JOB.42.7]]).
+
+@JOB.4.18-21
+  note:
+    4:18-21 The concept that God does not trust his own angels and that he charged his messengers with foolishness is otherwise unknown (but see [[GEN.6.1-4]]).
+
+@JOB.4.21
+  note:
+    4:21 A tent was a common symbol for mortal life ([[ISA.38.12]]; [[2CO.5.1]]; cp. [[ECC.12.6]]).
+
+@JOB.5.1
+  note:
+    5:1 The angels (literally the holy ones), probably a reference back to 4:18, are called “holy ones” because of their proximity to God, not because they were morally perfect (15:15; [[DAN.4.14]]; [[DAN.8.13]]; [[ZEC.14.5]]).
+
+@JOB.5.4
+  note:
+    5:4 The court (literally the gate) was the site of legal and commercial deliberations in which Job had participated (29:7; see [[DEU.21.19-21]]; [[RUT.4.1-11]]).
+
+@JOB.5.8
+  note:
+    5:8 To go to God meant lodging a formal appeal with God for assistance, counsel, or vindication, sometimes by way of repentance ([[AMO.5.4]], 6) and possibly through a prophetic oracle ([[GEN.25.22]]; [[1SA.9.9]]; [[1KI.22.8]]). • Job wanted to present his case to God ([[JOB.13.3]], 15, 18; 23:3-8), and later he attempted to do so (29:1–31:40).
+
+@JOB.5.9-16
+  note:
+    5:9-16 Eliphaz’s doxology praised God as the wonder-working Creator and Sustainer of the universe (5:9-10) and as the righteous Judge who brings down the powerful and lifts up the poor (5:11-16).5:9-10 Job’s region depended upon rain rather than irrigation (see 36:27-28).
+
+@JOB.5.13
+  note:
+    5:13 God traps the wise in the cleverness of their words ([[PRO.12.13]]). Paul alluded to this verse in his rejection of worldly wisdom ([[1CO.1.19]]).
+
+@JOB.5.17
+  note:
+    5:17 the discipline of the Almighty: See [[DEU.8.5]]; [[PRO.3.11-12]]; [[REV.3.19]].
+
+@JOB.5.19-26
+  note:
+    5:19-26 six disasters . . . even in the seventh: This wisdom formula reflects a sense of completeness (cp. [[PRO.30.15-31]]). • This list reflects Mosaic covenant blessings and curses (Lev 26; Deut 28). Eliphaz thought that people in right relationship with God would be free from famine ([[JOB.5.20]], 22; see [[LEV.26.4-5]], 10; [[DEU.28.4-6]], 8, 11-12), war (i.e., death, [[JOB.5.20]]) and the destruction it causes (5:21, 22; see [[LEV.26.6-8]]; [[DEU.28.7]], 48), and slander. They will even be at peace with wild animals ([[JOB.5.23]]; see [[LEV.26.6]]) and the stones of the field. This peace might indicate fertile rather than stony fields ([[2KI.3.19]], 25; [[MAT.13.5]]), or it might symbolize wider harmony with the natural world (see [[PSA.91.11-12]]).
+
+@JOB.5.24
+  note:
+    5:24 nothing will be missing: See [[DEU.28.11-12]]; cp. [[JOB.1.6-19]].
+
+@JOB.5.25
+  note:
+    5:25 descendants . . . as plentiful as grass: See [[GEN.22.17]]; [[LEV.26.9]]; [[DEU.28.4]], 11-12.
+
+@JOB.6.1-7
+  note:
+    6:1–7:21 Job’s response attacks his counselors (ch 6) and challenges God (ch 7). He excuses his passionate words by referencing the depths of his misery (6:2-3; 7:11). Job says that Eliphaz has failed to offer comfort or sympathy as a friend, having chosen instead to haggle over stale theological precepts.
+
+@JOB.6.3-4
+  note:
+    6:3-4 In the Old Testament, arrows are associated with supernatural peril, pestilence, and destructive ills (7:20; 16:12-13; [[DEU.32.23-24]], 42; [[PSA.7.12-13]]; [[PSA.38.2]]; [[PSA.64.7]]; [[PSA.91.5-6]]; [[LAM.2.4]]; [[LAM.3.12-13]]; [[EZK.5.16]]).
+
+@JOB.6.6
+  note:
+    6:6 the tasteless white of an egg? Job’s riddle-like complaint probably refers both to Eliphaz’s weak counsel and the detestable situation God had allowed him to endure.
+
+@JOB.6.9
+  note:
+    6:9 At one time, both Moses and Elijah wished that God would kill them ([[NUM.11.15]]; [[1KI.19.4]]).
+
+@JOB.6.14-27
+  note:
+    6:14-27 Job and his friends might have been bound by a covenant of loyalty and faithfulness (Hebrew khesed; see [[GEN.21.23]]; [[EXO.15.13]]; [[1CH.16.34]]) that made them like brothers ([[JOB.6.14-15]]), protectors (6:21-23), and trusted friends (6:27). If this was the case, Job was accusing his friends of violating their covenant with him.
+
+@JOB.6.19
+  note:
+    6:19 The city of Tema in the northern Arabian desert was at the junction of roads from Damascus to Mecca and from the Persian Gulf to Aqaba ([[ISA.21.14]]; [[JER.25.23]]). It might have been named after one of Ishmael’s descendants ([[GEN.25.15]]). It was not the same as Teman, Eliphaz’s home in Edom. • Sheba, located in southwest Arabia, was a market city for precious commodities ([[PSA.72.10]], 15; [[ISA.60.6]]; [[JER.6.20]]; [[EZK.27.22-23]]; [[EZK.38.13]]).
+
+@JOB.6.27
+  note:
+    6:27 even send an orphan into slavery: Job, the former protector of orphans (31:17, 21), used a proverbial example of his counselors’ hard-heartedness toward the defenseless (see 17:5).
+
+@JOB.6.30
+  note:
+    6:30 Don’t I know the difference between right and wrong? (literally Can’t my palate discern malice?): Job might have been echoing his earlier comment about a tasteless, revolting diet (6:6-7).
+
+@JOB.7.1
+  note:
+    7:1 Human life has been a struggle since the Fall ([[GEN.3.17]]; [[GEN.5.29]]; [[ECC.1.2]], 13-14; 2:11, 17; [[ROM.8.20-22]]).
+
+@JOB.7.2
+  note:
+    7:2 A worker was to be paid at the end of each day ([[LEV.19.13]]; [[DEU.24.15]]), though this did not always happen ([[JER.22.13]]; [[MAL.3.5]]; [[JAS.5.4]]).
+
+@JOB.7.3
+  note:
+    7:3 Job’s trial might already have gone on for months. • The Hebrew term (‘amal) that runs throughout Job is translated as “misery/miserable” (3:20; 11:16; 16:2; 20:22) or as “trouble” (3:10; 4:8; 5:6, 7; 15:35).
+
+@JOB.7.5
+  note:
+    7:5 Job’s reference to maggots signified mortality (25:6) and the rampant corruption of Sheol (17:14; 21:26; 24:20; see [[ISA.14.11]]).
+
+@JOB.7.6-21
+  note:
+    7:6-21 Job cried out to God, complaining that life was too brief (7:6-10). This complaint contrasts ironically with his earlier desire that God end it all (6:9).
+
+@JOB.7.7
+  note:
+    7:7 Those who call upon God to remember are typically seeking covenant mercy ([[PSA.35.6]]; [[PSA.106.4]]). • Job’s declaration that life is but a breath (Hebrew ruakh) meant either that he was one breath away from death or that his life was like a passing wind ([[PSA.39.9]], 11).
+
+@JOB.7.8
+  note:
+    7:8 You see me now, but not for long: The Greek Old Testament omitted this verse to avoid the implication that God would be unable to see Job in Sheol (see study note on 7:9).
+
+@JOB.7.9
+  note:
+    7:9 die (literally go down to Sheol): This is the first explicit mention of Sheol in Job. It is described as a place of rest from earthly pressures and distinctions (3:13-19) and as a dark dwelling place (10:21-22; 17:13) deep in the earth (11:8) that is covered in dust (17:16). It is the destiny of all the living (30:23) from which no one can return (10:21; see [[GEN.37.25]]; [[2SA.12.12]]).
+
+@JOB.7.11
+  note:
+    7:11 I cannot keep from speaking: Job echoed Eliphaz’s inability to refrain from words (4:2).
+
+@JOB.7.12
+  note:
+    7:12 The sea monster (Hebrew yam) and dragon (Hebrew tannin) represent chaotic opposition to God’s orderly creation. In Canaanite mythology, Yam was the primordial sea god and Tannin was a sea monster ([[JER.51.34]]) or a mythological deity of chaos ([[PSA.74.13-14]]). This kind of chaos is also represented in Job as Leviathan ([[JOB.3.8]]; [[ISA.27.1]]) or Rahab ([[JOB.9.13]]; [[JOB.26.12]]; [[ISA.51.9]]). The Lord is sovereign over the sea and all that it represents ([[JOB.26.12]]; [[JOB.38.8-11]]; [[PSA.89.9-10]]; [[JER.5.22]]).
+
+@JOB.7.13-14
+  note:
+    7:13-14 Job’s sickbed dreams and visions echoed those of Eliphaz (4:12-16).
+
+@JOB.7.16
+  note:
+    7:16 for my few remaining days: Literally for my days are a vapor (Hebrew hebel); see “All Is ‘Vapor’” Theme Note.
+
+@JOB.7.17-18
+  note:
+    7:17-18 that you should make so much of us: Cp. [[PSA.8.4-5]], which treats the same thoughts positively. • examine (Hebrew paqad): In [[PSA.8.4]], the same term means “to honor or care for”; Job used the term ironically, meaning “to be pestered” (cp. “attacked,” [[ISA.26.14]]).
+
+@JOB.7.19
+  note:
+    7:19 Won’t you leave me alone (literally How long will you not look away from me): Job sought the opposite of the watchful care that faithful people usually seek ([[NUM.6.25]]; [[PSA.27.9]]; [[PSA.69.17]]; [[PSA.80.3]], 7, 19; [[LAM.1.9]]). • to swallow: This is equivalent to “a chance to catch my breath.”
+
+@JOB.7.20
+  note:
+    7:20 watcher of all humanity: Rather than praising God for his goodness expressed in watchfulness ([[DEU.32.10]]; [[PSA.25.21]]; [[PRO.24.12]]), Job blamed God for hostile surveillance, which actually characterizes Satan’s activity ([[JOB.1.7]]). • Why is from the language of lament (see study note on 3:11-24). • your target: See 6:4; [[LAM.3.12]].
+
+@JOB.8.1
+  note:
+    8:1 Like Eliphaz, Bildad the Shuhite (see study note on 2:11) believed that Job’s sufferings were God’s retribution (8:3-6, 13; cp. 4:7-8; 5:2-3). This counselor revered the wisdom of the past (8:8-10; cp. 4:7) and addressed Job with a mixture of instruction (8:3-6, 8-10; cp. 4:12-21; 5:9-16) and encouragement (8:5-7, 20-22; cp. 4:6; 5:19-26). His point was that Job should quit blustering. He advised Job to repent and allow God’s justice to bring about restoration (8:1-7).
+
+@JOB.8.2
+  note:
+    8:2 How long? Bildad’s question might be an ironic parody of Job’s question in 7:19.
+
+@JOB.8.3-4
+  note:
+    8:3-4 According to Bildad, God does not twist justice, so the death of Job’s children proved that they had sinned against God. Bildad divided people into the blameless (Hebrew tam, 8:20a; see 1:1) and the secretly wicked (Hebrew khanep, 8:13b). He believed that they could be differentiated by watching what God did to them.
+
+@JOB.8.7
+  note:
+    8:7 you will end with much: Bildad’s words were more true than he realized (42:12; cp. 5:19-26).
+
+@JOB.8.8-10
+  note:
+    8:8-10 Bildad made the case for traditional wisdom by appealing to ancient tradition and history ([[DEU.4.32]]; [[JER.18.13]]).
+
+@JOB.8.9
+  note:
+    8:9 born but yesterday and know nothing: Bildad suggested that Job’s generation was either born too late to be acquainted with ancient wisdom or was too young to have accumulated it.
+
+@JOB.8.11
+  note:
+    8:11 Papyrus reeds grow as high as ten to fifteen feet.
+
+@JOB.8.12-13
+  note:
+    8:12-13 To forget God does not mean to have a lapse of memory but to act as if God did not exist (see [[PSA.10.4]]; [[PSA.14.1]]; [[ZEP.1.12]]) or cannot see (see [[JOB.22.13-17]]; [[PSA.94.7]]).
+
+@JOB.8.16-17
+  note:
+    8:16-17 In this parable, a plant with roots that grow down through a pile of stones gains stability by becoming entwined with the rocks.
+
+@JOB.9.1-35
+  note:
+    9:1-35 Job responded to Bildad by describing God’s cosmic and judicial power. His speech sounds like a complicated legal case, with a summons and response (9:3, 14-16, 19b, 32), the possibility of self-incrimination (9:20), an arbiter (9:33-34), an accusatory question (9:12), a legal sentence (9:22), and a declaration of guilt (9:28-30).
+
+@JOB.9.3
+  note:
+    9:3 If someone wanted to take God to court: Job later expressed the wish to meet God in court (13:3, 15, 23; 23:4).
+
+@JOB.9.5-6
+  note:
+    9:5-6 When God moves the mountains and when the foundations of the earth tremble, it is a sign of his presence as lawgiver ([[EXO.19.18]]), judge ([[JER.4.24]]), or rescuer ([[PSA.18.7]]; [[ISA.13.13]]; [[ISA.29.6]]).
+
+@JOB.9.9
+  note:
+    9:9 The Bear (also at 38:32) is commonly identified as Arcturus but might also refer to the constellations of Ursa Minor or Leo. • The Pleiades is a group of seven stars (38:31; [[AMO.5.8]]).
+
+@JOB.9.13
+  note:
+    9:13 monsters of the sea (literally the helpers of Rahab): Job personified demonic powers as creatures like this mythical sea monster that represents chaos in ancient literature (26:12; [[PSA.89.11]]; [[ISA.51.9]]).
+
+@JOB.9.17
+  note:
+    9:17 with a storm: Perhaps the words translated “with a storm” (bis’arah) are a double entendre with besa‘arah (“for a hair”; i.e., “for the littlest thing”), which would parallel without cause.
+
+@JOB.9.21
+  note:
+    9:21 Job was indeed innocent (1:1, 7; 2:3), and he maintained this claim throughout the debate (23:11-12; 27:5; 31:1-40).
+
+@JOB.9.28
+  note:
+    9:28 The word you makes it clear that this is a prayer, although the phrase O God is not explicit in the Hebrew.
+
+@JOB.9.30
+  note:
+    9:30 wash myself: Job spoke of cleansing himself with the strongest soap to represent ridding himself of all sin (1:5; cp. [[PSA.26.6]]; [[MAT.27.24]]).
+
+@JOB.9.31
+  note:
+    9:31 The muddy ditch (literally pit) can refer to the place of the dead (17:14; 33:18), so it might allude to the defilement of death. • The filthy clothing of guilt contrasts with the clean clothes of acquittal ([[ZEC.3.3-5]]; see [[ISA.61.10]]; [[ISA.64.6]]; [[REV.19.8]]).
+
+@JOB.9.32-33
+  note:
+    9:32-33 A mediator would not judge God and man but would work to bring them together (see 16:19-21).
+
+@JOB.10.8-11
+  note:
+    10:8-11 A succession of images describes God’s role in creating Job. • You formed me with your hands . . . made me from dust: This was how a potter made a vessel ([[ISA.45.9]]; [[JER.18.1-12]]). Although the potter has incontestable sovereignty over the clay ([[ISA.45.9]]; [[JER.18.5-12]]; [[ROM.9.20-25]]), Job was questioning God. • back to dust: This common motif in Job represents the temporary nature of life ([[JOB.4.19]]; [[JOB.7.9-10]], 21; 14:1-2, 10; see [[GEN.3.19]]). • You guided my conception and formed me in the womb: The Hebrew terminology (literally You poured me out like milk and curdled me like cheese) evokes graphic images of a newborn baby still covered with the creamy substance called vernix.
+
+@JOB.10.20-22
+  note:
+    10:20-22 Earlier, Job had painted a fairly pleasant picture of Sheol (3:13-19); now he describes it as a land of darkness and utter gloom (see also 7:9-10; 14:7-22).
+
+@JOB.11.1
+  note:
+    11:1 Zophar the Naamathite (see study note on 2:11), the most severe of Job’s three friends, dealt only with the issue of sin.
+
+@JOB.11.2-3
+  note:
+    11:2-3 this torrent of words: Verbosity is characteristic of fools ([[PRO.10.8]], 14) and sinners ([[PRO.10.19]]), but Job was innocent. • mock God: Zophar viewed Job’s words about God’s justice as sinfully sarcastic ([[JOB.10.2-7]], 13-15).
+
+@JOB.11.4
+  note:
+    11:4 My beliefs are pure: Job was not defining doctrine but defending his own integrity.
+
+@JOB.11.5-6
+  note:
+    11:5-6 punishing you . . . less than you deserve: Zophar believed that calamity indicated divine retribution for sins (cp. 34:36).
+
+@JOB.11.7
+  note:
+    11:7 No one can discover everything about the Almighty (literally find out the limits of the Almighty), who is beyond the limits of the heavens, underworld, land, and sea (11:8-9).
+
+@JOB.11.13-14
+  note:
+    11:13-14 Zophar laid out three conditions for restoration (11:15): (1) prepare your heart, in an inward act that is not just a ritual; (2) lift up your hands, a symbolic gesture of prayer, appeal ([[EXO.9.29]]; [[PRO.1.24]]; [[ISA.1.15]]), or surrender; (3) leave all iniquity, not by sacrifice and remorse, but by quitting the sin (cp. [[HEB.11.6]]; [[JAS.4.8]]; [[JAS.5.16]]).
+
+@JOB.12.1-14
+  note:
+    12:1–14:22 In his longest speech thus far, Job addresses not only Zophar’s remarks but the entire first round of speeches.
+
+@JOB.12.7-9
+  note:
+    12:7-9 A switch from you (plural in 12:2-3) to you (singular here) probably indicates that Job is directing his comments to Zophar.12:7-8 ask the animals . . . birds . . . earth . . . fish: Job believed that the reason for his misery was obvious and that even nature would understand it ([[PRO.6.6]]). Later, God directed Job’s attention to the animal kingdom to convince Job that he did not understand (Job 38–40).
+
+@JOB.12.9
+  note:
+    12:9 from the hand of the Lord: This is the only place in the dialogues (chs 3–27; 29–37) that the Hebrew Yahweh (“the Lord”) is used. For Job, the dispute was not about who caused his misery but why it happened.
+
+@JOB.12.11
+  note:
+    12:11 the mouth distinguishes between foods: See 6:6-7.
+
+@JOB.12.12
+  note:
+    12:12 Wisdom belongs to the aged: Job’s friends defended this opinion (8:8-10; 15:10; 32:6-9), but Job questioned it (12:20).
+
+@JOB.12.17
+  note:
+    12:17 stripped of good judgment: The NLT adds “of good judgment” for clarity. In this image, God metaphorically strips leaders of their abilities. It could also refer to being stripped of the symbols of office or to becoming naked captives (12:18-19).
+
+@JOB.12.18
+  note:
+    12:18 When God removes the royal robe of kings, he takes away the symbols of their authority (cp. 19:9). It could also be translated as “God loosens the bonds of kings,” referring to the bondage they have imposed on others.
+
+@JOB.12.19
+  note:
+    12:19 The priests are figuratively stripped of status (the NLT adds “of status” for clarity) or are actually stripped of priestly robes; they might even be naked captives (12:18).
+
+@JOB.12.21
+  note:
+    12:21 pours disgrace upon princes: Cp. [[PSA.107.40]]. • disarms (literally looses the belt of): The strong are no longer girded for battle.
+
+@JOB.12.22
+  note:
+    12:22 uncovers mysteries (literally uncovers the deeps): This phrase might allude to Zophar’s words that God’s knowledge is “deeper than the underworld” (11:8). • darkness . . . deepest gloom: The Old Testament often describes God as dwelling in darkness ([[1KI.8.12]]; [[2CH.6.1]]) and as manifesting himself through darkness ([[2SA.22.10]], 12; [[PSA.18.9]], 11), as when he gave the law at Sinai ([[DEU.4.11]]; [[DEU.5.22-23]]) or when he comes in judgment ([[ZEP.1.15]]).
+
+@JOB.12.23-24
+  note:
+    12:23-24 Cp. [[DAN.2.21]]. • strips kings of understanding: See [[JOB.12.18]]; cp. [[DAN.4.23]], 32-33. • He . . . leaves them wandering in a pathless wasteland like the princes in [[PSA.107.40]] (see [[JOB.12.21]]).
+
+@JOB.12.25
+  note:
+    12:25 Perhaps foolish counsel made the kings stagger like drunkards (12:17; see [[ISA.19.14]]); it resulted from “drinking” God’s wrath ([[PSA.75.8]]; [[JER.25.15-27]]).
+
+@JOB.13.1-2
+  note:
+    13:1-2 Job appealed to experience, as his comforters had done (3:12-17; 5:2).
+
+@JOB.13.7-10
+  note:
+    13:7-10 defending God with lies: False witnesses were forbidden even if speaking on God’s behalf ([[EXO.20.16]]).
+
+@JOB.13.12
+  note:
+    13:12 Ashes are worthless (cp. [[ISA.44.20]]).
+
+@JOB.13.20-21
+  note:
+    13:20-21 Job had contemplated finding an arbiter to remove God’s heavy hand (9:33-34). Eliphaz had urged Job to accept God’s chastening (5:17).
+
+@JOB.13.22-23
+  note:
+    13:22-23 Job wanted God to summon him, and then Job would answer in his own defense; or Job would speak to God, and then God would reply to substantiate the charges against Job. Since God did not take the first option, Job initiated the second one (13:23). Eventually, God did summon Job (38:1-3; 40:1-2), and Job was unable to reply (40:3-5).
+
+@JOB.13.24
+  note:
+    13:24 God can turn away in wrath ([[DEU.31.18]]; [[ISA.54.8]]; [[JER.33.5]]) or refuse to show friendship ([[PSA.30.7]]; [[PSA.69.17]]; [[PSA.102.2]]). • Job, perhaps playing on his own name (’iyyob), denied that he was God’s enemy (’oyeb).
+
+@JOB.13.25
+  note:
+    13:25 In the Old Testament, dry straw is a common image for what can be blown away (“chaff,” [[PSA.83.13]]; [[ISA.40.24]]; [[JER.13.24]]) or burned ([[EXO.15.7]]; [[ISA.47.14]]; [[MAL.4.1]]; see also “dry grass,” [[ISA.5.24]]; [[ISA.33.11]]), or for what is weak ([[JOB.41.20-21]]) and trifling ([[ISA.41.2]]).
+
+@JOB.14.1-2
+  note:
+    14:1-2 The flower is an image of life’s brevity ([[PSA.90.5-6]]; [[PSA.103.15-16]]; [[ISA.40.6-7]]). • A shadow passes swiftly ([[1CH.29.15]]; [[PSA.102.11]]).
+
+@JOB.14.3
+  note:
+    14:3 keep an eye on: Job lamented God’s relentless surveillance (7:8, 17-20; 10:6, 14; 13:27).
+
+@JOB.14.12
+  note:
+    14:12 do not rise again: Job himself did not have even the minimal evidence of resurrection found in the Old Testament ([[2KI.13.21]]; [[ISA.26.19]]; [[DAN.12.2]]; cp. [[JOB.19.25]]). • Job was not focusing on the end of the universe when the heavens will be no more ([[PSA.102.25-26]]; [[ISA.34.4]]; [[ISA.51.6]]; [[HEB.1.10-12]]) but on the eternity of the heavens ([[PSA.148.6]]; cp. [[PSA.72.5]], 7, 17; 89:29, 37). His phrase refers to the permanency of death.
+
+@JOB.14.13
+  note:
+    14:13 Since the grave is a permanent abode (14:10-12, see 3:13-19; 7:6-10; 10:20-22), Job could not even fulfill his request from 13:20-21 by hiding temporarily in the grave.
+
+@JOB.14.16
+  note:
+    14:16 guard my steps: Here, Job refers to God’s providential care (10:12) rather than to his surveillance (13:27; 14:3).
+
+@JOB.14.17
+  note:
+    14:17 If sins are sealed in a pouch they do not await a time of reckoning ([[DEU.32.34-35]]; [[HOS.13.12]])—they are hidden forever. Job was requesting acquittal.
+
+@JOB.14.22
+  note:
+    14:22 Job no longer saw Sheol as a haven (3:17-19; 14:13-17). The Old Testament usually depicts the dead as being without feeling ([[PSA.88.12]]; [[ECC.9.5]]; cp. [[ISA.50.11]]; [[ISA.66.24]]); the doctrine that the dead suffer painfully is clearer in the New Testament ([[LUK.16.23]], 28; [[REV.14.11]]).
+
+@JOB.15.1-21
+  note:
+    15:1–21:34 In this second round of speeches, Job’s friends focus on the fate of the wicked and imply that Job’s condition shows he has sinned.
+
+@JOB.15.2-3
+  note:
+    15:2-3 You are nothing but a windbag (literally You fill your belly with the east wind): Since the east wind was hot, it might represent heated ([[EXO.14.21]]; [[HOS.13.15]]; [[JON.4.8]]) or violent ([[JOB.27.21]]; [[JER.18.17]]) speech.
+
+@JOB.15.6
+  note:
+    15:6 Your own mouth condemns you: Job feared that this would happen (9:20; see [[MAT.26.65]]).
+
+@JOB.15.7-8
+  note:
+    15:7-8 When the Lord himself later issued a similar challenge, Job found it convicting (38:1-11).
+
+@JOB.15.8
+  note:
+    15:8 The book’s readers know about God’s secret council (1:6-12; 2:1-6; see [[1KI.22.19-20]]; [[PSA.89.5-7]]), but Job and his company did not.
+
+@JOB.15.9-10
+  note:
+    15:9-10 Aged, gray-haired men claim a monopoly on wisdom (8:8-10; 12:20; see 12:2).
+
+@JOB.15.12
+  note:
+    15:12 What has weakened your vision (literally Why do your eyes blink): This sentence might be a metaphor for unbelief, or it could indicate winking like a schemer or blinking in disbelief.
+
+@JOB.15.14
+  note:
+    15:14 Can any mortal be pure? Eliphaz repeated himself (4:17-19) and Job (7:17; 14:4). • anyone born of a woman: Both “mortal” and “born of woman” imply weakness.
+
+@JOB.15.15
+  note:
+    15:15 The heavens, traditionally associated with purity ([[EXO.24.10]]), were not absolutely pure; they had been defiled, perhaps by rebellious angels ([[JOB.1.6-7]]).
+
+@JOB.15.17-19
+  note:
+    15:17-19 before any foreigners arrived: Eliphaz’s contempt for foreign ideas is ironic because wisdom literature has a more international flavor than is characteristic of other Old Testament writings.
+
+@JOB.15.20-35
+  note:
+    15:20-35 The wicked also suffer everything that happened to Job (see 1:16-19)—attacks by marauders (15:21), loss of possessions (15:29), crumbled houses (15:28), and fire (15:30, 34).
+
+@JOB.15.21
+  note:
+    15:21 Although Eliphaz generalized the terror that the wicked experience, Job had undergone similar experiences (3:25; 6:4; 9:34; 13:11, 21; 23:15; 27:20; 30:15). Bildad (18:11, 14) and Zophar (20:25) spoke of more terror to come. • The Sabeans and Chaldeans were examples of the destroyer (1:13-17), but this could refer to any destructive agent (1:18-19). Destroyers might be agents of Satan ([[1CO.10.10]]; [[REV.9.11]]) or divine agents that punish wickedness ([[EXO.12.23]]; [[2SA.24.16]]; [[2CH.32.21]]; [[ACT.12.23]]; [[HEB.11.28]]). Eliphaz meant the latter.
+
+@JOB.15.22
+  note:
+    15:22 for fear they will be murdered (literally he is marked for the sword): The wicked might be killed by murder or by the sword of God’s wrath.
+
+@JOB.15.23
+  note:
+    15:23 They wander around, saying, “Where can I find bread?”: Like the wicked (15:20), Job either experienced hunger (see 15:27) or (following the Greek Old Testament) had been “appointed to be food for a vulture,” which would parallel “marked for the sword” (15:22).
+
+@JOB.15.25
+  note:
+    15:25 Job had complained earlier that God was treating him like a formidable foe (7:19-21; 13:24).
+
+@JOB.15.30
+  note:
+    15:30 The burning sun (literally The flame) might be the scorching sun or a flame of judgment from God (15:34, see [[NUM.16.31-35]]; [[PSA.106.17-18]]; [[EZK.20.47]]). • The breath of God might be a desert wind or a more direct theophany (a manifestation of God’s presence) that caused the burning of [[JOB.15.34]].
+
+@JOB.15.34
+  note:
+    15:34 The flame of judgment (15:30) will burn the unjust gain of the godless.
+
+@JOB.16.4
+  note:
+    16:4 Job might have wanted to shake his head in mockery or in horror ([[2KI.19.21]]; [[PSA.22.7]]; [[PSA.109.25]]; [[ISA.37.22]]; [[JER.18.16]]; [[LAM.2.15]]; [[MAT.27.39]]).
+
+@JOB.16.7
+  note:
+    16:7 Job’s family here means his extended household, including his servants (1:15-19).
+
+@JOB.16.9-10
+  note:
+    16:9-10 jeer and laugh at me: Job was the subject of mockery (cp. [[PSA.35.21]]; [[ISA.57.4]]; [[LAM.2.16]]; [[LAM.3.46]]). • To slap the cheek was less an act of violence ([[PSA.3.7]]; [[MIC.5.1]]) than an insult ([[1KI.22.24]]; [[ISA.50.6]]; [[LAM.3.30]]; [[MAT.26.67]]).
+
+@JOB.16.12
+  note:
+    16:12 took me by the neck: This might refer to a wild animal with its prey (see 16:9), but it is more likely a military image that signaled defeat ([[GEN.49.8]]; [[PSA.18.40]]).
+
+@JOB.16.13
+  note:
+    16:13 pierce me: Literally pierce my kidneys. • my blood: Literally my gall. The picture is of wounds to vital organs.
+
+@JOB.16.14
+  note:
+    16:14 Again and again he smashes against me: Job pictures himself as a fortress that God is besieging. Job saw God as a warrior (cp. [[EXO.15.3]]; [[PSA.24.8]]) who did not defend him or offer him salvation ([[JER.20.11]]; [[ZEP.3.17]]) but attacked him as though he were dangerous ([[JOB.6.12]]; see [[ISA.42.13]]).
+
+@JOB.16.15
+  note:
+    16:15 Since Job insisted on his innocence, his wearing burlap (literally I sewed on burlap) was a sign of mourning, not penitence. Perhaps it was attached to indicate that he would never remove it because he could never be consoled ([[GEN.37.34-35]]). • My pride lies in the dust (literally I have buried my horn in the dust): A horn symbolized dignity and power ([[1SA.2.1]]; [[PSA.75.4-5]]; [[PSA.89.17]], 24; 92:10; 112:9; 148:14); cutting it off inflicted degrading humiliation ([[PSA.75.10]]; [[JER.48.25]]; [[ZEC.1.12]]).
+
+@JOB.16.17
+  note:
+    16:17 done no wrong (or done no violence; Hebrew lo’-khamas): If violence is the meaning, Job was possibly denying that he was a formidable warrior who should be attacked (16:12-14; see also [[ISA.59.6]]; [[JON.3.8]]). • Contrary to Eliphaz’s charge ([[JOB.15.4-5]]) and Bildad’s assumption (8:6), Job’s prayer was pure because he was innocent ([[GEN.20.5]]; [[ISA.59.3]]).
+
+@JOB.16.18-22
+  note:
+    16:18-22 Job expected his suffering to prove fatal (7:7, 21; 10:20-22); he pleaded with God to reveal his innocence even if he died first.16:18 Job’s blood would cry out that he had been innocent and that he had suffered undeservedly (cp. [[GEN.4.10-11]]; [[ISA.26.21]]; [[EZK.24.7-8]]).
+
+@JOB.16.19-21
+  note:
+    16:19-21 my witness is in heaven: Job wished for a benevolent third party who would mediate between him and God (see 9:32-35). Job wanted an advocate from heaven (16:19; cp. [[ZEC.3.1]]) who would eventually stand on the earth ([[JOB.19.25]]; cp. [[1SA.24.15]]; [[JHN.14.16]], 26; 15:26; 16:7; [[1JN.2.1]]).
+
+@JOB.17.1
+  note:
+    17:1 My spirit is crushed: This can refer to a properly contrite attitude ([[PSA.51.17]]), but more often it connotes an unbearably sad heart ([[PRO.18.14]]).
+
+@JOB.17.2
+  note:
+    17:2 surrounded by mockers: Laments typically describe mockery as the response of the wicked to the distress of the righteous ([[PSA.22.7]]; [[PSA.69.10-12]]; [[PSA.89.50-52]]). In wisdom literature, mockery is directed against the right behavior ([[PRO.1.22]]; [[PRO.9.7]]).
+
+@JOB.17.3-5
+  note:
+    17:3-5 defend my innocence, O God (literally please keep my pledge with yourself): A pledge (Hebrew ‘erabon) can be a deposit guaranteeing payment ([[GEN.38.17-20]]; [[EXO.22.26-27]]; [[DEU.24.10-14]]; see [[PRO.20.16]]; [[PRO.27.13]]), so this might suggest atonement. It might also be another reference to Job’s desire for an advocate to plead his case (see study note on [[JOB.16.19-21]]).
+
+@JOB.17.6
+  note:
+    17:6 To spit in someone’s face was even more insulting than a slap (16:10) because spit made the person unclean ([[NUM.12.14]]).
+
+@JOB.17.8-9
+  note:
+    17:8-9 Some scholars view these verses as being out of place, but perhaps Job was ironically quoting his opponents’ words.
+
+@JOB.17.10-16
+  note:
+    17:10-16 Job gave up on his comforters (6:15-21; 13:4-5; 16:2-3; cp. 12:2) and believed he would die a hopeless death.
+
+@JOB.17.13
+  note:
+    17:13 to the grave (Hebrew to Sheol): The realm of the dead was visualized as a house (30:23; [[PSA.49.11]]; [[ECC.12.5]]).
+
+@JOB.17.14
+  note:
+    17:14 my father . . . mother . . . sister: This bitter parody of a family reunion in a graveyard shows how Job envisioned his impending death.
+
+@JOB.17.16
+  note:
+    17:16 the grave (literally the bars of Sheol): Sheol—the abode of the dead—was seen as having a barred gate, allowing no escape.
+
+@JOB.18.2-3
+  note:
+    18:2-3 How long before you stop talking? Bildad addressed Job in the plural, perhaps meaning “people like you.”
+
+@JOB.18.5
+  note:
+    18:5 The light of the wicked will be snuffed out could be a metaphor for a life of confused darkness ([[PRO.4.19]]); more likely, it indicates an early death ([[PRO.13.9]]; [[PRO.24.20]]).
+
+@JOB.18.7
+  note:
+    18:7 The stride that is shortened is the opposite of walking and running in the blessed life ([[PRO.4.12]]).
+
+@JOB.18.8-10
+  note:
+    18:8-10 A series of hunting devices illustrates the biblical principle of retribution (see study note on 34:11).
+
+@JOB.18.11-13
+  note:
+    18:11-13 Bildad applies the biblical principle of retribution (18:8-10) to Job, as do Eliphaz (15:21-23) and Zophar (20:25).
+
+@JOB.18.13
+  note:
+    18:13 death devours: Isaiah later reversed the figure and saw the Lord as swallowing up death ([[ISA.25.8]]; see [[1CO.15.54]]).
+
+@JOB.18.15
+  note:
+    18:15 The image of burning sulfur recalls the fate of Sodom and Gomorrah ([[GEN.19.24]]) and suggests the fate of all the wicked ([[PSA.11.6]]; [[REV.19.20]]; [[REV.21.8]]).
+
+@JOB.18.17
+  note:
+    18:17 Being forgotten by those who come later is a familiar curse against the wicked (see 18:19; [[PSA.34.16]]; [[PSA.109.13]]; [[PRO.10.7]]).
+
+@JOB.18.19
+  note:
+    18:19 This curse of childlessness (see 18:16; [[PSA.109.13]]; [[ISA.14.21-22]]) and Bildad’s earlier cruelty ([[JOB.8.4]]) show that he regarded Job’s condition as the just reward for his wickedness (1:18-19).
+
+@JOB.18.20
+  note:
+    18:20 in the west . . . in the east: These phrases might refer to people from times past and times to come or to people from various places.
+
+@JOB.18.21
+  note:
+    18:21 Bildad kept implying that Job had rejected God (15:4, 13, 25).
+
+@JOB.19.3
+  note:
+    19:3 The number ten did not represent a specific count but an indefinite large number (e.g., [[GEN.31.7]]; [[LEV.26.26]]; [[NUM.14.22]]; [[DAN.1.20]]).
+
+@JOB.19.6
+  note:
+    19:6 Job was convinced that justice had been delayed (19:7) and that God had wronged him (19:8-12). Later, Elihu (34:12) and God himself (40:2) disagreed. • capturing me in his net: Job might have been responding to Bildad’s accusation (18:8-10).
+
+@JOB.19.7
+  note:
+    19:7 Help! (literally Violence!): Cp. [[JER.20.8]]; [[HAB.1.2-3]]. • no one answers: See [[PSA.22.2]]; [[LAM.3.8]]; [[HAB.1.2-3]].
+
+@JOB.19.8
+  note:
+    19:8 blocked my way: See 3:23; 13:27; [[PSA.88.8]]; [[LAM.3.7]], 9.
+
+@JOB.19.9
+  note:
+    19:9 stripped me of my honor: See 12:17-19; 29:7-14, 20.
+
+@JOB.19.17
+  note:
+    19:17 my own family: Job might have been referring to his tribal line, his parents, his own children, or his siblings.
+
+@JOB.19.19
+  note:
+    19:19 Those I loved have turned against me: See 2:11; also 6:14-15, 21-23, 27; cp. [[PSA.41.9]]; [[PSA.55.12-14]], 20.
+
+@JOB.19.20
+  note:
+    19:20 escaped death by the skin of my teeth: This is an idiom for a narrow escape; the Hebrew could also mean that Job was reduced to a skeleton with a toothy skull.
+
+@JOB.19.21
+  note:
+    19:21 The hand of God had struck Job through the permission he gave to Satan (1:11; 2:5).
+
+@JOB.19.22
+  note:
+    19:22 persecute (literally pursue): Job complained that God had tracked him like a hunter (10:16) or a warrior (16:13).
+
+@JOB.19.23
+  note:
+    19:23 Job wanted his words . . . inscribed on a monument, not in a book; Job desired a permanent record of his claim to innocence in response to Bildad’s assertion that he would be forgotten (18:17).
+
+@JOB.19.25
+  note:
+    19:25 Job’s faith in a Redeemer could find fulfillment only in Christ; the same was true of his request for an advocate (9:33) and a witness in heaven (16:19). The term “Redeemer” (Hebrew go’el) comes from both criminal and civil law. An individual could redeem or avenge wrongful bloodshed ([[NUM.35.12-18]]) or redeem lost property, perhaps by buying back a slave or marrying the heir’s widow ([[LEV.25.25]], 47-49; 27:11-13; [[RUT.3.13]]). The Old Testament knew the Lord as redeemer ([[EXO.6.6]]; [[PSA.19.14]]; [[PSA.103.4]]; [[PRO.23.10-11]]; [[ISA.43.1]] [“ransomed”]; [[ISA.54.5]]); New Testament believers know the Redeemer as the Lord Jesus Christ ([[EPH.1.7]], 14; [[HEB.9.12]]; [[1PE.1.18]]). Job wanted his Redeemer to declare his innocence (see [[JOB.1.1]] and corresponding study note).
+
+@JOB.19.26
+  note:
+    19:26 Job had faith that he would be vindicated even if death came first.
+
+@JOB.19.27
+  note:
+    19:27 I will see him for myself: The thought is the same as the psalmist’s in “when I awake” ([[PSA.17.15]]). For Job, this hope could only be fulfilled in seeing God at the end of time ([[MAT.5.8]]; [[1CO.13.12]]; [[1JN.3.2]]; [[REV.1.7]]) in transformed flesh ([[1CO.15.43-53]]; [[PHP.3.21]]).
+
+@JOB.19.29
+  note:
+    19:29 Given the biblical principles against bearing false witness (13:7-11; see [[MAT.7.1-2]]; [[JAS.4.11-12]]), Job warned his friends that they should fear God’s judgment. They did eventually face his judgment, but they also received mercy ([[JOB.42.7-8]]).
+
+@JOB.20.7
+  note:
+    20:7 thrown away like their own dung: Cp. [[1KI.14.9-11]]; [[2KI.9.36-37]]; [[PSA.83.10]]; [[JER.8.1-2]].
+
+@JOB.20.10
+  note:
+    20:10 Because stolen riches are ill-gotten, they provide no lasting benefit (20:18-21).
+
+@JOB.20.14-16
+  note:
+    20:14-16 poisonous venom . . . cobras . . . viper: In the end, the wicked are no longer deadly to others ([[MAT.3.7]]; [[ROM.3.13]]) but only to themselves ([[PRO.23.29-35]]).
+
+@JOB.20.17
+  note:
+    20:17 The streams of olive oil and rivers of milk and honey signify superabundant blessing ([[EXO.5.19]]; [[DEU.27.3]]; [[JOL.3.18]]).
+
+@JOB.20.20
+  note:
+    20:20 Like the grave or death ([[PRO.27.20]]; [[PRO.30.15-16]]), the wicked are always greedy and never satisfied ([[ECC.5.19]]; [[ISA.57.20-21]]; [[HAB.2.5]]).
+
+@JOB.20.24
+  note:
+    20:24 The wicked cannot escape trouble (cp. [[ISA.24.17-18]]; [[JER.15.2-3]]; [[AMO.5.19]]; [[AMO.9.1-2]]). When they try to escape one threat, they fall victim to another.
+
+@JOB.20.25
+  note:
+    20:25 terrors of death: Although the words “of death” are not in the Hebrew, they are implied because the arrowhead glistens with blood (literally with gall), indicating a deadly hit on a vital organ (6:4; 16:13; [[PSA.7.12]]).
+
+@JOB.20.26
+  note:
+    20:26 Images such as deepest darkness and wildfire are often associated with God’s presence ([[DEU.4.11]]; [[DEU.5.22-23]]; [[HEB.12.18]]) and especially with his judgment ([[EXO.9.23-24]]; [[EXO.10.21-29]]).
+
+@JOB.20.27
+  note:
+    20:27 heavens . . . will testify: Cp. [[DEU.4.26]]; [[DEU.30.19]]; [[DEU.31.28]].
+
+@JOB.21.2
+  note:
+    21:2 Job’s friends insisted that they were delivering God’s own message of comfort (15:11), but Job found no comfort in their words (16:2), so he asked for the consolation of their attentive silence (see 13:5).
+
+@JOB.21.6
+  note:
+    21:6 When I think about what I am saying: Job was dismayed by his horrible task of complaining against God (13:3, 15-16, 22; 23:1-5) and discussing his terrors (6:4; 27:20; 30:15). • My body trembles: This reaction resembles that of Habakkuk ([[HAB.1.5]]; [[HAB.3.16]]), Ezekiel ([[EZK.3.14]]), and Daniel ([[DAN.8.27]]; [[DAN.10.8-9]]).
+
+@JOB.21.8
+  note:
+    21:8 In spite of assertions by Eliphaz (5:4), Bildad (18:19), and Zophar (20:10), Job noted that the wicked enjoy children and grandchildren, which should be the reward of the righteous ([[PRO.17.6]]) but was apparently not going to be his own reward ([[JOB.1.18-19]]; but see 42:13-16).
+
+@JOB.21.17
+  note:
+    21:17 light of the wicked never seems to be extinguished: Job countered Bildad (18:5-6, 18) and standard wisdom ([[PRO.13.9]]; [[PRO.20.20]]; [[PRO.24.20]]; see God’s remarks, [[JOB.38.15]]).
+
+@JOB.21.19
+  note:
+    21:19 you say: Job was quoting and rebutting his friends’ arguments. • God will punish their children: These were the words of Eliphaz (5:4) and Zophar (20:10), but Job thought God should punish the ones who sin (see [[EZK.18.19-20]]).
+
+@JOB.21.22
+  note:
+    21:22 The rhetorical answer is that no one can teach a lesson to God ([[ISA.40.13-14]]; [[ISA.45.9]]; [[ROM.11.34]]; [[1CO.2.16]]). • The most powerful might refer to angels or demons ([[1CO.6.3]]; [[2PE.2.4]]; [[JUD.1.6]]; [[REV.20.1-3]]) or, more likely, to the powerful on earth ([[JOB.34.17-19]]).
+
+@JOB.21.24
+  note:
+    21:24 vigorous and fit (literally the marrow of his bones [is] moist): Bones were thought to be the seat of health.
+
+@JOB.21.25
+  note:
+    21:25 in bitter poverty: Job repeatedly complained about the apparent futility of existence (3:20; 7:11; 9:18; 10:1).
+
+@JOB.21.26
+  note:
+    21:26 eaten by the same maggots: Cp. 17:14; [[ISA.14.11]]; see [[JOB.19.26]].
+
+@JOB.21.28
+  note:
+    21:28 houses have vanished because of their sins: Job was echoing Bildad (8:22), Eliphaz (15:34), and Zophar (20:26).
+
+@JOB.21.33
+  note:
+    21:33 the earth gives sweet repose: Job viewed death as a relief (3:17-18).
+
+@JOB.21.34
+  note:
+    21:34 They told lies about Job (13:4) and about God (42:7).
+
+@JOB.22.1-26
+  note:
+    22:1–26:14 In this third round of speeches, Job’s friends explicitly accuse Job of being among the wicked and sharing their fate.
+
+@JOB.22.2-3
+  note:
+    22:2-3 Eliphaz did not understand that God would gain pleasure from Job’s righteousness (1:8; 2:3), as he does from every righteous person ([[1CH.29.17]]; [[PSA.147.10-11]]; [[PRO.11.1]], 20; 12:22). God would also gain glory from Job’s steadfast faith, which emphasized the lie behind Satan’s challenge ([[JOB.1.9-12]]; [[JOB.2.4-6]]). • Job steadfastly claimed that he was perfect (23:10-12), as did God himself (1:1, 8; 2:3).
+
+@JOB.22.6
+  note:
+    22:6 Demanding clothing as security for lent money was forbidden by the law and condemned by the prophets ([[EXO.22.26-27]]; [[DEU.24.10-13]]; [[EZK.18.7-8]]; [[AMO.2.8]]). In contrast, Job had provided clothing for the poor ([[JOB.31.19-20]]).
+
+@JOB.22.9
+  note:
+    22:9 The Old Testament gives Israel the responsibility of caring for widows and orphans ([[DEU.10.18]]; [[DEU.14.29]]) and repeatedly condemns their neglect as the worst of social evils ([[EXO.22.22-24]]; [[DEU.27.19]]). Job agreed that it was wicked ([[JOB.24.3]], 21) but claimed that he was innocent (29:12-13; 31:16-18, 21).
+
+@JOB.22.12-14
+  note:
+    22:12-14 That’s why: Job had not claimed that God can’t see, but others have ([[PSA.10.11]]; [[PSA.73.11]]; [[PSA.94.7]]).
+
+@JOB.22.18
+  note:
+    22:18 I will have nothing to do with that kind of thinking: Eliphaz threw Job’s words back at him (21:16b).
+
+@JOB.22.19-20
+  note:
+    22:19-20 The righteous will be happy to see the wicked destroyed: They will be glad to see justice done and injustices avenged (see also [[PSA.58.10-11]]; [[REV.19.1-4]]). Eliphaz’s sentiment neglected God’s desire that sinful people repent (see [[EZK.33.11]]).
+
+@JOB.22.22
+  note:
+    22:22 The term instructions (Hebrew torah, “law,” [[DEU.17.11]]), used in Job only here, frequently refers to the Pentateuch (Genesis—Deuteronomy). • Listen . . . store: See [[DEU.4.1-2]]; [[DEU.6.6-9]]; [[PSA.119.11]]; [[PRO.2.1-9]]. Job had done this ([[JOB.23.12]]).
+
+@JOB.22.23
+  note:
+    22:23 return to the Almighty: Bildad (8:5-6) and Zophar (11:13-14) had already misapplied this biblical principle ([[ISA.55.6-7]]; [[HOS.14.1-2]]; [[ZEC.1.3]]; [[ACT.26.20]]), and now Eliphaz also misapplies it.
+
+@JOB.22.24
+  note:
+    22:24 precious gold (literally Ophir): Ophir was probably located in southern Arabia (see [[1KI.9.28]]; [[1KI.22.48]]). The gold of Ophir was the standard in fine gold ([[ISA.13.12]]); queens wore it at weddings ([[PSA.45.9]]).
+
+@JOB.22.25
+  note:
+    22:25 God promises to be his people’s treasure ([[PSA.16.5]]; [[ISA.33.6]]; [[MAT.19.21]]; [[MRK.10.21]]); although they possess nothing, they will be rich ([[2CO.6.10]]; [[JAS.2.5]]).
+
+@JOB.22.27
+  note:
+    22:27 Ironically, Job will pray, God will hear, and Eliphaz will reap the benefits (42:8). • you will fulfill your vows: Vows were often stimulated by repentance and forgiveness ([[HOS.14.2]]; [[JON.1.16]]; [[JON.2.9]]) and when seeking divine intervention ([[JDG.11.29-40]]; [[1SA.1.1-28]]). Vows are binding ([[NUM.30.2]]; [[DEU.23.23]]; [[PSA.22.25]]; [[PSA.61.5]], 8; 116:14, 18; [[ECC.5.4-5]]).
+
+@JOB.22.29
+  note:
+    22:29 This difficult text probably conveys the effectiveness of a righteous man’s prayer. The principle ([[PSA.34.15]], 17; 145:18; [[PRO.15.8]], 29; [[JAS.5.16]]) is illustrated throughout Scripture (see, e.g., [[GEN.18.23-32]]; [[GEN.19.29]]; [[GEN.20.7]], 17; 32:28; [[EXO.9.28-32]]; [[EXO.17.11]]; [[EXO.32.10-14]]; [[ROM.5.19]]).
+
+@JOB.23.2
+  note:
+    23:2 Job dropped the doubt he had expressed earlier (9:14-20, 32) and here expressed confidence that he could successfully present his complaint.
+
+@JOB.23.4
+  note:
+    23:4 present my arguments: Job wanted to make his case with God (13:3, 18, 22; 16:21; 31:35); Abraham pled directly with God regarding Sodom ([[GEN.18.25-32]]), and Moses did the same for Israel ([[EXO.32.12-13]]; [[NUM.14.13-19]]).
+
+@JOB.23.6-7
+  note:
+    23:6-7 Earlier, Job had believed that God was too strong for him to summon (9:19), so he had requested an arbiter (9:33-34) and asked God not to terrify him (13:21). Here he expressed more hope that God would grant him a fair hearing. • acquitted: Job did not want to be pardoned as a guilty man but to be declared innocent (13:18; see [[PSA.17.2-3]]; [[PSA.26.1-3]]).
+
+@JOB.23.10
+  note:
+    23:10 tests me: Job did not want the kind of chastising that would cleanse him like a refiner’s fire ([[PRO.17.3]]; [[ZEC.13.9]]; [[MAL.3.2-3]]). He wanted an examination that would prove that he had been as pure as gold and did not need to amend his life ([[JOB.22.23]]).
+
+@JOB.23.13-14
+  note:
+    23:13-14 No one can change God’s mind (9:12-13; 11:10; 12:14; 34:29; [[NUM.23.19-20]]; [[JAS.1.17]]).
+
+@JOB.23.15-17
+  note:
+    23:15-17 terrified in his presence: See [[PSA.77.3]]; [[PSA.88.16]]; [[PSA.119.120]]. • Job had complained earlier of being plunged into darkness ([[JOB.19.8]]); Eliphaz (15:22; 22:1) and Bildad (18:6, 18) ascribed this fate to the wicked.
+
+@JOB.24.1
+  note:
+    24:1 bring . . . to judgment (literally set times): The times for God’s judgment are set ([[ECC.3.17]]; [[ECC.8.6]]; [[DAN.2.21]]; [[LUK.21.22-24]]), but they are not known to us ([[ACT.1.7]]). They will be revealed at the proper moment ([[1TH.5.1-28]]; [[1TI.6.15]]).
+
+@JOB.24.2-17
+  note:
+    24:2-17 This inventory of criminal behaviors focuses first on crimes against the weak (24:2-12) and then on the criminals themselves (24:13-17).24:2 The law, wisdom literature, and prophecy all condemned the moving of boundary markers ([[DEU.19.14]]; [[DEU.27.17]]; [[PRO.22.28]]; [[PRO.23.10]]; see study note on [[HOS.5.10]]).
+
+@JOB.24.3
+  note:
+    24:3 The law did not allow seizing necessary belongings as security or collateral for a loan (22:6-9; [[DEU.24.6]], 10-13, 17-21).
+
+@JOB.24.6
+  note:
+    24:6 glean in the vineyards of the wicked: Job was depicting the desperate condition of the poor. If their fields had been stolen like Naboth’s vineyard (24:2; see [[1KI.21.1-29]]), the poor would harvest for the thieving owners what should have been their own crops; instead of owning the whole crop, they would get just the leftover pickings for themselves. Perhaps the point is that the poor were forced to glean from the fields of wicked people who left no gleanings ([[LEV.19.10]]; [[LEV.23.22]]), instead of being able to glean from the righteous, who leave something for the poor ([[LEV.19.9-10]]; [[LEV.23.22]]; [[RUT.2.1-23]]).
+
+@JOB.24.7
+  note:
+    24:7 Unjust lenders sometimes left debtors without clothing or covering, which they had seized as collateral on loans (22:6; [[EXO.22.26-27]]; [[DEU.24.11-13]]; [[AMO.2.8]]).
+
+@JOB.24.9
+  note:
+    24:9 widow’s child . . . security for a loan: See [[2KI.4.1]]; [[NEH.5.1-5]]; [[MAT.18.25]].
+
+@JOB.24.11
+  note:
+    24:11 without being allowed to taste it: These words, which are not in the original text, are implied by the parallel with starving and suffer from thirst. • To force workers to tread in the winepress as they suffer from thirst violates the principle of letting workers enjoy some of the produce they are harvesting (see [[DEU.25.4]]; cp. [[2TI.2.6]]).
+
+@JOB.24.12
+  note:
+    24:12 ignores their moaning: It appeared to Job that contrary to God’s own character ([[EXO.2.23-24]]; [[PSA.12.5]]), God neither relieved the plight of the wronged ([[JOB.24.2-12]]) nor hindered the wicked from harming their victims (24:13-17).
+
+@JOB.24.18-24
+  note:
+    24:18-24 These sentiments appear to oppose Job’s observations, so some scholars suggest that they were the words of Bildad or Zophar. However, Job might have been pronouncing curses on the wicked, sarcastically quoting his friends’ views, or saying that the fate of the wicked presented by Eliphaz (5:2-7; 15:17-25), Bildad (8:8-19; 18:5-21), and Zophar (20:4-29) also overtakes the righteous (21:23-26).
+
+@JOB.25.4
+  note:
+    25:4 Eliphaz had said that it is nearly impossible to be innocent or pure (4:17-19; 15:14-16), and then only after suffering (22:21-23). Bildad claimed that only the totally blameless could hope to be pure (8:20).
+
+@JOB.26.2
+  note:
+    26:2 Job’s friends had not helped him (12:2; 16:4). Bildad’s denial that acquittal was possible hit Job’s most sensitive nerve (10:1-7; 13:3, 13-19; 16:18-21; 19:23-27; 23:2-7).
+
+@JOB.26.4
+  note:
+    26:4 Eliphaz (4:15), Zophar (20:3), and Elihu (32:18; 33:4) all claimed to be prompted by the proper spirit (see [[JER.29.8-9]]; [[1CO.12.10]]; [[1JN.4.1]]).
+
+@JOB.26.5-6
+  note:
+    26:5-6 The underworld (Hebrew Sheol), the abode of all the dead, is located beneath the waters of the sea. • The place of destruction (Hebrew Abaddon) existed specifically for the wicked.
+
+@JOB.26.7
+  note:
+    26:7 The Hebrew tsapon (“north,” [[GEN.13.14]]) sometimes refers to the northern mountain of the Canaanite gods (the Canaanite equivalent of Olympus); here the NLT understands it to refer to the sky, stretched out over empty space (see [[GEN.1.6-8]]; [[PSA.104.2-3]]; [[ISA.40.22-23]]).
+
+@JOB.26.10
+  note:
+    26:10 created the horizon: See [[GEN.1.6-10]]; [[PSA.104.6-9]]; [[PRO.8.29]].
+
+@JOB.26.11
+  note:
+    26:11 Mountains at the edge of the horizon might be the foundations (or “pillars,” [[JDG.16.25-26]]) of heaven or the earth ([[JOB.9.6]]). They were thought to reach from below the waters of the sea ([[JON.2.6]]) and up to the clouds to support the vaults of heaven.
+
+@JOB.26.12
+  note:
+    26:12 the sea grew calm (cp. [[EXO.14.21]]; [[MRK.4.39]]): Or the sea was stirred up (cp. [[ISA.51.15]]; [[JER.31.35]]). In either interpretation, God performed a miracle on behalf of his people. • crushed the great sea monster: God’s dominance over the sea demythologized popular beliefs about the sea’s divinity. See also [[PSA.74.13-14]]; [[PSA.89.9-10]]; [[ISA.27.1]]; [[ISA.51.9-10]].
+
+@JOB.26.13
+  note:
+    26:13 His Spirit (or wind): God’s authority clears the skies after a storm (26:12). • The gliding serpent corresponds to Yam and Rahab (see study note on 7:12); it provides background for the image of Satan as a dragon ([[ISA.27.1]]; also [[PSA.74.13-14]]; see [[GEN.3.15]]; [[ROM.16.20]]; [[REV.12.9]]; [[REV.20.2]]).
+
+@JOB.27.1
+  note:
+    27:1 Job continued speaking, no longer responding to the three friends but returning to the themes of his opening statement (3:1-26).
+
+@JOB.27.2
+  note:
+    27:2 The Bible permits a vow by the living God ([[RUT.3.13]]; [[1SA.20.21]]; [[1SA.25.26]]; [[1KI.17.1]]; [[1KI.18.15]]; [[JER.4.2]]), although sometimes it is done foolishly or falsely ([[1SA.14.39]], 45; [[JER.5.2]]). • Elihu later criticized Job for saying that God had taken away his rights ([[JOB.34.5]]). • embittered . . . soul (7:11; 10:1; 21:25): Cp. Naomi ([[RUT.1.20-21]]) and the widow from Shunem after the loss of her son ([[2KI.4.27]]).
+
+@JOB.27.5-6
+  note:
+    27:5-6 Job considered it profane and reprehensible to concede that his friends were right. Condemning the innocent, as they were doing to him, was an abomination ([[EXO.23.7]]; [[PRO.6.16-19]]; [[PRO.17.15]]).
+
+@JOB.27.9-23
+  note:
+    27:9-23 Some interpreters see a new speech here and ascribe it to Zophar because otherwise Zophar has no speech in this cycle.
+
+@JOB.28.1-28
+  note:
+    28:1-28 This section is a self-contained speech. No speaker is listed, so it could be a continuation of the preceding words. However, some consider this a poetic interlude by the author of Job that sums up the argument to this point, emphasizes the failure of human wisdom, and lays the foundation for the Lord’s speeches.
+
+@JOB.28.5
+  note:
+    28:5 Miners melted rock by burning a fire in a mine for days or even weeks to melt out the ore. Some alternated fire with cold water to split the rocks.
+
+@JOB.28.13
+  note:
+    28:13 Wisdom does not originate among the living. God is the source of true wisdom (28:23-28).
+
+@JOB.28.16-19
+  note:
+    28:16-19 The metals, gemstones, and glass listed here were precious in the ancient world, but the speaker says that wisdom is much more precious than wealth.
+
+@JOB.28.23-27
+  note:
+    28:23-27 When God looks throughout the whole earth (28:23), he sees his own wisdom expressed in his creation. God later showcased his wisdom for Job when he took him on a cosmic tour (chs 38–41).
+
+@JOB.28.28
+  note:
+    28:28 fear of the Lord (Hebrew, ’adonay): In Job, this name for God appears only here, which might be one argument for understanding ch 28 as the narrator’s own poem.
+
+@JOB.29.1
+  note:
+    29:1–31:40 Job contrasts his former happiness, honor, and wealth (ch 29) with his loss of social dignity and divine friendship (ch 30). He concludes his speech with wide-ranging oaths of innocence (ch 31).
+
+@JOB.29.2
+  note:
+    29:2 Although elsewhere Job uses the Hebrew shamar to describe what he perceived as God’s oppressive surveillance (10:14; 13:27; 14:16), here it refers to God’s kindly care (“watch(es) over,” [[PSA.121.3-8]]).
+
+@JOB.29.7
+  note:
+    29:7 The city gate was a town’s administrative center (see [[RUT.4.1-2]], 11).
+
+@JOB.29.14
+  note:
+    29:14 Job described his righteousness in royal terms. A robe is a common biblical image for righteousness ([[PSA.132.9]]; [[ISA.59.17]]; [[ISA.61.10]]; [[ROM.13.14]]; [[REV.19.8]]).
+
+@JOB.29.16
+  note:
+    29:16 Job actively searched out and assisted strangers who needed help.
+
+@JOB.29.18
+  note:
+    29:18 after a long, good life (literally after I have counted my days like sand): Job thought the length of his years would signify God’s blessing, like the great number of Abraham’s offspring ([[GEN.15.5]]; [[GEN.32.12]]) or the abundance of Joseph’s supplies in Egypt ([[GEN.41.49]]).
+
+@JOB.29.25
+  note:
+    29:25 In the past, Job had comforted those who mourned (4:3-4). This verse is a prophetic mandate closely associated with the work of the Messiah ([[ISA.40.1]]; [[ISA.61.1-3]]; [[LUK.4.18-19]]; cp. [[2CO.1.3-4]]).
+
+@JOB.30.2-3
+  note:
+    30:2-3 In the past, the most honorable members of society spoke well of Job (29:11); now, the least honorable mocked him (30:1) and spit in his face (30:10). Cp. [[PSA.35.15]]; [[PSA.69.12]]; [[MRK.14.65]]; [[MRK.15.17-20]].
+
+@JOB.30.5-6
+  note:
+    30:5-6 live in frightening ravines, in caves and among the rocks: The wretched life of Job’s mockers resembled Israel’s situation under Midianite oppression ([[JDG.6.2]]), David’s life as he fled from Saul ([[1SA.22.1-2]]), and Elijah’s life as he awaited the Lord’s instruction ([[1KI.17.3-8]]).
+
+@JOB.30.9
+  note:
+    30:9 They taunt me! See also 17:6; cp. [[PSA.69.12]]; [[LAM.3.14]], 63.
+
+@JOB.30.10
+  note:
+    30:10 won’t come near me: See also 19:13-15; cp. [[PSA.88.8]]; [[PRO.19.7]]; [[MAT.26.56]]. • To spit in someone’s face was to display revulsion or contempt ([[DEU.25.9]]; [[ISA.50.6]]; [[MAT.26.67]]; [[MAT.27.30]]; [[MRK.14.65]]).
+
+@JOB.30.12-14
+  note:
+    30:12-14 The series of images presented here is drawn from a military advance against a fortified city. Job had already used this image for God’s attack on him (19:10-12). • The word translated traps might refer to siege ramps raised against a city’s walls.
+
+@JOB.30.15
+  note:
+    30:15 terror: See also 6:4; 7:14; cp. [[PSA.88.15]].
+
+@JOB.30.18
+  note:
+    30:18 God grabs . . . the collar of my coat: The Hebrew in this verse is difficult to translate; it could mean that Job feels like he is in a chokehold and is about to be thrown into the mud (cp. 30:19).
+
+@JOB.30.19
+  note:
+    30:19 dust and ashes: Earlier, Job was sitting “among the ashes” in anguish (2:8); later, he would “sit in dust and ashes to show . . . repentance” (42:6).
+
+@JOB.30.20-21
+  note:
+    30:20-21 you don’t answer: This was Job’s frequent complaint (9:16; 19:7; 23:2-9; 31:35), which God soon answered (38:1).
+
+@JOB.30.22
+  note:
+    30:22 Job felt tossed into the whirlwind and blown about like worthless straw or chaff (9:17; 21:18; 27:21; [[PSA.1.4]]; [[ISA.17.13]]).
+
+@JOB.30.28
+  note:
+    30:28 Before his testing began, Job had been respected in the public square (29:7-10, 21-25); he helped others who were in need (29:11-17).
+
+@JOB.30.29
+  note:
+    30:29 I am considered: Job might have been expressing what he thought of himself, how others viewed him, or both. • By claiming that he was a brother to jackals and a companion to owls, Job might have been describing himself as in the throes of lament ([[MIC.1.8]]). Jackals were associated with desolation or ruin (see [[PSA.63.10]]; [[ISA.13.22]]; [[ISA.34.13]]; [[ISA.35.7]]; [[JER.9.11]]; [[JER.10.22]]; [[JER.49.33]]; [[JER.51.37]]; [[LAM.5.18]]; [[EZK.13.4]]; [[MAL.1.3]]).
+
+@JOB.30.30
+  note:
+    30:30 The skin of a person who lived in comfortable circumstances was protected from the sun and wind; dark skin indicated physical and social decline ([[LAM.4.8]]; [[LAM.5.10]]).
+
+@JOB.31.1-40
+  note:
+    31:1-40 Job called down curses on himself if he were guilty of the accusations made against him. Except for his mention of idolatry (31:26-27), Job addressed his fidelity to God in terms of the second half of the Ten Commandments, summarized by the command to “love your neighbor as yourself” ([[LEV.19.18]]; [[ROM.13.9]]).31:1 Job’s covenant with his eyes included a self-cursing oath (cp. [[MAT.5.28-29]]). Perhaps lust of the eyes was at the head of Job’s list because the eye is the first instrument of sin ([[GEN.3.6]]). • To look with lust at a young woman violates the spirit of the seventh ([[DEU.5.18]], see [[MAT.5.27-28]]), and potentially the tenth ([[DEU.5.21]]), commandment.
+
+@JOB.31.5-8
+  note:
+    31:5-8 If Job had lied to anyone as part of a business deal, it would violate the eighth commandment ([[DEU.5.19]]); if it occurred in court, it would violate the ninth ([[DEU.5.20]]). This sin would merit fiery judgment ([[REV.21.8]]). • If Job lusted for what his eyes had seen, he would violate the tenth commandment ([[DEU.5.21]]). • then let someone else eat: This was a self-curse.
+
+@JOB.31.9-10
+  note:
+    31:9-10 Whether she seduced him or he waited for her (24:15-16), if Job lusted for his neighbor’s wife he would break the seventh ([[DEU.5.18]], [[MAT.5.27-28]]) and tenth ([[DEU.5.21]]) commandments. • serve: Literally grind for. This might refer to servitude ([[EXO.11.5]]) or to sexual intercourse.
+
+@JOB.31.11
+  note:
+    31:11 The Hebrew term zimmah (shameful sin) is associated with sexual crimes such as incest (“wicked act,” [[LEV.18.17]]), gang-rape (“terrible . . . crime,” [[JDG.20.6]]), and prostitution ([[EZK.23.49]]).
+
+@JOB.31.12
+  note:
+    31:12 The association of fire with hell or the grave is rare in the Old Testament (cp. [[DEU.32.22]]).
+
+@JOB.31.13-15
+  note:
+    31:13-15 unfair to . . . servants: This might refer to violations of the fourth commandment ([[DEU.5.12-15]]). • God created both me and my servants: Job extended the implications of being created in God’s image to the poor ([[PRO.14.31]]; [[PRO.22.2]]) and even to slaves.
+
+@JOB.31.21
+  note:
+    31:21 knowing the judges would take my side: Job was respected and regarded as a member of the elite class (29:7-10).
+
+@JOB.31.22-23
+  note:
+    31:22-23 If an arm was used in sinful action (31:21), having it torn from its socket would be a fitting punishment and better than facing God’s judgment (cp. [[MAT.5.28-30]]).
+
+@JOB.31.24
+  note:
+    31:24 Have I put my trust in . . . my gold: Job left the consequence of this oath unstated because the if-then pattern was now established (31:5-23). He rejected Eliphaz’s implied judgment (22:24-25; see [[PSA.52.7]]; [[PSA.62.10]]; [[1TI.6.10]], 17).
+
+@JOB.31.25
+  note:
+    31:25 gloated about my wealth: See [[DEU.8.17-18]]; cp. [[ISA.10.12-14]]; [[DAN.4.28-30]]; [[HOS.12.8]].
+
+@JOB.31.26-28
+  note:
+    31:26-28 Like adultery (cp. 31:1, 9-12), worshiping the sun and moon was a capital crime. Both were sins of the eye that enticed the heart, and both types of sin were tried before judges.31:26 Have I looked at the sun . . . or the moon: This oath denies violation (cp. [[JER.8.2]]; [[JER.44.17]]; [[EZK.8.16]]; [[ACT.7.43]]) of the first commandment ([[DEU.5.7]]; see [[DEU.4.19]]; [[DEU.17.2-7]]).
+
+@JOB.31.27
+  note:
+    31:27 secretly enticed in my heart: See 31:9. • throw kisses at them in worship: Cp. [[1KI.19.18]]; [[HOS.13.2]].
+
+@JOB.31.28
+  note:
+    31:28 In Israel, the judges (see 31:11) were to punish idol worship by execution ([[DEU.17.2-7]]). • Denying the God of heaven violated the first commandment ([[DEU.5.7]]).
+
+@JOB.31.29-30
+  note:
+    31:29-30 rejoiced when disaster struck my enemies: See [[PRO.24.17-18]]; cp. [[2SA.16.5-8]]. • Cursing anyone violated the spirit of the sixth commandment ([[DEU.5.17]]; see [[MAT.5.21-22]]). • It was against God’s will to ask for revenge ([[MAT.5.43-44]]; [[ROM.12.14]]; [[JAS.3.6-10]]; [[1PE.3.9]]).
+
+@JOB.31.31-32
+  note:
+    31:31-32 never turned away a stranger: The Old Testament values hospitality ([[GEN.18.1-13]]; [[GEN.19.2-3]]; [[JDG.19.20-21]]), and the New Testament commands it ([[MAT.25.35]]; [[ROM.12.13]]; [[1TI.3.2]]; [[HEB.13.2]]; [[1PE.4.9]]).
+
+@JOB.31.35
+  note:
+    31:35 sign my name: Job wanted to make the proceedings official (19:23-24).
+
+@JOB.31.36
+  note:
+    31:36 face the accusation proudly (literally carry it on my shoulder; cp. [[EXO.28.12]]; [[ISA.22.22]]): He would take full responsibility for his actions.
+
+@JOB.31.37
+  note:
+    31:37 A prince who had been wrongly accused had the right to come before his king to make an appeal.
+
+@JOB.31.38
+  note:
+    31:38 The land was the chief witness to crimes committed upon it (20:27; see [[GEN.4.10]]; cp. [[JAS.5.4]]).
+
+@JOB.31.40
+  note:
+    31:40 let thistles grow: Job’s curse on himself echoed God’s primal curse on Adam ([[GEN.3.17-18]]; cp. [[ISA.7.25]]; [[ZEP.2.9]]).
+
+@JOB.32.1
+  note:
+    32:1–37:24 Having completed three cycles of speeches between Job and his three friends, we now hear from a new voice. Elihu has not been previously introduced, but he is a young man who has listened to everything the others have said.32:1 Job’s three friends (see 2:11) failed to comfort him (6:14-30; 13:4; 16:2; 19:21; 42:10).
+
+@JOB.32.2
+  note:
+    32:2 the Buzite: Buz had connections with Aram ([[GEN.22.21]]) and Arabia ([[JER.25.23]]), as did Uz ([[JOB.1.1]]). • Elihu repeatedly stated that he was angry; he probably regarded his anger as righteous zeal ([[PSA.69.9]]).
+
+@JOB.32.4-7
+  note:
+    32:4-7 Elihu’s deference to elders followed a well-known principle (see also 12:12; 15:10; [[LEV.19.32]]; [[1TI.5.1]]; [[1PE.5.5]]).
+
+@JOB.32.8-9
+  note:
+    32:8-9 The spirit within people might not be the prophetic Spirit that Elihu later appeals to (33:14-15), as Eliphaz had done (4:12-17; cp. 32:18-20). This spirit might simply exist by virtue of creation (33:4; [[GEN.2.7]]; [[ACT.17.25]]).
+
+@JOB.32.15-16
+  note:
+    32:15-16 As translated, the phrase you sit there . . . you are silent is addressed to Job’s friends. An alternate translation is they sit there . . . they are silent, in which case Elihu is speaking to Job about his friends.
+
+@JOB.32.18-20
+  note:
+    32:18-20 The length of Elihu’s speech (32:1–37:24) demonstrates that he truly was full of pent-up words. • Elihu probably thought the spirit (Hebrew ruakh) within him was prophetic urgency (32:8, 19-20; [[PSA.39.3]]), but the reader might find him full of wind (Hebrew ruakh; see study note on [[JOB.15.2-3]]). • Like Zophar, Elihu must speak to find relief (cp. 20:2).
+
+@JOB.33.1
+  note:
+    33:1 Listen: Elihu begged to be heard (33:1; 34:2, 16), which is what Job had also sought (13:6).
+
+@JOB.33.5
+  note:
+    33:5 By inviting Job to make his case, Elihu acted as though he were God, or at least the arbiter that Job had been seeking (9:32-35).
+
+@JOB.33.7
+  note:
+    33:7 you don’t need to be afraid of me (literally my terror shall not make you afraid): God’s terrors (6:4; 7:14; 9:34; 13:21; 23:15) had been thrown in Job’s face by Eliphaz (15:21, 24; 22:10), Bildad (18:11, 14), and Zophar (20:25). • Elihu promised not to come down hard on Job, but later he broke his word (34:7-9, 33-37).
+
+@JOB.33.9
+  note:
+    33:9 You said: Job claimed to be pure and without sin, using various terms (9:21; 10:6-7; 11:4; 13:23-24; 15:14-16; 16:17; 31:1-40).
+
+@JOB.33.11
+  note:
+    33:11 Job frequently complained about God’s surveillance (7:20; 10:14; 13:27); he wanted relief from having his every move scrutinized (14:16; 29:2).
+
+@JOB.33.13
+  note:
+    33:13 Job’s central complaint was that God does not respond (9:16; 19:7; 23:2-7).
+
+@JOB.33.15
+  note:
+    33:15 He speaks in dreams: See, e.g., [[GEN.15.12]]; [[GEN.20.3]]; [[GEN.31.24]]; [[GEN.40.1-41.36]]; [[DAN.2.1-45]]; [[JOL.2.28]]; [[ACT.16.9-10]].
+
+@JOB.33.18
+  note:
+    33:18 from crossing over the river of death: This phrase may also be translated from passing [i.e., dying] by the sword. Both translations fit the context (cp. 36:12).
+
+@JOB.33.22
+  note:
+    33:22 angels of death wait for them: Cp. [[EXO.12.23]]; [[2SA.24.16]]; [[1CO.10.10]].
+
+@JOB.33.23
+  note:
+    33:23 An angel from heaven would intercede, taking the role of the mediator Job longed for (see 5:1; 9:33-34; 16:18-21).
+
+@JOB.33.24
+  note:
+    33:24 The ransom is ultimately found in Christ ([[MAT.20.28]]; [[ROM.3.24-25]]; [[1TI.2.6]]; [[1PE.1.18-19]]).
+
+@JOB.33.26
+  note:
+    33:26 God will receive him with joy: Cp. [[NUM.6.24-26]]; [[PSA.67.1]]; [[ACT.2.28]]; [[JUD.1.24]].
+
+@JOB.33.32
+  note:
+    33:32 For Elihu to say that he was anxious to see Job justified sounds ironic; he had entered the discussion in the first place “because Job refused to admit that he had sinned” (32:1-5).
+
+@JOB.34.3-4
+  note:
+    34:3-4 ear tests . . . mouth distinguishes: Elihu echoed Job’s earlier complaint about the other counselors’ weak argument that “wisdom belongs to the aged” (12:11-12; see 6:30; [[HEB.5.14]]).
+
+@JOB.34.5-6
+  note:
+    34:5-6 Job had claimed to be innocent: See 9:20-21; 13:18; 27:6.
+
+@JOB.34.6
+  note:
+    34:6 Eliphaz had accused Job of being a liar (15:5), fulfilling Job’s earlier worry (6:28-29). • My suffering (literally My arrow): For the link with the Lord’s arrows, see 6:4; 16:13; [[JER.10.19]]; [[JER.15.18]]; [[JER.30.12]], 15; [[LAM.3.12]]; [[MIC.1.9]]; [[NAM.3.19]].
+
+@JOB.34.9
+  note:
+    34:9 Elihu later repeated this accusation (35:3; cp. [[PSA.73.13]]; [[ZEP.1.12]]; [[MAL.3.14]]), but he misrepresented Job’s words ([[JOB.9.22-23]]; [[JOB.21.15]]). Job had actually condemned those who held this view (21:14-16).
+
+@JOB.34.10-15
+  note:
+    34:10-15 The passage attaches three ideas to the truth that God can do no wrong (34:10, 12): (1) God pays back all people according to their behavior (34:11); (2) as the Creator, God is not answerable to anyone (34:13); and (3) every living being depends upon God for its existence, and God can withdraw that gift without doing anything wrong (34:14-15; cp. [[ROM.9.19-29]]).
+
+@JOB.34.11
+  note:
+    34:11 according to their deeds: Cp. [[PSA.62.12]]; [[PRO.24.12]]; [[JER.32.19]]; [[EZK.33.20]]; [[MAT.16.27]]; [[ROM.2.6]]; [[GAL.6.7-8]]; [[1PE.1.17]]. The ultimate harvest will take place at the end of time ([[2CO.5.10]]; [[REV.2.23]]; [[REV.22.12]]).
+
+@JOB.34.17
+  note:
+    34:17 The implied answer was that God could not govern if he hated justice (cp. [[ROM.3.4-7]]; [[ROM.7.7]], 13; 9:14; [[GAL.2.17]]; [[GAL.6.14]]). • Later, God also asked if Job was going to condemn the almighty judge ([[JOB.40.8]]).
+
+@JOB.34.19
+  note:
+    34:19 doesn’t care how great a person may be: Impartiality flows from God’s justice ([[ACT.10.34]]; [[ROM.2.11]]; [[GAL.2.6]]; [[EPH.6.9]]; [[COL.3.25]]; [[1PE.1.17]]).
+
+@JOB.34.22
+  note:
+    34:22 The wicked might try to hide in darkness ([[JER.23.24]]), but they will fail ([[PSA.139.11-12]]; cp. [[AMO.9.2-3]]). God brings everything to light ([[1CO.4.5]]).
+
+@JOB.34.23
+  note:
+    34:23 We don’t set the time: Elihu rejected Job’s wish for a quick (21:19), published time of judgment (24:1).
+
+@JOB.34.24
+  note:
+    34:24 God knows everything without asking anyone (34:25). • sets up others in their place: [[DAN.2.21]]; [[DAN.5.28-30]].
+
+@JOB.34.26
+  note:
+    34:26 When God renders justice openly, it leads to proper fear among the wicked ([[DEU.21.21]]; [[1TI.5.20]]) and to public rejoicing among the righteous (cp. [[EXO.14.30-31]]).
+
+@JOB.34.31
+  note:
+    34:31 Why don’t people say? Elihu was indirectly asking, “Job, why won’t you admit it?”
+
+@JOB.34.36
+  note:
+    34:36 deserve the maximum penalty: Zophar had also said that Job was being punished less than he deserved (11:6).
+
+@JOB.35.4-8
+  note:
+    35:4-8 Elihu attempted to answer his own question (35:2), but his answer did not add to what Zophar (11:8-9), Eliphaz (22:12), Bildad (25:5-6), and Job (9:8-10) had already said. Elihu failed to recognize that all sin wrongs God ([[GEN.39.9]]; [[MAT.25.41-46]]; cp. [[PRO.19.17]]).
+
+@JOB.35.15-16
+  note:
+    35:15-16 Elihu echoed and then rejected Job’s words (9:24; 12:6-10; 21:7-15, 17).
+
+@JOB.35.16
+  note:
+    35:16 Elihu echoed his earlier accusation (34:35); later, God would agree (38:2).
+
+@JOB.36.4
+  note:
+    36:4 I am a man of great knowledge (literally one who is perfect in knowledge is with you): Elihu was probably claiming to be completely sincere or saying that his logic was flawless.
+
+@JOB.36.7
+  note:
+    36:7 The biblical principle that God never takes his eyes off the innocent ([[2CH.16.9]]; [[PSA.33.18]]; [[PSA.34.15]]; [[1PE.3.12]]) answered Job’s frustration about divine surveillance ([[JOB.7.17-21]]).
+
+@JOB.36.11
+  note:
+    36:11 If they listen and obey God, they will be blessed: This is a valid biblical principle of repentance (see 11:13-19; 22:21-25; [[DEU.4.30]]; [[JER.7.23]]; [[JER.26.13]]).
+
+@JOB.36.12
+  note:
+    36:12 dying from lack of understanding: See also 4:21; [[PRO.5.23]]; [[PRO.10.21]].
+
+@JOB.36.31
+  note:
+    36:31 The Hebrew yadin can mean he governs or he nourishes, which parallels food in abundance (38:26; [[PSA.65.9-13]]; [[PSA.104.13-15]], 27-28). The more common meaning for yadin is “judge,” which would mean that God does all things to bless his people and judge his enemies ([[JOB.37.11-13]]; [[JOB.38.22-23]]; see [[GEN.6.17]]; [[GEN.19.24]]; [[EXO.9.23-25]]; [[JOS.10.11-14]]; [[1SA.12.18]]).
+
+@JOB.37.2
+  note:
+    37:2 The Old Testament often associates thunder with God’s voice (36:29, 33; 37:5; 38:1; [[EXO.19.16-19]]; [[PSA.104.7]]).
+
+@JOB.37.7
+  note:
+    37:7 everyone stops working . . . watch his power: The ending of the agricultural work season gave people time to meditate on God’s providential control.
+
+@JOB.37.13
+  note:
+    37:13 The same act by God can serve more than one function, such as storms that both destroy enemies and give God’s people victory (Josh 10; Judg 4; [[1SA.7.10-11]]; [[PSA.18.7-15]]; [[PSA.105.32-33]]).
+
+@JOB.37.17
+  note:
+    37:17 The hot south wind caused the sweltering conditions.
+
+@JOB.37.20
+  note:
+    37:20 speak when they are confused? Or speak without being swallowed up? Punishment as severe as death might result from contesting God’s judgment (cp. 13:14).
+
+@JOB.37.22
+  note:
+    37:22 the mountain of God (Hebrew from Zaphon): In the literature of the ancient city of Ugarit, Zaphon was the northern mountainous abode of Baal; here it figuratively refers to God’s lofty home in the heavens (see [[ISA.14.13-14]]).
+
+@JOB.37.23
+  note:
+    37:23 cannot imagine the power of the Almighty: Cp. 11:7; 26:14; [[ROM.11.33]]; [[1TI.6.16]]. • he is just and righteous: Cp. [[JOB.9.4]], 19; 12:13; [[PSA.62.11]]; [[PSA.66.3]]; [[PSA.93.1]]; [[PSA.99.4]].
+
+@JOB.38.1
+  note:
+    38:1–42:6 Finally, the Lord answered Job. In this final section, the Lord challenges Job’s overreaching self-defense with a display of his works that remind Job of God’s transcendent greatness.38:1–40:5 God challenges Job, who acknowledges his inability to judge the moral world by demonstrating his ignorance of the natural world’s cosmic (38:4-21) and meteorological elements (38:22-38), animals, and birds (38:39–39:30).38:1-3 God challenged Job from out of the whirlwind. The Old Testament commonly associates storms with God’s presence ([[2KI.2.1]], 11; [[EZK.1.4]]; [[NAM.1.3]]). Job finally had an audience with God ([[JOB.13.22-23]]).
+
+@JOB.38.2
+  note:
+    38:2 questions my wisdom: God’s accusation sounds like a charge made by Eliphaz (15:2) and Elihu (34:35; 35:16) to which Job eventually admitted guilt (42:3).
+
+@JOB.38.7
+  note:
+    38:7 The morning stars are personified in parallel construction with the angels (1:6; 2:1).
+
+@JOB.38.10-11
+  note:
+    38:10-11 locked it behind barred gates: The sea is depicted as a dangerous creature kept under control.
+
+@JOB.38.14
+  note:
+    38:14 it is robed in brilliant colors: The rising sun brings out the colors, shapes, and textures of things.
+
+@JOB.38.21
+  note:
+    38:21 you were born before it was all created: Cp. [[PRO.8.25]]. This sarcasm resembles that of Eliphaz ([[JOB.15.7]]).
+
+@JOB.38.22-23
+  note:
+    38:22-23 Snow and hail are kept in divine storehouses such as those for the deep seas and winds ([[PSA.33.7]]; [[PSA.135.7]]; [[JER.10.13]]; [[JER.51.16]]). God uses these elements as weapons ([[JOB.36.32]]; [[ISA.30.30]]; [[EZK.13.11-13]]; [[REV.16.21]]) in the storms he sends on the day of battle and war (e.g., [[JOS.10.11]]; [[JDG.5.20-21]]; [[1SA.7.10]]).
+
+@JOB.38.24-27
+  note:
+    38:24-27 The east wind blows off the desert to scorch crops ([[GEN.41.6]], 23, 27; [[JER.4.11]]; [[JON.4.8]]) and dry up seas ([[EXO.14.21]]; [[ISA.11.15]]). It is an arid contrast to the torrents of rain that cause flooding. • Beneficial rain to satisfy the parched ground ([[PSA.104.10-11]]; [[PSA.107.35]]; [[ISA.35.7]]; [[ISA.58.11]]) stands in contrast to both scorching winds ([[JOB.38.24]]) and flooding rains (38:25).
+
+@JOB.38.36
+  note:
+    38:36 heart . . . mind: These words can also be translated ibis . . . rooster. The Egyptians thought the ibis was wise about the flooding of the Nile, the most important seasonal event in Egypt; and Israel’s rabbis thought the rooster could forecast rain or that its crow distinguished day from night. The idea would then be Who taught the ibis and the rooster? See also [[PSA.51.6]]; [[PRO.2.6]]; [[JAS.1.5]], 17.
+
+@JOB.39.5-7
+  note:
+    39:5-7 wild donkey . . . hates (literally scorns) the noise of the city: This is the first in a series of animals that scorn others who are their inferiors in some way (cp. 39:18, 22; 41:29). These images illustrate how God scorns the opposition of a man like Job (see [[PSA.2.4]]).
+
+@JOB.39.9-12
+  note:
+    39:9-12 Now extinct and already rare by Moses’ time, the wild ox was the most powerful land animal in early Canaan. This Old Testament symbol of strength ([[NUM.23.22]]; [[NUM.24.8]]; [[DEU.33.17]]; [[PSA.29.6]]; [[PSA.92.10]]) was never tamed (cp. [[GEN.1.28]]; [[GEN.9.2]]; [[PSA.8.5-6]]).
+
+@JOB.39.13-18
+  note:
+    39:13-18 In the ancient Near East, the ostrich had a reputation as a bird that God had deprived of wisdom.
+
+@JOB.39.14-16
+  note:
+    39:14-16 The ostrich is a symbol of neglect for her young ([[LAM.4.3]]) because she (1) lays her eggs on top of the earth; (2) appears to leave her eggs to die when a predator approaches them (although she is probably attempting to lure the predator away from the nest); and (3) lays her eggs with several other hens in one nest, so most of the eggs are not her own.
+
+@JOB.39.18
+  note:
+    39:18 passes (literally scorns) the swiftest horse with its rider: See 39:7, 22; 41:29.
+
+@JOB.39.24
+  note:
+    39:24 The ram’s horn was sounded in combat to call for the charge ([[JOS.6.4-6]]).
+
+@JOB.39.30
+  note:
+    39:30 Where there’s a carcass, there you’ll find it—feeding on the remains ([[EZK.39.17-19]]; [[MAT.24.28]]; [[LUK.17.37]]).
+
+@JOB.40.1-2
+  note:
+    40:1-2 The Greek Old Testament omits this conclusion to God’s first speech.
+
+@JOB.40.3-5
+  note:
+    40:3-5 Job’s brief and humble response does not acknowledge guilt, but it does admit his insignificance (40:4). He had previously thought that he could approach God like a prince (31:37) or even cross-examine him (13:22-23).
+
+@JOB.40.4
+  note:
+    40:4 I am nothing (cp. 42:6): Job was not repenting from sin; like Abraham, he recognized his unworthiness ([[GEN.18.27]]). • Job had asked his comforters to cover their mouth to acknowledge shock (21:5); here he does so himself in reaction to his own rash words.
+
+@JOB.40.5
+  note:
+    40:5 Job had nothing more to say; he had no further charges against God, nor would he make a rebuttal.
+
+@JOB.40.6-7
+  note:
+    40:6-7 The Lord repeated his earlier challenge (see 38:1-3).
+
+@JOB.40.8
+  note:
+    40:8 Job’s words (10:7; 27:2; 31:35-37) had angered Elihu (32:2; 34:5); now God himself challenged them.
+
+@JOB.40.11-12
+  note:
+    40:11-12 Job could not do God’s work of humbling the proud ([[ISA.2.11-12]], 17; [[JAS.4.6]]; [[1PE.5.5-6]]) apart from God’s authority ([[MAL.4.3]]; [[ROM.16.20]]).
+
+@JOB.40.15-24
+  note:
+    40:15-24 Following a list of natural animals (39:1-30), God described Behemoth (40:15-24) and Leviathan (41:1-34) as creatures that man cannot tame. Job couldn’t tame the wild donkey or ox (39:5-12), let alone Behemoth and Leviathan (40:15-24), but God created them and could control them, and Job had to acknowledge it (41:2). • Here Behemoth seems to be a natural creature: (1) It is an animal that God made, just as he made Job (40:15); (2) it is not a dreadful predator but eats grass like an ox (40:15); and (3) it is in a poem describing God’s creation of the natural order, rather than in a mythological story of the world’s formation. Most commentators identify Behemoth with the hippopotamus, a huge, grass-eating animal (40:15-19) that lies in the river among the lotus plants and reeds (40:21). Like the wild ox, Behemoth is powerful (40:16-18, 24; 39:11), yet is essentially peaceful (40:20-23).
+
+@JOB.41.1
+  note:
+    41:1 Unlike the peaceful Behemoth (40:15-24), Leviathan was menacing (see also 3:8; [[PSA.74.14]]; [[PSA.104.26]]; [[ISA.27.1]]). Most commentators identify Leviathan with the crocodile, with its terrible jaws ([[JOB.41.14]]) and armored hide (41:15-17, 23), thrashing the water (41:31-32). But Leviathan is a fire-breathing dragon (41:18-21) that wraps its coils around the sun to cause an eclipse (3:8-9). The background for Leviathan is the seven-headed sea monster that represents chaos in ancient Near Eastern mythology. In the biblical record, this unruly maritime monster is a frequent biblical image for chaos and wickedness, whose head the Lord crushes ([[PSA.74.14]]; [[ISA.27.1]]; cp. [[JOB.9.13]]; [[JOB.26.12]]; [[PSA.89.9-10]]; [[ISA.30.7]]; [[ISA.51.9]]). Later in the Bible, Satan is linked to the ancient serpent (Gen 3) and unruly dragon ([[REV.12.9]]; [[REV.20.2]]), whose head Christ and his followers crush ([[ROM.16.20]]).
+
+@JOB.42.1-6
+  note:
+    42:1-6 Job understood the message of God’s speeches: I know that you can do anything. Nothing is too hard for God ([[GEN.18.14]]; [[JER.32.17]]; [[MAT.19.26]]) and nothing can stop his plan ([[JOB.23.13]]; [[ISA.14.27]]; [[ISA.46.10]]). Job realized how unlike God he was.
+
+@JOB.42.5
+  note:
+    42:5 now I have seen you: Up to this point, Job had not seen God (see 23:8); now, like Isaiah, he had been in God’s presence and was overwhelmed by God’s holiness ([[ISA.6.1]]).
+
+@JOB.42.7
+  note:
+    42:7 Eliphaz the Temanite was the spokesman for the friends, which probably indicates his seniority. Eliphaz had falsely implied that his advice originated in prophetic visions (4:12-16); now God did speak to him, but not to affirm his message. • Unlike his three friends (cp. 13:7-10), Job had spoken accurately about God. Job’s blunt questions were better suited to arriving at the truth about God than the friends’ superficial orthodox doctrine.
+
+@JOB.42.8-9
+  note:
+    42:8-9 The Lord made Job the mediator that Job had hoped to find for himself (9:33; 16:19-21; 19:25) and that Elihu desired to be (32:1–37:24). • go to my servant Job: God wanted Job’s friends to be reconciled with Job before they presented their offerings ([[MAT.5.23-24]]). • My servant Job will pray for you; he had also prayed for his children (1:5; cp. [[JAS.5.16]]; [[1JN.5.16]]). • When the Lord accepted Job’s prayer, it ironically fulfilled Eliphaz’s promise ([[JOB.22.26-30]]).
+
+@JOB.42.10
+  note:
+    42:10 Job’s fortunes probably included his health (42:16-17). God created humans in order to bless them, not curse them.
+
+@JOB.42.11
+  note:
+    42:11 Although Job was restored, he still needed to be consoled and comforted for the loss of his children. Following Job’s own earlier practice (4:4; 16:5), his family and former friends took up where the three other friends left off (2:11; cp. [[2CO.7.6]]). • The gift of money was not so much charity to provide a financial basis for Job’s restored fortune as it was to honor and seek the favor of an influential man (e.g., [[PRO.18.16]]), and perhaps even to assuage disfavor (e.g., [[GEN.32.20]]; [[GEN.33.10]]; [[GEN.43.11]]; [[1SA.25.27]]). • A gold ring was worn in a woman’s nose ([[GEN.24.47]]; [[PRO.11.22]]; [[ISA.3.21]]) or on the ears of either men or women ([[GEN.35.4]]; [[EXO.32.2-3]]; [[JDG.8.24]]).
+
+@JOB.42.12
+  note:
+    42:12 When God blessed Job, it ironically fulfilled Bildad’s promise (8:7).
+
+@JOB.42.14
+  note:
+    42:14 The beautiful names of Job’s new daughters spoke of Job’s renewed and pleasant good fortunes. • Jemimah means “dove” (see [[SNG.2.14]]). • Keziah means “cassia” or “cinnamon flower” (see [[PSA.45.8]]). • Keren-happuch means “horn of antimony,” which refers to a lustrous container for cosmetics.
+
+@JOB.42.15
+  note:
+    42:15 their father put them into his will: Daughters normally inherited only when there were no male heirs (Num 27; 36). Perhaps Job’s unusual action expressed his superabundant prosperity; only a wealthy man could afford to pass some of his wealth to the families into which his daughters would marry.
+
+@JOB.42.16
+  note:
+    42:16 140 years was twice the normal life span ([[PSA.90.10]]). If the analogy of double restoration holds ([[JOB.42.10]]), Job might have been 70 already and then lived another 140 years. A life span of 210 years would not be out of keeping with the patriarchal setting of the book (see [[GEN.25.7]]; [[GEN.35.28]]; [[GEN.47.28]]; [[GEN.50.26]]; [[DEU.34.7]]; [[JOS.24.29]]). • living to see four generations of his children and grandchildren: Job’s blessing extended to watching his multigenerational family grow ([[GEN.50.23]]; [[PSA.128.6]]).
+
+@JOB.42.17
+  note:
+    42:17 Like Abraham and Isaac, who also died at a ripe old age ([[GEN.25.8]]; [[GEN.35.29]]), Job lived a long, full life, fulfilling Eliphaz’s promise ([[JOB.5.26]]), which was based on God’s general promise ([[DEU.6.2]]; [[PSA.91.16]]). • At the end of the book, the Greek Old Testament adds a note declaring that Job will rise from the dead at the resurrection. It goes on to provide information about where and when Job and his descendants lived.

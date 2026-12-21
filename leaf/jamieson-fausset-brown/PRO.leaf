@@ -1,0 +1,4140 @@
+# Source: Jamieson-Fausset-Brown Bible Commentary (Proverbs)
+# Upstream: https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json
+# License: Public Domain (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Jamieson-Fausset-Brown Bible Commentary — Proverbs"
+v11n eng
+by source:jamieson-fausset-brown
+
+@PRO
+  note: #introduction
+    THE NATURE AND USE OF PROVERBS.--A proverb is a pithy sentence, concisely expressing some well-established truth susceptible of various illustrations and applications. The word is of Latin derivation, literally meaning for a word, speech, or discourse; that is, one expression for many. The Hebrew word for "proverb" (mashal) means a "comparison." Many suppose it was used, because the form or matter of the proverb, or both, involved the idea of comparison. Most of the proverbs are in couplets or triplets, or some modifications of them, the members of which correspond in structure and length, as if arranged to be compared one with another. They illustrate the varieties of parallelism, a distinguishing feature of Hebrew poetry. Compare Introduction to Poetical Books. Many also clearly involve the idea of comparison in the sentiments expressed (compare [[PRO.12.1-10]]; [[PRO.25.10-15]]; [[PRO.26.1-9]]). Sometimes, however, the designed omission of one member of the comparison, exercising the reader's sagacity or study for its supply, presents the proverb as a "riddle" or "dark saying" (compare [[PRO.30.15-33]]; [[PRO.1.6]]; [[PSA.49.4]]). The sententious form of expression, which thus became a marked feature of the proverbial style, was also adopted for continuous discourse, even when not always preserving traces of comparison, either in form or matter (compare [[PRO.1.1-9.18]]). In Eze 17:1; Eze 24:3, we find the same word properly translated "parable," to designate an illustrative discourse. Then the Greek translators have used a word, parabola ("parable"), which the gospel writers (except John) employ for our Lord's discourses of the same character, and which also seems to involve the idea of comparison, though that may not be its primary meaning. It might seem, therefore, that the proverbial and parabolic styles of writing were originally and essentially the same. The proverb is a "concentrated parable, and the parable an extension of the proverb by a full illustration." The proverb is thus the moral or theme of a parable, which sometimes precedes it, as in [[MAT.19.30]] (compare [[PRO.20.1]]); or succeeds it, as in [[MAT.22.1-16]]; [[LUK.15.1-10]]. The style being poetical, and adapted to the expression of a high order of poetical sentiment, such as prophecy, we find the same term used to designate such compositions (compare [[NUM.23.7]]; [[MIC.2.4]]; [[HAB.2.6]]).
+
+    Though the Hebrews used the same term for proverb and parable, the Greek employs two, though the sacred writers have not always appeared to recognize a distinction. The term for proverb is, paroimia, which the Greek translators employ for the title of this book, evidently with special reference to the later definition of a proverb, as a trite, sententious form of speech, which appears to be the best meaning of the term. John uses the same term to designate our Saviour's instructions, in view of their characteristic obscurity (compare [[PRO.16.25-29]], Greek), and even for his illustrative discourses ([[PRO.10.6]]), whose sense was not at once obvious to all his hearers. This form of instruction was well adapted to aid the learner. The parallel structure of sentences, the repetition, contrast, or comparison of thought, were all calculated to facilitate the efforts of memory; and precepts of practical wisdom which, extended into logical discourses, might have failed to make abiding impressions by reason of their length or complicated character, were thus compressed into pithy, and, for the most part, very plain statements. Such a mode of instruction has distinguished the written or traditional literature of all nations, and was, and still is, peculiarly current in the East.
+
+    In this book, however, we are supplied with a proverbial wisdom commended by the seal of divine inspiration. God has condescended to become our teacher on the practical affairs belonging to all the relations of life. He has adapted His instruction to the plain and unlettered, and presented, in this striking and impressive method, the great principles of duty to Him and to our fellow men. To the prime motive of all right conduct, the fear of God, are added all lawful and subordinate incentives, such as honor, interest, love, fear, and natural affection. Besides the terror excited by an apprehension of God's justly provoked judgments, we are warned against evil-doing by the exhibition of the inevitable temporal results of impiety, injustice, profligacy, idleness, laziness, indolence, drunkenness, and debauchery. To the rewards of true piety which follow in eternity, are promised the peace, security, love, and approbation of the good, and the comforts of a clear conscience, which render this life truly happy.
+
+    INSPIRATION AND AUTHORSHIP.--With no important exception, Jewish and Christian writers have received this book as the inspired production of Solomon. It is the first book of the Bible prefaced by the name of the author. The New Testament abounds with citations from the Proverbs. Its intrinsic excellence commends it to us as the production of a higher authority than the apocryphal writings, such as Wisdom or Ecclesiasticus. Solomon lived five hundred years before the "seven wise men" of Greece, and seven hundred before the age of Socrates, Plato, and Aristotle. It is thus very evident, whatever theory of his sources of knowledge be adopted, that he did not draw upon any heathen repositories with which we are acquainted. It is far more probable, that by the various migrations, captivities, and dispersions of the Jews, heathen philosophers drew from this inspired fountain many of those streams which continue to refresh mankind amid the otherwise barren and parched deserts of profane literature.
+
+    As, however, the Psalms are ascribed to David, because he was the leading author, so the ascription of this book to Solomon is entirely consistent with the titles of the thirtieth and thirty-first chapters, which assign those chapters to Agur and Lemuel respectively. Of these persons we know nothing. This is not the place for discussing the various speculations respecting them. By a slight change of reading some propose to translate [[PRO.30.1]] : "The words of Agur, the son of her who was obeyed Massa," that is, "the queen of Massa"; and [[PRO.31.1]] : "The words of Lemuel, king of Massa"; but to this the earliest versions are contradictory, and nothing other than the strongest exegetical necessity ought to be allowed to justify a departure from a well-established reading and version when nothing useful to our knowledge is gained. It is better to confess ignorance than indulge in useless conjectures.
+
+    It is probable that out of the "three thousand proverbs" ([[1KI.4.32]]) which Solomon spoke, he selected and edited [[PRO.1.1-24.34]] during his life. [[PRO.25.1-29.27]] were also of his production, and copied out in the days of Hezekiah, by his "men," perhaps the prophets Isaiah, Hosea, and Micah. Such a work was evidently in the spirit of this pious monarch, who set his heart so fully on a reformation of God's worship. Learned men have endeavored to establish the theory that Solomon himself was only a collector; or that the other parts of the book, as these chapters, were also selections by later hands; but the reasons adduced to maintain these views have never appeared so satisfactory as to change the usual opinions on the subject, which have the sanction of the most ancient and reliable authorities.
+
+    DIVISIONS OF THE BOOK.--Such a work is, of course, not susceptible of any logical analysis. There are, however, some well-defined marks of division, so that very generally the book is divided into five or six parts.
+
+    1. The first contains nine chapters, in which are discussed and enforced by illustration, admonition, and encouragement the principles and blessings of wisdom, and the pernicious schemes and practices of sinful persons. These chapters are introductory. With few specimens of the proper proverb, they are distinguished by its conciseness and terseness. The sentences follow very strictly the form of parallelism, and generally of the synonymous species, only forty of the synthetic and four ([[PRO.3.32-35]]) of the antithetic appearing. The style is ornate, the figures bolder and fuller, and the illustrations more striking and extended.
+
+    2. The antithetic and synthetic parallelism to the exclusion of the synonymous distinguish [[PRO.10.1-22.16]], and the verses are entirely unconnected, each containing a complete sense in itself.
+
+    3. [[PRO.22.16-24.34]] present a series of admonitions as if addressed to a pupil, and generally each topic occupies two or more verses.
+
+    4. [[PRO.25.1-29.27]] are entitled to be regarded as a distinct portion, for the reason given above as to its origin. The style is very much mixed; of the peculiarities, compare parts two and three.
+
+    5. [[PRO.30.1-33]] is peculiar not only for its authorship, but as a specimen of the kind of proverb which has been described as "dark sayings" or "riddles."
+
+    6. To a few pregnant but concise admonitions, suitable for a king, is added a most inimitable portraiture of female character. In both parts five and six the distinctive peculiarity of the original proverbial style gives place to the modifications already mentioned as marking a later composition, though both retain the concise and nervous method of stating truth, equally valuable for its deep impression and permanent retention by the memory.
+
+    Next: Proverbs Chapter 1
+
+@PRO.1.2
+  note:
+    To know . . . instruction--literally, "for knowing," that is, such is the design of these writings.
+
+    wisdom--or the use of the best means for the best ends, is generally employed in this book for true piety.
+
+    instruction--discipline, by which men are trained.
+
+    to perceive--literally, "for perceiving," the design (as above)
+
+    understanding--that is, words which enable one to discern good and evil.
+
+@PRO.1.3
+  note:
+    To receive . . . of wisdom--For receiving that discipline which discretion imparts. The Hebrew for "wisdom" differs from that of [[PRO.1.2]], and denotes rather discreet counsel. Compare the opposite traits of the fool ([[PRO.16.22]]).
+
+    justice . . . equity--all the attributes of one upright in all his relations to God and man.
+
+@PRO.1.4
+  note:
+    simple--one easily led to good or evil; so the parallel.
+
+    young man--one inexperienced.
+
+    subtilty--or prudence ([[PRO.3.21]]; [[PRO.5.21]]).
+
+    discretion--literally, "device," both qualities, either good or bad, according to their use. Here good, as they imply wariness by which to escape evil and find good.
+
+@PRO.1.5
+  note:
+    Such writings the wise, who pursue right ends by right means, will value.
+
+    learning--not the act, but matter of it.
+
+    wise counsels--or the art and principles of governing.
+
+@PRO.1.6
+  note:
+    To understand--so as to . . . such will be the result.
+
+    interpretation--(Compare Margin).
+
+    words of the wise--(Compare [[PRO.1.2]]).
+
+    dark sayings--(Compare [[PSA.49.4]]; [[JHN.16.25]]; and see Introduction, Part I).
+
+@PRO.1.7
+  note:
+    The fear of the Lord--the principle of true piety (compare [[PRO.2.5]]; [[PRO.14.26-27]]; [[JOB.28.28]]; [[PSA.34.11]]; [[PSA.111.10]]; [[ACT.9.31]]).
+
+    beginning--first part, foundation.
+
+    fools--the stupid and indifferent to God's character and government; hence the wicked.
+
+@PRO.1.8
+  note:
+    My son--This paternal form denotes a tender regard for the reader. Filial sentiments rank next to piety towards God, and ensure most distinguished rewards (compare [[PRO.6.20]]; [[EPH.6.2-3]]).
+
+@PRO.1.9
+  note:
+    On the figures of [[PRO.1.9]], compare [[GEN.41.42]]; [[SNG.1.10]]; [[SNG.4.9]].
+
+@PRO.1.10
+  note:
+    A solemn warning against temptation.
+
+    entice--literally, "open the way."
+
+    consent . . . not--Sin is in consenting or yielding to temptation, not in being tempted.
+
+@PRO.1.11
+  note:
+    Murder and robbery are given as specific illustrations.
+
+    lay wait . . . lurk privily--express an effort and hope for successful concealment.
+
+    swallow . . . grave--utterly destroy the victim and traces of the crime ([[NUM.16.33]]; [[PSA.55.15]]). Abundant rewards of villainy are promised as the fruits of this easy and safe course.
+
+@PRO.1.15
+  note:
+    The society of the wicked (way or path) is dangerous. Avoid the beginnings of sin ([[PRO.4.14]]; [[PSA.1.1]]; [[PSA.119.101]]).
+
+@PRO.1.17
+  note:
+    Men warned ought to escape danger as birds instinctively avoid visibly spread nets. But stupid sinners rush to their own ruin ([[PSA.9.16]]), and, greedy of gain, succeed in the very schemes which destroy them ([[1TI.6.10]]), not only failing to catch others, but procuring their own destruction.
+
+@PRO.1.20
+  note:
+    Some interpreters regard this address as the language of the Son of God under the name of Wisdom (compare [[LUK.11.49]]). Others think that wisdom, as the divine attribute specially employed in acts of counsel and admonition, is here personified, and represents God. In either case the address is a most solemn and divine admonition, whose matter and spirit are eminently evangelical and impressive (see on [[PRO.8.1]]).
+
+    Wisdom--literally, "Wisdoms," the plural used either because of the unusual sense, or as indicative of the great excellency of wisdom (compare [[PRO.9.1]]).
+
+    streets--or most public places, not secretly.
+
+@PRO.1.21
+  note:
+    The publicity further indicated by terms designating places of most common resort.
+
+@PRO.1.22
+  note:
+    simple ones--(Compare [[PRO.1.4]]).
+
+    simplicity--implying ignorance.
+
+    scorners-- ([[PSA.1.1]]) --who despise, as well as reject, truth.
+
+    fools--Though a different word is used from that of [[PRO.1.7]], yet it is of the same meaning.
+
+@PRO.1.23
+  note:
+    reproof--implying conviction deserving it (compare [[JHN.16.8]], Margin).
+
+    pour out--abundantly impart.
+
+    my spirit--whether of wisdom personified, or of Christ, a divine agent.
+
+@PRO.1.24
+  note:
+    stretched . . . hand--Earnestness, especially in beseeching, is denoted by the figure (compare [[JOB.11.13]]; [[PSA.68.31]]; [[PSA.88.9]]).
+
+@PRO.1.25
+  note:
+    set at naught--rejected as of no value.
+
+    would none of--literally, "were not willing or inclined to it."
+
+@PRO.1.26
+  note:
+    In their extreme distress He will not only refuse help, but aggravate it by derision.
+
+@PRO.1.27
+  note:
+    fear--the object of it.
+
+    desolation--literally, "a tumultuous noise," denoting their utter confusion.
+
+    destruction--or calamity ([[PRO.1.26]]) compared to a whirlwind, as to fatal rapidity.
+
+    distress-- ([[PSA.4.1]]; [[PSA.44.11]]).
+
+    anguish--a state of inextricable oppression, the deepest despair.
+
+@PRO.1.28
+  note:
+    Now no prayers or most diligent seeking will avail ([[PRO.8.17]]).
+
+@PRO.1.29
+  note:
+    The sinner's infatuated rejection brings his ruin.
+
+@PRO.1.31
+  note:
+    fruit . . . way--result of conduct ([[ISA.3.10]]; Eze 11:21; [[ROM.6.21]]; [[GAL.6.7-8]]).
+
+    be filled--even to repletion ([[PSA.123.4]]).
+
+@PRO.1.32
+  note:
+    turning away--that is, from the call of [[PRO.1.23]].
+
+    simple--as in [[PRO.1.22]].
+
+    prosperity--quiet, implying indifference.
+
+@PRO.1.33
+  note:
+    dwell safely--literally, "in confidence" ([[DEU.12.10]]).
+
+    be quiet--or at ease, in real prosperity.
+
+    from fear--without fear.
+
+    Next: Proverbs Chapter 2
+
+@PRO.2.2
+  note:
+    Listen attentively and reflect seriously ([[PRO.1.24]]; [[PSA.130.2]]).
+
+    understanding--right perception of truth.
+
+@PRO.2.3
+  note:
+    Yea, if--literally, "When if," that is, in such a case.
+
+    knowledge--or, "discrimination."
+
+    understanding--as in [[PRO.2.2]].
+
+@PRO.2.4
+  note:
+    There must be earnest prayer and effort.
+
+@PRO.2.5
+  note:
+    understand--or, "perceive intelligently."
+
+    find--obtain.
+
+@PRO.2.6
+  note:
+    For--God is ready ([[JAS.1.5]]; [[JAS.4.8]]).
+
+    out of his mouth--by revelation from Him.
+
+@PRO.2.7
+  note:
+    sound wisdom--literally, "substance," opposed to what is fictitious. According to the context, this may be assistance, as here corresponding with
+
+    buckler--or safety, or wisdom, which procures it (compare [[PRO.3.21]]; [[PRO.8.14]]; [[PRO.18.1]]; [[JOB.6.13]]; [[JOB.12.13]]).
+
+    layeth up--provides, ever ready.
+
+@PRO.2.8
+  note:
+    keepeth . . . way--God defends the right way, and those in it.
+
+    saints--objects of favor (compare [[PSA.4.3]], &c.). He guides and guards them.
+
+@PRO.2.9
+  note:
+    Then--emphatic, in such a case.
+
+    righteousness . . . path--all parts of duty to God and man.
+
+@PRO.2.10
+  note:
+    Idea of [[PRO.2.9]], amplified; on terms, compare [[PRO.2.2]] and [[PRO.2.4]].
+
+@PRO.2.12
+  note:
+    To deliver--as from great danger ([[PRO.6.5]]).
+
+    way . . . man-- ([[PSA.1.1]]).
+
+    froward things--perversity ([[PRO.6.14]]; [[PRO.23.23]]), what is opposed to truth.
+
+@PRO.2.13
+  note:
+    paths of uprightness--or, "plainness."
+
+    walk--habitually act;
+
+@PRO.2.14
+  note:
+    and that with pleasure, in ignorance of good and pursuit of evil.
+
+    frowardness--Not only their own perversity, but that of others is their delight. They love most the worst things.
+
+@PRO.2.15
+  note:
+    crooked--tortuous, unprincipled.
+
+    froward--literally, (they) are going back, not only aside from right, but opposite to it.
+
+@PRO.2.16
+  note:
+    Deliverance from another danger.
+
+    the strange woman--This term is often used for harlot, or loose woman ([[JDG.11.1-2]]), married ([[PRO.7.5]], [[PRO.7.19]]) or not ([[1KI.11.1]]), so called, because such were, perhaps at first, foreigners, though "strange" may also denote whatever is opposed to right or proper, as "strange fire" ([[NUM.3.4]]); "strange incense" ([[EXO.30.9]]).
+
+    flattereth--literally, "smooths."
+
+    her words-- ([[PSA.5.9]]).
+
+@PRO.2.17
+  note:
+    guide . . . youth--lawful husband ([[JER.3.4]]).
+
+    covenant . . . God--of marriage made in God's name.
+
+@PRO.2.18
+  note:
+    inclineth--sinks down (compare [[NUM.13.31]]).
+
+    the dead--or shades of the departed ([[PSA.88.10]]).
+
+@PRO.2.19
+  note:
+    that is, such as remain impenitent (compare [[ECC.7.26]]).
+
+    paths of life-- ([[PSA.16.11]]), opposed to paths unto the dead.
+
+@PRO.2.20
+  note:
+    That . . . way of good--that is, Such is the object of these warnings.
+
+@PRO.2.21
+  note:
+    (Compare [[PSA.37.3]], [[PSA.37.9]], [[PSA.37.22]], [[PSA.37.27]]).
+
+@PRO.2.22
+  note:
+    transgressors--or impious rebels (compare [[JER.9.2]]).
+
+    rooted out--utterly destroyed, as trees plucked up by the roots.
+
+    Next: Proverbs Chapter 3
+
+@PRO.3.2
+  note:
+    length . . . life--often promised as blessings ([[PSA.21.4]]; [[PSA.91.16]]).
+
+    peace--includes prosperity ([[PSA.125.5]]).
+
+    add--abound to thee.
+
+@PRO.3.3
+  note:
+    mercy and truth--God's faithfulness to His promises is often expressed by these terms ([[PSA.25.10]]; [[PSA.57.3]]). As attributes of men, they express integrity in a wide sense ([[PRO.16.6]]; [[PRO.20.28]]).
+
+    bind . . . write . . . heart--outwardly adorn and inwardly govern motives.
+
+@PRO.3.4
+  note:
+    favour--grace, amiability ([[PRO.22.11]]; [[PSA.45.2]]); united with this,
+
+    a good understanding--(Compare Margin), a discrimination, which secures success.
+
+    in the sight . . . man--such as God and man approve.
+
+@PRO.3.5
+  note:
+    Trust . . . heart--This is the center and marrow of true wisdom ([[PRO.22.19]]; [[PRO.28.25]]). The positive duty has its corresponding negation in the admonition against self-confidence.
+
+@PRO.3.6
+  note:
+    ways-- ([[PSA.1.1]]).
+
+    acknowledge--by seeking His wise aid ([[PRO.16.3]]; [[PSA.37.5]]; [[JER.9.23-24]]).
+
+    direct--literally, "make plain" (compare [[HEB.12.13]]).
+
+@PRO.3.7
+  note:
+    (Compare [[PRO.27.2]]; [[ROM.12.16]]).
+
+    fear . . . evil--reverentially regarding His law.
+
+@PRO.3.8
+  note:
+    It--This conduct.
+
+    health--(Compare Margin).
+
+    to thy navel--for all the organs of nourishment.
+
+    marrow--(Compare Margin).
+
+    bones--frame of body. True piety promotes bodily health.
+
+@PRO.3.9
+  note:
+    (Compare [[PRO.11.25]]; [[EXO.23.19]]; [[DEU.18.4]]; [[ISA.32.8]]; [[2CO.9.13]]).
+
+@PRO.3.10
+  note:
+    presses--or wine fats ([[JOL.2.24]]; [[JOL.3.13]]).
+
+@PRO.3.11
+  note:
+    The true intent of afflictions considered; they do not contradict the assertion of the blessed state of the pious ([[JOB.5.17]]; [[HEB.12.5-6]]).
+
+@PRO.3.12
+  note:
+    he delighteth--or receiveth as denoting reconciliation regarding the offense which produced chastisement.
+
+@PRO.3.13
+  note:
+    findeth--literally, "reaches," or "obtains by seeking."
+
+    getteth--literally, "draws out," as metals by digging.
+
+@PRO.3.14
+  note:
+    The figure of [[PRO.3.13]] carried out.
+
+    it--that is, wisdom.
+
+    merchandise of silver--acquisition by trading.
+
+    fine gold--dug gold, solid as a nugget.
+
+@PRO.3.15
+  note:
+    rubies--gems, or pearls.
+
+@PRO.3.16
+  note:
+    Wisdom personified as bringing the best blessings (compare [[MAT.6.33]]; [[1TI.4.8]]).
+
+@PRO.3.17
+  note:
+    Her ways--such as she directs us to take.
+
+@PRO.3.18
+  note:
+    Wisdom allegorized as
+
+    a tree of life-- ([[GEN.2.9]]; [[GEN.3.22]]) whose fruit preserves life, gives all that makes living a blessing.
+
+@PRO.3.19
+  note:
+    The place of wisdom in the economy of creation and providence commends it to men, who, in proportion to their finite powers, may possess this invaluable attribute, and are thus encouraged by the divine example of its use to seek its possession.
+
+@PRO.3.21
+  note:
+    sound wisdom--(compare [[PRO.2.7]]).
+
+    let . . . eyes--that is, these words of instruction.
+
+@PRO.3.22
+  note:
+    assign reasons in their value for happiness and ornament, guidance and support in dangers, both when waking and sleeping.
+
+@PRO.3.25
+  note:
+    Be not--or, "You shall not be."
+
+    sudden fear--what causes it ([[PRO.1.27]]), any unlooked-for evil ([[PSA.46.3]]; [[PSA.91.12]]; [[1PE.3.14]]).
+
+    desolation-- ([[PRO.1.27]]).
+
+@PRO.3.26
+  note:
+    The reason; such as are objects of God's favor.
+
+    be thy confidence--literally, "in thy confidence," in the source of thy strength (compare [[NAM.3.9]], for the same construction, Hebrew).
+
+@PRO.3.27
+  note:
+    Promptly fulfil all obligations both of justice and charity (compare [[JAS.2.15-16]]).
+
+@PRO.3.29
+  note:
+    Do not abuse confidence and avoid litigation.
+
+@PRO.3.31
+  note:
+    oppressor--or man of mischief. The destiny of successful evildoers warns against desiring their lot ([[PSA.37.1-2]], [[PSA.37.35-36]]).
+
+@PRO.3.32
+  note:
+    Reasons for the warning.
+
+    froward-- ([[PRO.2.15]]).
+
+    secret . . . righteous--in their communion ([[AMO.3.7]]).
+
+@PRO.3.33
+  note:
+    curse . . . wicked--It abides with them, and will be manifested.
+
+@PRO.3.34
+  note:
+    The retribution of sinners, as in [[PSA.18.26]].
+
+@PRO.3.35
+  note:
+    inherit--as a portion.
+
+    shame--or disgrace, as opposed to honor.
+
+    promotion--(Compare Margin); as honor for well-doing makes men conspicuous, so fools are signalized by disgrace.
+
+    Next: Proverbs Chapter 4
+
+@PRO.4.3
+  note:
+    father's son--emphatic, a son specially regarded, and so called tender, as an object of special care (compare [[1CH.22.7]]; [[1CH.29.1]]); an idea further expressed by
+
+    only beloved--or, "as an only son" ([[GEN.22.2]]), though he had brothers (see on [[1CH.3.5]]).
+
+@PRO.4.4
+  note:
+    He taught--or directed me.
+
+    retain--as well as receive.
+
+    keep . . . and live--observe, that you may live ([[PRO.7.2]]).
+
+@PRO.4.5
+  note:
+    Get--as a possession not to be given up.
+
+    neither decline--that is, from obeying my word.
+
+@PRO.4.6
+  note:
+    Not only accept but love wisdom, who will keep thee from evil, and evil from thee.
+
+@PRO.4.7
+  note:
+    (Compare [[JOB.28.28]]).
+
+    getting--or possession; a desire for wisdom is wise.
+
+@PRO.4.8
+  note:
+    As you highly esteem her, she will raise you to honor.
+
+    embrace her--with fond affection.
+
+@PRO.4.9
+  note:
+    ornament--such as the chaplet or wreath of conquerors.
+
+    deliver--(Compare [[GEN.14.20]]). The allusion to a shield, contained in the Hebrew, suggests protection as well as honor (compare [[PRO.4.6]]).
+
+@PRO.4.10
+  note:
+    (Compare [[PRO.2.1]]; [[PRO.3.2]]).
+
+@PRO.4.11
+  note:
+    way of wisdom--which it prescribes.
+
+    led thee--literally, "caused thee to tread," as a path ([[PSA.107.7]]).
+
+    not be straitened--have ample room ([[PSA.18.36]]).
+
+@PRO.4.13
+  note:
+    (Compare [[PRO.3.18]]). The figure of laying hold with the hand suggests earnest effort.
+
+@PRO.4.14
+  note:
+    (Compare [[PSA.1.1]]). Avoid all temptations to the beginning of evil.
+
+@PRO.4.16
+  note:
+    The reason is found in the character of sinners, whose zeal to do evil is forcibly depicted ([[PRO.6.4]]; [[PSA.36.5]]). They live by flagrant vices ([[PRO.1.13]]). Some prefer to render, "Their bread is wickedness, their drink violence" (compare [[JOB.15.16]]; [[JOB.34.7]]).
+
+@PRO.4.18
+  note:
+    As shining light increases from twilight to noonday splendor, so the course of the just increases in purity, but that of the wicked is as thickest darkness, in which one knows not on what he stumbles.
+
+@PRO.4.20
+  note:
+    (Compare [[PRO.4.10]], [[PRO.4.13]]; [[PRO.3.8]], &c.).
+
+@PRO.4.22
+  note:
+    health . . . flesh--by preserving from vices destructive of health.
+
+@PRO.4.23
+  note:
+    with all diligence--or, "above," or "more than all," custody (compare Margin), all that is kept (compare Eze 38:7), because the heart is the depository of all wisdom and the source of whatever affects life and character ([[MAT.12.35]]; [[MAT.15.19]]).
+
+@PRO.4.24
+  note:
+    a froward mouth--that is, a mouth, or words of ill nature. The Hebrew word differs from that used ([[PRO.2.15]]; [[PRO.3.32]]).
+
+    perverse--or, "quarreling."
+
+    lips--or, "words."
+
+@PRO.4.25
+  note:
+    Let . . . before thee--that is, pursue a sincere and direct purpose, avoiding temptations.
+
+@PRO.4.26
+  note:
+    Ponder--Consider well; a wise course results from wise forethought.
+
+@PRO.4.27
+  note:
+    (Compare [[PRO.4.25]]). Avoid all by-paths of evil ([[DEU.2.27]]; [[DEU.17.11]]). A life of integrity requires attention to heart, speech, eyes, and conduct.
+
+    Next: Proverbs Chapter 5
+
+@PRO.5.2
+  note:
+    regard--or, "observe."
+
+    keep--preserve constantly.
+
+@PRO.5.3
+  note:
+    (Compare [[PRO.2.16]]). Her enticing promises are deceitful.
+
+@PRO.5.4
+  note:
+    her end--literally, "her future," in sense of reward, what follows (compare [[PSA.37.37]]; [[PSA.73.17]]). Its nature is evinced by the use of figures, opposite those of [[PRO.5.3]]. The physical and moral suffering of the deluded profligate are notoriously terrible.
+
+@PRO.5.5
+  note:
+    feet . . . , steps--that is, course of life ends in death.
+
+@PRO.5.6
+  note:
+    her ways . . . know--Some prefer, "that she may not ponder the path of life," &c.; but perhaps a better sense is, "her ways are varied, so as to prevent your knowledge of her true character, and so of true happiness."
+
+@PRO.5.8
+  note:
+    Avoid the slightest temptation.
+
+@PRO.5.9
+  note:
+    thine honour--in whatever consisting, strength ([[PRO.3.13]]) or wealth.
+
+    thy years--by cutting them off in dissipation.
+
+    unto the cruel--for such the sensual are apt to become.
+
+@PRO.5.10
+  note:
+    wealth--literally, "strength," or the result of it.
+
+    labours--the fruit of thy painful exertions ([[PSA.127.2]]). There may be a reference to slavery, a commuted punishment for death due the adulterer ([[DEU.22.22]]).
+
+@PRO.5.11
+  note:
+    at the last--the end, or reward (compare [[PRO.5.4]]).
+
+    mourn--roar in pain.
+
+    flesh and . . . body--the whole person under incurable disease.
+
+@PRO.5.12
+  note:
+    The ruined sinner vainly laments his neglect of warning and his sad fate in being brought to public disgrace.
+
+@PRO.5.14
+  note:
+    evil--for affliction, as in [[GEN.19.20]]; [[GEN.49.15]].
+
+@PRO.5.15
+  note:
+    By figures, in which well, cistern, and fountain [ [[PRO.5.15]], [[PRO.5.18]] ] represent the wife, and rivers of waters [[PRO.5.16]] the children, men are exhorted to constancy and satisfaction in lawful conjugal enjoyments. In [[PRO.5.16]], fountains (in the plural) rather denote the produce or waters of a spring, literally, "what is from a spring," and corresponds with "rivers of waters."
+
+@PRO.5.17
+  note:
+    only thine own--harlots' children have no known father.
+
+@PRO.5.18
+  note:
+    wife . . . youth--married in youth.
+
+@PRO.5.19
+  note:
+    loving . . . roe--other figures for a wife from the well-known beauty of these animals.
+
+    breasts--(Compare [[SNG.1.13]]; Eze 23:3, Eze 23:8).
+
+    ravished--literally, "intoxicated," that is, fully satisfied.
+
+@PRO.5.21
+  note:
+    The reason, God's eye is on you,
+
+@PRO.5.22
+  note:
+    and He will cause sin to bring its punishment.
+
+@PRO.5.23
+  note:
+    without instruction--literally, "in want of instruction," having refused it (compare [[JOB.13.18]]; [[HEB.11.24]]).
+
+    go astray--literally, "be drunken." The word "ravished" ([[PRO.5.19]]) here denotes fulness of punishment.
+
+    Next: Proverbs Chapter 6
+
+@PRO.6.3
+  note:
+    come . . . friend--in his power.
+
+    humble . . . sure thy friend--urge as a suppliant; that is, induce the friend to provide otherwise for his debt, or secure the surety.
+
+@PRO.6.4
+  note:
+    The danger requires promptness.
+
+@PRO.6.6
+  note:
+    The improvident sluggards usually want sureties. Hence, such are advised to industry by the ant's example.
+
+@PRO.6.9
+  note:
+    Their conduct graphically described;
+
+@PRO.6.11
+  note:
+    and the fruits of their self-indulgence and indolence presented.
+
+    as . . . travelleth--literally, "one who walks backwards and forwards," that is, a highwayman.
+
+    armed man--that is, one prepared to destroy.
+
+@PRO.6.12
+  note:
+    A naughty person--literally, "A man of Belial," or of worthlessness, that is, for good, and so depraved, or wicked (compare [[1SA.25.25]]; [[1SA.30.22]], &c.). Idleness and vice are allied. Though indolent in acts, he actively and habitually (walketh) is ill-natured in speech ([[PRO.4.24]]).
+
+@PRO.6.13
+  note:
+    If, for fear of detection, he does not speak, he uses signs to carry on his intrigues. These signs are still so used in the East.
+
+@PRO.6.14
+  note:
+    Frowardness--as in [[PRO.2.14]].
+
+    deviseth--literally, "constructs, as an artisan."
+
+    mischief--evil to others.
+
+    discord--especially litigation. Cunning is the talent of the weak and lazy.
+
+@PRO.6.15
+  note:
+    Suddenness aggravates evil (compare [[PRO.6.11]]; [[PRO.29.1]]).
+
+    calamity--literally, "a crushing weight."
+
+    broken--shivered as a potter's vessel; utterly destroyed ([[PSA.2.9]]).
+
+@PRO.6.16
+  note:
+    six . . . seven--a mode of speaking to arrest attention ([[PRO.30.15]], [[PRO.30.18]]; [[JOB.5.19]]).
+
+@PRO.6.17
+  note:
+    proud look--literally, "eyes of loftiness" ([[PSA.131.1]]). Eyes, tongue, &c., for persons.
+
+@PRO.6.19
+  note:
+    speaketh--literally, "breathes out," habitually speaks ([[PSA.27.12]]; [[ACT.9.1]]).
+
+@PRO.6.20
+  note:
+    (Compare [[PRO.1.8]]; [[PRO.3.3]], &c.).
+
+@PRO.6.22
+  note:
+    it--(compare [[PRO.6.23]]); denotes the instruction of parents ([[PRO.6.20]]), to which all the qualities of a safe guide and guard and ready teacher are ascribed. It prevents the ingress of evil by supplying good thoughts, even in dreams ([[PRO.3.21-23]]; [[PSA.19.9]]; [[2PE.1.19]]).
+
+@PRO.6.23
+  note:
+    reproofs-- ([[PRO.1.23]]) the convictions of error produced by instruction.
+
+@PRO.6.24
+  note:
+    A specimen of its benefit. By appreciating truth, men are not affected by lying flattery.
+
+@PRO.6.25
+  note:
+    One of the cautions of this instruction, avoid alluring beauty.
+
+    take--or, "ensnare."
+
+    eyelids--By painting the lashes, women enhanced beauty.
+
+@PRO.6.26
+  note:
+    The supplied words give a better sense than the old version: "The price of a whore is a piece of bread."
+
+    adulteress--(Compare Margin), which the parallel and context ([[PRO.6.29-35]]) sustain. Of similar results of this sin, compare [[PRO.5.9-12]].
+
+    will hunt--alluding to the snares spread by harlots (compare [[PRO.7.6-8]]).
+
+    precious life--more valuable than all else.
+
+@PRO.6.27
+  note:
+    The guilt and danger most obvious.
+
+@PRO.6.30
+  note:
+    Such a thief is pitied, though heavily punished.
+
+@PRO.6.31
+  note:
+    sevenfold--(compare [[EXO.22.1-4]]), for many, ample (compare [[GEN.4.24]]; [[MAT.18.21]]), even if all his wealth is taken.
+
+@PRO.6.32
+  note:
+    lacketh understanding--or, "heart"; destitute of moral principle and prudence.
+
+@PRO.6.33
+  note:
+    dishonour--or, "shame," as well as hurt of body ([[PRO.3.35]]).
+
+    reproach . . . away--No restitution will suffice;
+
+@PRO.6.34
+  note:
+    nor any terms of reconciliation be admitted.
+
+    regard--or, "accept" any ransom.
+
+    Next: Proverbs Chapter 7
+
+@PRO.7.2
+  note:
+    apple . . . eye--pupil of eye, a custody ([[PRO.4.23]]) of special value.
+
+@PRO.7.3
+  note:
+    Bind . . . fingers--as inscriptions on rings.
+
+@PRO.7.5
+  note:
+    The design of the teaching (compare [[PRO.2.16]]; [[PRO.6.24]]).
+
+@PRO.7.6
+  note:
+    For--or, "Since," introducing an example to illustrate the warning, which, whether a narrative or a parable, is equally pertinent.
+
+    window--or, "opening"
+
+    looked--literally, "watched earnestly" ([[JDG.5.28]]).
+
+    casement--or, "lattice."
+
+@PRO.7.7
+  note:
+    simple--as in [[PRO.1.4]].
+
+    void of, &c.--(Compare [[PRO.6.32]]).
+
+@PRO.7.8
+  note:
+    her corner--where she was usually found.
+
+    went . . . house--implying, perhaps, confidence in himself by his manner, as denoted in the word
+
+    went--literally, "tread pompously."
+
+@PRO.7.9
+  note:
+    The time, twilight, ending in darkness.
+
+    black . . . night--literally, "pupil," or, "eye," that is, middle of night.
+
+@PRO.7.10
+  note:
+    attire--that of harlots was sometimes peculiar.
+
+    subtile--or, "wary," "cunning."
+
+@PRO.7.11
+  note:
+    loud--or, "noisy," "bustling."
+
+    stubborn--not submissive.
+
+    without . . . streets, . . . corner--(Compare [[1TI.5.13]]; [[TIT.2.5]]).
+
+@PRO.7.13
+  note:
+    The preparations for a feast do not necessarily imply peculiar religious professions. The offerer retained part of the victim for a feast ([[LEV.3.9]], &c.). This feast she professes was prepared for him whom she boldly addresses as one sought specially to partake of it.
+
+@PRO.7.16
+  note:
+    my bed--or, "couch," adorned in the costliest manner.
+
+@PRO.7.17
+  note:
+    bed--a place for sleeping.
+
+@PRO.7.18
+  note:
+    There is no fear of discovery.
+
+@PRO.7.20
+  note:
+    the day appointed--perhaps, literally, "a full moon," that is, a fortnight's time (compare [[PRO.7.19]]).
+
+@PRO.7.21
+  note:
+    caused . . . yield--or, "inclines."
+
+    flattering--(Compare [[PRO.5.3]]).
+
+    forced him--by persuasion overcoming his scruples.
+
+@PRO.7.22
+  note:
+    straightway--quickly, either as ignorant of danger, or incapable of resistance.
+
+@PRO.7.23
+  note:
+    Till--He is now caught ([[PRO.6.26]]).
+
+@PRO.7.24
+  note:
+    The inferential admonition is followed ([[PRO.7.26-27]]), by a more general allegation of the evils of this vice.
+
+@PRO.7.26
+  note:
+    Even the mightiest fail to resist her deathly allurements.
+
+    Next: Proverbs Chapter 8
+
+@PRO.8.5
+  note:
+    wisdom--literally, "subtilty" in a good sense, or, "prudence."
+
+    fools--as [[PRO.1.22]].
+
+@PRO.8.6
+  note:
+    excellent things--or, "plain," "manifest."
+
+    opening . . . things--upright words.
+
+@PRO.8.7
+  note:
+    For . . . truth--literally, "My palate shall meditate," or (as Orientals did) "mutter," my thoughts expressed only to myself are truth.
+
+    wickedness--specially falsehood, as opposed to truth.
+
+@PRO.8.8
+  note:
+    in righteousness--or, "righteous" ([[PSA.9.8]]; [[PSA.11.7]]).
+
+    froward--literally, "twisted," or contradictory, that is, to truth.
+
+@PRO.8.9
+  note:
+    plain . . . understandeth--easily seen by those who apply their minds.
+
+    that find--implying search.
+
+@PRO.8.10
+  note:
+    not silver--preferable to it, so last clause implies comparison.
+
+@PRO.8.11
+  note:
+    (Compare [[PRO.3.14-15]]).
+
+@PRO.8.12
+  note:
+    prudence--as in [[PRO.8.5]]. The connection of "wisdom" and "prudence" is that of the dictates of sound wisdom and its application.
+
+    find . . . inventions--or, "devices," "discreet ways" ([[PRO.1.4]]).
+
+@PRO.8.13
+  note:
+    For such is the effect of the fear of God, by which hatred to evil preserves from it.
+
+    froward mouth--or, "speech" ([[PRO.2.12]]; [[PRO.6.14]]).
+
+@PRO.8.14
+  note:
+    It also gives the elements of good character in counsel.
+
+    sound wisdom-- ([[PRO.2.7]]).
+
+    I . . . strength--or, "As for me, understanding is strength to me," the source of power ([[ECC.9.16]]); good judgment gives more efficiency to actions;
+
+@PRO.8.15
+  note:
+    of which a wisely conducted government is an example.
+
+@PRO.8.17
+  note:
+    early--or, "diligently," which may include the usual sense of early in life.
+
+@PRO.8.18
+  note:
+    durable riches . . . righteousness--Such are the "riches," enduring sources of happiness in moral possessions (compare [[PRO.3.16]]).
+
+@PRO.8.19
+  note:
+    (Compare [[PRO.8.11]]; [[PRO.3.16]]).
+
+@PRO.8.20
+  note:
+    The courses in which wisdom leads conduct to a true present prosperity ([[PRO.23.5]]).
+
+@PRO.8.22
+  note:
+    Strictly, God's attributes are part of Himself. Yet, to the poetical structure of the whole passage, this commendation of wisdom is entirely consonant. In order of time all His attributes are coincident and eternal as Himself. But to set forth the importance of wisdom as devising the products of benevolence and power, it is here assigned a precedence. As it has such in divine, so should it be desired in human, affairs (compare [[PRO.3.19]]).
+
+    possessed--or, "created"; in either sense, the idea of precedence.
+
+    in the beginning--or simply, "beginning," in apposition with "me."
+
+    before . . . of old--preceding the most ancient deeds.
+
+@PRO.8.23
+  note:
+    I was set up--ordained, or inaugurated ([[PSA.2.6]]). The other terms carry out the idea of the earliest antiquity, and illustrate it by the details of creation [[PRO.8.24-29]].
+
+@PRO.8.24
+  note:
+    brought forth--(Compare [[PSA.90.2]]).
+
+    abounding--or, "laden with water."
+
+@PRO.8.25
+  note:
+    settled--that is, sunk in foundations.
+
+@PRO.8.26
+  note:
+    fields--or, "out places," "deserts," as opposite to (habitable) "world."
+
+    highest part--or, "sum," all particles together,
+
+@PRO.8.27
+  note:
+    when he set . . . depth--marked out the circle, according to the popular idea of the earth, as circular, surrounded by depths on which the visible concave heavens rested.
+
+@PRO.8.28
+  note:
+    established . . . deep--that is, so as to sustain the waters above and repress those below the firmament ([[GEN.1.7-11]]; [[JOB.26.8]]).
+
+@PRO.8.29
+  note:
+    commandment--better, the shore, that is, of the sea.
+
+    foundations--figuratively denotes the solid structure ([[JOB.38.4]]; [[PSA.24.2]]).
+
+@PRO.8.30
+  note:
+    one brought up--an object of special and pleasing regard. The bestowal of wisdom on men is represented by its finding a delightful residence and pleasing God.
+
+@PRO.8.32
+  note:
+    Such an attribute men are urged to seek.
+
+@PRO.8.34
+  note:
+    watching . . . waiting--literally, "so as to watch"; wait, denoting a most sedulous attention.
+
+@PRO.8.35
+  note:
+    (Compare [[LUK.13.23-24]]).
+
+@PRO.8.36
+  note:
+    sinneth . . . me--or better, "missing me," as opposed to "finding" [[PRO.8.35]].
+
+    love death--act as if they did (compare [[PRO.17.9]]).
+
+    Next: Proverbs Chapter 9
+
+@PRO.9.2
+  note:
+    mingled--to enhance the flavor ([[PRO.23.30]]; [[ISA.5.22]]).
+
+    furnished--literally, "set out," "arranged."
+
+@PRO.9.3
+  note:
+    maidens--servants to invite (compare [[PSA.68.11]]; [[ISA.40.9]]).
+
+    highest places--ridges of heights, conspicuous places.
+
+@PRO.9.4
+  note:
+    (Compare [[PRO.1.4]]; [[PRO.6.32]]). Wisdom not only supplies right but forbids wrong principles.
+
+@PRO.9.7
+  note:
+    shame--(Compare [[PRO.3.35]]).
+
+    a blot--or, "stain on character." Both terms denote the evil done by others to one whose faithfulness secures a wise man's love.
+
+@PRO.9.9
+  note:
+    The more a wise man learns, the more he loves wisdom.
+
+@PRO.9.10
+  note:
+    (Compare [[PRO.1.7]]).
+
+    of the holy--literally, "holies," persons or things, or both. This knowledge gives right perception.
+
+@PRO.9.11
+  note:
+    (Compare [[PRO.3.16-18]]; [[PRO.4.10]]).
+
+@PRO.9.12
+  note:
+    You are mainly concerned in your own conduct.
+
+@PRO.9.13
+  note:
+    foolish woman--or literally, "woman of folly," specially manifested by such as are described.
+
+    clamorous--or, "noisy" ([[PRO.7.11]]).
+
+    knoweth nothing--literally, "knoweth not what," that is, is right and proper.
+
+@PRO.9.14
+  note:
+    on a seat--literally, "throne," takes a prominent place, impudently and haughtily.
+
+@PRO.9.15
+  note:
+    to allure those who are right-minded, and who are addressed as in [[PRO.9.4]], as
+
+    simple--that is, easily led ([[PRO.1.4]]) and unsettled, though willing to do right.
+
+@PRO.9.17
+  note:
+    The language of a proverb, meaning that forbidden delights are sweet and pleasant, as fruits of risk and danger.
+
+@PRO.9.18
+  note:
+    (Compare [[PRO.2.18-19]]; [[PRO.7.27]]).
+
+    Next: Proverbs Chapter 10
+
+@PRO.10.2
+  note:
+    Treasures . . . nothing--that is, Ill-gotten gains give no true happiness (compare [[PRO.4.17]]; [[MAT.6.19]]).
+
+    righteousness--especially beneficence ([[PSA.112.9]]).
+
+    death--the greatest of all evils.
+
+@PRO.10.3
+  note:
+    (Compare [[PSA.37.16-20]]). The last clause is better: "He will repel the greedy desires of the wicked."
+
+@PRO.10.4
+  note:
+    slack--literally, "deceitful," failing of its purpose (compare [[HOS.7.16]]).
+
+    maketh rich--(compare [[PRO.10.22]]).
+
+@PRO.10.5
+  note:
+    son--as [[PRO.1.8]], [[PRO.1.10]], and often.
+
+    sleepeth--in indolence, and not for rest.
+
+    causeth shame--literally, "is base" (compare [[PRO.14.35]]; [[PRO.17.2]]).
+
+@PRO.10.6
+  note:
+    Blessings--literally, "Praises." The last clause is better: "The mouth of the wicked covereth (or concealeth) violence (or mischievous devices)" to be executed in due time ([[PSA.5.9]]; [[PSA.10.7]]; [[ROM.3.14]]), and hence has no praises (compare [[PRO.10.11]]).
+
+@PRO.10.7
+  note:
+    blessed--literally, "for a blessing," or praise.
+
+    shall rot--literally, "be worm-eaten," useless and disgusting.
+
+@PRO.10.8
+  note:
+    wise, &c.--(compare [[PRO.9.8-9]], [[PRO.9.16]]), opposed to
+
+    prating fool--or, "fool of lips of wicked language."
+
+    fall--headlong, suddenly.
+
+@PRO.10.9
+  note:
+    perverteth his ways--acts deceitfully.
+
+    known--discovered and punished.
+
+@PRO.10.10
+  note:
+    Two vices contrasted; hypocrisy, or insinuating evil against one ([[PRO.6.13]]; [[PSA.35.19]]), and rashness of speech. In each case, the results are on the evildoers.
+
+@PRO.10.11
+  note:
+    a well--or, "source" of good to himself and others ([[JHN.7.37-38]]). On last clause, see on [[PRO.10.6]].
+
+@PRO.10.12
+  note:
+    strifes--or, "litigations."
+
+    covereth--by forgiveness and forbearance.
+
+@PRO.10.13
+  note:
+    In the lips . . . found--hence, not beaten, as the wicked-speaking fool.
+
+    void of understanding-- ([[PRO.6.32]]; [[PRO.7.7]]).
+
+@PRO.10.14
+  note:
+    lay up knowledge--that is, as treasures for good use.
+
+    mouth . . . destruction--or, "as to the mouth," &c., destruction is near; they expose themselves to evil by prating.
+
+@PRO.10.15
+  note:
+    Both by trusting in "uncertain riches" ([[1TI.6.17]]), or by the evils of poverty ([[PRO.30.9]]), men, not fearing God, fall into dangers.
+
+@PRO.10.16
+  note:
+    The industry of the righteous is alone truly successful, while the earnings of the wicked tempt and lead to sin.
+
+@PRO.10.17
+  note:
+    keepeth--observes ([[PRO.3.18]]; [[PRO.4.22]]).
+
+    refuseth--or, "turns from reproof," which might direct him aright.
+
+@PRO.10.18
+  note:
+    Both vices must one day be known and punished, and hence their folly.
+
+@PRO.10.19
+  note:
+    Much speech involves risk of sin; hence the wisdom of restraining the tongue ([[PSA.39.1]]; [[JAS.1.26]]).
+
+@PRO.10.20
+  note:
+    Right speech is the fruit of a good heart, but the wicked show theirs to be useless.
+
+@PRO.10.21
+  note:
+    Fools not only fail to benefit others, as do the righteous, but procure their own ruin (compare [[PRO.10.11]], [[PRO.10.17]]; [[HOS.4.6]]).
+
+@PRO.10.22
+  note:
+    it maketh, &c.--"it" is emphatic. Riches from God are without the sorrow of ill-gotten wealth (compare [[ECC.2.21-23]]; [[1TI.6.9-10]], [[1TI.6.17]]).
+
+@PRO.10.23
+  note:
+    Sin is the pleasure of the wicked; wisdom that of the good.
+
+@PRO.10.24
+  note:
+    it--the very thing. The wicked get dreaded evil; the righteous, desired good.
+
+@PRO.10.25
+  note:
+    (Compare [[PSA.1.4]]; [[PSA.37.9-10]], [[PSA.37.36]]).
+
+    righteous . . . foundation--well laid and firm ([[MAT.7.24-25]]).
+
+@PRO.10.26
+  note:
+    that is, causes vexation.
+
+@PRO.10.27
+  note:
+    (Compare [[PRO.9.11]]; [[PSA.55.23]]).
+
+@PRO.10.28
+  note:
+    gladness--in confidence of realizing it.
+
+    expectation . . . perish--in disappointment.
+
+@PRO.10.29
+  note:
+    The way, &c.--that is, God's providence sustains the righteous and overthrows the wicked ([[HOS.14.9]]).
+
+@PRO.10.30
+  note:
+    (Compare [[PRO.12.3]]; [[PSA.37.9-11]]; [[PSA.102.28]]).
+
+    earth--or, "land of promise."
+
+@PRO.10.31
+  note:
+    bringeth forth--literally, "germinates" as a plant.
+
+    froward--(Compare [[PRO.2.12]], [[PRO.2.14]]).
+
+    cut off--as an unproductive plant.
+
+@PRO.10.32
+  note:
+    know--regard and provide for ([[PSA.1.6]]).
+
+    frowardness--all kinds of deceit and ill-nature. The word is plural.
+
+    Next: Proverbs Chapter 11
+
+@PRO.11.2
+  note:
+    Self-conceit is unteachable; the humble grow wise (compare [[PRO.16.18]]; [[PRO.18.12]]).
+
+@PRO.11.3
+  note:
+    guide--to lead, as a shepherd ([[PRO.6.7]]; [[PSA.78.52]]).
+
+    perverseness--ill-nature.
+
+    destroy--with violence.
+
+@PRO.11.4
+  note:
+    (Compare [[PRO.10.2]]).
+
+    wrath--that is, of God.
+
+@PRO.11.5
+  note:
+    direct--or, "make plain"; wicked ways are not plain ([[PRO.13.17]]).
+
+@PRO.11.6
+  note:
+    deliver them--that is, from evil, which the wicked suffer by their own doings ([[PRO.5.22]]; [[PSA.9.16]]).
+
+@PRO.11.7
+  note:
+    expectation . . . perish--for death cuts short all his plans ([[LUK.16.25]]).
+
+    hope of unjust--better, "hope of wealth," or "power" (compare [[ISA.40.29]], Hebrew). This gives an advance on the sentiment of the first clause. Even hopes of gain die with him.
+
+@PRO.11.8
+  note:
+    Perhaps the trouble prepared by the wicked, and which he inherits (compare [[PRO.11.6]]).
+
+@PRO.11.9
+  note:
+    (Compare [[PSA.35.16]]; [[DAN.11.32]]). The just is saved by superior discernment.
+
+@PRO.11.10
+  note:
+    The last may be a reason for the first. Together, they set forth the relative moral worth of good and bad men.
+
+@PRO.11.11
+  note:
+    By the blessing--implying active benevolence.
+
+@PRO.11.12
+  note:
+    despiseth--or, "reviles," a course contrasted with the prudent silence of the wise.
+
+    holdeth his peace--as if neither hearing nor telling.
+
+@PRO.11.13
+  note:
+    tale-bearer--(Compare Margin), one trading as a peddler in scandal, whose propensity to talk leads him to betray confidence.
+
+@PRO.11.14
+  note:
+    counsel--the art of governing ([[PRO.1.5]]).
+
+    counsellors--literally, "one giving counsel"; the participle used as a collective.
+
+@PRO.11.15
+  note:
+    (Compare [[PRO.6.1]]).
+
+    suretiship--(Compare Margin), the actors put for the action, which may be lawfully hated.
+
+@PRO.11.16
+  note:
+    retaineth--or literally, "lay hold of as a support." Honor is to a feeble woman thus as valuable as riches to men.
+
+@PRO.11.17
+  note:
+    merciful--kind to others; opposed to cruel. Such benefit themselves by doing good to others (compare [[PRO.24.5]]), while the cruel injure themselves as well as others.
+
+    flesh--that is, his body, by penuriousness ([[COL.2.23]]).
+
+@PRO.11.18
+  note:
+    a deceitful work--or, "wages," which fail to satisfy, or flee away ([[PRO.10.2]]; [[PRO.23.5]]).
+
+    sure reward--or, "gain," as from trading ([[HOS.10.12]]; [[GAL.6.8-9]]).
+
+@PRO.11.19
+  note:
+    Inference from [[PRO.11.18]] (compare [[PRO.11.5-6]]; [[PRO.10.16]]).
+
+@PRO.11.20
+  note:
+    (Compare [[PRO.11.5]]).
+
+    froward--as in [[PRO.2.15]], opposed to the simplicity and purity of the upright.
+
+    in their way--or, "conduct."
+
+@PRO.11.21
+  note:
+    The combined power of the wicked cannot free them from just punishment, while the unaided children of the righteous find deliverance by reason of their pious relationship ([[PSA.37.25-26]]).
+
+@PRO.11.22
+  note:
+    Jewels were often suspended from the nose ([[GEN.24.47]]; [[ISA.3.21]]). Thus adorned, a hog disgusts less than a fair and indiscreet woman.
+
+@PRO.11.23
+  note:
+    (Compare [[PRO.10.28]]).
+
+    wrath--is that of God.
+
+@PRO.11.24
+  note:
+    The scope of the whole is a comment on [[PRO.11.23]]. Thus liberality, by God's blessing, secures increase, while penuriousness, instead of expected gain, procures poverty.
+
+@PRO.11.25
+  note:
+    liberal soul--(Compare Margin).
+
+    made fat--prospers ([[PRO.28.25]]; [[DEU.32.15]]; [[LUK.6.38]]).
+
+    watereth . . . watered--a common figure for blessing.
+
+@PRO.11.26
+  note:
+    Another example of the truth of [[PRO.11.23]]; the miser loses reputation, though he saves corn.
+
+    selleth it--that is, at a fair price.
+
+@PRO.11.27
+  note:
+    good [and] mischief--that is, of others.
+
+    procureth . . . seeketh--implying success.
+
+@PRO.11.28
+  note:
+    (Compare [[PRO.10.15]]; [[PSA.49.6]]; [[1TI.6.17]]).
+
+    righteous . . . branch-- ([[PSA.1.3]]; [[JER.17.8]]).
+
+@PRO.11.29
+  note:
+    troubleth--as [[PRO.15.27]] explains, by greediness for gain (compare [[PRO.11.17]]).
+
+    inherit . . . wind--Even successful, his gains are of no real value. So the fool, thus acting, either comes to poverty, or heaps up for others.
+
+@PRO.11.30
+  note:
+    a tree of life--Blessings to others proceed from the works of the righteous ([[PRO.3.18]]).
+
+    winneth souls--(Compare Margin) to do them good as opposed to [[PRO.6.25]]; Eze 13:18 (compare [[LUK.5.10]]).
+
+@PRO.11.31
+  note:
+    Behold--Thus calling attention to the illustrations (compare [[PRO.11.23]]), the sentiment of which is confirmed even in time, not excluding future rewards and punishments.
+
+    Next: Proverbs Chapter 12
+
+@PRO.12.3
+  note:
+    Wickedness cannot give permanent prosperity.
+
+    root . . . not be moved--firm as a flourishing tree-- ([[PSA.1.3]]; [[PSA.15.5]]; [[JER.17.8]]).
+
+@PRO.12.4
+  note:
+    A virtuous woman--in the wide sense of well-disposed to all moral duties ([[PRO.31.10]]).
+
+    maketh ashamed--that is, by misconduct.
+
+    rottenness--an incurable evil.
+
+@PRO.12.5
+  note:
+    thoughts--or, "purposes."
+
+    are right--literally, "are judgment," that is, true decisions.
+
+    counsels--(Compare [[PRO.11.14]]).
+
+    deceit--contrary to truth and honesty.
+
+@PRO.12.6
+  note:
+    The words--or, "expressed designs" of the wicked are for evil purposes.
+
+    the mouth--or, "words" of the righteous delivering instead of ensnaring men.
+
+@PRO.12.7
+  note:
+    Such conduct brings a proper return, by the destruction of the wicked and well-being of the righteous and his family.
+
+@PRO.12.8
+  note:
+    despised--as opposed to commended ([[PRO.11.12]]).
+
+    perverse heart--or, "wicked principles," as opposed to one of wisdom.
+
+@PRO.12.9
+  note:
+    despised--held in little repute, obscure ([[1SA.18.23]]; [[ISA.3.5]]).
+
+    hath a servant--implying some means of honest living.
+
+    honoureth himself--is self-conceited.
+
+@PRO.12.10
+  note:
+    regardeth--literally, "knoweth" ([[PSA.1.6]]).
+
+    mercies . . . cruel--as acts of compassion ungraciously rendered to the needy. The righteous more regards a beast than the wicked a man.
+
+@PRO.12.11
+  note:
+    The idler's fate is the result of indolence and want of principle ([[PRO.6.32]]; [[PRO.7.7]]).
+
+@PRO.12.12
+  note:
+    the wicked . . . evil--They love the crafty arts of deception.
+
+    the root . . . fruit--their own resources supply them; or, it may be rendered: "He (God) giveth, or, sets (Eze 17:22) the root of the righteous," and hence it is firm: or, the verb is impersonal; "As to the root . . . it is firm" ([[PRO.17.19]]).
+
+@PRO.12.13
+  note:
+    The wicked is snared, &c.--The sentiment expanded. While the wicked, such as liars, flatterers, &c., fall by their own words, the righteous are unhurt. Their good conduct makes friends, and God rewards them.
+
+@PRO.12.15
+  note:
+    The way . . . eyes--The fool is self-conceited (compare [[PRO.12.1]]; [[PRO.1.32]]; [[PRO.10.17]]; [[JAS.3.17]]).
+
+@PRO.12.16
+  note:
+    prudent . . . shame--He is slow to denounce his insulters ([[JAS.1.19]]).
+
+@PRO.12.18
+  note:
+    speaketh--literally, "speaketh hastily," or indiscreetly ([[PSA.106.33]]), as an angry man retorts harsh and provoking invectives.
+
+    tongue . . . health--by soothing and gentle language.
+
+@PRO.12.19
+  note:
+    Words of truth are consistent, and stand all tests, while lies are soon discovered and exposed.
+
+@PRO.12.20
+  note:
+    that imagine--or, "plan" ([[PRO.3.29]]). They design a deceitful course, to which, with all its evils and dangers to others and themselves, the happiness of peace-makers is opposed (compare [[MAT.5.9]]; [[ROM.12.18]]).
+
+@PRO.12.21
+  note:
+    no evil--(as in [[PSA.91.10]]), under God's wise limitations ([[ROM.8.28]]).
+
+    mischief--as penal evil.
+
+@PRO.12.22
+  note:
+    deal truly--or, "faithfully," that is, according to promises (compare [[JHN.3.21]]).
+
+@PRO.12.23
+  note:
+    concealeth--by his modesty ([[PRO.10.14]]; [[PRO.11.13]]).
+
+    heart . . . proclaimeth--as his lips speak his thoughts (compare [[ECC.10.3]]).
+
+@PRO.12.24
+  note:
+    slothful--(Compare Margin), so called because he fails to meet his promises.
+
+    under tribute--not denoting legal taxes, but the obligation of dependence.
+
+@PRO.12.25
+  note:
+    a good word--one of comfort.
+
+@PRO.12.26
+  note:
+    more excellent--(Compare Margin); or, "more successful," while the wicked fail; or, we may read it: "The righteous guides his friend, but," &c., that is, The ability of the righteous to aid others is contrasted with the ruin to which the way of the wicked leads themselves.
+
+@PRO.12.27
+  note:
+    (Compare [[PRO.12.24]]).
+
+    took in hunting--or, "his venison." He does not improve his advantages.
+
+    the substance . . . precious--or, "the wealth of a man of honor is being diligent," or "diligence."
+
+    precious--literally, "honor" ([[ECC.10.1]]).
+
+@PRO.12.28
+  note:
+    (Compare [[PRO.8.8]], [[PRO.8.20]], &c.). A sentiment often stated; here first affirmatively, then negatively.
+
+    Next: Proverbs Chapter 13
+
+@PRO.13.2
+  note:
+    shall eat--that is, obtain ([[PRO.12.14]]).
+
+    transgressors--as in [[PRO.2.22]].
+
+    violence--or, "mischief" to themselves.
+
+@PRO.13.3
+  note:
+    He . . . mouth . . . life--because evil speeches may provoke violence from others.
+
+    he that openeth wide his lips shall have destruction--On last clause, compare [[PRO.10.14]].
+
+@PRO.13.4
+  note:
+    (Compare [[PRO.12.11]], [[PRO.12.27]]).
+
+@PRO.13.5
+  note:
+    loathsome . . . shame--better, causeth shame and reproach (compare [[PRO.19.26]]), by slander, &c., which the righteous hates.
+
+@PRO.13.6
+  note:
+    A sentiment of frequent recurrence, that piety benefits and sin injures.
+
+@PRO.13.7
+  note:
+    In opposite ways men act hypocritically for gain of honor or wealth.
+
+@PRO.13.8
+  note:
+    Riches save some from punishment, while others suffer because they will not heed the rebuke of sloth, which makes and keeps them poor.
+
+@PRO.13.9
+  note:
+    light . . . lamp--prosperity; the first, the greater, and it
+
+    rejoiceth--burns brightly, or continues, while the other, at best small, soon fails.
+
+@PRO.13.10
+  note:
+    The obstinacy which attends self-conceit, produces contention, which the well-advised, thus evincing modesty, avoid.
+
+@PRO.13.11
+  note:
+    by vanity--or, "nothingness," that is, which is vain or useless to the public (as card playing or similar vices).
+
+    gathereth . . . labour--(Compare Margin), little by little, laboriously.
+
+@PRO.13.12
+  note:
+    desire cometh--is realized.
+
+    a tree of life--or, "cause of happiness."
+
+@PRO.13.13
+  note:
+    the word--that is, of advice, or, instruction (compare [[PRO.10.27]]; [[PRO.11.31]]).
+
+@PRO.13.14
+  note:
+    (Compare [[PRO.10.11]]).
+
+    fountain--or, "source of life."
+
+    to depart--(compare [[PRO.1.2-4]]), or, "for departing," &c., and so gives life.
+
+@PRO.13.15
+  note:
+    Right perception and action secure good will, while evil ways are difficult as a stony road. The wicked left of God find punishment of sin in sinning.
+
+    hard--or, "harsh" (compare Hebrew: [[DEU.21.4]]; [[JER.5.15]]).
+
+@PRO.13.16
+  note:
+    dealeth--acts with foresight.
+
+    a fool . . . folly--for want of caution.
+
+@PRO.13.17
+  note:
+    A wicked--or, "unfaithful"
+
+    messenger falleth into mischief--or, "by mischief," or "evil," and so his errand fails. Contrasted is the character of the faithful, whose faithfulness benefits others.
+
+@PRO.13.18
+  note:
+    (Compare [[PRO.10.17]]; [[PRO.12.1]]).
+
+@PRO.13.19
+  note:
+    Self-denial, which fools will not endure, is essential to success.
+
+@PRO.13.20
+  note:
+    The benefits of good and evil of bad society are contrasted.
+
+@PRO.13.21
+  note:
+    (Compare [[PRO.11.31]]).
+
+    good . . . repaid--or, "He (God) will repay good."
+
+@PRO.13.22
+  note:
+    wealth . . . just--While good men's estates remain in their families, God so orders that the gains of sinners enure to the just (compare [[PRO.28.8]]; [[PSA.37.18]], [[PSA.37.22]], [[PSA.37.26]], &c.).
+
+@PRO.13.23
+  note:
+    The laboring poor prosper more than those who injudiciously or wickedly strive, by fraud and violence, to supersede the necessity of lawful labor.
+
+@PRO.13.24
+  note:
+    spareth--or, "withholds."
+
+    rod--of correction.
+
+    hateth--or, acts as if he hated him (compare [[PRO.3.12]]; [[PRO.8.36]]).
+
+    chasteneth . . . betimes--or, "diligently seeks for him all useful discipline."
+
+@PRO.13.25
+  note:
+    The comparative temporal prosperity of the righteous and wicked, rather than contentment and discontent, is noted.
+
+    Next: Proverbs Chapter 14
+
+@PRO.14.2
+  note:
+    uprightness--is the fruit of fearing God, as falsehood and ill-nature ([[PRO.2.15]]; [[PRO.3.32]]) of despising Him and His law.
+
+@PRO.14.3
+  note:
+    rod of pride--that is, the punishment of pride, which they evince by their words. The words of the wise procure good to them.
+
+@PRO.14.4
+  note:
+    crib is clean--empty; so "cleanness of teeth" denotes want of food (compare [[AMO.4.6]]). Men get the proper fruit of their doings ([[GAL.6.7]]).
+
+@PRO.14.5
+  note:
+    A faithful witness, &c.--one tested to be such.
+
+    utter lies--or, "breathe out lies"--that is, habitually lies ([[PRO.6.19]]; compare [[ACT.9.1]]). Or the sense is, that habitual truthfulness, or lying, will be evinced in witness-bearing.
+
+@PRO.14.6
+  note:
+    An humble, teachable spirit succeeds in seeking ([[PRO.8.9]]; [[JHN.7.17]]; [[JAS.1.5-6]]).
+
+@PRO.14.7
+  note:
+    Avoid the society of those who cannot teach you.
+
+@PRO.14.8
+  note:
+    Appearances deceive the thoughtless, but the prudent discriminate.
+
+@PRO.14.9
+  note:
+    Fools make a mock at sin--or, "Sin deludes fools."
+
+    righteous . . . favour--that is, of God, instead of the punishment of sin.
+
+@PRO.14.10
+  note:
+    Each one best knows his own sorrows or joys.
+
+@PRO.14.11
+  note:
+    (Compare [[PRO.12.7]]). The contrast of the whole is enhanced by that of house and tabernacle, a permanent and a temporary dwelling.
+
+@PRO.14.12
+  note:
+    end thereof--or, "reward," what results (compare [[PRO.5.4]]).
+
+    ways of death--leading to it.
+
+@PRO.14.13
+  note:
+    The preceding sentiment illustrated by the disappointments of a wicked or untimely joy.
+
+@PRO.14.14
+  note:
+    filled . . . ways--receive retribution ([[PRO.1.31]]).
+
+    a good man . . . himself--literally, "is away from such," will not associate with him.
+
+@PRO.14.15
+  note:
+    The simple . . . word--He is credulous, not from love, but heedlessness ([[PRO.13.16]]).
+
+@PRO.14.16
+  note:
+    (Compare [[PRO.3.7]]; [[PRO.28.14]]).
+
+    rageth--acts proudly and conceitedly.
+
+@PRO.14.17
+  note:
+    He . . . angry--literally, "short of anger" (compare [[PRO.14.29]], opposite idea).
+
+    man . . . hated--that is, the deliberate evildoer is more hated than the rash.
+
+@PRO.14.18
+  note:
+    inherit--as a portion (compare [[PRO.3.35]]).
+
+    are crowned--literally, "are surrounded with it," abound in it.
+
+@PRO.14.19
+  note:
+    Describes the humbling of the wicked by the punishment their sins incur.
+
+@PRO.14.20
+  note:
+    This sad but true picture of human nature is not given approvingly, but only as a fact.
+
+@PRO.14.21
+  note:
+    For such contempt of the poor is contrasted as sinful with the virtuous compassion of the good.
+
+@PRO.14.22
+  note:
+    As usual, the interrogative negative strengthens the affirmative.
+
+    mercy and truth--that is, God's ([[PSA.57.3]]; [[PSA.61.7]]).
+
+@PRO.14.23
+  note:
+    labour--painful diligence.
+
+    talk . . . penury--idle and vain promises and plans.
+
+@PRO.14.24
+  note:
+    (Compare [[PRO.3.16]]).
+
+    foolishness . . . folly--Folly remains, or produces folly; it has no benefit.
+
+@PRO.14.25
+  note:
+    Life often depends on truth-telling.
+
+    a deceitful . . . lies--He that breathes out lies is deceit, not to be trusted ([[PRO.14.5]]).
+
+@PRO.14.26
+  note:
+    The blessings of piety descend to children ([[PRO.13.22]]; [[PRO.20.7]]; [[EXO.20.6]]).
+
+@PRO.14.27
+  note:
+    (Compare [[PRO.13.14]]).
+
+    fear of the Lord--or, "law of the wise," is wisdom ([[PSA.111.10]]).
+
+@PRO.14.28
+  note:
+    The teaching of a true political economy.
+
+@PRO.14.29
+  note:
+    slow . . . understanding--(Compare [[PRO.14.17]]).
+
+    hasty--(Compare [[PRO.14.17]]).
+
+    exalteth folly--makes it conspicuous, as if delighting to honor it.
+
+@PRO.14.30
+  note:
+    A sound heart--both literally and figuratively, a source of health; in the latter sense, opposed to the known effect of evil passions on health.
+
+@PRO.14.31
+  note:
+    reproacheth his Maker--who is the God of such, as well as of the rich ([[PRO.22.2]]; [[JOB.31.15]]; and specially [[1SA.2.8]]; [[PSA.113.7]]).
+
+@PRO.14.32
+  note:
+    driven--thrust out violently (compare [[PSA.35.5-6]]).
+
+    hath hope--trusteth ([[PRO.10.2]]; [[PRO.11.4]]; [[PSA.2.12]]), implying assurance of help.
+
+@PRO.14.33
+  note:
+    resteth--preserved in quietness for use, while fools blazon their folly ([[PRO.12.23]]; [[PRO.13.16]]).
+
+@PRO.14.34
+  note:
+    Righteousness--just principles and actions.
+
+    exalteth--raises to honor.
+
+    is a reproach--brings on them the ill-will of others (compare [[PRO.13.6]]).
+
+@PRO.14.35
+  note:
+    wise--discreet or prudent.
+
+    causeth shame-- ([[PRO.10.5]]; [[PRO.12.4]]) acts basely.
+
+    Next: Proverbs Chapter 15
+
+@PRO.15.2
+  note:
+    useth . . . aright--commends knowledge by its proper use.
+
+    poureth out--utters abundantly ([[PRO.12.23]]), and so disgusts others.
+
+@PRO.15.3
+  note:
+    beholding--watching (compare [[PRO.5.21]]; [[PSA.66.7]]).
+
+@PRO.15.4
+  note:
+    A wholesome tongue--(Compare Margin), pacifying and soothing language.
+
+    tree of life-- ([[PRO.3.18]]; [[PRO.11.30]]).
+
+    perverseness therein--cross, ill-natured language.
+
+    breach . . . spirit--(compare [[ISA.65.14]], Hebrew), grieves, instead of appeasing.
+
+@PRO.15.5
+  note:
+    (Compare [[PRO.4.1]]; [[PRO.10.17]]; [[PRO.13.1-18]]).
+
+    is prudent--acts discreetly.
+
+@PRO.15.6
+  note:
+    treasure--implying utility.
+
+    trouble--vexation and affliction.
+
+@PRO.15.7
+  note:
+    (Compare [[PRO.10.20-21]]).
+
+    heart . . . not so--not right, or vain.
+
+@PRO.15.8
+  note:
+    The sacrifice [and] prayer--are acts of worship.
+
+    way . . . followeth . . . righteousness--denote conduct. God's regard for the worship and deeds of the righteous and wicked respectively, so stated in [[PSA.50.17]]; [[ISA.1.11]].
+
+@PRO.15.10
+  note:
+    (Compare [[PRO.10.17]]).
+
+    the way--that in which God would have him to go ([[PRO.2.13]]; [[PSA.119.1]]).
+
+@PRO.15.11
+  note:
+    Hell-- ([[PSA.16.10]]).
+
+    destruction--or, "Abaddon," the place of the destroyer. All the unseen world is open to God, much more men's hearts.
+
+@PRO.15.12
+  note:
+    (Compare [[PRO.9.8]]).
+
+    go unto the wise--to be instructed.
+
+@PRO.15.13
+  note:
+    maketh . . . countenance--or, "benefits the countenance."
+
+    spirit is broken--and so the countenance is sad.
+
+@PRO.15.14
+  note:
+    (Compare [[PRO.10.21-22]]). The wise grow wiser, the fools more foolish ([[PRO.9.9]]).
+
+@PRO.15.15
+  note:
+    The state of the heart governs the outward condition.
+
+    evil--sad, contrasted with the cheerfulness of a feast.
+
+@PRO.15.16
+  note:
+    trouble--agitation, implying the anxieties and perplexities attending wealth held by worldlings ([[PRO.16.18]]; [[1TI.6.6]]).
+
+@PRO.15.17
+  note:
+    dinner--or, "allowance" ([[2KI.25.30]]) --
+
+    of herbs--and that the plainest.
+
+    and hatred--(compare [[PRO.10.12]], [[PRO.10.18]]).
+
+@PRO.15.18
+  note:
+    (Compare [[PRO.14.29]]; [[PRO.16.32]]).
+
+@PRO.15.19
+  note:
+    The difficulties of the slothful result from want of energy; the righteous find a
+
+    plain [and open] way--literally, "a highway," by diligence ([[1SA.10.7]]; [[PSA.1.3]]).
+
+@PRO.15.20
+  note:
+    (Compare [[PRO.10.1]]).
+
+@PRO.15.21
+  note:
+    walketh uprightly--and so finds his joy ([[PRO.3.6]]; [[PRO.10.23]]).
+
+@PRO.15.22
+  note:
+    Without counsel--or, "deliberation," implying a wise deference to the opinions of the wise and good, contrasted with rashness.
+
+@PRO.15.23
+  note:
+    Good advice blesses the giver and receiver.
+
+@PRO.15.24
+  note:
+    (Compare [[COL.3.2]]). Holy purposes prevent sinning, and so its evils.
+
+@PRO.15.25
+  note:
+    The most desolate who have God's aid have more permanent good than the self-reliant sinner ([[PRO.2.22]]; [[PRO.12.7]]).
+
+    border--or, "boundary for possessions" ([[PSA.78.54]]).
+
+@PRO.15.26
+  note:
+    are pleasant words--that is, pleasing to God ([[PRO.8.8-9]]).
+
+@PRO.15.27
+  note:
+    (Compare [[PRO.11.17]]). Avarice brings trouble to him and his.
+
+    hateth gifts--or, "bribes" ([[EXO.23.8]]; [[PSA.15.5]]), and is not avaricious.
+
+@PRO.15.28
+  note:
+    (Compare [[PRO.15.14]]; [[PRO.10.11]]). Caution is the fruit of wisdom; rashness of folly.
+
+@PRO.15.29
+  note:
+    far . . . wicked--in His love and favor ([[PSA.22.11]]; [[PSA.119.155]]).
+
+@PRO.15.30
+  note:
+    light of the eyes-- ([[PRO.13.9]]). What gives light rejoiceth the heart, by relieving from anxiety as to our course; so
+
+    good report--or, "doctrine" ([[ISA.28.9]]; [[ISA.53.1]]),
+
+    maketh . . . fat--or, "gives prosperity" ([[PRO.3.13-17]]; [[PRO.9.11]]). The last clause is illustrated by the first.
+
+@PRO.15.31
+  note:
+    (Compare [[PRO.10.17]]).
+
+    reproof of life--which leads to life.
+
+    abideth . . . wise--is numbered among them.
+
+@PRO.15.32
+  note:
+    refuseth--or, "neglects," "passes by" ([[PRO.1.25]]; [[PRO.4.15]]).
+
+    despiseth . . . soul--so acts as if esteeming its interests of no value.
+
+@PRO.15.33
+  note:
+    The fear . . . wisdom--Wisdom instructs in true piety.
+
+    before . . . humility--(compare [[LUK.24.26]]; [[1PE.1.11]]); opposite (compare [[PRO.16.18]]).
+
+    Next: Proverbs Chapter 16
+
+@PRO.16.2
+  note:
+    clean--or, "faultless."
+
+    weigheth--or, "tries," "judges," implying that they are faulty ([[PRO.21.2]]; [[PRO.24.12]]).
+
+@PRO.16.3
+  note:
+    (Compare Margin). Rely on God for success to your lawful purposes.
+
+@PRO.16.4
+  note:
+    for himself--"for its answer," or "purpose," that is, according to God's plan; the wicked are for the day of evil ([[PSA.49.5]]; [[JER.17.18]]); sinning and suffering answer to each other, are indissolubly united.
+
+@PRO.16.5
+  note:
+    (Compare [[PRO.3.32]]).
+
+@PRO.16.6
+  note:
+    By mercy and truth--that is, God's ([[PSA.85.10]]); He effects the atonement, or covering of sin; and the principles of true piety incline men to depart from evil; or, "mercy" and "truth" may be man's, indicative of the gracious tempers which work instrumentally in procuring pardon.
+
+    purged--expiated (as in [[LEV.16.33]]; [[ISA.27.9]], Hebrew).
+
+@PRO.16.7
+  note:
+    Persecutions, of course, excepted.
+
+@PRO.16.8
+  note:
+    (Compare [[PRO.15.6]], [[PRO.15.16-17]]).
+
+@PRO.16.9
+  note:
+    (Compare [[PRO.16.3]]).
+
+    directeth--establisheth.
+
+@PRO.16.10
+  note:
+    The last clause depends on the first, expressing the importance of equity in decisions, so authoritative.
+
+@PRO.16.11
+  note:
+    are the Lord's . . . his work--that is, what He has ordered, and hence should be observed by men.
+
+@PRO.16.12
+  note:
+    Rulers are rightly expected, by their position, to hate evil; for their power is sustained by righteousness.
+
+@PRO.16.13
+  note:
+    A specification of the general sentiment of [[PRO.16.12]].
+
+@PRO.16.14
+  note:
+    This wrath, so terrible and certain, like messengers of death ([[1KI.2.25]]), can be appeased by the wise.
+
+@PRO.16.15
+  note:
+    light of . . . countenance--favor ([[PSA.4.6]]).
+
+    life--preserves it, or gives blessings which make it valuable.
+
+    the latter rain--fell just before harvest and matured the crop; hence specially valuable ([[DEU.11.14]]).
+
+@PRO.16.16
+  note:
+    (Compare [[PRO.3.16]]; [[PRO.4.5]]).
+
+@PRO.16.17
+  note:
+    The highway--A common, plain road represents the habitual course of the righteous in departing from evil.
+
+    keepeth--observes.
+
+@PRO.16.18
+  note:
+    (Compare [[PRO.15.33]]). Haughtiness and pride imply self-confidence which produces carelessness, and hence
+
+    a fall--literally, "sliding."
+
+@PRO.16.19
+  note:
+    divide the spoil--that is, conquer. Avoid the society of the proud ([[JAS.4.6]]).
+
+@PRO.16.20
+  note:
+    handleth a matter--wisely considers "the word," that is, of God (compare [[PRO.13.13]]).
+
+    trusteth--(Compare [[PSA.2.12]]; [[PSA.118.8-9]]).
+
+@PRO.16.21
+  note:
+    wise in heart--who rightly consider duty.
+
+    sweetness of the lips--eloquent discourse, persuades and instructs others.
+
+@PRO.16.22
+  note:
+    Understanding--or, "discretion," is a constant source of blessing ([[PRO.13.14]]), benefiting others; but fools' best efforts are folly.
+
+@PRO.16.23
+  note:
+    The heart is the source of wisdom flowing from the mouth.
+
+@PRO.16.24
+  note:
+    (Compare [[PRO.15.26]]). Gentle, kind words, by soothing the mind, give the body health.
+
+@PRO.16.25
+  note:
+    (Compare [[PRO.14.2]]).
+
+@PRO.16.26
+  note:
+    Diligence is a duty due to one's self, for his wants require labor.
+
+@PRO.16.27
+  note:
+    ungodly man--(Compare [[PRO.6.12]]).
+
+    diggeth up evil--labors for it.
+
+    in his lips . . . fire--His words are calumniating ([[JAS.3.6]]).
+
+@PRO.16.28
+  note:
+    (Compare [[PRO.6.14]]; [[PRO.10.31]]).
+
+    whisperer--prater, talebearer ([[PRO.18.8]]; [[PRO.26.20]]).
+
+@PRO.16.29
+  note:
+    violent man--or, "man of mischief" ([[PRO.3.31]]).
+
+    enticeth-- ([[PRO.1.10]]).
+
+@PRO.16.30
+  note:
+    He shutteth his eyes--denoting deep thought ([[PSA.64.6]]).
+
+    moving his lips--or, "biting his lips"--a determined purpose ([[PRO.6.13]]).
+
+@PRO.16.31
+  note:
+    (Compare [[PRO.20.29]]).
+
+    if--or, which may be supplied properly, or without it the sense is as in [[PRO.3.16]]; [[PRO.4.10]], that piety is blessed with long life.
+
+@PRO.16.32
+  note:
+    (Compare [[PRO.14.29]]).
+
+    taketh a city--that is, by fighting.
+
+@PRO.16.33
+  note:
+    Seemingly the most fortuitous events are ordered by God.
+
+    Next: Proverbs Chapter 17
+
+@PRO.17.2
+  note:
+    (Compare [[PRO.14.35]]).
+
+    causeth shame-- ([[PRO.10.5]]).
+
+    shall . . . inheritance--that is, share a brother's part (compare [[NUM.27.4]], [[NUM.27.7]]).
+
+@PRO.17.3
+  note:
+    God only knows, as He tries ([[PSA.12.6]]; [[PSA.66.10]]) the heart.
+
+@PRO.17.4
+  note:
+    Wicked doers and speakers alike delight in calumny.
+
+@PRO.17.5
+  note:
+    (Compare [[PRO.14.31]]).
+
+    glad at calamities--rejoicing in others' evil. Such are rightly punished by God, who knows their hearts.
+
+@PRO.17.6
+  note:
+    Prolonged posterity is a blessing, its cutting off a curse ([[PRO.13.22]]; [[PSA.109.13-15]]), hence children may glory in virtuous ancestry.
+
+@PRO.17.7
+  note:
+    Excellent speech--(Compare Margin). Such language as ill suits a fool, as lying (ought to suit) a prince ([[PRO.16.12-13]]).
+
+@PRO.17.8
+  note:
+    One so corrupt as to take a bribe evinces his high estimate of it by subjection to its influence ([[PRO.18.16]]; [[PRO.19.6]]).
+
+@PRO.17.9
+  note:
+    seeketh love--(Compare Margin). The contrast is between the peace-maker and tale-bearer.
+
+@PRO.17.10
+  note:
+    Reproof more affects the wise than severe scourging, fools.
+
+@PRO.17.11
+  note:
+    Such meet just retribution ([[1KI.2.25]]).
+
+    a cruel messenger--one to inflict it.
+
+@PRO.17.12
+  note:
+    They are less rational in anger than wild beasts.
+
+@PRO.17.13
+  note:
+    (Compare [[PSA.7.4]]; [[PSA.35.12]]).
+
+    evil--injury to another ([[PRO.13.21]]).
+
+@PRO.17.14
+  note:
+    letteth . . . water--as a breach in a dam.
+
+    before . . . meddled with--before strife has become sharp, or, by an explanation better suiting the figure, before it rolls on, or increases.
+
+@PRO.17.15
+  note:
+    abomination . . . Lord--as reversing His method of acting ([[PRO.3.32]]; [[PRO.12.2]]).
+
+@PRO.17.16
+  note:
+    Though wealth cannot buy wisdom for those who do not love it, yet wisdom procures wealth ([[PRO.3.16]]; [[PRO.14.24]]).
+
+@PRO.17.17
+  note:
+    To the second of these parallel clauses, there is an accession of meaning, that is, that a brother's love is specially seen in adversity.
+
+@PRO.17.18
+  note:
+    (Compare [[PRO.6.1-5]]; [[PRO.11.15]]).
+
+    in the presence, &c.--that is, he either fails to consult his friend, or to follow his advice.
+
+@PRO.17.19
+  note:
+    strife--contention is, and leads to, sin.
+
+    he that exalteth his gate--gratifies a vain love of costly building.
+
+    seeketh--or, "findeth," as if he sought (compare "loveth death," [[PRO.8.36]]).
+
+@PRO.17.20
+  note:
+    The second clause advances on the first. The ill-natured fail of good, and the cavilling and fault-finding incur evil.
+
+@PRO.17.21
+  note:
+    (Compare [[PRO.23.24]]). Different words are rendered by "fool," both denoting stupidity and impiety.
+
+@PRO.17.22
+  note:
+    (Compare [[PRO.14.30]]; [[PRO.15.13]]). The effect of the mind on the body is well known.
+
+    medicine--or, "body," which better corresponds with "bone."
+
+    drieth--as if the marrow were exhausted.
+
+@PRO.17.23
+  note:
+    a gift . . . bosom--Money and other valuables were borne in a fold of the garment, called the bosom.
+
+    to pervert--that is, by bribery.
+
+@PRO.17.24
+  note:
+    Wisdom . . . him--ever an object of regard, while a fool's affections are unsettled.
+
+@PRO.17.25
+  note:
+    a grief--or cross, vexation (compare [[PRO.17.21]]; [[PRO.10.1]]).
+
+@PRO.17.26
+  note:
+    Also--that is, Equally to be avoided are other sins: punishing good subjects, or resisting good rulers.
+
+@PRO.17.27
+  note:
+    Prudence of speech is commended as is an excellent or calm spirit, not excited to vain conversation.
+
+    Next: Proverbs Chapter 18
+
+@PRO.18.2
+  note:
+    that his heart . . . itself--that is, takes pleasure in revealing his folly ([[PRO.12.23]]; [[PRO.15.2]]).
+
+@PRO.18.3
+  note:
+    So surely are sin and punishment connected ([[PRO.16.4]]).
+
+    wicked, for "wickedness," answers to
+
+    ignominy, or the state of such; and
+
+    contempt, the feeling of others to them; and to
+
+    reproach, a manifestation of contempt.
+
+@PRO.18.4
+  note:
+    Wise speech is like an exhaustless stream of benefit.
+
+@PRO.18.5
+  note:
+    accept the person--(Compare [[PSA.82.2]]). "It is not good" is to be supplied before "to overthrow."
+
+@PRO.18.6
+  note:
+    The quarrelsome bring trouble on themselves. Their rash language ensnares them ([[PRO.6.2]]).
+
+@PRO.18.8
+  note:
+    (Compare [[PRO.16.28]]).
+
+    as wounds--not sustained by the Hebrew; better, as "sweet morsels," which men gladly swallow.
+
+    innermost . . . belly--the mind, or heart (compare [[PRO.20.27-30]]; [[PSA.22.14]]).
+
+@PRO.18.9
+  note:
+    One by failing to get, the other by wasting wealth, grows poor.
+
+    waster--literally, "master of washing," a prodigal.
+
+@PRO.18.10
+  note:
+    name of the Lord--manifested perfections ([[PSA.8.1]]; [[PSA.20.2]]), as faithfulness, power, mercy, &c., on which men rely.
+
+    is safe--literally, "set on high, out of danger" ([[PSA.18.2]]; [[PSA.91.4]]).
+
+@PRO.18.11
+  note:
+    contrasts with [[PRO.18.10]] (compare [[PRO.10.15]]). Such is a vain trust (compare [[PSA.73.6]]).
+
+@PRO.18.12
+  note:
+    (Compare [[PRO.15.33]]; [[PRO.16.18]]).
+
+@PRO.18.13
+  note:
+    Hasty speech evinces self-conceit, and ensures shame ([[PRO.26.12]]).
+
+@PRO.18.14
+  note:
+    infirmity--bodily sickness, or outward evil. The spirit, which sustains, being wounded, no support is left, except, as implied, in God.
+
+@PRO.18.15
+  note:
+    (Compare [[PRO.1.5]], [[PRO.1.15]], [[PRO.1.31]]).
+
+@PRO.18.16
+  note:
+    (Compare [[PRO.17.8]], [[PRO.17.23]]). Disapproval of the fact stated is implied.
+
+@PRO.18.17
+  note:
+    One-sided statements are not reliable.
+
+    searcheth--thoroughly ([[PRO.17.9]], [[PRO.17.19]]).
+
+@PRO.18.18
+  note:
+    The lot--whose disposal is of God ([[PRO.16.13]]), may, properly used, be a right mode of settling disputes.
+
+@PRO.18.19
+  note:
+    No feuds so difficult of adjustment as those of relatives; hence great care should be used to avoid them.
+
+@PRO.18.20
+  note:
+    (Compare [[PRO.12.14]]; [[PRO.13.2]]). Men's words are the fruit, or, increase of his lips, and when good, benefit them.
+
+    satisfied with--(Compare [[PRO.1.31]]; [[PRO.14.14]]).
+
+@PRO.18.21
+  note:
+    Death and life--or, the greatest evil and good.
+
+    that love it--that is, the tongue, or its use for good or evil.
+
+    eat . . . fruit--(Compare [[PRO.18.19]]; [[JAS.1.19]]).
+
+@PRO.18.22
+  note:
+    The old versions supply "good" before the "wife," as the last clause and [[PRO.19.14]] imply (compare [[PRO.31.10]]).
+
+@PRO.18.23
+  note:
+    the rich . . . roughly--He is tolerated because rich, implying that the estimate of men by wealth is wrong.
+
+@PRO.18.24
+  note:
+    A man . . . friendly--better, "A man . . . (is) to, or, may triumph ([[PSA.108.9]]), or, shout for joy ([[PSA.5.11]]), that is, may congratulate himself." Indeed, there is a Friend who is better than a brother; such is the "Friend of sinners" [ [[MAT.11.19]]; [[LUK.7.34]] ], who may have been before the writer's mind.
+
+    Next: Proverbs Chapter 19
+
+@PRO.19.2
+  note:
+    The last illustrates the first clause. Rashness, the result of ignorance, brings trouble.
+
+@PRO.19.3
+  note:
+    perverteth . . . way--turns him back from right ([[PRO.13.6]]; [[JAS.1.13]]); and he blames God for his failures.
+
+@PRO.19.4
+  note:
+    (Compare [[PRO.14.20]]). Such facts are often adduced with implied disapprobation.
+
+@PRO.19.5
+  note:
+    Compare [[PRO.19.9]], where perish explains not escape here (compare [[PSA.88.9-10]]).
+
+@PRO.19.8
+  note:
+    (Compare Margin; [[PRO.15.32]]).
+
+    loveth . . . soul--or, "himself," which he evinces by regarding his best interests.
+
+    keepeth--or, "regards."
+
+@PRO.19.10
+  note:
+    (Compare [[PRO.17.7]]). The fool is incapable of properly using pleasure as knowledge, yet for him to have it is less incongruous than the undue elevation of servants. Let each abide in his calling ([[1CO.7.20]]).
+
+@PRO.19.11
+  note:
+    (Compare [[PRO.14.29]]; [[PRO.16.32]]). This inculcation of a forgiving spirit shows that true religion is always the same ([[MAT.5.22-24]]).
+
+@PRO.19.12
+  note:
+    (Compare [[PRO.16.14-15]]; [[PRO.20.2]]). A motive to submission to lawful authority.
+
+@PRO.19.13
+  note:
+    calamity--literally, "calamities," varied and many.
+
+    continual dropping--a perpetual annoyance, wearing out patience.
+
+@PRO.19.14
+  note:
+    A contrast of men's gifts and God's, who, though author of both blessings, confers the latter by His more special providence.
+
+    and--or, "but," implying that the evils of [[PRO.19.13]] are only avoided by His care.
+
+@PRO.19.15
+  note:
+    a deep sleep--a state of utter indifference.
+
+    idle soul--or, "person" (compare [[PRO.10.4]]; [[PRO.12.24]]).
+
+@PRO.19.16
+  note:
+    (Compare [[PRO.10.17]]; [[PRO.13.13]]).
+
+    despiseth . . . ways--opposed to keeping or observing, neglects ([[PRO.16.17]]) (as unworthy of regard) his moral conduct.
+
+@PRO.19.17
+  note:
+    (Compare [[PRO.14.21]]; [[PSA.37.26]]).
+
+    hath pity--shown by acts (compare Margin).
+
+@PRO.19.18
+  note:
+    (Compare [[PRO.13.24]]; [[PRO.23.13]]).
+
+    let not . . . spare--literally, "do not lift up thy soul" ([[PSA.24.4]]; [[PSA.25.1]]), that is, do not desire to his death; a caution to passionate parents against angry chastisement.
+
+@PRO.19.19
+  note:
+    Repeated efforts of kindness are lost on ill-natured persons.
+
+@PRO.19.20
+  note:
+    (Compare [[PRO.13.18-20]]).
+
+    latter end-- ([[PRO.5.11]]). In youth prepare for age.
+
+@PRO.19.21
+  note:
+    (Compare [[PRO.16.1]], [[PRO.16.9]]; [[PSA.33.10-11]]). The failure of man's devices is implied.
+
+@PRO.19.22
+  note:
+    desire--that is, to do good, indicates a kind disposition ([[PRO.11.23]]); and the poor thus affected are better than liars, who say and do not.
+
+@PRO.19.23
+  note:
+    The fear . . . life--(Compare [[PRO.3.2]]).
+
+    abide--or, "remain contented" ([[1TI.4.8]]).
+
+    not visited with evil-- ([[PRO.10.3]]; [[PSA.37.25]]), as a judgment, in which sense visit is often used ([[PSA.89.32]]; [[JER.6.15]]).
+
+@PRO.19.24
+  note:
+    bosom--literally, a wide dish in which the hand was plunged in eating ([[MAT.26.23]]). Compare [[PRO.26.15]], the sentiment expressed with equal irony and less exaggeration.
+
+@PRO.19.25
+  note:
+    Such is the benefit of reproof; even the simple profit, much more the wise.
+
+@PRO.19.26
+  note:
+    Unfilial conduct often condemned ([[PRO.17.21-25]]; [[PRO.20.20]]; [[DEU.21.18]], [[DEU.21.21]]).
+
+@PRO.19.27
+  note:
+    Avoid whatever leads from truth.
+
+@PRO.19.28
+  note:
+    ungodly witness--(Compare Margin), one false by bad principles (compare [[PRO.6.12]]).
+
+    scorneth judgment--sets at naught the dictates of justice.
+
+    devoureth--literally, "swalloweth," as something delightful.
+
+@PRO.19.29
+  note:
+    Their punishment is sure, fixed, and ready (compare [[PRO.3.34]]; [[PRO.10.13]]).
+
+    Next: Proverbs Chapter 20
+
+@PRO.20.2
+  note:
+    (Compare [[PRO.19.12]]). Men who resist authority injure themselves ([[ROM.13.2]]).
+
+@PRO.20.3
+  note:
+    to cease from strife--or, better, "to dwell from or without strife," denoting the habit of life.
+
+    fool . . . meddling-- ([[PRO.17.14]]).
+
+@PRO.20.4
+  note:
+    shall . . . beg--literally, "ask" (in this sense, [[PSA.109.10]]).
+
+@PRO.20.5
+  note:
+    Counsel . . . water--that is, deeply hidden ([[PRO.18.4]]; [[PSA.13.2]]). The wise can discern well.
+
+@PRO.20.6
+  note:
+    Boasters are unreliable.
+
+    goodness--or, "kind disposition."
+
+@PRO.20.7
+  note:
+    The conduct of good men proclaims their sound principles. God's covenant and their good example secure blessing to their children ([[PRO.4.26]]; [[PSA.112.1-2]]).
+
+@PRO.20.8
+  note:
+    As in [[PRO.14.35]]; [[PRO.16.10]], [[PRO.16.15]], this is the character of a good king, not of all kings.
+
+@PRO.20.9
+  note:
+    The interrogation in the affirmative strengthens the implied negation (compare [[JOB.15.14]]; [[ECC.7.20]]).
+
+@PRO.20.10
+  note:
+    Various measures, implying that some are wrong (compare [[PRO.11.1]]; [[PRO.16.11]]).
+
+@PRO.20.11
+  note:
+    The conduct of children even is the best test of principle (compare [[MAT.7.16]]).
+
+@PRO.20.12
+  note:
+    Hence, of course, God will know all you do ([[PSA.94.9]]).
+
+@PRO.20.13
+  note:
+    Activity and diligence contrasted with sloth ([[PRO.6.9]]; [[PRO.10.11]]).
+
+    lest . . . poverty--literally, "be deprived of inheritance."
+
+@PRO.20.14
+  note:
+    when . . . his way--implying that he goes about boasting of his bargains.
+
+@PRO.20.15
+  note:
+    The contrast denotes the greater value of knowledge (compare [[PRO.3.14-16]]).
+
+@PRO.20.16
+  note:
+    Take his garment--implies severe exaction, justified by the surety's rashness.
+
+    a strange woman--by some readings "strangers," but the former here, and in [[PRO.27.13]], is allowable, and strengthens the sense. The debauchee is less reliable than the merely careless.
+
+@PRO.20.17
+  note:
+    Bread . . . sweet--either as unlawfully ([[PRO.9.17]]) or easily obtained.
+
+    mouth . . . gravel--well expresses the pain and grief given at last.
+
+@PRO.20.18
+  note:
+    (Compare [[PRO.15.22]]). Be careful and considerate in important plans.
+
+@PRO.20.19
+  note:
+    Those who love to tell news will hardly keep secrets.
+
+    flattereth . . . lips--(compare Margin; [[PRO.1.10]]).
+
+    meddle . . . him--literally, "join," or "associate with."
+
+@PRO.20.20
+  note:
+    his lamp--(Compare [[PRO.13.9]]; [[PRO.24.20]]).
+
+@PRO.20.21
+  note:
+    gotten hastily--contrary to God's providence ([[PRO.28.20]]), implying its unjust or easy attainment; hence the man is punished, or spends freely what he got easily (compare [[PRO.20.17]]).
+
+@PRO.20.22
+  note:
+    (Compare [[PSA.27.14]]; [[ROM.12.17-19]]).
+
+@PRO.20.23
+  note:
+    (Compare [[PRO.20.10]]; [[PRO.11.1]]).
+
+@PRO.20.24
+  note:
+    Man's goings--literally, "Stately steppings of a strong man."
+
+    a man--any common man.
+
+    understand--or, "perceive."
+
+@PRO.20.25
+  note:
+    devoureth . . . holy--or, better, "who rashly speaks promises," or "devotes what is holy," consecrating any thing. This suits better the last clause, which expresses a similar view of the results of rashly vowing.
+
+@PRO.20.26
+  note:
+    (Compare [[PRO.20.8]]).
+
+    bringeth . . . over them--The wheel was used for threshing grain. The figure denotes severity (compare [[AMO.1.3]]).
+
+@PRO.20.27
+  note:
+    The spirit . . . Lord--Men's minds are God's gifts, and thus able to search one another (compare [[PRO.20.5]]; [[PRO.18.8]], [[PRO.18.17]]; [[1CO.2.11]]).
+
+@PRO.20.28
+  note:
+    (Compare [[PRO.3.3]]; [[PRO.16.6]], [[PRO.16.12]]).
+
+@PRO.20.29
+  note:
+    The glory of young men . . . the beauty of old men--Each age has its peculiar excellence ([[PRO.16.31]]).
+
+@PRO.20.30
+  note:
+    blueness--literally, "joining," the process of uniting the edges of a wound throws off purulent matter.
+
+    stripes . . . belly--So punishment provides healing of soul ([[PRO.18.8]]), by deterring from evil courses.
+
+    Next: Proverbs Chapter 21
+
+@PRO.21.2
+  note:
+    (Compare [[PRO.14.2]]; [[PRO.16.2-25]]).
+
+@PRO.21.3
+  note:
+    (Compare [[PSA.50.7-15]]; [[ISA.1.11]], [[ISA.1.17]]).
+
+@PRO.21.4
+  note:
+    high look--(Compare Margin; [[PSA.131.1]]).
+
+    proud heart--or, "heart of breadth," one that is swollen (compare [[PSA.101.5]]).
+
+    ploughing--better "lamp," a frequent figure for prosperity ([[PRO.20.20]]); hence joy or delight.
+
+@PRO.21.5
+  note:
+    The contrast is between steady industry and rashness (compare [[PRO.19.2]]).
+
+@PRO.21.6
+  note:
+    The getting--or, "what is obtained" (compare [[JOB.7.2]]; [[JER.22.13]], Hebrew).
+
+    vanity . . . to and fro--as fleeting as chaff or stubble in the wind (compare [[PRO.20.17-21]]; [[PSA.62.10]]). Such gettings are unsatisfactory.
+
+    them . . . death--act as if they did ([[PRO.8.36]]; [[PRO.17.19]]).
+
+@PRO.21.7
+  note:
+    robbery--or, "destruction," especially oppression, of which they are authors.
+
+    shall destroy--literally, "cut with a saw" ([[1KI.7.9]]), that is, utterly ruin them. Their sins shall be visited on them in kind.
+
+    to do judgment--what is just and right.
+
+@PRO.21.8
+  note:
+    of man--any one; his way is opposed to truth, and also estranged from it. The pure proves himself such by his right conduct.
+
+@PRO.21.9
+  note:
+    corner--a turret or arbor on the roof.
+
+    brawling--or contentious.
+
+    wide house--literally, "house of fellowship," large enough for several families.
+
+@PRO.21.10
+  note:
+    So strongly does he desire to do evil ([[PSA.10.3]]; [[ECC.8.11]]), that he will not even spare his friend if in his way.
+
+@PRO.21.11
+  note:
+    (Compare [[PRO.19.25]]). That which the simple learn by the terrors of punishment, the wise learn by teaching.
+
+@PRO.21.12
+  note:
+    (Compare [[PSA.37.35-38]]; [[PSA.73.17]], [[PSA.73.20]]).
+
+    house--family or interests.
+
+    overthroweth--either supply "God" (compare [[PRO.10.24]]), or the word is used impersonally.
+
+@PRO.21.13
+  note:
+    The principles of retribution, often taught (compare [[PSA.18.26]]; [[MAT.7.1-12]]).
+
+@PRO.21.14
+  note:
+    The effect of bribery ([[PRO.17.23]]) is enhanced by secrecy, as the bribed person does not wish his motives made known.
+
+@PRO.21.15
+  note:
+    But the just love right and need no bribes. The wicked at last meet destruction, though for a time happy in concealing corruption.
+
+@PRO.21.16
+  note:
+    the way of understanding--(Compare [[PRO.12.26]]; [[PRO.14.22]]).
+
+    remain--that is, rest as at a journey's end; death will be his unchanging home.
+
+@PRO.21.17
+  note:
+    Costly luxuries impoverish.
+
+@PRO.21.18
+  note:
+    (Compare [[PRO.11.8]]). By suffering what they had devised for the righteous, or brought on them, the wicked became their ransom, in the usual sense of substitutes (compare [[JOS.7.26]]; [[EST.7.9]]).
+
+@PRO.21.19
+  note:
+    (Compare [[PRO.21.9]]).
+
+    wilderness--pasture, though uninhabitable ground ([[PSA.65.12]]).
+
+@PRO.21.20
+  note:
+    The wise, by diligence and care, lay up and increase wealth, while fools
+
+    spend--literally, "swallow it up," greedily.
+
+@PRO.21.21
+  note:
+    He who tries to act justly and kindly ([[PSA.34.14]]) will prosper and obtain justice and honor.
+
+@PRO.21.22
+  note:
+    "Wisdom is better than strength" ([[ECC.7.19]]; [[ECC.9.15]]).
+
+    strength . . . thereof--that in which they confide.
+
+@PRO.21.23
+  note:
+    (Compare [[PRO.13.2-3]]; [[JAS.3.6-10]]).
+
+@PRO.21.24
+  note:
+    The reproachful name is deserved by those who treat others with anger and contempt.
+
+@PRO.21.25
+  note:
+    desire--that is, of ease and idleness brings him to starvation.
+
+@PRO.21.26
+  note:
+    The sin of covetousness marks the sluggard, as the virtue of benevolence the righteous.
+
+@PRO.21.27
+  note:
+    God regards the heart, and hypocrisy is more odious than open inconsistency.
+
+    wicked mind--or, "design" ([[PRO.1.4]]).
+
+@PRO.21.28
+  note:
+    (Compare [[PRO.19.5]]).
+
+    that heareth--or heeds instruction, and so grows wise.
+
+    speaketh constantly--or sincerely (compare [[HAB.1.5]]), and hence is believed ([[PRO.12.19]]; [[JAS.1.19]]).
+
+@PRO.21.29
+  note:
+    hardeneth his face--is obstinate.
+
+    directeth . . . way--considers it, and acts advisedly.
+
+@PRO.21.30
+  note:
+    Men's best devices and reliances are vain compared with God's, or without His aid ([[PRO.19.21]]; [[PSA.20.7]]; [[PSA.33.17]]).
+
+    Next: Proverbs Chapter 22
+
+@PRO.22.2
+  note:
+    Before God all are on the same footing ([[PRO.14.31]]; [[PRO.17.5]]).
+
+@PRO.22.3
+  note:
+    are punished--that is, for their temerity; for the evil is not necessarily punitive, as the prudent might otherwise be its objects.
+
+@PRO.22.4
+  note:
+    humility and the fear of the Lord--are in apposition; one produces the other. On the results, compare [[PRO.3.16]]; [[PRO.8.18]].
+
+@PRO.22.5
+  note:
+    he that . . . them--Those who properly watch over their own souls are thus preserved from the dangers which attend the way of perverse men ([[PRO.16.17]]).
+
+@PRO.22.6
+  note:
+    Train--initiate, or early instruct.
+
+    the way--literally, "his way," that selected for him in which he should go; for early training secures habitual walking in it.
+
+@PRO.22.7
+  note:
+    The influence of wealth sets aside moral distinctions is implied, and, of course, disapproved (compare [[PRO.19.6]]; [[PRO.21.14]], &c.).
+
+@PRO.22.8
+  note:
+    (Compare [[PRO.11.18]]; [[PSA.109.16-20]]; [[GAL.6.7-8]]).
+
+    the rod . . . fail--His power to do evil will be destroyed.
+
+@PRO.22.9
+  note:
+    a bountiful eye--that is, a beneficent disposition.
+
+    for he giveth . . . poor--His acts prove it.
+
+@PRO.22.10
+  note:
+    Cast out--or drive away. Scorners foster strife by taunts and revilings.
+
+@PRO.22.11
+  note:
+    (Compare Margin).
+
+    pureness of heart--and gentle, kind words win favor, even from kings.
+
+@PRO.22.12
+  note:
+    preserve--or guard.
+
+    knowledge--its principles and possessors.
+
+    overthroweth--utterly confounds and destroys the wicked.
+
+@PRO.22.13
+  note:
+    Frivolous excuses satisfy the indolent man's conscience.
+
+@PRO.22.14
+  note:
+    The mouth--or flattering speeches ([[PRO.5.3]]; [[PRO.7.5]]) ensnare man, as pits, beasts. God makes their own sin their punishment.
+
+@PRO.22.15
+  note:
+    is bound--or firmly fixed. Chastisement deters from crime and so leads to reformation of principle.
+
+@PRO.22.16
+  note:
+    These two vices pertain to the same selfish feeling. Both are deservedly odious to God and incur punishment.
+
+@PRO.22.17
+  note:
+    Here begins another division of the book, marked by those encouragements to the pursuit of wisdom, which are found in the earlier chapters. It will be observed that at [[PRO.22.22-24.12]], the proverbs are generally expressed in two verses instead of one (see Introduction).
+
+@PRO.22.18
+  note:
+    These lessons must be laid up in the mind, and
+
+    fitted--or better, "fixed" in the lips so as to be ever ready.
+
+@PRO.22.19
+  note:
+    That . . . Lord--This is the design of the instruction.
+
+@PRO.22.20
+  note:
+    excellent things--or probably of former times.
+
+    counsels and knowledge--both advice and instruction.
+
+@PRO.22.21
+  note:
+    Specially he desires to secure accuracy, so that his pupil may teach others.
+
+@PRO.22.22
+  note:
+    Here follow ten precepts of two verses each. Though men fail to defend the poor, God will ([[PRO.17.5]]; [[PSA.12.5]]).
+
+    in the gate--place of public gathering ([[JOB.5.4]]; [[PSA.69.12]]).
+
+@PRO.22.24
+  note:
+    (Compare [[PRO.2.12-15]]; [[PRO.4.14]]).
+
+@PRO.22.25
+  note:
+    a snare . . . soul--The unsuspecting are often misled by bad company.
+
+@PRO.22.26
+  note:
+    (Compare [[PRO.6.1]]; [[PRO.17.18]]).
+
+@PRO.22.27
+  note:
+    should he take, &c.--that is, the creditor.
+
+@PRO.22.28
+  note:
+    (Compare [[PRO.23.10]]). Do not entrench on others ([[DEU.19.14]]; [[DEU.27.17]]).
+
+@PRO.22.29
+  note:
+    Success rewards diligence ([[PRO.10.4]]; [[PRO.21.5]]).
+
+    Next: Proverbs Chapter 23
+
+@PRO.23.2
+  note:
+    put a knife--an Eastern figure for putting restraint on the appetite.
+
+@PRO.23.3
+  note:
+    are deceitful meat--though well tasted, injurious.
+
+@PRO.23.4
+  note:
+    (Compare [[1TI.6.9-10]]).
+
+    thine own wisdom--which regards riches intrinsically as a blessing.
+
+@PRO.23.5
+  note:
+    Wilt . . . eyes--As the eyes fly after or seek riches, they are not, that is, either become transitory or unsatisfying; fully expressed by their flying away.
+
+@PRO.23.6
+  note:
+    Beware of deceitful men, whose courtesies even you will repent of having accepted.
+
+    evil eye--or purpose ([[PRO.22.9]]; [[DEU.15.9]]; [[MAT.6.23]]).
+
+@PRO.23.8
+  note:
+    The morsel . . . words--that is, disgusted with his true character, all pleasant intercourse will be destroyed.
+
+@PRO.23.9
+  note:
+    (Compare [[PRO.9.8]]). "Cast not your pearls before swine" ([[MAT.7.6]]).
+
+@PRO.23.10
+  note:
+    (Compare [[PRO.22.22-23]]).
+
+@PRO.23.11
+  note:
+    redeemer--or avenger ([[LEV.25.25-26]]; [[NUM.35.12]]), hence advocate ([[JOB.19.25]]).
+
+    plead . . . thee--(Compare [[JOB.31.21]]; [[PSA.35.1]]; [[PSA.68.5]]).
+
+@PRO.23.12
+  note:
+    Here begins another series of precepts.
+
+@PRO.23.13
+  note:
+    While there is little danger that the use of the "divine ordinance of the rod" will produce bodily harm, there is great hope of spiritual good.
+
+@PRO.23.15
+  note:
+    The pleasure afforded the teacher by the pupil's progress is a motive to diligence.
+
+@PRO.23.16
+  note:
+    my reins--(Compare [[PSA.7.9]]).
+
+@PRO.23.17
+  note:
+    (Compare Margin). The prosperity of the wicked is short.
+
+@PRO.23.18
+  note:
+    an end--or, "hereafter," another time, when apparent inequalities shall be adjusted (compare [[PSA.37.28-38]]).
+
+@PRO.23.19
+  note:
+    guide . . . way--or direct thy thoughts to a right course of conduct (compare [[PRO.4.4]]; [[PRO.9.6]]).
+
+@PRO.23.20
+  note:
+    riotous . . . flesh--prodigal, or eating more than necessary. Instead of "their flesh" (compare Margin), better, "flesh to them," that is, used for pleasure.
+
+@PRO.23.21
+  note:
+    drowsiness--the dreamy sleep of the slothful.
+
+@PRO.23.22
+  note:
+    Hearken--that is, obey ([[PRO.1.8]]; [[EPH.6.1]]).
+
+    despise . . . old--Adults revere the parents whom, as children, they once obeyed.
+
+@PRO.23.23
+  note:
+    Buy--literally, "get" ([[PRO.4.5]]).
+
+    truth--generally and specially as opposed to errors of all kinds.
+
+@PRO.23.24
+  note:
+    (Compare [[PRO.10.1]]; [[PRO.17.21]], [[PRO.17.25]]).
+
+@PRO.23.26
+  note:
+    A solemn warning against whoredom and drunkenness ([[HOS.4.11]]).
+
+    give me--This is the address of that divine wisdom so often presented ([[PRO.8.1]]; [[PRO.9.3]], &c.).
+
+    heart--confidence.
+
+    observe--keep.
+
+    my ways--such as I teach you ([[PRO.3.17]]; [[PRO.9.6]]).
+
+@PRO.23.27
+  note:
+    deep ditch--a narrow pit, out of which it is hard to climb.
+
+    lieth in wait--to ensnare men into the pit, as hunters entrap game (compare [[PRO.22.14]]).
+
+@PRO.23.28
+  note:
+    increaseth . . . transgressors-- ([[PRO.5.8-10]]). The vice alluded to is peculiarly hardening to the heart.
+
+@PRO.23.29
+  note:
+    This picture is often sadly realized now.
+
+    mixed wine--(Compare [[PRO.9.2]]; [[ISA.5.11]]).
+
+@PRO.23.31
+  note:
+    when . . . red--the color denoting greater strength (compare [[GEN.49.11]]; [[DEU.32.14]]).
+
+    giveth . . . cup--literally, "gives its eye," that is, sparkles.
+
+    moveth . . . aright--Perhaps its foaming is meant.
+
+@PRO.23.32
+  note:
+    The acute miseries resulting from drunkenness contrasted with the temptations.
+
+@PRO.23.33
+  note:
+    The moral effects: it inflames passion ([[GEN.19.31]], [[GEN.19.35]]), lays open the heart, produces insensibility to the greatest dangers, and debars from reformation, under the severest sufferings.
+
+@PRO.23.35
+  note:
+    awake--that is, from drunkenness ([[GEN.9.24]]). This is the language rather of acts than of the tongue.
+
+    Next: Proverbs Chapter 24
+
+@PRO.24.2
+  note:
+    studieth--meditateth.
+
+    talk . . . mischief--Their expressed purposes are to do evil.
+
+@PRO.24.3
+  note:
+    (Compare [[PRO.14.1]]; [[ISA.54.14]]).
+
+    house--including the family.
+
+@PRO.24.4
+  note:
+    by knowledge . . . riches-- ([[PRO.8.18]]; [[PRO.21.20]]).
+
+@PRO.24.5
+  note:
+    The general statement ([[ECC.9.16]], [[ECC.9.18]]) is specially illustrated (compare [[PRO.21.22]]; [[PSA.144.1]]).
+
+@PRO.24.7
+  note:
+    (Compare [[PRO.14.16]]).
+
+    in the gate--(Compare [[PRO.22.22]]).
+
+@PRO.24.8
+  note:
+    So called even if he fails to do evil.
+
+@PRO.24.9
+  note:
+    Same thought varied.
+
+@PRO.24.10
+  note:
+    Literally, "If thou fail in the day of straits (adversity), strait (or, small) is thy strength," which is then truly tested.
+
+@PRO.24.11
+  note:
+    Neglect of known duty is sin ([[JAS.4.17]]).
+
+    ready--literally, "bowing down"
+
+    to be slain--that is, unjustly. God's retributive justice cannot be avoided by professed ignorance.
+
+@PRO.24.13
+  note:
+    As delicious food whets the appetite, so should the rewards of wisdom excite us to seek it.
+
+@PRO.24.14
+  note:
+    reward--literally, "after part," the proper result (compare [[PRO.23.18]]; [[PSA.37.37-38]]).
+
+@PRO.24.15
+  note:
+    The plots of the wicked against the good, though partially, shall not be fully successful ([[PSA.37.24]]); while the wicked, falling under penal evil, find no help.
+
+@PRO.24.16
+  note:
+    seven times--often, or many ([[PRO.6.16]], [[PRO.6.31]]; [[PRO.9.1]]).
+
+@PRO.24.17
+  note:
+    Yet let none rejoice over the fate of evildoers, lest God punish their wrong spirit by relieving the sufferer (compare [[PRO.17.5]]; [[JOB.31.29]]).
+
+@PRO.24.19
+  note:
+    ([[PSA.37.1]], [[PSA.37.38]]; [[PSA.18.28]]).
+
+@PRO.24.20
+  note:
+    candle--or, "prosperity"; it shall come to an end ([[PRO.13.9]]; [[PRO.20.20]]).
+
+@PRO.24.21
+  note:
+    A warning against impiety and resistance to lawful rule ([[ROM.13.1-7]]; [[1PE.2.17]]).
+
+    meddle . . . change--(Compare Margin), literally, "mingle not yourself," avoid the society of restless persons.
+
+@PRO.24.22
+  note:
+    their calamity, &c.--either what God and the king inflict, or what changers and their company suffer; better the first.
+
+@PRO.24.23
+  note:
+    These . . . wise--literally, "are of the wise," as authors (compare "Psalms of David," Hebrew). "These" refers to the verses following, [[PRO.24.24-34]].
+
+    to have respect--literally, "to discern faces," show partiality,
+
+@PRO.24.24
+  note:
+    of which an example is justifying the wicked, to which is opposed, rebuking him, which has a blessing.
+
+@PRO.24.26
+  note:
+    kiss his lips--love and obey, do homage ([[PSA.2.12]]; [[SNG.8.1]]).
+
+    right answer--literally, "plain words" (compare [[PRO.8.9]]), opposed to deceptive, or obscure.
+
+@PRO.24.27
+  note:
+    Prepare . . . in the field--Secure, by diligence, a proper support, and then build; provide necessaries, then comforts, to which a house rather pertained, in a mild climate, permitting the use of tents.
+
+@PRO.24.28
+  note:
+    Do not speak even truth needlessly against any, and never falsehood.
+
+@PRO.24.29
+  note:
+    Especially avoid retaliation ([[MAT.5.43-45]]; [[ROM.12.17]]).
+
+@PRO.24.30
+  note:
+    A striking picture of the effects of sloth.
+
+@PRO.24.32
+  note:
+    From the folly of the sluggard learn wisdom ([[PRO.6.10-11]]).
+
+    Next: Proverbs Chapter 25
+
+@PRO.25.2
+  note:
+    God's unsearchableness impresses us with awe (compare [[ISA.45.15]]; [[ROM.11.33]]). But kings, being finite, should confer with wise counsellors;
+
+@PRO.25.3
+  note:
+    Ye wisely keeping state secrets, which to common men are as inaccessible heights and depths.
+
+@PRO.25.4
+  note:
+    As separating impurities from ore leaves pure silver, so taking from a king wicked counsellors leaves a wise and beneficent government.
+
+@PRO.25.5
+  note:
+    before--or, "in presence of," as courtiers stood about a king.
+
+@PRO.25.6
+  note:
+    Do not intrude into the presence of the king, for the elevation of the humble is honorable, but the humbling of the proud disgraceful ([[LUK.14.8-10]]).
+
+@PRO.25.8
+  note:
+    (Compare [[PRO.3.30]]).
+
+    lest . . . shame--lest you do what you ought not, when shamed by defeat, or "lest thou art shut out from doing any thing."
+
+@PRO.25.9
+  note:
+    (Compare [[MAT.5.25]], Margin).
+
+    secret--that is, of your opponent, for his disadvantage, and so you be disgraced, not having discussed your difficulties with him.
+
+@PRO.25.11
+  note:
+    a word fitly--literally, "quickly," as wheels roll, just in time. The comparison as apples . . . silver gives a like sense.
+
+    apples, &c.--either real apples of golden color, in a silver network basket, or imitations on silver embroidery.
+
+@PRO.25.12
+  note:
+    Those who desire to know and do rightly, most highly esteem good counsel ([[PRO.9.9]]; [[PRO.15.31]]). The listening ear is better than one hung with gold.
+
+@PRO.25.13
+  note:
+    Snow from mountains was used to cool drinks; so refreshing is a faithful messenger ([[PRO.13.17]]).
+
+@PRO.25.14
+  note:
+    clouds--literally, "vapors" ([[JER.10.13]]), clouds only in appearance.
+
+    a false gift--promised, but not given.
+
+@PRO.25.15
+  note:
+    Gentleness and kindness overcome the most powerful and obstinate.
+
+    long forbearing--or, "slowness to anger" ([[PRO.14.29]]; [[PRO.15.18]]).
+
+@PRO.25.16
+  note:
+    A comparison, as a surfeit of honey produces physical disgust, so your company, however agreeable in moderation, may, if excessive, lead your friend to hate you.
+
+@PRO.25.18
+  note:
+    A false witness is as destructive to reputation, as such weapons to the body ([[PRO.24.28]]).
+
+    beareth . . . witness--literally, "answereth questions," as before a judge, against his neighbor.
+
+@PRO.25.19
+  note:
+    Treachery annoys as well as deceives.
+
+@PRO.25.20
+  note:
+    Not only is the incongruity of songs (that is, joyful) and sadness meant, but an accession of sadness, by want of sympathy, is implied.
+
+@PRO.25.21
+  note:
+    (Compare [[MAT.5.44]]; [[ROM.12.20]]). As metals are melted by heaping coals upon them, so is the heart softened by kindness.
+
+@PRO.25.23
+  note:
+    Better, "As the north wind bringeth forth ([[PSA.90.2]]) or produces rain, so does a concealed or slandering tongue produce anger."
+
+@PRO.25.24
+  note:
+    (Compare [[PRO.21.9]], [[PRO.21.19]]).
+
+@PRO.25.25
+  note:
+    (Compare [[PRO.25.13]]).
+
+    good news--that is, of some loved interest or absent friend, the more grateful as coming from afar.
+
+@PRO.25.26
+  note:
+    From troubled fountains and corrupt springs no healthy water is to be had, so when the righteous are oppressed by the wicked, their power for good is lessened or destroyed.
+
+@PRO.25.27
+  note:
+    Satiety surfeits ([[PRO.25.16]]); so men who are self-glorious find shame.
+
+    is not glory--"not" is supplied from the first clause, or "is grievous," in which sense a similar word is used ([[PRO.27.2]]).
+
+@PRO.25.28
+  note:
+    Such are exposed to the incursions of evil thoughts and successful temptations.
+
+    Next: Proverbs Chapter 26
+
+@PRO.26.2
+  note:
+    Though not obvious to us,
+
+    the bird--literally, "sparrow"--and
+
+    swallow--have an object in their motions, so penal evil falls on none without a reason.
+
+@PRO.26.3
+  note:
+    The rod is as much needed by fools and as well suited to them, as whips and bridles are for beasts.
+
+@PRO.26.4
+  note:
+    Answer not--that is, approvingly by like folly.
+
+@PRO.26.5
+  note:
+    Answer--by reproof.
+
+@PRO.26.6
+  note:
+    A fool fails by folly as surely as if he were maimed.
+
+    drinketh damage--that is, gets it abundantly ([[JOB.15.16]]; [[JOB.34.7]]).
+
+@PRO.26.7
+  note:
+    legs . . . equal--or, "take away the legs," or "the legs . . . are weak." In any case the idea is that they are the occasion of an awkwardness, such as the fool shows in using a parable or proverb (see Introduction; [[PRO.17.7]]).
+
+@PRO.26.8
+  note:
+    A stone, bound in a sling, is useless; so honor, conferred on a fool, is thrown away.
+
+@PRO.26.9
+  note:
+    As vexatious and unmanageable as a thorn in a drunkard's hand is a parable to a fool. He will be as apt to misuse is as to use it rightly.
+
+@PRO.26.10
+  note:
+    Various versions of this are proposed (compare Margin). Better perhaps--"Much He injures (or literally, "wounds") all who reward," &c., that is, society is injured by encouraging evil men.
+
+    transgressors--may be rendered "vagrants." The word "God" is improperly supplied.
+
+@PRO.26.11
+  note:
+    returneth . . . folly--Though disgusting to others, the fool delights in his folly.
+
+@PRO.26.12
+  note:
+    The self-conceited are taught with more difficulty than the stupid.
+
+@PRO.26.13
+  note:
+    (Compare [[PRO.22.13]]).
+
+@PRO.26.14
+  note:
+    (Compare [[PRO.6.10]]; [[PRO.24.33]]).
+
+@PRO.26.15
+  note:
+    (Compare [[PRO.19.24]]).
+
+@PRO.26.16
+  note:
+    The thoughtless being ignorant of their ignorance are conceited.
+
+@PRO.26.17
+  note:
+    meddleth--as in [[PRO.20.19]]; [[PRO.24.21]]; as either holding a dog by the ears or letting him go involves danger, so success in another man's strife or failure involves a useless risk of reputation, does no good, and may do us harm.
+
+@PRO.26.18
+  note:
+    Such are reckless of results.
+
+@PRO.26.20
+  note:
+    The talebearers foster ([[PRO.16.28]]), and the contentious excite, strife.
+
+@PRO.26.22
+  note:
+    (Compare [[PRO.18.8]]).
+
+@PRO.26.23
+  note:
+    Warm professions can no more give value to insincerity than silver coating to rude earthenware.
+
+@PRO.26.24
+  note:
+    dissembleth--though an unusual sense of the word (compare Margin), is allowable, and better suits the context, which sets forth hypocrisy.
+
+@PRO.26.25
+  note:
+    Sentiment of [[PRO.26.24]] carried out.
+
+    seven abominations in his heart--that is, very many (compare [[PRO.24.16]]).
+
+@PRO.26.26
+  note:
+    Deceit will at last be exposed, and the wicked by their own arts often bring on retribution (compare [[PRO.12.13]]; [[PSA.7.16]]; [[PSA.9.17]], &c.).
+
+@PRO.26.28
+  note:
+    Men hate those they injure.
+
+    A lying tongue--"lips" for the persons (compare [[PRO.4.24]]; [[PSA.12.3]]).
+
+    Next: Proverbs Chapter 27
+
+@PRO.27.2
+  note:
+    Avoid self-praise.
+
+@PRO.27.3
+  note:
+    heavy--The literal sense of "heavy," applied to material subjects, illustrates its figurative, "grievous," applied to moral.
+
+    a fool's wrath--is unreasonable and excessive.
+
+@PRO.27.4
+  note:
+    envy--or, "jealousy" (compare Margin; [[PRO.6.34]]), is more unappeasable than the simpler bad passions.
+
+@PRO.27.5
+  note:
+    secret love--not manifested in acts is useless; and even, if its exhibition by rebukes wounds us, such love is preferable to the frequent (compare Margin), and hence deceitful, kisses of an enemy.
+
+@PRO.27.7
+  note:
+    The luxury of wealth confers less happiness than the healthy appetite of labor.
+
+@PRO.27.8
+  note:
+    Such are not only out of place, but out of duty and in danger.
+
+@PRO.27.9
+  note:
+    rejoice the heart--the organ of perceiving what pleases the senses.
+
+    sweetness . . . counsel--or, "wise counsel is also pleasing."
+
+@PRO.27.10
+  note:
+    Adhere to tried friends. The ties of blood may be less reliable than those of genuine friendship.
+
+@PRO.27.11
+  note:
+    The wisdom of children both reflects credit on parents and contributes to their aid in difficulties.
+
+@PRO.27.12
+  note:
+    (Compare [[PRO.20.16]]; [[PRO.22.3]]).
+
+@PRO.27.14
+  note:
+    Excessive zeal in praising raises suspicions of selfishness.
+
+@PRO.27.15
+  note:
+    (Compare [[PRO.19.13]]).
+
+    very . . . day--literally, "a day of showers."
+
+@PRO.27.16
+  note:
+    hideth--or, "restrains" (that is, tries to do it); is as fruitless an effort, as that of holding the wind.
+
+    the ointment of his right hand--the organ of power ([[PSA.17.7]]; [[PSA.18.35]]). His right hand endeavors to repress perfume, but vainly. Some prefer: "His right hand comes on oil," that is, "cannot take hold." Such a woman cannot be tamed.
+
+@PRO.27.17
+  note:
+    a man sharpeneth . . . friend--that is, conversation promotes intelligence, which the face exhibits.
+
+@PRO.27.18
+  note:
+    Diligence secures a reward, even for the humble servant.
+
+@PRO.27.19
+  note:
+    We may see our characters in the developed tempers of others.
+
+@PRO.27.20
+  note:
+    Men's cupidity is as insatiable as the grave.
+
+@PRO.27.21
+  note:
+    Praise tests character.
+
+    a man to his praise--according to his praise, as he bears it. Thus vain men seek it, weak men are inflated by it, wise men disregard it, &c.
+
+@PRO.27.22
+  note:
+    The obstinate wickedness of such is incurable by the heaviest inflictions.
+
+@PRO.27.23
+  note:
+    flocks--constituted the staple of wealth. It is only by care and diligence that the most solid possessions can be perpetuated ([[PRO.23.5]]).
+
+@PRO.27.25
+  note:
+    The fact that providential arrangements furnish the means of competence to those who properly use them is another motive to diligence (compare [[PSA.65.9-13]]).
+
+    The hay appeareth--literally, "Grass appeareth" ([[JOB.40.15]]; [[PSA.104.14]]).
+
+@PRO.27.27
+  note:
+    household--literally, "house," the family ([[ACT.16.15]]; [[1CO.1.16]]).
+
+    Next: Proverbs Chapter 28
+
+@PRO.28.2
+  note:
+    Anarchy producing contending rulers shortens the reign of each.
+
+    but by a man . . . prolonged--or, "by a man of understanding--that is, a good ruler--he who knows or regards the right, that is, a good citizen, shall prolong (his days)." Good rulers are a blessing to the people. Bad government as a punishment for evil is contrasted with good as blessing to the good.
+
+@PRO.28.3
+  note:
+    A poor man, &c.--Such, in power, exact more severely, and so leave subjects bare.
+
+@PRO.28.4
+  note:
+    They that forsake . . . wicked--Wrongdoers encourage one another.
+
+@PRO.28.5
+  note:
+    (Compare [[JHN.7.17]]). Ignorance of moral truth is due to unwillingness to know it.
+
+@PRO.28.6
+  note:
+    (Compare [[PRO.10.6]]). Riches cannot compensate for sin, nor the want of them affect integrity.
+
+@PRO.28.7
+  note:
+    (Compare [[PRO.17.25]]).
+
+    riotous men--or, "gluttons" ([[PRO.23.20-21]]).
+
+@PRO.28.8
+  note:
+    usury . . . unjust gain--(Compare Margin). The two terms, meaning nearly the same, may denote excessive interest. God's providence directs the proper use of wealth.
+
+@PRO.28.9
+  note:
+    (Compare [[PRO.15.8]]; [[PRO.21.27]]).
+
+    hearing--that is, obeying. God requires sincere worshippers ([[PSA.66.18]]; [[JHN.4.24]]).
+
+@PRO.28.10
+  note:
+    (Compare [[PRO.26.27]]).
+
+@PRO.28.11
+  note:
+    A poor but wise man can discover (and expose) the rich and self-conceited.
+
+@PRO.28.12
+  note:
+    great glory--or, cause for it to a people, for the righteous rejoice in good, and righteousness exalts a nation ([[PRO.14.34]]).
+
+    a man . . . hidden--that is, the good retire, or all kinds try to escape a wicked rule.
+
+@PRO.28.13
+  note:
+    (Compare [[PSA.32.3-5]]). Concealment of sin delivers none from God's wrath, but He shows mercy to the humble penitent ([[PSA.51.4]]).
+
+@PRO.28.14
+  note:
+    feareth--that is, God, and so repents.
+
+    hardeneth his heart--makes himself insensible to sin, and so will not repent ([[PRO.14.16]]; [[PRO.29.1]]).
+
+@PRO.28.15
+  note:
+    The rapacity and cruelty of such beasts well represent some wicked men (compare [[PSA.7.2]]; [[PSA.17.12]]).
+
+@PRO.28.16
+  note:
+    The prince . . . understanding--that is, He does not perceive that oppression jeopards his success. Covetousness often produces oppression, hence the contrast.
+
+@PRO.28.17
+  note:
+    doeth violence . . . blood, &c.--or, that is oppressed by the blood of life ([[GEN.9.6]]), which he has taken.
+
+    to the pit--the grave or destruction ([[PRO.1.12]]; [[JOB.33.18-24]]; [[PSA.143.7]]).
+
+    stay him--sustain or deliver him.
+
+@PRO.28.18
+  note:
+    (Compare [[PRO.10.9]]; [[PRO.17.20]]). Double dealing is eventually fatal.
+
+@PRO.28.19
+  note:
+    (Compare [[PRO.10.4]]; [[PRO.20.4]]).
+
+    vain persons--idle, useless drones, implying that they are also wicked ([[PRO.12.11]]; [[PSA.26.4]]).
+
+@PRO.28.20
+  note:
+    maketh haste . . . rich--implying deceit or fraud ([[PRO.20.21]]), and so opposed to "faithful" or reliable.
+
+@PRO.28.21
+  note:
+    respect of persons-- ([[PRO.24.23]]). Such are led to evil by the slightest motive.
+
+@PRO.28.22
+  note:
+    (Compare [[PRO.28.20]]).
+
+    evil eye--in the general sense of [[PRO.23.6]], here more specific for covetousness (compare [[PRO.22.9]]; [[MAT.20.15]]).
+
+    poverty . . . him--by God's providence.
+
+@PRO.28.23
+  note:
+    (Compare [[PRO.9.8-9]]; [[PRO.27.5]]). Those benefited by reproof will love their monitors.
+
+@PRO.28.24
+  note:
+    (Compare [[MAT.15.4-6]]). Such, though heirs, are virtually thieves, to be ranked with highwaymen.
+
+@PRO.28.25
+  note:
+    of a proud heart--literally, "puffed up of soul"--that is, self-confident, and hence overbearing and litigious.
+
+    made fat--or, "prosperous" ([[PRO.11.25]]; [[PRO.16.20]]).
+
+@PRO.28.26
+  note:
+    (Compare [[PRO.3.6-8]]).
+
+    walketh wisely--that is, trusting in God ([[PRO.22.17-19]]).
+
+@PRO.28.27
+  note:
+    (Compare [[PRO.11.24-26]]).
+
+    hideth his eyes--as the face ([[PSA.27.9]]; [[PSA.69.17]]), denotes inattention.
+
+@PRO.28.28
+  note:
+    The elevation of the wicked to power drives men to seek refuge from tyranny (compare [[PRO.28.12]]; [[PRO.11.10]]; [[PSA.12.8]]).
+
+    Next: Proverbs Chapter 29
+
+@PRO.29.2
+  note:
+    (Compare [[PRO.11.10]]; [[PRO.28.28]]).
+
+    in authority--(Compare Margin), increased in power.
+
+@PRO.29.3
+  note:
+    (Compare [[PRO.4.6-7]]; [[PRO.10.1]], &c.).
+
+@PRO.29.4
+  note:
+    by judgment--that is, righteous decisions, opposed to those procured by gifts (compare [[PRO.28.21]]), by which good government is perverted.
+
+    land--for nation.
+
+@PRO.29.5
+  note:
+    (Compare [[PRO.26.28]]).
+
+    spreadeth . . . feet--By misleading him as to his real character, the flatterer brings him to evil, prepared by himself or others.
+
+@PRO.29.6
+  note:
+    In--or, "By"
+
+    the transgression--he is brought into difficulty ([[PRO.12.13]]), but the righteous go on prospering, and so sing or rejoice.
+
+@PRO.29.7
+  note:
+    considereth--literally, "knows," as [[PSA.1.6]].
+
+    the cause--that is, in courts of justice (compare [[PRO.29.14]]). The voluntary neglect of it by the wicked ([[PRO.28.27]]) occasions oppression.
+
+@PRO.29.8
+  note:
+    Scornful men--those who contemptuously disregard God's law.
+
+    bring--(Compare Margin), kindle strife.
+
+    turn away wrath--that is, "abate wrath."
+
+@PRO.29.9
+  note:
+    contendeth--that is, in law.
+
+    whether . . . laugh--The fool, whether angry or good-humored, is unsettled; or referring the words to the wise man, the sense is, that all his efforts, severe or gentle, are unavailing to pacify the fool.
+
+@PRO.29.10
+  note:
+    bloodthirsty--(Compare Margin), murderers ([[PSA.5.6]]; [[PSA.26.9]]).
+
+    hate, &c.-- ([[PRO.1.11]]; [[GEN.3.4]]).
+
+    seek . . . soul--that is, to preserve it.
+
+@PRO.29.11
+  note:
+    (Compare [[PRO.12.16]]; [[PRO.16.32]]).
+
+    mind--or, "spirit," for anger or any ill passion which the righteous restrain.
+
+@PRO.29.12
+  note:
+    His servants imitate him.
+
+@PRO.29.13
+  note:
+    (Compare [[PRO.22.2]]).
+
+    deceitful man--literally, "man of vexations," an exactor.
+
+    the Lord . . . their eyes--sustains their lives ([[1SA.14.27]]; [[PSA.13.3]]); that is, both depend on Him, and He will do justice.
+
+@PRO.29.14
+  note:
+    (Compare [[PRO.20.28]]; [[PRO.25.5]]). Such is the character of the King of kings ([[PSA.72.4]], [[PSA.72.12]]).
+
+@PRO.29.15
+  note:
+    (Compare [[PRO.13.24]]; [[PRO.23.13]]).
+
+@PRO.29.16
+  note:
+    (Compare [[PRO.29.2]], [[PRO.29.12]]; [[PSA.12.1-8]]).
+
+    shall see . . . fall--and triumph in it ([[PSA.37.34-38]]; [[PSA.58.10-11]]).
+
+@PRO.29.17
+  note:
+    (Compare [[PRO.29.3]], [[PRO.29.15]]; [[PRO.19.18]]).
+
+    give thee rest--peace and quiet (compare [[PRO.29.9]]).
+
+@PRO.29.18
+  note:
+    no vision--instruction in God's truth, which was by prophets, through visions ([[1SA.3.1]]).
+
+    people perish--(Compare Margin), are deprived of moral restraints.
+
+    keepeth the law--has, and observes, instruction ([[PRO.14.11]], [[PRO.14.34]]; [[PSA.19.11]]).
+
+@PRO.29.19
+  note:
+    A servant--who lacks good principle.
+
+    corrected--or discovered.
+
+    will not answer--that is, will not obey.
+
+@PRO.29.20
+  note:
+    (Compare [[PRO.21.5]]).
+
+    hasty in . . . words?--implying self-conceit ([[PRO.26.12]]).
+
+@PRO.29.21
+  note:
+    become his son--assume the place and privileges of one.
+
+@PRO.29.22
+  note:
+    (Compare [[PRO.15.18]]). Such are delighted by discord and violence.
+
+@PRO.29.23
+  note:
+    (Compare [[PRO.16.18]]; [[PRO.18.12]]).
+
+    honour . . . spirit--or, "such shall lay hold on honor" ([[PRO.11.16]]).
+
+@PRO.29.24
+  note:
+    hateth . . . soul--(Compare [[PRO.8.36]]).
+
+    heareth cursing-- ([[LEV.5.1]]), risks the punishment, rather than reveal truth.
+
+@PRO.29.25
+  note:
+    The fear . . . snare--involves men in difficulty (compare [[PRO.29.6]]).
+
+    shall be safe--(Compare Margin; [[PRO.18.10]]).
+
+@PRO.29.26
+  note:
+    (Compare Margin; [[PSA.27.8]]). God alone will and can do exact justice.
+
+@PRO.29.27
+  note:
+    (Compare [[PRO.3.32]]). On last clause, compare [[PRO.29.16]]; [[PSA.37.12]].
+
+    Next: Proverbs Chapter 30
+
+@PRO.30.2
+  note:
+    brutish--stupid, a strong term to denote his lowly self-estimation; or he may speak of such as his natural condition, as contrasted with God's all-seeing comprehensive knowledge and almighty power. The questions of this clause emphatically deny the attributes mentioned to be those of any creature, thus impressively strengthening the implied reference of the former to God (compare [[DEU.30.12-14]]; [[ISA.40.12]]; [[EPH.4.8]]).
+
+@PRO.30.5
+  note:
+    (Compare [[PSA.12.6]]; [[PSA.119.140]]).
+
+@PRO.30.6
+  note:
+    Add . . . words--implying that his sole reliance was on God's all-sufficient teaching.
+
+    reprove thee--or, "convict thee"--and so the falsehood will appear.
+
+@PRO.30.7
+  note:
+    A prayer for exemption from wickedness, and the extremes of poverty and riches, the two things mentioned. Contentment is implied as desired.
+
+@PRO.30.8
+  note:
+    vanity--all sorts of sinful acts ([[JOB.11.11]]; [[ISA.5.18]]).
+
+@PRO.30.9
+  note:
+    be full . . . deny--that is, puffed up by the pride of prosperity.
+
+    take the name . . . vain--This is not (Hebrew) the form (compare [[EXO.20.7]]), but "take" rather denotes laying violent hold on any thing; that is, lest I assail God's name or attributes, as justice, mercy, &c., which the poor are tempted to do.
+
+@PRO.30.10
+  note:
+    Accuse not--Slander not ([[PSA.10.7]]).
+
+    curse . . . guilty--lest, however lowly, he be exasperated to turn on thee, and your guilt be made to appear.
+
+@PRO.30.11
+  note:
+    Four kinds of hateful persons--(1) graceless children, (2) hypocrites, (3) the proud, (4) cruel oppressors (compare on [[PRO.30.14]]; [[PSA.14.4]]; [[PSA.52.2]]) --are now illustrated; (1) [[PRO.30.15-16]], the insatiability of prodigal children and their fate; (2) [[PRO.30.17]], hypocrisy, or the concealment of real character; (3 and 4) [[PRO.30.18-20]], various examples of pride and oppression.
+
+@PRO.30.15
+  note:
+    horse leech--supposed by some to be the vampire (a fabulous creature), as being literally insatiable; but the other subjects mentioned must be taken as this, comparatively insatiable. The use of a fabulous creature agreeably to popular notions is not inconsistent with inspiration.
+
+    There are three . . . yea, four--(Compare [[PRO.6.16]]).
+
+@PRO.30.17
+  note:
+    The eye--for the person, with reference to the use of the organ to express mockery and contempt, and also as that by which punishment is received.
+
+    the ravens . . . eagles . . . eat--either as dying unnaturally, or being left unburied, or both.
+
+@PRO.30.18
+  note:
+    Hypocrisy is illustrated by four examples of the concealment of all methods or traces of action, and a pertinent example of double dealing in actual vice is added, that is, the adulterous woman.
+
+@PRO.30.20
+  note:
+    she eateth . . . mouth--that is, she hides the evidences of her shame and professes innocence.
+
+@PRO.30.21
+  note:
+    Pride and cruelty, the undue exaltation of those unfit to hold power, produce those vices which disquiet society (compare [[PRO.19.10]]; [[PRO.28.3]]).
+
+@PRO.30.23
+  note:
+    heir . . . mistress--that is, takes her place as a wife ([[GEN.16.4]]).
+
+@PRO.30.24
+  note:
+    These verses provide two classes of apt illustrations of various aspects of the moral world, which the reader is left to apply. By the first ([[PRO.30.25-28]]), diligence and providence are commended; the success of these insignificant animals being due to their instinctive sagacity and activity, rather than strength. The other class ([[PRO.30.30-31]]) provides similes for whatever is majestic or comely, uniting efficiency with gracefulness.
+
+@PRO.30.26
+  note:
+    conies--mountain mice, or rabbits.
+
+@PRO.30.28
+  note:
+    spider--tolerated, even in palaces, to destroy flies.
+
+    taketh . . . hands--or, uses with activity the limbs provided for taking prey.
+
+@PRO.30.32
+  note:
+    As none can hope, successfully, to resist such a king, suppress even the thought of an attempt.
+
+    lay . . . hand upon thy mouth--"lay" is well supplied ([[JDG.18.19]]; [[JOB.29.9]]; [[JOB.40.4]]).
+
+@PRO.30.33
+  note:
+    That is, strife--or other ills, as surely arise from devising evil as natural effects from natural causes.
+
+    Next: Proverbs Chapter 31
+
+@PRO.31.2
+  note:
+    What, my son?--that is, What shall I say? Repetitions denote earnestness.
+
+    son of my womb--as our phrase, "my own son," a term of special affection.
+
+    son of my vows--as one dedicated to God; so the word "Lemuel" may mean.
+
+@PRO.31.3
+  note:
+    Succinct but solemn warnings against vices to which kings are peculiarly tempted, as carnal pleasures and oppressive and unrighteous government are used to sustain sensual indulgence.
+
+    strength--mental and bodily resources for health and comfort.
+
+    thy ways--or course of life.
+
+    to that . . . kings--literally, "to the destroying of kings," avoid destructive pleasures (compare [[PRO.5.9]]; [[PRO.7.22]], [[PRO.7.27]]; [[HOS.4.11]]).
+
+@PRO.31.4
+  note:
+    Stimulants enfeeble reason, pervert the heart, and do not suit rulers, who need clear and steady minds, and well-governed affections (compare [[PRO.20.1]]; [[PRO.22.29]]).
+
+    pervert . . . afflicted--They give unrighteous decisions against the poor.
+
+@PRO.31.6
+  note:
+    The proper use of such drinks is to restore tone to feeble bodies and depressed minds (compare [[PSA.104.15]]).
+
+@PRO.31.8
+  note:
+    Open . . . cause--Plead for those who cannot plead for themselves, as the orphan, stranger, &c. (compare [[PSA.72.12]]; [[ISA.1.17]]).
+
+    appointed to destruction--who are otherwise ruined by their oppressors (compare [[PRO.29.14]], [[PRO.29.16]]).
+
+@PRO.31.10
+  note:
+    This exquisite picture of a truly lovely wife is conceived and drawn in accordance with the customs of Eastern nations, but its moral teachings suit all climes. In Hebrew the verses begin with the letters of the Hebrew alphabet in order (compare Introduction to Poetical Books).
+
+    Who . . . woman--The question implies that such are rare, though not entirely wanting (compare [[PRO.18.22]]; [[PRO.19.14]]).
+
+    virtuous--literally, "of strength," that is, moral courage (compare [[PRO.12.4]]; [[RUT.3.11]]).
+
+    her price, &c.--(compare [[PRO.3.15]]).
+
+@PRO.31.11
+  note:
+    heart . . . trust in her--He relies on her prudence and skill.
+
+    no need of spoil--does not lack profit or gain, especially, that obtained by the risk of war.
+
+@PRO.31.12
+  note:
+    do . . . good--contribute good to him.
+
+@PRO.31.13
+  note:
+    Ancient women of rank thus wrought with their hands; and such, indeed, were the customs of Western women a few centuries since. In the East also, the fabrics were articles of merchandise.
+
+@PRO.31.15
+  note:
+    She diligently attends to expending as well as gathering wealth;
+
+@PRO.31.16
+  note:
+    and hence has means to purchase property.
+
+@PRO.31.17
+  note:
+    To energy she adds a watchfulness in bargains, and a protracted and painful industry. The last clause may figuratively denote that her prosperity (compare [[PRO.24.20]]) is not short lived.
+
+@PRO.31.19
+  note:
+    No work, however mean, if honest, is disdained.
+
+@PRO.31.20
+  note:
+    Industry enables her to be charitable.
+
+@PRO.31.21
+  note:
+    scarlet--or, "purple," by reason of the dyes used, the best fabrics; as a matter of taste also; the color suits cold.
+
+@PRO.31.22
+  note:
+    coverings of tapestry--or, "coverlets," that is, for beds.
+
+    silk--or, "linen" (compare [[EXO.26.1]]; [[EXO.27.9]])
+
+    and purple--that is, the most costly goods.
+
+@PRO.31.23
+  note:
+    in the gates--(compare [[PRO.22.22]]). His domestic comfort promotes his advancement in public dignity.
+
+@PRO.31.24
+  note:
+    fine linen--or, "linen shirts," or the material for them.
+
+    girdles--were often costly and highly valued ([[2SA.18.11]]).
+
+    delivereth--or, "giveth as a present" or "to sell."
+
+@PRO.31.25
+  note:
+    Strength and honour--Strong and beautiful is her clothing; or, figuratively, for moral character, vigorous and honorable.
+
+    shall rejoice . . . come--in confidence of certain maintenance.
+
+@PRO.31.26
+  note:
+    Her conversation is wise and gentle.
+
+@PRO.31.27
+  note:
+    (Compare [[1TI.5.14]]; [[TIT.2.5]]). She adds to her example a wise management of those under her control.
+
+@PRO.31.28
+  note:
+    She is honored by those who best know her.
+
+@PRO.31.29
+  note:
+    The words are those of her husband, praising her.
+
+    virtuously--(Compare [[PRO.31.10]]).
+
+@PRO.31.30
+  note:
+    Favour--or, "Grace" of personal manner.
+
+    beauty--of face, or form (compare [[PRO.11.22]]). True piety alone commands permanent respect and affection ([[1PE.3.3]]).
+
+@PRO.31.31
+  note:
+    The result of her labor is her best eulogy. Nothing can add to the simple beauty of this admirable portrait. On the measure of its realization in the daughters of our own day rest untold results, in the domestic, and, therefore, the civil and religious, welfare of the people.
+
+    Next: Ecclesiastes Introduction

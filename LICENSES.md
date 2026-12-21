@@ -1,0 +1,41 @@
+# Data Licenses & Attribution
+
+All original metadata, catalog files, and documentation in this repository (`README.md`, `catalog.json`, `LICENSES.md`, `SHA256SUMS.txt`) are released under the **MIT License**.
+
+The `.leaf` commentary, study note, patristic, creed, and cross-reference files under `leaf/` retain their respective upstream licenses and are **not** relicensed under MIT. Each `.leaf` file also carries its `# Source:`, `# Upstream:`, and `# License:` headers at the top of the file.
+
+## Public Domain Packs (12 packs, 227 files)
+
+No share-alike requirements. Bundled separately in the GitHub Release as `interleaf-library-v2026.12-public-domain.tar.gz`.
+
+| Pack | Title | Upstream | License |
+| --- | --- | --- | --- |
+| `john-calvin` | John Calvin's Commentaries (48 books) | [CCEL ThML XML](https://ccel.org/ccel/calvin/commentaries) (Calvin Translation Society) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `keil-delitzsch` | Keil & Delitzsch Commentary on the Old Testament (39 books) | [HelloAO](https://bible.helloao.org/api/c/keil-delitzsch/complete.simple.json) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `jamieson-fausset-brown` | Jamieson, Fausset & Brown Commentary (66 books) | [HelloAO](https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `catena` | Catena Aurea — Thomas Aquinas (4 Gospels) | [CCEL ThML XML](https://ccel.org/ccel/aquinas/catena1.xml) (Mat/Mrk) + [HelloAO](https://bible.helloao.org/api/c/catena/complete.simple.json) (Luk/Jhn) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `geneva` | Geneva Bible Notes (1599, 63 books) | [HelloAO](https://bible.helloao.org/api/c/geneva/complete.simple.json) / [CrossWire](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Geneva) | Public Domain (CrossWire) |
+| `luther` | Martin Luther's Commentary on Galatians | [CCEL ThML XML](https://ccel.org/ccel/luther/galatians.xml) (Theodore Graebner edition) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `westminster_confession_of_faith` | Westminster Confession of Faith (1647) | [NonlinearFruit/Creeds.json](https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/westminster_confession_of_faith.json) | [Public Domain](https://archive.org/details/humbleadviceofas00west/mode/2up) |
+| `westminster_larger_catechism` | Westminster Larger Catechism (1648) | [NonlinearFruit/Creeds.json](https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/westminster_larger_catechism.json) | [Public Domain](https://archive.org/details/humbleadviceofas200west/page/108/mode/2up) |
+| `heidelberg_catechism` | Heidelberg Catechism (1563) | [NonlinearFruit/Creeds.json](https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/heidelberg_catechism.json) | [Public Domain](http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf) |
+| `1695_baptist_catechism` | 1695 Baptist Catechism | [NonlinearFruit/Creeds.json](https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/1695_baptist_catechism.json) | [Public Domain](http://access.bl.uk/item/viewer/ark:/81055/vdc_100026931442.0x000001#?#ark:/81055/vdc_100026931451.0x00000a&c=0&m=0&s=0&cv=8&xywh=-64,0,2839,1783) |
+| `quotingpassages` | Scripture Passages Quoting Scripture | [HelloAO](https://bible.helloao.org/api/c/quotingpassages/complete.simple.json) / [CrossWire](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=QuotingPassages) | Public Domain (CrossWire) |
+| `spurious` | Tischendorf Textual-Criticism Notes | [HelloAO](https://bible.helloao.org/api/c/spurious/complete.simple.json) / [CrossWire](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Spurious) | Public Domain (CrossWire) |
+
+## Creative Commons Attribution Packs (1 pack, 10 files)
+
+Requires attribution to the upstream maintainers.
+
+| Pack | Title | Upstream | License |
+| --- | --- | --- | --- |
+| `patristic` | Church Fathers Anthology (10 NT epistles) | [neuu-org/bible-commentaries-dataset](https://github.com/neuu-org/bible-commentaries-dataset) | [CC BY 4.0](https://github.com/neuu-org/bible-commentaries-dataset/blob/main/LICENSE) |
+
+## Creative Commons Attribution-ShareAlike Packs (2 packs, 131 files)
+
+Requires attribution and sharing adaptations under the same license.
+
+| Pack | Title | Upstream | License |
+| --- | --- | --- | --- |
+| `tyndale` | Tyndale Open Study Notes (65 books) | [HelloAO](https://bible.helloao.org/api/c/tyndale/complete.simple.json) (Tyndale House Publishers) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `unfoldingword` | unfoldingWord Translation Notes (66 books) | [unfoldingWord/en_tn](https://git.door43.org/unfoldingWord/en_tn) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |

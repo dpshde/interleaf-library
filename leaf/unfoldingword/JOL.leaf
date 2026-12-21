@@ -1,0 +1,1187 @@
+# Source: unfoldingWord Translation Notes (JOL)
+# Upstream: https://git.door43.org/unfoldingWord/en_tn/raw/branch/master/tn_JOL.tsv
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "unfoldingWord Translation Notes — Joel"
+v11n eng
+by source:unfoldingword-tn
+
+@JOL
+  note: #introduction #translation-note
+    Introduction to Joel
+
+    Part 1: General Introduction
+
+    Outline of Joel
+
+    1:1–20 Joel describes the effects of the locust attack and calls the people to mourn
+    2:1–11 Joel depicts the locust swarm as an army and the attack as the “day of Yahweh”
+    2:12–17 Joel and Yahweh call the people of Judah to repentance
+    2:18–27 Yahweh promises to have mercy on his people and restore them
+    2:28–32 Yahweh says that in the future he will pour out his Spirit
+    3:1–21 Yahweh declares that he will judge the nations
+
+    What is the book of Joel about?
+
+    The main idea in the book of Joel is how the people of Judah should understand the spiritual significance of an unprecedented locust attack. The prophet Joel told them to understand it as an expression of the “day of Yahweh,” the occasion on which Yahweh would judge people and punish them for disobedience or reward them for obedience. Joel did not mean that the end of the world had come, but that the people should recognize that Yahweh was acting in judgment as he would at the end of the world. As the book progresses, Joel moves from his spiritual interpretation of the current locust plague to talking about the actual end of the world and final judgment. The apostles of Jesus understood some of Joel’s prophecies to have been fulfilled in their own day. In [[ACT.2.17]] and [[JOL.2.21]], Peter quoted [[JOL.2.28]] and [[JOL.2.32]], where Yahweh says, “I will pour out my Spirit on all flesh” and “everyone who calls on the name of Yahweh will be saved.”
+
+    How should the title of this book be translated?
+
+    The traditional title of this book is “The Book of Joel” or just “Joel.” Translators may also call it the “The Message from Joel” or “The Sayings of Joel.”
+
+    Who wrote the book of Joel?
+
+    This book contains the prophecies of an Israelite named Joel. The title of the book states that he was the “son of Pethuel,” but it gives no further information about him. The book also does not tell when Joel prophesied.
+
+    Part 2: Religious and Cultural Concepts
+
+    The locust attack
+
+    Locust attacks occurred often in the ancient Near East. Certain kinds of grasshoppers would come in countless numbers. There would be so many that they would darken the sky like a black cloud that blocked the sunlight. They often came after a long period of no rain. They came down on whatever crops were surviving in the fields and stripped them bare, eating all their leaves. The locusts could not be stopped, and they caused terrible damage. There are various names for locusts in the original language of the Old Testament. It is uncertain whether these refer to different kinds of locusts or to the same kind of locust in different stages of growth. For this reason, versions of the Bible differ in how they translate these terms. See the note to [[JOL.1.4]] for a suggestion of how you might do this in your translation.
+
+    Part 3: Translation Issues
+
+    Representing the poetry of the book of Joel in your translation
+
+    The poetry in the book of Joel consists almost entirely of paired phrases that both mean basically the same thing. The second phrase emphasizes the meaning of the first phrase by repeating the same idea in different words. Hebrew poetry was based on this kind of repetition, and it would be good to show this to your readers by including both phrases in your translation rather than combining them. It may be clearer in your language to connect the phrases with a word other than “and” in order to show that the second phrase is repeating the first one, not saying something additional. For example, in [[JOL.1.2]], you might say, “Hear this, you elders! Yes, listen, all of the dwellers of the land!” In [[JOL.1.5]], you might say, “Wake up, drunkards, and weep! Indeed, wail, all of the drinkers of wine.” (See: figs-parallelism)
+
+    Litanies
+
+    In two places in the book, [[JOL.1.4]] and [[JOL.2.9]], Joel uses a repetitive series of similarly structured sentences for emphasis. This repetitive style of speaking or writing is called a “litany.” While in each case these brief litanies consist of two lines of poetry, in your translation you may wish to represent them as separate, shorter lines, as illustrated here. This would show the rhetorical device that Joel is employing. (See: figs-litany)
+
+    [[JOL.1.4]] The residue of the cutting locust,
+
+    the swarming locust has eaten,
+
+    and the residue of the swarming locust,
+
+    the hopping locust has eaten,
+
+    and the residue of the hopping locust,
+
+    the destroying locust has eaten.
+
+    [[JOL.2.9]] Upon the city they rush,
+
+    on the wall they run,
+
+    into the houses they climb,
+
+    through the windows they enter like thieves.
+
+    Speakers describe results before giving reasons
+
+    Throughout their speeches in the book, both Joel and Yahweh typically describe a result before giving the reason for it. If it would be more natural in your language, in all or some of these cases, you could reverse the order and first present the phrase or clause that gives the reason, and then present the phrase or clause that gives the result. For example, in [[JOL.1.17]], instead of saying, “The storehouses are desolate, the granaries have been broken down, for the grain has dried up,” you could say, “Because the grain has dried up, the storehouses are desolate, the granaries have been broken down.” In [[JOL.2.21]], rather than saying, “Do not fear, land! Be glad and rejoice, for Yahweh has been great in doing,” you could say, “Yahweh has been great in doing! So do not fear, land. Be glad and rejoice.” (See: grammar-connect-logic-result)
+
+    Travel descriptions marked for change in elevation
+
+    In several places in the book ([[JOL.1.6]], [[JOL.3.2]], [[JOL.3.9]], [[JOL.3.11]], [[JOL.3.12]]), the ULT includes the terms “up” or “down” in descriptions of travel. That shows how Hebrew marked such descriptions for changes in elevation. If your language does not do that, you could use expressions without “up” and “down.” For example, in [[JOL.1.6]], you could use “a nation has come against my land” rather than “a nation has come up against my land.” (See: figs-metonymy)
+
+@JOL.1
+  note: #chapter-intro #translation-note
+    Joel 1 Chapter Introduction
+
+    Structure and Formatting
+
+    In this chapter, Joel describes the effects of the locust attack and calls the people to mourn.
+
+    Because it is poetry, after the book title in [[JOL.1.1]], the ULT sets the lines of this chapter farther to the right on the page than its usual text.
+
+    Religious and Cultural Concepts in This Chapter
+
+    Locusts
+
+    This book starts very dramatically with the imagery of the locusts and the devastation that they produce. Five different kinds of locusts appear to come, and they progressively destroy the vegetation, including the crops, vineyards, and even the trees. It was common for farmers in the ancient Near East to experience large locust swarms that would come and eat all the crops in their fields. Translators should translate simply, presenting the scenes of locusts as Joel describes them.
+
+    Translation Issues in This Chapter
+
+    “House” meaning “temple”
+
+    Several times in this chapter ([[JOL.1.9]], [[JOL.1.13]], [[JOL.1.14]], [[JOL.1.16]]), Joel uses the term “house” to mean Yahweh’s “temple.” He speaks of this temple as if it were a house in which God lived, since God’s presence was there. (See: figs-metaphor)
+
+@JOL.1.1
+  note: #figs-idiom #translation-note
+    Quote: דְּבַר־יְהוָה֙ אֲשֶׁ֣ר הָיָ֔ה
+    This is a common expression of this culture that means that Yahweh spoke a message to Joel. If this phrase does not have that meaning in your language, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [The message that Yahweh spoke]
+  note: #translate-names #translation-note
+    Quote: פְּתוּאֵֽל
+    The word **Pethuel** is the name of a man.
+
+@JOL.1.2
+  note: #figs-metaphor #translation-note
+    Quote: אֲבֹֽתֵי⁠כֶֽם
+    Joel is not referring to the literal **fathers** of the Israelites whom he is addressing. He is using that term to mean their ancestors. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [your ancestors]
+  note: #figs-metonymy #translation-note
+    Quote: בִּֽ⁠ימֵי⁠כֶ֔ם וְ⁠אִ֖ם בִּ⁠ימֵ֥י
+    Joel is using the term **days** to mean a period of time by association with the way days make up longer periods of time. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [in your time or in the time of]
+  note: #figs-rquestion #translation-note
+    Quote: הֶ⁠הָ֤יְתָה זֹּאת֙ בִּֽ⁠ימֵי⁠כֶ֔ם וְ⁠אִ֖ם בִּ⁠ימֵ֥י אֲבֹֽתֵי⁠כֶֽם
+    Joel is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [This has not happened in your days or in the days of your fathers!]
+  note: #figs-parallelism #translation-note
+    Quote: שִׁמְעוּ־זֹאת֙ הַ⁠זְּקֵנִ֔ים וְ⁠הַֽאֲזִ֔ינוּ כֹּ֖ל יוֹשְׁבֵ֣י הָ⁠אָ֑רֶץ
+    See the discussion in the introduction to Joel of how Hebrew poetry consisted of paired phrases that meant basically the same thing. Decide as a translation team how you will represent this poetry in your translation throughout the book of Joel. Alternate translation: [Hear this, you elders! Yes, listen, all of the dwellers of the land!]
+
+@JOL.1.3
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠בְנֵי⁠כֶם֙ לִ⁠בְנֵי⁠הֶ֔ם וּ⁠בְנֵי⁠הֶ֖ם לְ⁠ד֥וֹר אַחֵֽר
+    Joel is leaving out some of the words that in many languages a sentence would need to be complete. You could supply these words from the context if that would be clearer in your language. Alternate translation: [and let your sons recount about it to their sons, and let their sons recount about it to the generation after]
+  note: #figs-gendernotations #translation-note
+    Quote: לִ⁠בְנֵי⁠כֶ֣ם & וּ⁠בְנֵי⁠כֶם֙ לִ⁠בְנֵי⁠הֶ֔ם וּ⁠בְנֵי⁠הֶ֖ם
+    Here the masculine term **sons** has a generic sense that includes both male and female children. If it would be helpful to your readers, you could use language in your translation that is clearly inclusive of both men and women. Alternate translation: [to your children, and your children to their children, and their children]
+  note: #figs-yousingular #translation-note
+    Quote: עָלֶ֖⁠יהָ לִ⁠בְנֵי⁠כֶ֣ם סַפֵּ֑רוּ וּ⁠בְנֵי⁠כֶם֙
+    The imperative **Recount** and the word **your** are plural here because Joel is addressing the “elders” and “dwellers” mentioned in the previous verse. So use plural forms in your translation if your language marks that distinction.
+
+@JOL.1.4
+  note: #figs-litany #translation-note
+    Quote: יֶ֤תֶר הַ⁠גָּזָם֙ אָכַ֣ל הָֽ⁠אַרְבֶּ֔ה וְ⁠יֶ֥תֶר הָ⁠אַרְבֶּ֖ה אָכַ֣ל הַ⁠יָּ֑לֶק וְ⁠יֶ֣תֶר הַ⁠יֶּ֔לֶק אָכַ֖ל הֶ⁠חָסִֽיל
+    In the introduction to Joel, see the discussion of the litany form and how you might format this verse in your translation to show that Joel is using that form.
+  note: #figs-genericnoun #translation-note
+    Quote: יֶ֤תֶר הַ⁠גָּזָם֙ אָכַ֣ל הָֽ⁠אַרְבֶּ֔ה וְ⁠יֶ֥תֶר הָ⁠אַרְבֶּ֖ה אָכַ֣ל הַ⁠יָּ֑לֶק וְ⁠יֶ֣תֶר הַ⁠יֶּ֔לֶק אָכַ֖ל הֶ⁠חָסִֽיל
+    Joel is not referring to specific locusts of these types. He means locusts of these types in general. It may be more natural in your language to express this meaning by using plural forms. Alternate translation: [The residue of the cutting locusts, swarming locusts have eaten, and the residue of the swarming locusts, hopping locusts have eaten, and the residue of the hopping locusts, destroying locusts have eaten]
+  note: #translate-unknown #translation-note
+    Quote: יֶ֤תֶר הַ⁠גָּזָם֙ אָכַ֣ל הָֽ⁠אַרְבֶּ֔ה וְ⁠יֶ֥תֶר הָ⁠אַרְבֶּ֖ה אָכַ֣ל הַ⁠יָּ֑לֶק וְ⁠יֶ֣תֶר הַ⁠יֶּ֔לֶק אָכַ֖ל הֶ⁠חָסִֽיל
+    The terms **cutting**, **swarming**, **hopping**, and **destroying** describe different kinds of locusts. Interpreters are not certain specifically what kinds of locusts these were. You may wish to use more general expressions in your translation. Alternate translation: [The residue of one kind of locust, another kind of locust has eaten, and the residue of that kind of locust, yet another kind of locust has eaten, and the residue of that kind of locust, still another kind of locust has eaten]
+
+@JOL.1.5
+  note: #grammar-connect-logic-result #translation-note
+    Quote: הָקִ֤יצוּ שִׁכּוֹרִים֙ וּ⁠בְכ֔וּ וְ⁠הֵילִ֖לוּ כָּל־שֹׁ֣תֵי יָ֑יִן עַל־עָסִ֕יס כִּ֥י נִכְרַ֖ת מִ⁠פִּי⁠כֶֽם
+    See the discussion in the introduction to Joel of places such as this where the speaker describes a result before giving the reason for it. If it would be more natural in your language, you could reverse the order of these phrases, since the second phrase gives the reason for the result that the first phrase describes. Alternate translation: [The sweet wine has been cut off from your mouth, so wail upon it, all of the drinkers of wine]
+  note: #grammar-collectivenouns #translation-note
+    Quote: מִ⁠פִּי⁠כֶֽם
+    Since Joel is referring to a group of people, it might be more natural in your language to use the plural form of **mouth**. Alternate translation: [from your mouths]
+  note: #figs-activepassive #translation-note
+    Quote: נִכְרַ֖ת מִ⁠פִּי⁠כֶֽם
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [the locusts have cut it off from your mouth]
+  note: #figs-idiom #translation-note
+    Quote: נִכְרַ֖ת מִ⁠פִּי⁠כֶֽם
+    This is an expression that means that something is no longer available. Your language may have a comparable expression that you could use in your translation. Alternate translation: [it is no longer available for you to drink]
+
+@JOL.1.6
+  note: #translation-note #writing-pronouns
+    Quote: אַרְצִ֔⁠י
+    Since Joel and the people he is addressing live in the same land, it may be more natural in your language to say “our” instead of **my**. Alternate translation: [our land]
+  note: #figs-metaphor #translation-note
+    Quote: גוֹי֙
+    Joel is speaking as if this locust swarm were literally a **nation**, meaning, in this context, an “army.” If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [a great swarm of locusts]
+  note: #figs-explicit #translation-note
+    Quote: גוֹי֙ עָלָ֣ה עַל־אַרְצִ֔⁠י
+    See the discussion in the introduction to Joel of travel descriptions marked for change in elevation. Alternate translation: [a nation has come against my land]
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠אֵ֣ין מִסְפָּ֑ר
+    Joel is making an overstatement for emphasis. If it would be clearer in your language, you could express the emphasis in a different way. Alternate translation: [and in huge numbers]
+  note: #figs-possession #translation-note
+    Quote: וּֽ⁠מְתַלְּע֥וֹת לָבִ֖יא לֽ⁠וֹ
+    Joel is using a particular possessive form here. A different kind of possessive form may be more natural in your language. Alternate translation: [and it has the fangs of a lioness]
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: כִּֽי
+    Joel is using the word **For** to introduce the reason for what he described in the previous verse. Alternate translation: [This has happened because]
+  note: #figs-metaphor #translation-note
+    Quote: שִׁנָּי⁠ו֙ שִׁנֵּ֣י אַרְיֵ֔ה וּֽ⁠מְתַלְּע֥וֹת לָבִ֖יא לֽ⁠וֹ
+    Joel is describing the locusts as if they literally had the teeth of lions and lionesses. He means that they have strong teeth that can chew even the toughest of plants. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [Like a lion or lioness, these locusts have strong teeth that powerfully grind and chew]
+  note: #figs-parallelism #translation-note
+    Quote: שִׁנָּי⁠ו֙ שִׁנֵּ֣י אַרְיֵ֔ה וּֽ⁠מְתַלְּע֥וֹת לָבִ֖יא לֽ⁠וֹ
+    These two phrases, **Its teeth {are} the teeth of a lion, and the fangs of a lioness {are} to it**, mean similar things. Joel is using repetition to emphasize the idea that the phrases express. If it would be helpful to your readers, you could combine the phrases and express the emphasis in another way. Alternate translation: [Its teeth are as strong and sharp as the teeth of a lion] or [Its teeth, like the teeth of a lion, can tear through anything]
+
+@JOL.1.7
+  note: #figs-metonymy #translation-note
+    Quote: הִלְבִּ֖ינוּ שָׂרִיגֶֽי⁠הָ
+    Joel is using the term **have become white** to mean that the branches have been stripped of their bark, by association with the way the wood underneath the bark is white in color. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [its branches have been stripped of their bark]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠הִשְׁלִ֔יךְ
+    Joel is speaking as if the locusts had literally **thrown … away** the vegetation they had finished eating. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [spit it out]
+  note: #figs-reduplication #translation-note
+    Quote: חָשֹׂ֤ף חֲשָׂפָ⁠הּ֙
+    Joel is repeating the verb “strip” in order to intensify the idea that it expresses. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the emphasis. Alternate translation: [It has stripped it completely]
+  note: #figs-abstractnouns #translation-note
+    Quote: שָׂ֤ם גַּפְנִ⁠י֙ לְ⁠שַׁמָּ֔ה
+    If your language does not use an abstract noun for the idea of **waste**, you could express the same idea in another way. Alternate translation: [It has wasted my vine] or [It has ruined my vine]
+  note: #translation-note #writing-pronouns
+    Quote: שָׂ֤ם גַּפְנִ⁠י֙ לְ⁠שַׁמָּ֔ה וּ⁠תְאֵנָתִ֖⁠י לִ⁠קְצָפָ֑ה
+    Since Joel and the people whom he is addressing eat the same crops, it may be more natural in your language to say “our” instead of **my**. Alternate translation: [It has made our vines into a waste and our fig trees into splinters]
+
+@JOL.1.8
+  note: #translation-note #writing-pronouns
+    Quote: אֱלִ֕י
+    The imperative **Mourn** is feminine singular because Joel is telling the community to mourn as it would as if it were a young woman whose fiancé had died. It may be more natural in your language to use a plural imperative.
+  note: #figs-abstractnouns #translation-note
+    Quote: בַּ֥עַל נְעוּרֶֽי⁠הָ
+    If your language does not use an abstract noun for the idea of **youth**, you could express the same idea in another way. Alternate translation: [the man she became engaged to while she was young]
+  note: #figs-explicit #translation-note
+    Quote: בַּ֥עַל נְעוּרֶֽי⁠הָ
+    Joel assumes that his listeners will know that by **the husband of her youth**, he means the fiancé to whom a young woman was betrothed. The word **virgin** indicates that this woman was not yet married, but in this culture, engagement was tantamount to marriage and a fiancé was considered a **husband**. You could express this relationship with your own culture’s characteristic terms if that would be helpful to your readers. Alternate translation: [the fiancé of her youth]
+  note: #figs-activepassive #translation-note
+    Quote: כִּ⁠בְתוּלָ֥ה חֲגֻֽרַת־שַׂ֖ק
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [like a virgin who has dressed herself in sackcloth]
+  note: #translate-symaction #translation-note
+    Quote: כִּ⁠בְתוּלָ֥ה חֲגֻֽרַת־שַׂ֖ק
+    To wear **sackcloth**, which is clothing made of rough, uncomfortable fabric, is a symbolic action that expresses grief. If it would be helpful to your readers, you could explain the significance of this action. Alternate translation: [like a virgin dressed in sackcloth to express her grief]
+  note: #figs-simile #translation-note
+    Quote: כִּ⁠בְתוּלָ֥ה חֲגֻֽרַת־שַׂ֖ק עַל־בַּ֥עַל נְעוּרֶֽי⁠הָ
+    The point of this comparison is that just as a virgin dresses in sackcloth to express her grief, so the Israelites should mourn to express their grief. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [like a virgin dressed in sackcloth to express her grief for the husband of her youth]
+
+@JOL.1.9
+  note: #figs-idiom #translation-note
+    Quote: הָכְרַ֥ת & מִ⁠בֵּ֣ית
+    The phrase **have been cut off** is an expression that means that something is no longer available. Your language may have a comparable expression that you could use in your translation. Alternate translation: [are no longer available for the house]
+  note: #figs-activepassive #translation-note
+    Quote: הָכְרַ֥ת מִנְחָ֛ה וָ⁠נֶ֖סֶךְ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [The locusts have cut off the grain offering and the drink offering]
+  note: #figs-metaphor #translation-note
+    Quote: מִ⁠בֵּ֣ית יְהוָ֑ה
+    As the introduction to this chapter discusses, here and often in this chapter, Joel is using the word **house** to mean “temple.” Alternate translation: [from the temple of Yahweh]
+
+@JOL.1.10
+  note: #figs-personification #translation-note
+    Quote: אָבְלָ֖ה אֲדָמָ֑ה
+    Joel is speaking of **the ground** as if it were a living thing that could **mourn** because it was bare of crops. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the ground is bare]
+  note: #figs-metaphor #translation-note
+    Quote: אֻמְלַ֥ל יִצְהָֽר
+    Here Joel is speaking of the supply of **oil** as if it had been strong and now was **weak**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the supply of oil is low] or [the oil runs out]
+  note: #figs-activepassive #translation-note
+    Quote: אֻמְלַ֥ל יִצְהָֽר
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [the oil has become weak]
+  note: #figs-metaphor #translation-note
+    Quote: הוֹבִ֥ישׁ תִּיר֖וֹשׁ
+    Joel is speaking as if the **new wine** the Israelites would have gotten from this harvest had literally dried up. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [the new wine disappears as if it had evaporated] or [the new wine runs out]
+  note: #figs-genericnoun #translation-note
+    Quote: שֻׁדַּ֣ד שָׂדֶ֔ה & שֻׁדַּ֣ד
+    Joel is not referring to a specific **field**. He means fields in general. It may be more natural in your language to express this meaning by using a plural form. Alternate translation: [The fields have been destroyed]
+  note: #figs-activepassive #translation-note
+    Quote: שֻׁדַּ֣ד שָׂדֶ֔ה אָבְלָ֖ה אֲדָמָ֑ה כִּ֚י שֻׁדַּ֣ד דָּגָ֔ן
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [The locusts have destroyed the field, the ground mourns, for the locusts have destroyed the grain]
+
+@JOL.1.11
+  note: #figs-genericnoun #translation-note
+    Quote: שָׂדֶֽה
+    Joel is not referring to a specific **field**. He means fields in general. It may be more natural in your language to express this meaning by using a plural form. Alternate translation: [the fields]
+
+@JOL.1.12
+  note: #figs-activepassive #translation-note
+    Quote: אֻמְלָ֑לָה
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [has become weak]
+  note: #figs-gendernotations #translation-note
+    Quote: בְּנֵ֥י אָדָֽם
+    Here the masculine terms **sons** and **man** have a generic sense that includes both men and women. If it would be helpful to your readers, you could use language in your translation that is clearly inclusive of both men and women. Alternate translation: [human beings]
+  note: #figs-genericnoun #translation-note
+    Quote: הַ⁠גֶּ֣פֶן הוֹבִ֔ישָׁה וְ⁠הַ⁠תְּאֵנָ֖ה אֻמְלָ֑לָה רִמּ֞וֹן גַּם־תָּמָ֣ר וְ⁠תַפּ֗וּחַ
+    Joel is not referring to a specific **vine**, **fig tree**, **pomegranate tree**, **palm tree**, or **apple tree**. He is talking about these kinds of trees in general. It may be more natural in your language to express this meaning by using plural forms. Alternate translation: [The vines have dried up and the fig trees have been made weak. The pomegranate trees, also the palm trees and the apple trees]
+  note: #figs-metaphor #translation-note
+    Quote: הֹבִ֥ישׁ שָׂשׂ֖וֹן מִן־בְּנֵ֥י אָדָֽם
+    Joel is speaking of **joy** as if it were a liquid that had literally **dried up**. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [people no longer feel joyful]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠הַ⁠תְּאֵנָ֖ה אֻמְלָ֑לָה
+    Here Joel is speaking of **the fig tree** as if it had been strong and now was **weak**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the fig tree is withered] or [the fig tree is dying]
+  note: #figs-hyperbole #translation-note
+    Quote: כָּל־עֲצֵ֤י הַ⁠שָּׂדֶה֙ יָבֵ֔שׁוּ
+    Joel is making an overstatement for emphasis. If it would be clearer in your language, you could express the emphasis in a different way. Alternate translation: [trees of the field of every kind have dried up]
+
+@JOL.1.13
+  note: #translation-note #writing-pronouns
+    Quote: אֱלֹהֵי⁠כֶ֖ם
+    Since Joel and the people whom he is addressing worship the same God, it may be more natural in your language to say “our” instead of **your**. Languages that mark the distinction should use the inclusive form of “our.” Alternate translation: [our God]
+  note: #translation-note #writing-pronouns
+    Quote: אֱלֹהָ֑⁠י
+    Since Joel and the people he is addressing worship the same God, it may be more natural in your language to say “our” instead of **my**. Languages that mark the distinction should use the inclusive form of “our.” Alternate translation: [our God]
+  note: #figs-explicit #translation-note
+    Quote: חִגְר֨וּ
+    Joel assumes that his listeners will know that by **Dress**, he means “Dress in sackcloth.” You could say that explicitly if that would be helpful to your readers. Alternate translation: [Dress in sackcloth]
+  note: #translate-symaction #translation-note
+    Quote: לִ֣ינוּ בַ⁠שַּׂקִּ֔ים
+    To **lodge in sackcloth** is a symbolic action that expresses deep mourning and repentance. If it would be helpful to your readers, you could explain the significance of this action. Alternate translation: [spend the night wearing sackcloth to show your deep sorrow and repentance]
+  note: #figs-activepassive #translation-note
+    Quote: נִמְנַ֛ע & מִנְחָ֥ה וָ⁠נָֽסֶךְ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [the locusts have taken away the grain offering and the drink offering]
+
+@JOL.1.14
+  note: #translation-note #writing-pronouns
+    Quote: אֱלֹהֵי⁠כֶ֑ם
+    Since Joel and the people he is addressing worship the same God, it may be more natural in your language to say “our” instead of **your**. Languages that mark the distinction should use the inclusive form of “our.” Alternate translation: [our God]
+  note: #translate-symaction #translation-note
+    Quote: קַדְּשׁוּ־צוֹם֙
+    A **fast** is a time of going without eating. In this context, not eating would be a symbolic action to express sorrow for the sins that had caused Yahweh to punish the Israelites. If it would be helpful to your readers, you could explain the significance of this action. Alternate translation: [Consecrate a fast to show your sorrow for your sin]
+
+@JOL.1.15
+  note: #figs-metonymy #translation-note
+    Quote: אֲהָ֖הּ לַ⁠יּ֑וֹם
+    Joel is using the term **day** to mean “this particular time of trouble,” by association with the way a day is a specific period of time. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [Alas for this time]
+  note: #figs-exclamations #translation-note
+    Quote: אֲהָ֖הּ לַ⁠יּ֑וֹם
+    Joel is using this phrase as an exclamation to express a strong feeling. There may be an equivalent phrase in your language that you could use in your translation to convey this strong feeling. If not, you could say what Joel was feeling. Alternate translation: [Oh, what a terrible day] or [What a distressing day]
+  note: #figs-abstractnouns #translation-note
+    Quote: וּ⁠כְ⁠שֹׁ֖ד מִ⁠שַׁדַּ֥י יָבֽוֹא
+    If your language does not use an abstract noun for the idea of **destruction**, you could express the same idea in another way. Alternate translation: [when Shaddai will destroy many things]
+  note: #figs-metonymy #translation-note
+    Quote: י֣וֹם יְהוָ֔ה
+    Joel is using the term **day** to mean the time when Yahweh will judge and punish his enemies, by association with the way days make up specific periods of time. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the time when Yahweh will judge and punish his enemies]
+  note: #translate-names #translation-note
+    Quote: מִ⁠שַׁדַּ֥י
+    The word **Shaddai** is another name for God. Some versions choose to translate the name as “the Almighty,” as in the UST.
+
+@JOL.1.16
+  note: #figs-activepassive #translation-note
+    Quote: הֲ⁠ל֛וֹא נֶ֥גֶד עֵינֵ֖י⁠נוּ אֹ֣כֶל נִכְרָ֑ת
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Have not the locusts cut off food before our eyes]
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠ל֛וֹא נֶ֥גֶד עֵינֵ֖י⁠נוּ אֹ֣כֶל נִכְרָ֑ת מִ⁠בֵּ֥ית אֱלֹהֵ֖י⁠נוּ שִׂמְחָ֥ה וָ⁠גִֽיל
+    Joel is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Food has been cut off before our eyes, and joy and gladness from the house of our God!]
+  note: #figs-ellipsis #translation-note
+    Quote: מִ⁠בֵּ֥ית אֱלֹהֵ֖י⁠נוּ שִׂמְחָ֥ה וָ⁠גִֽיל
+    Joel is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from the context if that would be clearer in your language. Alternate translation: [and have not joy and gladness been cut off from the house of our God]
+  note: #figs-metonymy #translation-note
+    Quote: נֶ֥גֶד עֵינֵ֖י⁠נוּ
+    Joel is using the term **eyes** to mean sight, by association with the way eyes are used for seeing. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [from our sight]
+  note: #figs-doublet #translation-note
+    Quote: שִׂמְחָ֥ה וָ⁠גִֽיל
+    The terms **joy** and **gladness** mean similar things. Joel is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [all celebration]
+
+@JOL.1.17
+  note: #figs-metaphor #translation-note
+    Quote: הֹבִ֖ישׁ דָּגָֽן
+    Joel is speaking of **grain** as if it were a liquid that had **dried up**. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [the grain has disappeared as if it had evaporated] or [the supply of grain has run out]
+  note: #figs-activepassive #translation-note
+    Quote: נֶהֶרְס֖וּ מַמְּגֻר֑וֹת
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [the granaries have broken down]
+
+@JOL.1.18
+  note: #figs-genericnoun #translation-note
+    Quote: מַה־נֶּאֶנְחָ֣ה בְהֵמָ֗ה
+    Joel is not referring to a specific **beast**. He means beasts in general. It may be more natural in your language to express this meaning by using a plural form. Alternate translation: [How the beasts groan]
+  note: #figs-exclamations #translation-note
+    Quote: מַה־נֶּאֶנְחָ֣ה בְהֵמָ֗ה
+    Joel is using this phrase as an exclamation to express a strong feeling. There may be an equivalent phrase in your language that you could use in your translation to convey this strong feeling. If not, you could say what Joel was feeling. Alternate translation: [Listen to the animals’ pitiful cries] or [How sad to hear the beasts groan]
+  note: #figs-activepassive #translation-note
+    Quote: נָבֹ֨כוּ֙ עֶדְרֵ֣י בָקָ֔ר
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [The locusts have perplexed the herds of cattle]
+  note: #figs-activepassive #translation-note
+    Quote: עֶדְרֵ֥י הַ⁠צֹּ֖אן נֶאְשָֽׁמוּ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [the locusts have punished the flocks of sheep]
+  note: #figs-metaphor #translation-note
+    Quote: עֶדְרֵ֥י הַ⁠צֹּ֖אן נֶאְשָֽׁמוּ
+    Joel is speaking of the sheep dying from hunger as if they were literally being punished. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [the flocks of sheep die from hunger, perishing as if they were being punished]
+
+@JOL.1.19
+  note: #figs-youformal #translation-note
+    Quote: אֵלֶ֥י⁠ךָ יְהוָ֖ה אֶקְרָ֑א
+    Joel is appealing to God here, so use the form of “you” that speakers of your language would use to address God.
+  note: #figs-genericnoun #translation-note
+    Quote: וְ⁠לֶ֣הָבָ֔ה לִהֲטָ֖ה כָּל־עֲצֵ֥י הַ⁠שָּׂדֶֽה
+    Joel is not referring to a specific **flame** or **field**. He means flames and fields in general. It may be more natural in your language to express this meaning by using plural forms. Alternate translation: [and flames have burned all of the trees of the fields]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠לֶ֣הָבָ֔ה לִהֲטָ֖ה כָּל־עֲצֵ֥י הַ⁠שָּׂדֶֽה
+    Joel is speaking of the locusts’ destruction as if it were literally a flame burning the **trees**. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [yes, the locusts have eaten all of the leaves and bark from the trees of the field]
+  note: #figs-metaphor #translation-note
+    Quote: כִּ֣י אֵ֗שׁ אָֽכְלָה֙ נְא֣וֹת מִדְבָּ֔ר
+    Joel is speaking of the locusts’ destruction as if it were literally a fire consuming the **pastures**. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [and the locusts have eaten up the grass in the pastures of the wilderness]
+
+@JOL.1.20
+  note: #figs-youformal #translation-note
+    Quote: אֵלֶ֑י⁠ךָ
+    By **you**, Joel means Yahweh, so use the same form of “you” as you used in the previous verse.
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠אֵ֕שׁ אָכְלָ֖ה נְא֥וֹת הַ⁠מִּדְבָּֽר
+    See how you translated this similar expression in [[JOL.1.19]].
+
+@JOL.2
+  note: #chapter-intro #translation-note
+    Joel 2 Chapter Introduction
+
+    Structure and Formatting
+
+    2:1–11 Joel depicts the locust swarm as an army and the attack as the “day of Yahweh”
+    2:12–17 Joel and Yahweh call the people of Judah to repentance
+    2:18–27 Yahweh promises to have mercy on his people and restore them
+    2:28–32 Yahweh says that in the future he will pour out his Spirit
+
+    The ULT sets the lines of this chapter farther to the right on the page than its usual text because it is poetry.
+
+    Translation Issues in This Chapter
+
+    “Face” meaning “in front of”
+
+    Several times in this chapter ([[JOL.2.3]], [[JOL.2.6]], [[JOL.2.10]], [[JOL.2.11]], [[JOL.2.31]]), phrases with the word **face** mean “in front of” or “before,” by association with the way people can see what is in front of or before their faces. (See: figs-metonymy)
+
+    Textual Issues in This Chapter
+
+    In [[JOL.2.7]], the traditional Hebrew text reads “they do not pledge their paths.” The ULT follows that reading. Some ancient versions suggest that the original reading may have been “they do not turn from their paths.” If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+
+    In [[JOL.2.17]], the traditional Hebrew text reads “for the nations to rule over them.” The ULT follows that reading. The consonantal text also permits the reading “for them to become a byword to the nations.” Several modern versions of the Bible follow that reading. If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+
+@JOL.2.1
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠הַ֣ר קָדְשִׁ֔⁠י
+    If your language does not use an abstract noun for the idea of **holiness**, you could express the same idea in another way. Alternate translation: [on my holy mountain]
+  note: #figs-explicit #translation-note
+    Quote: יִרְגְּז֕וּ
+    Joel assumes that his listeners will know that by **tremble** he means to tremble in fear or awe. You could say that explicitly if that would be helpful to your readers. Alternate translation: [tremble in fear] or [tremble in awe]
+  note: #figs-metonymy #translation-note
+    Quote: יוֹם־יְהוָ֖ה
+    See how you translated the same expression in [[JOL.1.15]].
+  note: #translate-unknown #translation-note
+    Quote: שׁוֹפָ֜ר
+    A **shofar** is a trumpet made from a ram’s horn. If your readers would not be familiar with what a shofar is, in your translation you could use the name of a similar thing that your readers would recognize, or you could use a general expression. Alternate translation: [a trumpet] or [a ram’s horn]
+  note: #figs-genericnoun #translation-note
+    Quote: שׁוֹפָ֜ר
+    The phrase **the shofar** refers to shofars in general, not to any particular shofar. If it would be helpful in your language, you could use a more natural expression. Alternate translation: [a shofar] or [shofars]
+  note: #figs-explicit #translation-note
+    Quote: תִּקְע֨וּ שׁוֹפָ֜ר בְּ⁠צִיּ֗וֹן וְ⁠הָרִ֨יעוּ֙ בְּ⁠הַ֣ר קָדְשִׁ֔⁠י
+    Joel assumes that his listeners will know that he wants them to do the things he describes in order to sound an alarm. You could say that explicitly if that would be helpful to your readers. Alternate translation: [Blow the shofar in Zion, and shout on the mountain of my holiness in order to sound an alarm]
+
+@JOL.2.2
+  note: #figs-doublet #translation-note
+    Quote: חֹ֣שֶׁךְ וַ⁠אֲפֵלָ֗ה
+    The terms **darkness** and **gloom** mean similar things. Joel is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [deep darkness]
+  note: #figs-metonymy #translation-note
+    Quote: י֧וֹם חֹ֣שֶׁךְ וַ⁠אֲפֵלָ֗ה י֤וֹם עָנָן֙ וַ⁠עֲרָפֶ֔ל
+    Joel is using the term **day** to mean a period of time, by association with the way days make up specific periods of time. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [a time of darkness and gloom, a time of clouds and thick darkness]
+  note: #figs-metonymy #translation-note
+    Quote: כְּ⁠שַׁ֖חַר
+    Joel is using the term **dawn** by association to mean the light that appears at dawn. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [like the light of dawn] or [like the early morning sunlight]
+  note: #figs-activepassive #translation-note
+    Quote: כְּ⁠שַׁ֖חַר פָּרֻ֣שׂ עַל־הֶֽ⁠הָרִ֑ים
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Like the dawn spreading upon the mountains]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠שַׁ֖חַר פָּרֻ֣שׂ עַל־הֶֽ⁠הָרִ֑ים
+    The point of this comparison is that just as the dawn spreads in a steady and unstoppable way across the mountains, so the army of locusts spreads in the same way across the land. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Like the dawn spreading in a steady and unstoppable way upon the mountains]
+  note: #figs-hyperbole #translation-note
+    Quote: כָּמֹ֗⁠הוּ לֹ֤א נִֽהְיָה֙ מִן־הָ֣⁠עוֹלָ֔ם וְ⁠אַֽחֲרָי⁠ו֙ לֹ֣א יוֹסֵ֔ף עַד־שְׁנֵ֖י דּ֥וֹר וָ⁠דֽוֹר
+    Joel is making an overstatement for emphasis. If it would be clearer in your language, you could express the emphasis in a different way. Alternate translation: [It is worse than anything that has happened in living memory, and nothing like it will happen again for many generations]
+  note: #figs-ellipsis #translation-note
+    Quote: עַ֚ם רַ֣ב וְ⁠עָצ֔וּם
+    Joel is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [a great and mighty people is coming]
+  note: #figs-doublet #translation-note
+    Quote: עַ֚ם רַ֣ב וְ⁠עָצ֔וּם
+    The terms **great** and **mighty** mean similar things. Joel is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [a very strong people]
+  note: #figs-idiom #translation-note
+    Quote: עַד־שְׁנֵ֖י דּ֥וֹר וָ⁠דֽוֹר
+    This is an expression that means “for a very long time.” Your language may have a comparable expression that you can use in your translation. Alternate translation: [for many generations to come]
+  note: #figs-doublet #translation-note
+    Quote: עָנָן֙ וַ⁠עֲרָפֶ֔ל
+    The terms **clouds** and **thick darkness** mean similar things. Joel is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [very dark clouds]
+
+@JOL.2.3
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠גַם־פְּלֵיטָ֖ה לֹא־הָ֥יְתָה לּֽ⁠וֹ
+    Joel is making an overstatement for emphasis. If it would be clearer in your language, you could express the emphasis in a different way. Alternate translation: [and indeed, it is extremely difficult to escape from it]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠גַן־עֵ֨דֶן הָ⁠אָ֜רֶץ לְ⁠פָנָ֗י⁠ו
+    The point of this comparison is that just as the garden of Eden was very lush, so the land of Israel ahead of the locust invasion is lush. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [To its face the land is lush, like the garden of Eden]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠פָנָי⁠ו֙ אָ֣כְלָה אֵ֔שׁ
+    See the discussion in the introduction to this chapter of how several phrases with the word **face** mean “in front of.” Alternate translation: [A fire is devouring in front of it]
+  note: #figs-metaphor #translation-note
+    Quote: לְ⁠פָנָי⁠ו֙ אָ֣כְלָה אֵ֔שׁ וְ⁠אַחֲרָ֖י⁠ו תְּלַהֵ֣ט לֶֽהָבָ֑ה
+    Joel is speaking of the locusts’ destruction as if it were literally a **fire** consuming everything in front of it and leaving **burning** land behind. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [The locusts eat up the vegetation in front of them as if they were a fire consuming it, and after they have passed, the land looks as if a flame has burned it]
+  note: #translation-note #writing-pronouns
+    Quote: לְ⁠פָנָי⁠ו֙ אָ֣כְלָה אֵ֔שׁ וְ⁠אַחֲרָ֖י⁠ו תְּלַהֵ֣ט לֶֽהָבָ֑ה כְּ⁠גַן־עֵ֨דֶן הָ⁠אָ֜רֶץ לְ⁠פָנָ֗י⁠ו וְ⁠אַֽחֲרָי⁠ו֙ מִדְבַּ֣ר שְׁמָמָ֔ה וְ⁠גַם־פְּלֵיטָ֖ה לֹא־הָ֥יְתָה לּֽ⁠וֹ
+    The pronouns **its** and **it** refer to the locust swarm, described in the previous verse as a “people,” that is, an “army.” It may be more natural in your language to use plural pronouns. Alternate translation: [A fire is devouring in front of them, and behind them a flame is burning. In front of them the land is like the garden of Eden, but behind them is a wilderness of desolation, and indeed there is no escape from them]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִדְבַּ֣ר שְׁמָמָ֔ה
+    If your language does not use an abstract noun for the idea of **desolation**, you could express the same idea in another way. Alternate translation: [is a desolate wilderness]
+  note: #figs-abstractnouns #translation-note
+    Quote: פְּלֵיטָ֖ה לֹא־הָ֥יְתָה לּֽ⁠וֹ
+    If your language does not use an abstract noun for the idea of **escape**, you could express the same idea in another way. Alternate translation: [no one can escape from it] or [no one can get away from it]
+
+@JOL.2.4
+  note: #figs-simile #translation-note
+    Quote: וּ⁠כְ⁠פָרָשִׁ֖ים כֵּ֥ן יְרוּצֽוּ⁠ן
+    The point of this comparison is that just as galloping steeds travel very quickly and seem to be flying as they are running, so the locusts travels quickly as it flies. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [and like galloping steeds that seem almost to be flying, thus they fly]
+  note: #translation-note #writing-pronouns
+    Quote: כְּ⁠מַרְאֵ֥ה & מַרְאֵ֑⁠הוּ
+    Since the locust swarm is described in verse 2 as a “people” or “army,” it may be more natural in your language to use a plural pronoun. Alternate translation: [is their appearance]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠מַרְאֵ֥ה סוּסִ֖ים מַרְאֵ֑⁠הוּ
+    The point of this comparison is that just like war horses, the locusts appear to be strong and fearless. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Like the appearance of strong, fearless war horses is their appearance]
+
+@JOL.2.5
+  note: #figs-activepassive #translation-note
+    Quote: כְּ⁠עַ֣ם עָצ֔וּם עֱר֖וּךְ מִלְחָמָֽה
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [like a mighty people who have arrayed themselves for war]
+  note: #figs-ellipsis #translation-note
+    Quote: כְּ⁠עַ֣ם עָצ֔וּם עֱר֖וּךְ מִלְחָמָֽה
+    Joel is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [like the sound of a mighty people arrayed for war]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠עַ֣ם עָצ֔וּם עֱר֖וּךְ מִלְחָמָֽה
+    The point of this comparison is that just as a mighty army gives a loud shout once it is arrayed for war, so the locusts are making a loud and terrifying noise. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [making a loud, terrifying sound as a mighty people does when it is arrayed for war]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠ק֣וֹל מַרְכָּב֗וֹת עַל־רָאשֵׁ֤י הֶֽ⁠הָרִים֙ יְרַקֵּד֔וּ⁠ן
+    The point of this comparison is that just as chariots make a loud, rumbling noise, so the locusts make a loud noise as they move across the land. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Making a loud sound like that of chariots, they leap on the tops of the hills]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠קוֹל֙ לַ֣הַב אֵ֔שׁ אֹכְלָ֖ה קָ֑שׁ
+    The point of this comparison is that just as a fire makes a crackling sound as it quickly consumes dry stubble, so the locusts make a similar sound as they quickly consume the vegetation. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [making a crackling sound like a flame of fire devouring stubble]
+
+@JOL.2.6
+  note: #figs-explicit #translation-note
+    Quote: יָחִ֣ילוּ
+    Joel assumes that his listeners will know that by **writhe** he means to writhe in agony or fear. You could say that explicitly if that would be helpful to your readers. Alternate translation: [twist and contort in agony] or [squirm in fear]
+  note: #figs-metonymy #translation-note
+    Quote: קִבְּצ֥וּ פָארֽוּר
+    Joel is using the term **beauty** to mean paleness by association with the way pale skin was considered beautiful in that culture. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [become pale]
+
+@JOL.2.7
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠אִ֤ישׁ בִּ⁠דְרָכָי⁠ו֙
+    In this context, **man** means “each one” and **ways** refers to the ways that a locust is traveling. Your language may have a comparable expression that you can use in your translation. Alternate translation: [each one in its direction] or [each one according to its pattern]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠לֹ֥א יְעַבְּט֖וּ⁠ן אֹרְחוֹתָֽ⁠ם
+    Joel is speaking of the locusts staying on their paths as if those paths were literally something they could give in pledge. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [they do not part from their paths]
+  note: #translate-textvariants #translation-note
+    Quote: וְ⁠לֹ֥א יְעַבְּט֖וּ⁠ן אֹרְחוֹתָֽ⁠ם
+    See the discussion in the introduction to this chapter of an alternate reading for this phrase. Alternate translation: [and they do not turn from their paths]
+  note: #figs-genericnoun #translation-note
+    Quote: חוֹמָ֑ה
+    Joel is not referring to a specific **wall**. He means walls in general. It may be more natural in your language to express this meaning by using a plural form. Alternate translation: [the walls]
+  note: #figs-possession #translation-note
+    Quote: כְּ⁠אַנְשֵׁ֥י מִלְחָמָ֖ה
+    Joel is using this possessive form to describe **men** who take part in **war**. Your language may have a comparable expression that you can use in your translation. Alternate translation: [warriors]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠אַנְשֵׁ֥י מִלְחָמָ֖ה יַעֲל֣וּ חוֹמָ֑ה
+    The point of this comparison is that just as men of war skillfully scale walls in battle, so the locusts surmount obstacles without difficulty. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [like men of war, they swarm over walls without difficulty]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠גִבּוֹרִ֣ים יְרֻצ֔וּ⁠ן
+    The point of this comparison is that the locusts rush forward irresistibly, just as warriors do. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [They rush forward, unstoppable, like mighty warriors]
+
+@JOL.2.8
+  note: #figs-idiom #translation-note
+    Quote: גֶּ֥בֶר בִּ⁠מְסִלָּת֖⁠וֹ יֵֽלֵכ֑וּ⁠ן
+    As in the previous clause, **man** means “each one” and **road** refers to the direction of travel. Your language may have a comparable expression that you can use in your translation. Alternate translation: [they move, each one in its own path]
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠אִ֤ישׁ אָחִי⁠ו֙ לֹ֣א יִדְחָק֔וּ⁠ן
+    Here, **man** means “each one” and **brother** means “another one.” This expression describes how the locusts move in an orderly manner. Your language may have a comparable expression that you can use in your translation. Alternate translation: [And they do not crowd each other]
+  note: #figs-explicit #translation-note
+    Quote: וּ⁠בְעַ֥ד הַ⁠שֶּׁ֛לַח יִפֹּ֖לוּ לֹ֥א יִבְצָֽעוּ
+    This could mean: (1) Alternate translation: [They jump in among the weapons without breaking ranks]; or (2) Alternate translation: [Even though weapons may kill some of them, the swarm keeps coming]
+
+@JOL.2.9
+  note: #figs-simile #translation-note
+    Quote: בְּעַ֧ד הַ⁠חַלּוֹנִ֛ים יָבֹ֖אוּ כַּ⁠גַּנָּֽב
+    The point of this comparison is that just as thieves enter unexpectedly and undetected through windows, so the locusts get into homes in ways that people do not anticipate and so, cannot prevent. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [they get into homes in unexpected ways, just as thieves sneak in through windows]
+  note: #figs-litany #translation-note
+    Quote: בָּ⁠עִ֣יר יָשֹׁ֗קּוּ בַּֽ⁠חוֹמָה֙ יְרֻצ֔וּ⁠ן בַּ⁠בָּתִּ֖ים יַעֲל֑וּ בְּעַ֧ד הַ⁠חַלּוֹנִ֛ים יָבֹ֖אוּ כַּ⁠גַּנָּֽב
+    See the discussion in the introduction to Joel of the litany form and how you might format this verse in your translation to show that Joel is using litany.
+
+@JOL.2.10
+  note: #figs-personification #translation-note
+    Quote: וְ⁠כוֹכָבִ֖ים אָסְפ֥וּ נָגְהָֽ⁠ם
+    Joel is speaking of **the stars** as if they were living things that could **withdraw their brightness**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the light of the stars is no longer visible]
+  note: #figs-hyperbole #translation-note
+    Quote: לְ⁠פָנָי⁠ו֙ רָ֣גְזָה אֶ֔רֶץ רָעֲשׁ֖וּ שָׁמָ֑יִם
+    Joel is speaking as if the locust swarm were so powerful that it was causing the **earth** to shake and the **heavens** to **tremble**. He means that the locusts make such a loud sound and cause such vibration that it seems like this is happening. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [They make such a loud sound and cause such vibration that it is as if the earth is shaking and the heavens are trembling]
+  note: #figs-hyperbole #translation-note
+    Quote: שֶׁ֤מֶשׁ וְ⁠יָרֵ֨חַ֙ קָדָ֔רוּ
+    Joel is speaking as if **the sun and the moon** had literally become **dark**. He means that the locust swarm is blocking their light. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [the locust swarm blocks the light of the sun and moon]
+
+@JOL.2.11
+  note: #figs-metonymy #translation-note
+    Quote: דְבָר֑⁠וֹ
+    Joel is using the term **word** to mean Yahweh’s orders, by association with the way people use words to give orders or instructions. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [his commands]
+  note: #figs-metonymy #translation-note
+    Quote: יוֹם־יְהוָ֛ה
+    See how you translated the same expression in [[JOL.1.15]].
+  note: #figs-rquestion #translation-note
+    Quote: כִּֽי־גָד֧וֹל יוֹם־יְהוָ֛ה וְ⁠נוֹרָ֥א מְאֹ֖ד וּ⁠מִ֥י יְכִילֶֽ⁠נּוּ
+    Joel is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [For the day of Yahweh is great and very fearful, and very few will endure it!]
+  note: #figs-metonymy #translation-note
+    Quote: מַחֲנֵ֔⁠הוּ
+    Joel is using the term **camp** to mean Yahweh’s army, by association with the way armies stay in camps. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [is his army]
+  note: #figs-metonymy #translation-note
+    Quote: קוֹל⁠וֹ֙
+    Joel is using the term **voice** to mean Yahweh’s commands, by association with the way authorities use their voices to give commands. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [his commands]
+
+@JOL.2.12
+  note: #translation-note #writing-quotations
+    Quote: וְ⁠גַם־עַתָּה֙ נְאֻם־יְהוָ֔ה שֻׁ֥בוּ עָדַ֖⁠י
+    The phrase **the declaration of Yahweh** indicates that this is a direct quotation from Yahweh. You may wish to indicate that in your translation using a natural way of introducing direct quotations in your language. Alternate translation: [Yahweh declares, “Yet even now, return to me …”]
+  note: #grammar-collectivenouns #translation-note
+    Quote: לְבַבְ⁠כֶ֑ם
+    Since Yahweh is referring to a group of people, it might be more natural in your language to use the plural form of **heart**. Alternate translation: [your hearts]
+  note: #figs-yousingular #translation-note
+    Quote: שֻׁ֥בוּ
+    The imperative **return** is plural here because Yahweh is addressing the people of Judah. For the same reason, the imperatives and the word “your” are plural in verses 13–16, in which Joel is speaking. So use plural forms in your translation if your language marks that distinction.
+  note: #figs-metaphor #translation-note
+    Quote: שֻׁ֥בוּ עָדַ֖⁠י בְּ⁠כָל־לְבַבְ⁠כֶ֑ם
+    Here, Yahweh is speaking of people repenting of their sin as a **return** to him, and he is speaking of their **heart** to represent their thoughts and motives. You may have a similar way to talk about these things, or you could state the meaning plainly. Alternate translation: [sincerely repent of disobeying me in your thoughts and motives] or [come back to me in genuine and complete repentance]
+
+@JOL.2.13
+  note: #figs-idiom #translation-note
+    Quote: אֶ֤רֶךְ אַפַּ֨יִם֙
+    Here, **long of nostrils** is an idiom meaning that the person is slow to get angry. If this phrase does not have that meaning in your language, use an idiom from your language that does have that meaning or state the meaning plainly. Alternate translation: [long-tempered] or [slow to become angry]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠קִרְע֤וּ לְבַבְ⁠כֶם֙ וְ⁠אַל־בִּגְדֵי⁠כֶ֔ם
+    Joel is speaking as if people could literally tear their hearts. He is using the contrast with tearing garments, which was a literal sign of mourning, to emphasize internal repentance. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [And do not only tear your garments; repent in your hearts]
+  note: #figs-quotations #translation-note
+    Quote: וְ⁠קִרְע֤וּ לְבַבְ⁠כֶם֙ וְ⁠אַל־בִּגְדֵי⁠כֶ֔ם וְ⁠שׁ֖וּבוּ אֶל־יְהוָ֣ה אֱלֹֽהֵי⁠כֶ֑ם
+    Some versions end the quotation that begins in verse 12 after this sentence instead of at the end of verse 12. If a translation of the Bible exists in your region, you may wish to follow the quotation boundaries that it has. If a translation of the Bible does not exist in your region, you may wish to use the same boundaries as the ULT.
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠רַב־חֶ֔סֶד
+    If your language does not use an abstract noun for the idea of **kindness**, you could express the same idea in another way. Alternate translation: [and very kind]
+
+@JOL.2.14
+  note: #translation-note #writing-pronouns
+    Quote: אֱלֹהֵי⁠כֶֽם
+    Since Joel and the people he is addressing worship the same God, it may be more natural in your language to say “our” instead of **your**. Languages that mark the distinction should use the inclusive form of “our.” Alternate translation: [our God]
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠הִשְׁאִ֤יר & בְּרָכָ֔ה
+    If your language does not use an abstract noun for the idea of **blessing**, you could express the same idea in another way. Alternate translation: [and leave something to bless you]
+  note: #figs-doublet #translation-note
+    Quote: יָשׁ֣וּב וְ⁠נִחָ֑ם
+    The terms **turn** and **relent** mean similar things. Joel is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [He may indeed change his mind]
+  note: #figs-rquestion #translation-note
+    Quote: מִ֥י יוֹדֵ֖עַ יָשׁ֣וּב וְ⁠נִחָ֑ם וְ⁠הִשְׁאִ֤יר אַֽחֲרָי⁠ו֙ בְּרָכָ֔ה
+    Joel is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [For all anyone knows, he may turn and relent and leave a blessing after him]
+
+@JOL.2.15
+  note: #figs-explicit #translation-note
+    Quote: צ֖וֹם
+    Joel assumes that his readers will understand that the purpose of **a fast** was to show repentance for sin. You could include this information if that would be helpful to your readers. Alternate translation: [a fast to show your repentance]
+  note: #figs-infostructure #translation-note
+    Quote: קַדְּשׁוּ־צ֖וֹם קִרְא֥וּ עֲצָרָֽה
+    If it would be more natural in your language, you could mention calling the assembly and then telling the people to fast. Alternate translation: [call an assembly, consecrate a fast]
+
+@JOL.2.16
+  note: #figs-explicit #translation-note
+    Quote: יֵצֵ֤א חָתָן֙ מֵֽ⁠חֶדְר֔⁠וֹ וְ⁠כַלָּ֖ה מֵ⁠חֻפָּתָֽ⁠הּ
+    Joel means implicitly that while newlyweds are ordinarily excused from public duties, this is an exceptional circumstance that calls for even their attendance. Alternate translation: [Even newly married men and women should come to the assembly under these exceptional circumstances]
+  note: #figs-merism #translation-note
+    Quote: קִבְצ֣וּ זְקֵנִ֔ים אִסְפוּ֙ עֽוֹלָלִ֔ים וְ⁠יֹנְקֵ֖י שָׁדָ֑יִם
+    Joel is speaking of two things in order to mean those two extremes and everything in between. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [assemble people of all ages]
+
+@JOL.2.17
+  note: #figs-rquestion #translation-note
+    Quote: אַיֵּ֖ה אֱלֹהֵי⁠הֶֽם
+    This example of mockery is also using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Their God does not care about them] or [Their God must be far away!]
+  note: #figs-merism #translation-note
+    Quote: בֵּ֤ין הָ⁠אוּלָם֙ וְ⁠לַ⁠מִּזְבֵּ֔חַ
+    Joel is speaking of these two things that are at the far extremes of the courtyard of the temple in order to refer to them and to everything in between them. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [throughout the entire court of the priests]
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠אַל־תִּתֵּ֨ן נַחֲלָתְ⁠ךָ֤ לְ⁠חֶרְפָּה֙
+    If your language does not use an abstract noun for the idea of **reproach**, you could express the same idea in another way. Alternate translation: [and do not let other nations reproach your inheritance]
+  note: #translate-textvariants #translation-note
+    Quote: לִ⁠מְשָׁל־בָּ֣⁠ם גּוֹיִ֔ם
+    See the discussion in the introduction to this chapter of an alternate reading for this phrase. Alternate translation: [for the nations to use a proverb against them] or [for them to become a byword to the nations]
+  note: #translation-note #writing-pronouns
+    Quote: לָ֚⁠מָּה יֹאמְר֣וּ
+    Here, **they** is an indefinite pronoun that refers to people in general. If it would be helpful in your language, you could translate this with a different expression that does not use an indefinite pronoun. Alternate translation: [Why should it be said]
+  note: #figs-rquestion #translation-note
+    Quote: לָ֚⁠מָּה יֹאמְר֣וּ בָֽ⁠עַמִּ֔ים
+    Joel is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Do not allow the peoples to say]
+  note: #figs-quotesinquotes #translation-note
+    Quote: לָ֚⁠מָּה יֹאמְר֣וּ בָֽ⁠עַמִּ֔ים אַיֵּ֖ה אֱלֹהֵי⁠הֶֽם
+    If it would be clearer in your language, you could translate this so that there is not a quotation within a quotation. Alternate translation: [Why should the peoples ask where our God is?]
+  note: #figs-metaphor #translation-note
+    Quote: נַחֲלָתְ⁠ךָ֤
+    Joel is speaking of the Israelites as if they were literally something that Yahweh had inherited. Joel means that the Israelites are the people whom Yahweh has chosen. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [the people whom you have chosen]
+
+@JOL.2.18
+  note: #figs-pastforfuture #translation-note
+    Quote: וַ⁠יְקַנֵּ֥א יְהוָ֖ה לְ⁠אַרְצ֑⁠וֹ וַ⁠יַּחְמֹ֖ל עַל־עַמּֽ⁠וֹ
+    Joel is using the past tense to describe something that is going to happen in the future, after the people repent. He may be doing this to show that the event will certainly happen. Alternatively, there may have been a gap of time between the writing of verse 17 and verse 18, and in that time, the people repented. If it would be clearer in your language, you could use the future tense in your translation of these two verses and express the emphasis in another way. Alternate translation: [Then Yahweh will be jealous for his land, and he will have pity on his people]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠אַרְצ֑⁠וֹ
+    Joel is using the term **land** by association to mean the people living on the land. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [for his people]
+
+@JOL.2.19
+  note: #translation-note #writing-pronouns
+    Quote: אֹת֑⁠וֹ
+    Yahweh is using the pronoun **it** to refer to what he will send to the Israelites. But since he lists **grain**, **wine**, and **oil**, it may be more natural in your language to use a plural pronoun. Alternate translation: [of them]
+  note: #figs-idiom #translation-note
+    Quote: הִנְ⁠נִ֨י שֹׁלֵ֤חַ
+    The expression **Behold me** doing something means “I am going to do” what is described. Your language may have a comparable expression that you can use in your translation. Alternate translation: [I am going to send]
+  note: #translation-note #writing-quotations
+    Quote: הִנְ⁠נִ֨י שֹׁלֵ֤חַ לָ⁠כֶם֙ אֶת־הַ⁠דָּגָן֙ וְ⁠הַ⁠תִּיר֣וֹשׁ וְ⁠הַ⁠יִּצְהָ֔ר
+    This verse begins a direct quotation from Yahweh. You may wish to indicate that in your translation, using a natural way of introducing direct quotations in your language. Alternate translation: [saying, “Behold me, sending to you grain and new wine and oil …”]
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠לֹא־אֶתֵּ֨ן אֶתְ⁠כֶ֥ם ע֛וֹד חֶרְפָּ֖ה בַּ⁠גּוֹיִֽם
+    If your language does not use an abstract noun for the idea of **reproach**, you could express the same idea in another way. Alternate translation: [and I will no longer make the nations reproach you]
+  note: #figs-pastforfuture #translation-note
+    Quote: וַ⁠יַּ֨עַן יְהוָ֜ה וַ⁠יֹּ֣אמֶר
+    Joel continues using the past tense here to describe something that is going to happen in the future, after the people repent. Alternatively, the people already repented and so Joel tells Yahweh’s response here. If you chose to use the future tense in verse 18, then you should also do so here. Alternate translation: [Then Yahweh will answer and say]
+  note: #figs-hendiadys #translation-note
+    Quote: וַ⁠יַּ֨עַן יְהוָ֜ה וַ⁠יֹּ֣אמֶר
+    This phrase expresses a single idea by using two words connected with **and**. The word **answered** tells for what purpose Yahweh **said** this. Alternate translation: [And Yahweh replied]
+
+@JOL.2.20
+  note: #figs-abstractnouns #translation-note
+    Quote: אֶ֣רֶץ צִיָּ֣ה וּ⁠שְׁמָמָה֒
+    If your language does not use abstract nouns for the ideas of **dryness** and **desolation**, you could express the same ideas in another way. Alternate translation: [a dry and desolate land]
+  note: #figs-doublet #translation-note
+    Quote: אֶ֣רֶץ צִיָּ֣ה וּ⁠שְׁמָמָה֒
+    The terms **dryness** and **desolation** mean similar things. Yahweh is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [a completely barren land]
+  note: #figs-personification #translation-note
+    Quote: אֶל & אֶת־פָּנָ֗י⁠ו אֶל־הַ⁠יָּם֙ הַ⁠קַּדְמֹנִ֔י וְ⁠סֹפ֖⁠וֹ אֶל־הַ⁠יָּ֣ם הָ⁠אַֽחֲר֑וֹן
+    Yahweh is speaking of the invading army or locust swarm as if it were a living thing that had a **face** and a **back**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the invaders at the front of the group will fall into the eastern sea and die, and the invaders at the back of the group will fall into the western sea and die]
+  note: #figs-explicit #translation-note
+    Quote: אֶל & אֶת־פָּנָ֗י⁠ו אֶל־הַ⁠יָּם֙ הַ⁠קַּדְמֹנִ֔י וְ⁠סֹפ֖⁠וֹ אֶל־הַ⁠יָּ֣ם הָ⁠אַֽחֲר֑וֹן
+    Yahweh is speaking to the Judeans from the perspective of their own culture and location. By **eastern sea**, he means the Dead Sea, and by **western sea**, he means the Mediterranean Sea. You could say that explicitly if that would be helpful to your readers. Alternate translation: [his face into the Dead Sea and his back into the Mediterranean Sea]
+  note: #figs-idiom #translation-note
+    Quote: הִגְדִּ֖יל לַ⁠עֲשֽׂוֹת
+    This expression means “he has in some way done more than would be expected.” The implication is that the locust swarm has perhaps destroyed more crops than it ordinarily would, or that the army that will invade will be more destructive than usual. Your language may have a comparable expression that you can use in your translation. Alternate translation: [he has caused excessive destruction]
+  note: #figs-metonymy #translation-note
+    Quote: וְֽ⁠אֶת־הַ⁠צְּפוֹנִ֞י
+    Yahweh is using the term **northerner** to refer to an invading army of some kind, by association with the direction from which invasions often came. It seems that this term is purposely vague so that it can refer to the current locust invasion as well as to a future military invasion on “the day of Yahweh” (verse 11). If possible, use a term that could refer to both. Alternate translation: [the invaders]
+  note: #figs-parallelism #translation-note
+    Quote: וְ⁠עָלָ֣ה בָאְשׁ֗⁠וֹ וְ⁠תַ֨עַל֙ צַחֲנָת֔⁠וֹ
+    These two phrases mean the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. Hebrew poetry was based on this kind of repetition, and it would be good to show this to your readers by including both phrases in your translation rather than combining them. However, if this might be unclear in your language, you could connect the phrases with a word other than **and** in order to show that the second phrase is repeating the first one, not saying something additional. Alternatively, you could combine the phrases and express the emphasis in another way. Alternate translation: [And his stench will rise, yes, his odor will rise]
+  note: #figs-quotations #translation-note
+    Quote: כִּ֥י הִגְדִּ֖יל לַ⁠עֲשֽׂוֹת
+    Some versions end the quotation that begins in verse 19 before this clause. Other versions end that quotation after this clause. Some other versions do not end that quotation in this verse, so that it continues through [[JOL.3.8]]. If a translation of the Bible exists in your region, you may wish to follow the quotation boundaries that it has. If a translation of the Bible does not exist in your region, you may wish to use the same boundaries as the ULT.
+
+@JOL.2.21
+  note: #figs-apostrophe #translation-note
+    Quote: אַל־תִּֽירְאִ֖י אֲדָמָ֑ה גִּ֣ילִי וּ⁠שְׂמָ֔חִי
+    Joel is speaking to the **land** as if it were a person who could hear him. He is doing this to show in a strong way how he feels about what Yahweh will do for the land. Joel is actually speaking to the people who can hear him. If your readers might not understand this kind of figurative speech, you could translate what Joel is saying as if he were speaking directly to the Judeans. Alternate translation: [You Judeans should not be afraid because of what has happened to the land. Be glad and rejoice]
+  note: #figs-doublet #translation-note
+    Quote: גִּ֣ילִי וּ⁠שְׂמָ֔חִי
+    The terms **glad** and **rejoice** mean similar things. Joel is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [Celebrate with great joy]
+  note: #figs-pastforfuture #translation-note
+    Quote: הִגְדִּ֥יל יְהוָ֖ה לַ⁠עֲשֽׂוֹת
+    Joel is using the past tense to describe something that is going to happen in the future in order to show that the event will certainly happen. If it would be clearer in your language, you could use the future tense. Alternate translation: [Yahweh will be great in doing]
+  note: #figs-idiom #translation-note
+    Quote: הִגְדִּ֥יל יְהוָ֖ה לַ⁠עֲשֽׂוֹת
+    Unlike the use in the previous verse, here this expression means “he has done more good things for us than we would have imagined.” Your language may have a comparable expression that you can use in your translation. Alternate translation: [Yahweh has done wonderful things]
+
+@JOL.2.22
+  note: #figs-apostrophe #translation-note
+    Quote: אַל־תִּֽירְאוּ֙ בַּהֲמ֣וֹת שָׂדַ֔י
+    Joel is once again speaking to the **beasts of the field** as if they were people who could hear him. He is doing this to show his Judean listeners in a strong way how he feels about what Yahweh will do for them by restoring the pastures and the trees. If your readers might not understand this kind of figurative speech, you could translate what Joel is saying as if he were speaking directly to the Judeans. Alternate translation: [You Judeans should also not be afraid of what will happen to the beasts of the field]
+  note: #figs-pastforfuture #translation-note
+    Quote: דָשְׁא֖וּ נְא֣וֹת מִדְבָּ֑ר כִּֽי־עֵץ֙ נָשָׂ֣א פִרְי֔⁠וֹ תְּאֵנָ֥ה וָ⁠גֶ֖פֶן נָתְנ֥וּ חֵילָֽ⁠ם
+    Joel is using the past tense to describe something that is going to happen in the future in order to show that the event will certainly happen. If it would be clearer in your language, you could use the future tense. Alternate translation: [the pastures of the wilderness will sprout, for the tree will bear its fruit, the fig tree and the vine will yield their strength]
+  note: #figs-metonymy #translation-note
+    Quote: חֵילָֽ⁠ם
+    Joel is using the term **strength** to mean the harvest, by association with the way the land has the capacity to produce crops. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [their harvest]
+  note: #figs-genericnoun #translation-note
+    Quote: עֵץ֙ נָשָׂ֣א פִרְי֔⁠וֹ תְּאֵנָ֥ה וָ⁠גֶ֖פֶן נָתְנ֥וּ חֵילָֽ⁠ם
+    Joel is not referring to a specific **tree**, **fig tree**, or **vine**. He is referring to these plants in general. It may be more natural in your language to express this meaning by using plural forms. Alternate translation: [the trees have borne their fruit, the fig trees and the vines have yielded their strength]
+
+@JOL.2.23
+  note: #translation-note #writing-pronouns
+    Quote: אֱלֹֽהֵי⁠כֶ֔ם
+    Since Joel and the people whom he is addressing worship the same God, it may be more natural in your language to say “our” instead of **your**. Languages that mark the distinction should use the inclusive form of “our.” Alternate translation: [our God]
+  note: #figs-explicit #translation-note
+    Quote: בָּ⁠רִאשֽׁוֹן
+    Joel is speaking from the perspective of his own culture. By **in the first**, he could mean either: (1) Alternate translation: [as at first] or [as before]; or (2) Alternate translation: [in the first month of the year]
+  note: #figs-genericnoun #translation-note
+    Quote: גֶּ֛שֶׁם
+    Joel is not referring to a specific **shower**. He means showers in general. It may be more natural in your language to express this meaning by using a plural form. Alternate translation: [showers]
+  note: #figs-metaphor #translation-note
+    Quote: וּ⁠בְנֵ֣י צִיּ֗וֹן
+    Joel is speaking as if **Zion**, meaning Jerusalem, were literally the mother of the people who lived in that city. Alternate translation: [residents of Zion] or [citizens of Jerusalem]
+  note: #figs-abstractnouns #translation-note
+    Quote: לִ⁠צְדָקָ֑ה
+    If your language does not use an abstract noun for the idea of **vindication**, you could express the same idea in another way. Alternate translation: [to vindicate you]
+  note: #figs-explicit #translation-note
+    Quote: מוֹרֶ֥ה וּ⁠מַלְק֖וֹשׁ
+    Joel is speaking from the perspective of his own culture and location. By **early rain** he means the fall rains, and by **late rain** he means the spring rains. You could say that explicitly if that would be helpful to your readers. Alternate translation: [the fall rains and the spring rains]
+  note: #figs-pastforfuture #translation-note
+    Quote: נָתַ֥ן לָ⁠כֶ֛ם אֶת־הַ⁠מּוֹרֶ֖ה לִ⁠צְדָקָ֑ה וַ⁠יּ֣וֹרֶד לָ⁠כֶ֗ם גֶּ֛שֶׁם
+    Joel is using the past tense to describe something that is going to happen in the future in order to show that the event will certainly happen. If it would be clearer in your language, you could use the future tense. Alternate translation: [he will give to you the early rain for vindication and will bring down the shower to you]
+
+@JOL.2.24
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠הֵשִׁ֥יקוּ הַ⁠יְקָבִ֖ים תִּיר֥וֹשׁ וְ⁠יִצְהָֽר
+    Joel is making an overstatement for emphasis. If it would be clearer in your language, you could express the emphasis in a different way. Alternate translation: [and the vats will be very full of new wine and oil]
+
+@JOL.2.25
+  note: #figs-metonymy #translation-note
+    Quote: אֶת־הַ⁠שָּׁנִ֔ים
+    Yahweh is using the term **years** by association to mean the crops produced in those years. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the crops]
+  note: #translation-note #writing-quotations
+    Quote: וְ⁠שִׁלַּמְתִּ֤י לָ⁠כֶם֙ אֶת־הַ⁠שָּׁנִ֔ים
+    This verse begins a direct quotation from Yahweh. You may wish to indicate that in your translation, using a natural way of introducing direct quotations in your language. Alternate translation: [Then Yahweh said, “And I will restore to you the years …”]
+  note: #figs-metaphor #translation-note
+    Quote: חֵילִ⁠י֙ הַ⁠גָּד֔וֹל
+    Yahweh is speaking of the locust swarm as if it were literally his **army**. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [the great swarm]
+
+@JOL.2.26
+  note: #figs-explicitinfo #translation-note
+    Quote: אֲשֶׁר־עָשָׂ֥ה עִמָּ⁠כֶ֖ם לְ⁠הַפְלִ֑יא
+    It might seem that the expression **who has done with you, working wondrously** contains extra information that would be unnatural to express in your language. If so, you can shorten it. Alternate translation: [who has done wondrously with you] or [who has done wonderful things for you]
+  note: #figs-metonymy #translation-note
+    Quote: אֶת־שֵׁ֤ם
+    Yahweh is using the term **name** to mean character or reputation, by association with the way a name represents a person’s identity. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the character] or [the reputation]
+  note: #figs-123person #translation-note
+    Quote: אֶת־שֵׁ֤ם יְהוָה֙ אֱלֹ֣הֵי⁠כֶ֔ם
+    Yahweh is speaking about himself in the third person. If it would be helpful in your language, you could translate this in the first person. Alternate translation: [my name. I am Yahweh your God]
+  note: #figs-explicit #translation-note
+    Quote: וְ⁠לֹא־יֵבֹ֥שׁוּ עַמִּ֖⁠י לְ⁠עוֹלָֽם
+    The word translated as **forever** means “to indefinite futurity.” Alternate translation: [and for as long as anyone can imagine, my people will not feel shame]
+  note: #figs-reduplication #translation-note
+    Quote: וַ⁠אֲכַלְתֶּ֤ם אָכוֹל֙
+    Yahweh is repeating the verb “eat” in order to intensify the idea that it expresses. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the emphasis. Alternate translation: [And you will eat abundantly]
+
+@JOL.2.27
+  note: #figs-explicit #translation-note
+    Quote: וְ⁠לֹא־יֵבֹ֥שׁוּ עַמִּ֖⁠י לְ⁠עוֹלָֽם
+    The word translated as **forever** means “to indefinite futurity.” Alternate translation: [and for as long as anyone can imagine, my people will not feel shame]
+  note: #figs-explicit #translation-note
+    Quote: יִשְׂרָאֵל֙
+    While it is not known precisely where or when Joel prophesied, he appears to have lived in the southern kingdom of Judah before the exile or in the province of Judah (Judea) after the exile. So the term **Israel** probably does not mean the northern kingdom of Israel. It seems to be a reference to the people of Judah as Israelites. Alternate translation: [the people of Israel]
+
+@JOL.2.28
+  note: #figs-metaphor #translation-note
+    Quote: אֶשְׁפּ֤וֹךְ אֶת־רוּחִ⁠י֙ עַל־כָּל־בָּשָׂ֔ר
+    Yahweh is speaking as if he would literally pour out his Spirit like a liquid. He means that he will give his Spirit generously. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [I will generously give my Spirit to very many people]
+  note: #translation-note #writing-newevent
+    Quote: וְ⁠הָיָ֣ה אַֽחֲרֵי־כֵ֗ן
+    Yahweh is using this phrase to introduce a new event in the story that he goes on to describe. Use a word, phrase, or other method in your language that is natural for introducing a new event.
+  note: #figs-merism #translation-note
+    Quote: וְ⁠נִבְּא֖וּ בְּנֵי⁠כֶ֣ם וּ⁠בְנֽוֹתֵי⁠כֶ֑ם
+    Yahweh is speaking of the two major components of something in order to mean everything it includes. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [all of your children will prophesy]
+  note: #figs-merism #translation-note
+    Quote: זִקְנֵי⁠כֶם֙ חֲלֹמ֣וֹת יַחֲלֹמ֔וּ⁠ן בַּח֣וּרֵי⁠כֶ֔ם חֶזְיֹנ֖וֹת יִרְאֽוּ
+    Yahweh is speaking of two things in order to refer to them and everything in between. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [your men of all ages will see prophetic images]
+  note: #figs-explicit #translation-note
+    Quote: חֲלֹמ֣וֹת
+    Joel assumes that his listeners will know that by **dreams** he means dreams with prophetic significance. You could say that explicitly if that would be helpful to your readers. Alternate translation: [dreams with prophetic significance]
+  note: #figs-metonymy #translation-note
+    Quote: עַל־כָּל־בָּשָׂ֔ר
+    Yahweh is using the term **flesh** to mean people, by association with the way human bodies are made of flesh. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [on very many people]
+  note: #figs-hyperbole #translation-note
+    Quote: עַל־כָּל־בָּשָׂ֔ר
+    Yahweh says **all** here as a generalization for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [on very many people]
+
+@JOL.2.29
+  note: #figs-metaphor #translation-note
+    Quote: אֶשְׁפּ֖וֹךְ אֶת־רוּחִֽ⁠י
+    See how you translated this in [[JOL.2.28]].
+  note: #figs-metonymy #translation-note
+    Quote: בַּ⁠יָּמִ֣ים הָ⁠הֵ֔מָּה
+    Yahweh is using the term **days** to mean a period of time, by association with the way days make up longer periods of time. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [at that time]
+  note: #figs-merism #translation-note
+    Quote: וְ⁠גַ֥ם עַל־הָֽ⁠עֲבָדִ֖ים וְ⁠עַל־הַ⁠שְּׁפָח֑וֹת
+    Yahweh is speaking of two things in order to mean them and everything in between. This verse continues the thought of the previous verse, that the Spirit will come to a great variety of people. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Yes, even on people of low social status and of both genders]
+
+@JOL.2.30
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠נָֽתַתִּי֙ מֽוֹפְתִ֔ים
+    If your language does not use an abstract noun for the idea of **wonders**, you could express the same idea in another way. Alternate translation: [I will do wonderful things] or [I will do amazing things]
+
+@JOL.2.31
+  note: #figs-activepassive #translation-note
+    Quote: הַ⁠שֶּׁ֨מֶשׁ֙ יֵהָפֵ֣ךְ לְ⁠חֹ֔שֶׁךְ וְ⁠הַ⁠יָּרֵ֖חַ לְ⁠דָ֑ם
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [The sun will become darkness and the moon will become blood]
+  note: #figs-metaphor #translation-note
+    Quote: הַ⁠שֶּׁ֨מֶשׁ֙ יֵהָפֵ֣ךְ לְ⁠חֹ֔שֶׁךְ וְ⁠הַ⁠יָּרֵ֖חַ לְ⁠דָ֑ם
+    Yahweh is speaking as if the sun and moon would literally turn into darkness and blood. He means that they will appear as they do during eclipses. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [The sun and the moon will appear as they do during eclipses]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠הַ⁠יָּרֵ֖חַ לְ⁠דָ֑ם
+    Yahweh is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and the moon will be turned into blood]
+  note: #figs-metonymy #translation-note
+    Quote: י֣וֹם יְהוָ֔ה הַ⁠גָּד֖וֹל וְ⁠הַ⁠נּוֹרָֽא
+    See how you translated the similar expression in [[JOL.1.15]].
+  note: #figs-123person #translation-note
+    Quote: י֣וֹם יְהוָ֔ה הַ⁠גָּד֖וֹל וְ⁠הַ⁠נּוֹרָֽא
+    Yahweh is speaking about himself in the third person. If it would be helpful in your language, you could translate this in the first person. Alternate translation: [my great and terrible day]
+  note: #figs-idiom #translation-note
+    Quote: לִ⁠פְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַ⁠גָּד֖וֹל וְ⁠הַ⁠נּוֹרָֽא
+    Here, **to the face of** is an idiom that means “before.” If this phrase does not have that meaning in your language, you could use an idiom from your language that does have that meaning or state the meaning plainly. Alternate translation: [before the great and terrible day of Yahweh comes]
+
+@JOL.2.32
+  note: #figs-doublet #translation-note
+    Quote: בְּ⁠הַר־צִיּ֨וֹן וּ⁠בִ⁠ירוּשָׁלִַ֜ם
+    The terms **Mount Zion** and **Jerusalem** mean similar things. Yahweh is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [in the holy city of Jerusalem]
+  note: #figs-123person #translation-note
+    Quote: בְּ⁠שֵׁ֥ם יְהוָ֖ה & יְהוָ֔ה
+    Yahweh is speaking about himself in the third person. If it would be helpful in your language, you could translate this in the first person. Alternate translation: [my name]
+  note: #figs-synecdoche #translation-note
+    Quote: בְּ⁠שֵׁ֥ם יְהוָ֖ה & יְהוָ֔ה
+    Yahweh is using one aspect of Yahweh, his **name**, to represent all of Yahweh. If it would be clearer in your language, you could express this meaning plainly. Alternate translation: [on Yahweh]
+  note: #translation-note #writing-newevent
+    Quote: וְ⁠הָיָ֗ה
+    Yahweh is using this phrase to introduce a new or special event in the story that he goes on to describe. Use a word, phrase, or other method in your language that is natural for introducing a new or special event. Alternate translation: [And not only that]
+  note: #figs-123person #translation-note
+    Quote: יְהוָ֖ה & אֲשֶׁ֥ר יְהוָ֖ה קֹרֵֽא
+    Yahweh is speaking about himself in the third person. If it would be helpful in your language, you could translate this in the first person. Alternate translation: [whom I am calling]
+  note: #figs-ellipsis #translation-note
+    Quote: יְהוָ֖ה & וּ⁠בַ֨⁠שְּׂרִידִ֔ים אֲשֶׁ֥ר יְהוָ֖ה קֹרֵֽא
+    Yahweh is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and there will be escape among the survivors whom Yahweh is calling]
+  note: #figs-abstractnouns #translation-note
+    Quote: כִּ֠י בְּ⁠הַר־צִיּ֨וֹן וּ⁠בִ⁠ירוּשָׁלִַ֜ם תִּֽהְיֶ֣ה פְלֵיטָ֗ה
+    If your language does not use an abstract noun for the idea of **escape**, you could express the same idea in another way. Alternate translation: [For on Mount Zion and in Jerusalem Yahweh will provide a way for people to escape]
+  note: #figs-123person #translation-note
+    Quote: כַּֽ⁠אֲשֶׁר֙ אָמַ֣ר יְהוָ֔ה
+    Yahweh is speaking about himself in the third person. If it would be helpful in your language, you could translate this in the first person. Alternate translation: [as I have said]
+  note: #figs-activepassive #translation-note
+    Quote: כֹּ֧ל אֲשֶׁר־יִקְרָ֛א בְּ⁠שֵׁ֥ם יְהוָ֖ה יִמָּלֵ֑ט & יְהוָ֔ה
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Yahweh will save everyone who calls on his name]
+
+@JOL.3
+  note: #chapter-intro #translation-note
+    Joel 3 Chapter Introduction
+
+    Structure and Formatting
+
+    In this chapter, Yahweh declares that he will judge the nations
+
+    The ULT sets the lines of this chapter farther to the right on the page than its usual text because it is poetry.
+
+    Textual Issues in This Chapter
+
+    In [[JOL.3.1]], Jewish scribes instructed synagogue readers to say “restore the fortunes” when they got to the phrase in this verse that the ULT translates as “return the captivity.” That suggests that the original reading may have been “restore the fortunes.” Some modern versions follow that reading. If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+
+    In [[JOL.3.21]], the traditional Hebrew text reads “I will acquit their blood … I have not acquitted.” The ULT follows that reading. Some ancient versions suggest that the original reading may have been “I will avenge their blood … I have not avenged.” Some modern versions follow that reading. If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+
+@JOL.3.1
+  note: #figs-abstractnouns #translation-note
+    Quote: אֲשֶׁ֥ר אשוב אֶת־שְׁב֥וּת יְהוּדָ֖ה וִ⁠ירוּשָׁלִָֽם
+    If your language does not use an abstract noun for the idea of **captivity**, you could express the same idea in another way. Alternate translation: [when I bring back the captives of Judah and Jerusalem]
+  note: #translate-textvariants #translation-note
+    Quote: אֲשֶׁ֥ר אשוב אֶת־שְׁב֥וּת יְהוּדָ֖ה וִ⁠ירוּשָׁלִָֽם
+    See the discussion in the introduction to this chapter of an alternate reading for this phrase. Alternate translation: [when I restore the fortunes of Judah and Jerusalem]
+  note: #figs-doublet #translation-note
+    Quote: בַּ⁠יָּמִ֥ים הָ⁠הֵ֖מָּה וּ⁠בָ⁠עֵ֣ת הַ⁠הִ֑יא
+    The expressions **in those days** and **at that time** mean similar things. Yahweh is using the two expressions together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [when that wonderful time comes]
+  note: #figs-metaphor #translation-note
+    Quote: כִּ֗י הִנֵּ֛ה
+    Yahweh is using the term **behold** to focus his listeners’ attention on what he is about to say. Your language may have a comparable expression that you can use in your translation. Alternate translation: [Now look] or [Now listen]
+  note: #translation-note #writing-quotations
+    Quote: כִּ֗י הִנֵּ֛ה בַּ⁠יָּמִ֥ים הָ⁠הֵ֖מָּה וּ⁠בָ⁠עֵ֣ת הַ⁠הִ֑יא
+    This verse continues a direct quotation from Yahweh. You may wish to indicate that in your translation, using a natural way of continuing direct quotations in your language. Alternate translation: [Yahweh also said, “For behold, in those days and at that time …”]
+
+@JOL.3.2
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠אֶת־אַרְצִ֖⁠י חִלֵּֽקוּ
+    Yahweh is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and because they divided up my land]
+  note: #translate-transliterate #translation-note
+    Quote: עֵ֖מֶק יְהֽוֹשָׁפָ֑ט
+    The word **Jehoshaphat** is the name of a valley. In your translation, you could spell it the way it sounds in your language, as the ULT does, or you could use a word or phrase from your language that expresses the meaning of this name, which is “Yahweh judges.” Alternate translation: [the Valley of Yahweh-Judges]
+  note: #figs-hendiadys #translation-note
+    Quote: עַמִּ֨⁠י וְ⁠נַחֲלָתִ֤⁠י יִשְׂרָאֵל֙
+    This phrase expresses a single idea by using two words connected with **and**. The word **inheritance** tells what kind of **people** the Israelites are to Yahweh. In this context, the word **inheritance** refers to a portion that someone would choose for himself. Alternate translation: [my chosen people, Israel]
+
+@JOL.3.3
+  note: #figs-genericnoun #translation-note
+    Quote: גוֹרָ֑ל
+    Yahweh is not referring to a specific **lot**. He means “lots” in general. It may be more natural in your language to express this meaning by using a plural form. Alternate translation: [lots]
+  note: #figs-genericnoun #translation-note
+    Quote: וַ⁠יִּתְּנ֤וּ הַ⁠יֶּ֨לֶד֙ בַּ⁠זּוֹנָ֔ה וְ⁠הַ⁠יַּלְדָּ֛ה מָכְר֥וּ
+    The words **a boy**, **a prostitute**, and **a girl** represent these people in general, not one particular boy or prostitute or girl. If it would be helpful in your language, you could use a more natural expression. Alternate translation: [and they traded boys for prostitutes, and they sold girls]
+
+@JOL.3.4
+  note: #figs-synecdoche #translation-note
+    Quote: אָשִׁ֥יב גְּמֻלְ⁠כֶ֖ם בְּ⁠רֹאשְׁ⁠כֶֽם
+    Yahweh is using one part of a person, his **head**, to mean the entire person. If it would be clearer in your language, you could express this meaning with a more general term. Alternate translation: [I will turn your recompense onto you] or [I will directly pay you back]
+  note: #grammar-collectivenouns #translation-note
+    Quote: בְּ⁠רֹאשְׁ⁠כֶֽם
+    Since Yahweh is referring to multiple nations, it might be more natural in your language to use the plural form of **head**. Alternate translation: [onto your heads]
+  note: #figs-metaphor #translation-note
+    Quote: הַ⁠גְּמ֗וּל אַתֶּם֙ מְשַׁלְּמִ֣ים עָלָ֔⁠י וְ⁠אִם־גֹּמְלִ֤ים אַתֶּם֙ עָלַ֔⁠י
+    Yahweh is speaking as if the nations were literally paying him back for something bad that he had done to them. He is asking if they have a grudge against him that they are carrying out. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [Do you have some grudge against me that you are carrying out? And if you are carrying out a grudge against me]
+  note: #figs-rquestion #translation-note
+    Quote: וְ֠⁠גַם מָה־אַתֶּ֥ם לִ⁠י֙ צֹ֣ר וְ⁠צִיד֔וֹן וְ⁠כֹ֖ל גְּלִיל֣וֹת פְּלָ֑שֶׁת הַ⁠גְּמ֗וּל אַתֶּם֙ מְשַׁלְּמִ֣ים עָלָ֔⁠י & אַתֶּם֙
+    Yahweh is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [And indeed, you have nothing to hold against me, Tyre, Sidon, and all of the regions of Philistia! There is no recompense that you need to pay back to me!]
+  note: #figs-idiom #translation-note
+    Quote: מָה־אַתֶּ֥ם לִ⁠י֙
+    This is an expression that a person in this culture would commonly use to ask another person why he was treating him with hostility. Your language may have a comparable expression that you can use in your translation. You could also use plain language. Alternate translation: [what do you have against me] or [why are you treating me with hostility]
+  note: #figs-doublet #translation-note
+    Quote: קַ֣ל מְהֵרָ֔ה
+    The terms **swiftly** and **speedily** mean similar things. Yahweh is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [very quickly]
+
+@JOL.3.6
+  note: #translate-names #translation-note
+    Quote: הַ⁠יְּוָנִ֑ים
+    The word **Javan** is the name of a man.
+  note: #figs-metaphor #translation-note
+    Quote: וּ⁠בְנֵ֤י יְהוּדָה֙ וּ⁠בְנֵ֣י יְרוּשָׁלִַ֔ם
+    See how you translated the term **sons** in [[JOL.2.23]]. Alternate translation: [the people who lived in the province of Judah and the city of Jerusalem]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: לְמַ֥עַן הַרְחִיקָ֖⁠ם מֵ⁠עַ֥ל גְּבוּלָֽ⁠ם
+    While this phrase seems to describe a purpose or goal, it is actually describing a result. Alternate translation: [and as a result, they were removed far from their territory]
+  note: #figs-metaphor #translation-note
+    Quote: לִ⁠בְנֵ֣י הַ⁠יְּוָנִ֑ים
+    Here the word **sons** does not mean literal first-generation offspring but “descendants.” The phrase **the sons of Javan** refers to the Ionians, that is, the Greeks. Alternate translation: [to the Greeks]
+
+@JOL.3.7
+  note: #figs-explicitinfo #translation-note
+    Quote: אֲשֶׁר־מְכַרְתֶּ֥ם אֹתָ֖⁠ם שָׁ֑מָּ⁠ה
+    It may seem that this expression contains extra information that would be unnatural to express in your language. If so, you can shorten it. Alternate translation: [to which you sold them]
+  note: #grammar-collectivenouns #translation-note
+    Quote: בְּ⁠רֹאשְׁ⁠כֶֽם
+    Since Yahweh is referring to multiple nations, it might be more natural in your language to use the plural form of “head.” Alternate translation: [onto your heads]
+  note: #figs-idiom #translation-note
+    Quote: הִנְ⁠נִ֣י מְעִירָ֔⁠ם
+    As in [[JOL.2.19]], this expression means “I am going to rouse them.” Your language may have a comparable expression that you can use in your translation. Alternate translation: [But I am going to stir them up]
+  note: #figs-synecdoche #translation-note
+    Quote: וַ⁠הֲשִׁבֹתִ֥י גְמֻלְ⁠כֶ֖ם בְּ⁠רֹאשְׁ⁠כֶֽם
+    See how you translated the same expression in [[JOL.3.4]].
+
+@JOL.3.8
+  note: #translation-note #writing-quotations
+    Quote: אֶל־גּ֣וֹי רָח֑וֹק כִּ֥י יְהוָ֖ה דִּבֵּֽר
+    The phrase **For Yahweh has spoken** indicates that this is a direct quotation from Yahweh. You may wish to indicate that in your translation, using a natural way of introducing direct quotations in your language. Alternate translation: [“… to a faraway nation,” says Yahweh]
+  note: #figs-metaphor #translation-note
+    Quote: בְּנֵ֣י יְהוּדָ֔ה
+    Here the word **sons** does not mean literal first-generation offspring but “descendants.” The phrase **the sons of Judah** refers to the Judeans. Alternate translation: [the Judeans]
+  note: #grammar-collectivenouns #translation-note
+    Quote: בְּ⁠יַד֙ בְּנֵ֣י יְהוּדָ֔ה
+    Since Yahweh is referring to a group of people, it might be more natural in your language to use the plural form of **hand**. Alternate translation: [into the hands of the sons of Judah]
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: וּ⁠מָכַרְתִּ֞י
+    Yahweh is using the word **For** to introduce more specific information about what he described in the previous verse. Alternate translation: [This will happen when I sell]
+  note: #figs-synecdoche #translation-note
+    Quote: וּ⁠מָכַרְתִּ֞י אֶת־בְּנֵי⁠כֶ֣ם וְ⁠אֶת־בְּנֽוֹתֵי⁠כֶ֗ם בְּ⁠יַד֙ בְּנֵ֣י יְהוּדָ֔ה
+    Yahweh is using one part of a person, the **hand**, to represent the whole person in the act of taking possession of something. If it would be clearer in your language, you could express this meaning with more general terms. Alternate translation: [For I will sell your sons and your daughters to the sons of Judah]
+  note: #translate-names #translation-note
+    Quote: לִ⁠שְׁבָאיִ֖ם
+    The word **Sabeans** is the name of a people group.
+
+@JOL.3.9
+  note: #figs-yousingular #translation-note
+    Quote: קִרְאוּ
+    The imperative **Proclaim** is plural here, so use the plural form in your translation if your language marks that distinction. Joel is addressing generally all those who would be in a position to make this proclamation.
+  note: #figs-explicit #translation-note
+    Quote: קַדְּשׁ֖וּ מִלְחָמָ֑ה
+    Joel assumes that his listeners will know that by **Consecrate a war** he means to perform the rites with which they would begin a war. You could say that explicitly if that would be helpful to your readers. Alternate translation: [Perform the rites with which you would begin a war]
+
+@JOL.3.10
+  note: #translate-unknown #translation-note
+    Quote: אִתֵּי⁠כֶם֙
+    The word **plowshares** describes blades for plows, which are tools used to break up soil for planting. If your readers would not be familiar with what a plowshare is, in your translation you could use the name of a similar thing that your readers would recognize, or you could use a general expression. Alternate translation: [your plow blades] or [your farming tools]
+  note: #figs-nominaladj #translation-note
+    Quote: הַֽ⁠חַלָּ֔שׁ
+    Joel is using the adjective **weak** as a noun to mean a certain kind of person. Your language may use adjectives in the same way. If not, you can translate this adjective with an equivalent phrase. Alternate translation: [anyone who is weak]
+  note: #figs-quotesinquotes #translation-note
+    Quote: הַֽ⁠חַלָּ֔שׁ יֹאמַ֖ר גִּבּ֥וֹר אָֽנִי
+    If it would be clearer in your language, you could translate this so that there is not a quotation within a quotation. Alternate translation: [Let the weak say that they are strong]
+  note: #translate-unknown #translation-note
+    Quote: וּ⁠מַזְמְרֹֽתֵי⁠כֶ֖ם
+    The expression **pruning hooks** describes curved blades used for trimming trees and vines. If your readers would not be familiar with what a pruning hook is, in your translation you could use the name of a similar thing that your readers would recognize, or you could use a general expression. Alternate translation: [your curved trimming blades] or [your gardening tools]
+
+@JOL.3.11
+  note: #figs-hendiadys #translation-note
+    Quote: ע֣וּשׁוּ וָ⁠בֹ֧אוּ
+    This phrase expresses a single idea by using two words connected with **and**. The word **Hurry** tells in what way the nations should **come**. Alternate translation: [Come quickly]
+
+@JOL.3.12
+  note: #translate-symaction #translation-note
+    Quote: אֵשֵׁ֛ב לִ⁠שְׁפֹּ֥ט
+    To **sit to judge** means to sit down as a symbolic action that represents taking an official position of authority to make judgments. If it would be helpful to your readers, you could explain the significance of this action. Alternate translation: [I will take my place as judge]
+  note: #figs-quotations #translation-note
+    Quote: יֵע֨וֹרוּ֙ & הַ⁠גּוֹיִ֔ם
+    Most versions treat verses 12 and 13 as a direct quotation of Yahweh, but some do not. If a translation of the Bible exists in your region, you may wish to follow the quotation boundaries that it has. If a translation of the Bible does not exist in your region, you may wish to use the same boundaries as the ULT.
+  note: #translate-transliterate #translation-note
+    Quote: עֵ֖מֶק יְהֽוֹשָׁפָ֑ט
+    See how you translated this name in [[JOL.3.2]].
+
+@JOL.3.13
+  note: #figs-metaphor #translation-note
+    Quote: בֹּ֤אֽוּ רְדוּ֙ כִּֽי־מָ֣לְאָה גַּ֔ת
+    Yahweh is speaking as if he literally wanted those “warriors” to press grapes. He means once again that he wants them to punish the nations. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [Yes, come and punish the nations, just as harvesters tread down the grapes that fill a winepress]
+  note: #figs-abstractnouns #translation-note
+    Quote: כִּ֥י & כִּ֥י רַבָּ֖ה רָעָתָֽ⁠ם
+    If your language does not use an abstract noun for the idea of **wickedness**, you could express the same idea in another way. Alternate translation: [for they are very wicked]
+  note: #figs-yousingular #translation-note
+    Quote: שִׁלְח֣וּ
+    The imperatives **Stretch out**, **Come**, and **go down** are plural here, so use the plural form in your translation if your language marks that distinction. These imperatives seems to be addressing the “warriors” mentioned in [[JOL.3.11]].
+  note: #figs-genericnoun #translation-note
+    Quote: שִׁלְח֣וּ מַגָּ֔ל
+    Yahweh is not referring to a specific **sickle**. He means the sickles that his “warriors” of verse 11 symbolically have. It may be more natural in your language to express this meaning by using a plural form. Alternate translation: [Use your sickles]
+  note: #figs-synecdoche #translation-note
+    Quote: שִׁלְח֣וּ מַגָּ֔ל
+    Yahweh is using the first action that someone would do in order to use a sickle, **Stretch** it out, to refer to the entire act of using it. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [Use the sickle]
+  note: #figs-metaphor #translation-note
+    Quote: שִׁלְח֣וּ מַגָּ֔ל כִּ֥י בָשַׁ֖ל קָצִ֑יר & כִּֽי
+    Yahweh is speaking as if he literally wanted the “warriors” mentioned in [[JOL.3.11]] to harvest grain. He means that he wants them to punish the nations. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [Strike the nations, just as harvesters cut down grain with a sickle]
+
+@JOL.3.14
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠עֵ֖מֶק הֶֽ⁠חָר֑וּץ & בְּ⁠עֵ֖מֶק
+    If your language does not use an abstract noun for the idea of **decision**, you could express the same idea in another way. Alternate translation: [in the valley where I will decide their fate]
+  note: #figs-ellipsis #translation-note
+    Quote: הֲמוֹנִ֣ים הֲמוֹנִ֔ים בְּ⁠עֵ֖מֶק הֶֽ⁠חָר֑וּץ & בְּ⁠עֵ֖מֶק
+    Joel is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [Multitudes, multitudes are in the valley of decision]
+  note: #figs-reduplication #translation-note
+    Quote: הֲמוֹנִ֣ים הֲמוֹנִ֔ים בְּ⁠עֵ֖מֶק הֶֽ⁠חָר֑וּץ & בְּ⁠עֵ֖מֶק
+    Joel is repeating the word **multitudes** in order to intensify the idea that it expresses. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the emphasis. Alternate translation: [Vast multitudes in the valley of decision]
+
+@JOL.3.15
+  note: #figs-personification #translation-note
+    Quote: וְ⁠כוֹכָבִ֖ים אָסְפ֥וּ נָגְהָֽ⁠ם
+    See how you translated the same expression in [[JOL.2.10]].
+  note: #figs-metaphor #translation-note
+    Quote: שֶׁ֥מֶשׁ וְ⁠יָרֵ֖חַ קָדָ֑רוּ וְ⁠כוֹכָבִ֖ים אָסְפ֥וּ נָגְהָֽ⁠ם
+    These are the same phrases as in [[JOL.2.10]], where Joel used them to describe the locust swarm blocking the light of the sun, moon, and stars. Here, in Joel’s description of the final judgment, these phrases could: (1) have a literal meaning, describing how the creation will disintegrate at the end of history. See the UST. Or (2) be symbolic of earthly rulers and nations losing their power. Alternate translation: [All earthly powers fade before the power of Yahweh]
+
+@JOL.3.16
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠רָעֲשׁ֖וּ שָׁמַ֣יִם וָ⁠אָ֑רֶץ
+    Joel is speaking as if the **heavens** and the **earth** would literally shake. This could be: (1) a literal description of how the creation will disintegrate at the end of history. See the UST. Or (2) a symbolic description of how powers on earth and in heaven will give way before the power of Yahweh. Alternate translation: [Yes, powers on earth and in heaven will give way before the power of Yahweh]
+  note: #figs-metaphor #translation-note
+    Quote: וַֽ⁠יהוָה֙ מַֽחֲסֶ֣ה לְ⁠עַמּ֔⁠וֹ וּ⁠מָע֖וֹז לִ⁠בְנֵ֥י יִשְׂרָאֵֽל
+    Joel is describing Yahweh as a **shelter** and a **stronghold**. He means that Yahweh will protect his people. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [But Yahweh will protect his people, yes, he will guard the sons of Israel]
+  note: #figs-metaphor #translation-note
+    Quote: וַ⁠יהוָ֞ה מִ⁠צִּיּ֣וֹן יִשְׁאָ֗ג
+    Joel is speaking as if Yahweh would literally **roar** like a lion. He means that Yahweh will powerfully proclaim his judgments. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [Yahweh will powerfully proclaim his judgments from Zion, just as a lion roars powerfully]
+  note: #figs-metaphor #translation-note
+    Quote: לִ⁠בְנֵ֥י יִשְׂרָאֵֽל
+    See how you translated the term **sons** in [[JOL.2.23]]. Alternate translation: [the people of Israel]
+
+@JOL.3.17
+  note: #figs-abstractnouns #translation-note
+    Quote: הַר־קָדְשִׁ֑⁠י
+    If your language does not use an abstract noun for the idea of **holiness**, you could express the same idea in another way. Alternate translation: [my holy mountain]
+  note: #translation-note #writing-quotations
+    Quote: וִֽ⁠ידַעְתֶּ֗ם
+    This verse begins a direct quotation from Yahweh. You may wish to indicate that in your translation, using a natural way of introducing direct quotations in your language. Alternate translation: [He says, “Then you will know …”]
+
+@JOL.3.18
+  note: #translate-transliterate #translation-note
+    Quote: אֶת־נַ֥חַל הַ⁠שִּׁטִּֽים
+    The word **Shittim** is the name of a valley. In your translation, you could spell it the way it sounds in your language, as the ULT does, or you could use a word or phrase from your language that expresses the meaning of this name. Alternate translation: [the Valley of the Acacias]
+  note: #figs-metonymy #translation-note
+    Quote: בַ⁠יּ֨וֹם הַ⁠ה֜וּא
+    Yahweh is using the term **day** to mean a specific time, by association with the way a day is a specific period of time. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [at that time]
+  note: #figs-quotations #translation-note
+    Quote: וְ⁠הָיָה֩ בַ⁠יּ֨וֹם הַ⁠ה֜וּא
+    Some versions do not treat this verse as part of the direct quotation of Yahweh in [[JOL.3.17-21]]. If a translation of the Bible exists in your region, you may wish to follow the quotation boundaries that it has. If a translation of the Bible does not exist in your region, you may wish to use the same boundaries as the ULT.
+  note: #figs-metonymy #translation-note
+    Quote: וּ⁠מַעְיָ֗ן
+    Yahweh is using the term **spring** by association to mean the water that comes from a spring. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [water from a spring]
+  note: #figs-go #translation-note
+    Quote: וּ⁠מַעְיָ֗ן & יֵצֵ֔א
+    In a context such as this, your language might say “come” instead of **go**. Alternate translation: [and a spring will come out]
+  note: #figs-metaphor #translation-note
+    Quote: יִטְּפ֧וּ הֶ⁠הָרִ֣ים עָסִ֗יס וְ⁠הַ⁠גְּבָעוֹת֙ תֵּלַ֣כְנָה חָלָ֔ב
+    Yahweh is describing the **mountains** and **hills** as producing **wine** and **milk**. He means that the land will be very productive. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [the grapevines on the mountains will produce grapes for wine abundantly, and the pastures on the hills will nourish cattle that will produce much milk]
+  note: #figs-metaphor #translation-note
+    Quote: מִ⁠בֵּ֤ית יְהוָה֙
+    See how you translated the same expression in [[JOL.1.9]]. Alternate translation: [from the temple of Yahweh]
+
+@JOL.3.19
+  note: #translation-note #writing-pronouns
+    Quote: בְּ⁠אַרְצָֽ⁠ם
+    The word **their** could refer to: (1) **the sons of Judah**, and would mean that the violence was done in Judah. Alternate translation: [in the land of Judah]; or (2) **Egypt** and **Edom**, and would mean that the violence was done in those countries. Alternate translation: [in their lands]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִצְרַ֨יִם֙ לִ⁠שְׁמָמָ֣ה תִֽהְיֶ֔ה
+    If your language does not use an abstract noun for the idea of **desolation**, you could express the same idea in another way. Alternate translation: [Egypt will become desolate]
+  note: #figs-possession #translation-note
+    Quote: מֵֽ⁠חֲמַס֙ בְּנֵ֣י יְהוּדָ֔ה
+    Yahweh is using this possessive form to describe not **violence** that the **sons of Judah** committed but violence that was committed against them. It may be helpful to clarify this for your readers. Alternate translation: [for the violence that they committed against the sons of Judah]
+  note: #figs-metonymy #translation-note
+    Quote: שָׁפְכ֥וּ דָם־נָקִ֖יא
+    Yahweh is using the term **blood** to mean the lives of people, by association with the way people’s blood may be shed when they are killed. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [killed innocent people]
+
+@JOL.3.20
+  note: #figs-metonymy #translation-note
+    Quote: וִ⁠יהוּדָ֖ה
+    Yahweh is using the term **Judah** by association to mean the people living in Judah. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the people of Judah]
+  note: #figs-ellipsis #translation-note
+    Quote: וִ⁠ירוּשָׁלִַ֖ם לְ⁠ד֥וֹר וָ⁠דֽוֹר
+    Yahweh is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and Jerusalem will dwell to generation and generation]
+  note: #figs-idiom #translation-note
+    Quote: לְ⁠ד֥וֹר וָ⁠דֽוֹר
+    Like the expression in [[JOL.2.2]], this means “for a very long time.” Your language may have a comparable expression that you can use in your translation. Alternate translation: [for all generations to come]
+
+@JOL.3.21
+  note: #figs-metonymy #translation-note
+    Quote: דָּמָ֣⁠ם
+    Yahweh is using the term **blood** to mean the deaths of people, by association with the loss of blood that usually occurs when people die violently. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [their deaths]
+  note: #translate-textvariants #translation-note
+    Quote: וְ⁠נִקֵּ֖יתִי דָּמָ֣⁠ם לֹֽא־נִקֵּ֑יתִי
+    See the discussion in the introduction to this chapter of an alternate reading for this phrase. Alternate translation: [And I will avenge their blood {that} I have not avenged]
+  note: #figs-quotations #translation-note
+    Quote: וַֽ⁠יהוָ֖ה שֹׁכֵ֥ן בְּ⁠צִיּֽוֹן
+    Some versions do not treat this clause as part of the direct quotation of Yahweh in [[JOL.3.17-21]]. If a translation of the Bible exists in your region, you may wish to follow the quotation boundaries that it has. If a translation of the Bible does not exist in your region, you may wish to use the same boundaries as the ULT.
+  note: #figs-123person #translation-note
+    Quote: וַֽ⁠יהוָ֖ה שֹׁכֵ֥ן בְּ⁠צִיּֽוֹן
+    Yahweh is speaking about himself in the third person. If it would be helpful in your language, you could translate this in the first person. Alternate translation: [for I am dwelling in Zion]

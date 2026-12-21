@@ -1,0 +1,4380 @@
+# Source: Jamieson-Fausset-Brown Bible Commentary (Psalms)
+# Upstream: https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json
+# License: Public Domain (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Jamieson-Fausset-Brown Bible Commentary — Psalms"
+v11n eng
+by source:jamieson-fausset-brown
+
+@PSA
+  note: #introduction
+    The Hebrew title of this book is Tehilim ("praises" or "hymns"), for a leading feature in its contents is praise, though the word occurs in the title of only one Psalm (the hundred forty-fifth). The Greek title (in the Septuagint, a translation made two hundred years before Christ) is psalmoi, whence our word "Psalms." This corresponds to the Hebrew word mizmoi by which sixty-five Psalms are designated in their inscriptions, and which the Syriac, a language like the Hebrew, uses for the whole book. It means, as does also the Greek name, an ode, or song, whose singing is accompanied by an instrument, particularly the harp (compare [[1CH.16.4-8]]; [[2CH.5.12-13]]). To some Psalms, the Hebrew word (shir) "a song," is prefixed. Paul seems to allude to all these terms in [[EPH.5.19]], "singing . . . in psalms, hymns, and spiritual songs."
+
+    TITLES.--To more than a hundred Psalms are prefixed inscriptions, which give one or more (and in one case, [Psalm 60], all) of these particulars: the direction to the musician, the name of the author or the instrument, the style of the music or of the poetry, the subject or occasion. The authority of these inscriptions has been disputed by some writers. They say that the earliest translators, as the Greek and Syriac, evince a disregard for their authority, by variations from a proper translation of some, altering others, and, in several instances, supplying titles to Psalms which, in Hebrew, had none. It is also alleged that the subject of a Psalm, as given in the title, is often inconsistent with its contents. But those translators have also varied from a right translation of many passages in the Bible, which all agree to be of good authority; and the alleged inconsistency may be shown, on more accurate investigation, not to exist. The admitted antiquity of these inscriptions, on the other hand, and even their obscurity, raise a presumption in their favor, while such prefaces to a composition accord with the usages of that age and part of the world (compare [[ISA.38.9]]).
+
+    "The Chief Musician" was the superintendent of the music (compare "to oversee," [[1CH.15.21]], Margin). "To" prefixed to this, means, "pertaining to" in his official character. This inscription is found in fifty-three Psalms and is attached to Habakkuk's prayer ([[HAB.3.1-19]]). The same Hebrew preposition is prefixed to the name of the author and translated "of," as "a Psalm of David," "of Asaph," except that to "the sons of Korah," it is translated "for," which is evidently wrong, as the usual direction, "to the chief musician," is given, and no other authorship intimated. On the apparent exception to this last remark, see below, and see on [[PSA.88.1]], title. The explanations of other particulars in the titles will be given as they occur.
+
+    AUTHORS.--This book is often called "The Psalms of David," he being the only author mentioned in the New Testament ([[LUK.20.42]]) and his name appearing in more titles than that of any other writer. Besides about one-half of the Psalms in which it thus appears, Psalms 2 and 95 are ascribed to him ([[ACT.4.25]] and [[HEB.4.7]]). He was probably the author of many others which appear without a name. He used great efforts to beautify the worship of the sanctuary. Among the two hundred eighty-eight Levites he appointed for singing and performing instrumental music, we find mentioned the "sons of Korah" ([[1CH.9.19]]); including Heman ([[1CH.6.33-38]]); and also Asaph ([[1CH.6.39-44]]); and Ethan ([[1CH.15.17-19]]). God was doubtless pleased to endow these men with the inspiration of His Spirit, so that they used those poetic talents which their connection with the kindred art of music had led them to cultivate, in the production of compositions like those of their king and patron. To Asaph are ascribed twelve Psalms; to the sons of Korah, eleven, including the eighty-eighth, which is also ascribed to Heman, that being the only instance in which the name of the "son" (or descendant) is mentioned; and to Ethan, one. Solomon's name appears before the seventy-second and hundred twenty-seventh; and that of Moses before the ninetieth. Special questions respecting authorship will be explained as they arise.
+
+    CONTENTS.--As the book contains one hundred fifty independent compositions, it is not susceptible of any logical analysis. The Jews having divided it into five books, corresponding to the Five Books of Moses (First, Psalms 1-42; Second, Psalms 43-72; Third, Psalms 73-89; Fourth, Psalms 90-106; Fifth, Psalms 107-150), many attempts have been made to discover, in this division, some critical or practical value, but in vain. Sundry efforts have been made to classify the Psalms by subject. Angus' Bible Hand Book is perhaps the most useful, and is appended.
+
+    Still the Psalms have a form and character peculiar to themselves; and with individual diversities of style and subject, they all assimilate to that form, and together constitute a consistent system of moral truth. They are all poetical, and of that peculiar parallelism (see Introduction to the Poetical Books,) which distinguished Hebrew poetry. They are all lyrical, or songs adapted to musical instruments, and all religious lyrics, or such as were designed to be used in the sanctuary worship.
+
+    The distinguishing feature of the Psalms is their devotional character. Whether their matter be didactic, historical, prophetical, or practical, it is made the ground or subject of prayer, or praise, or both. The doctrines of theology and precepts of pure morality are here inculcated. God's nature, attributes, perfections, and works of creation, providence, and grace, are unfolded. In the sublimest conceptions of the most exalted verse, His glorious supremacy over the principalities of heaven, earth, and hell, and His holy, wise, and powerful control of all material and immaterial agencies, are celebrated. The great covenant of grace resting on the fundamental promise of a Redeemer, both alike the provisions of God's exhaustless mercy, is set forth in respect of the doctrines of regeneration by the Spirit, forgiveness of sins, repentance toward God, and faith toward Jesus Christ, while its glorious results, involving the salvation of men "from the ends of the earth" [[ACT.13.47]], are proclaimed in believing, prophetic prayer and thankful praise. The personal history of the authors, and especially David's in its spiritual aspects, is that of God's people generally. Christian biography is edifying only as it is truth illustrated in experience, such as God's Word and Spirit produce. It may be factitious in origin and of doubtful authenticity. But here the experience of the truly pious is detailed, under divine influence, and "in words which the Holy Ghost" taught [[1CO.2.13]]. The whole inner life of the pious man is laid open, and Christians of all ages have here the temptations, conflicts, perplexities, doubts, fears, penitent moanings, and overwhelming griefs on the one hand, and the joy and hope of pardoning mercy, the victory over the seductions of false-hearted flatterers, and deliverance from the power of Satan on the other, with which to compare their own spiritual exercises. Here, too, are the fruits of that sovereign mercy, so often sought in earnest prayer, and when found, so often sung in rapturous joy, exhibited by patience in adversity, moderation in prosperity, zeal for God's glory, love for man, justice to the oppressed, holy contempt for the proud, magnanimity towards enemies, faithfulness towards friends, delight in the prosperity of Zion, and believing prayer for her enlargement and perpetuity.
+
+    The historical summaries of the Psalms are richly instructive. God's choice of the patriarchs, the sufferings of the Israelites in Egypt, their exodus, temptations of God, rebellions and calamities in the wilderness, settlement in Canaan, backslidings and reformations, furnish illustrations of God's providential government of His people, individually and collectively, tending to exalt His adorable grace and abase human pride. But the promises and prophecies connected with these summaries, and elsewhere presented in the Psalms, have a far wider reach, exhibiting the relations of the book to the great theme of promise and prophecy:
+
+    THE MESSIAH AND HIS KINGDOM.--David was God's chosen servant to rule His people, as the head at once of the State and the Church, the lineal ancestor, "according to the flesh" [ [[ACT.2.30]]; [[ROM.1.3]] ], of His adorable Son, and His type, in His official relations, both in suffering and in triumph. Generally, David's trials by the ungodly depicted the trials of Christ, and his final success the success of Christ's kingdom. Typically, he uses language describing his feelings, which only finds its full meaning in the feelings of Christ. As such it is quoted and applied in the New Testament. And further, in view of the great promise ([[2SA.7.12-16]]) to him and his seed, to which such frequent reference is made in the Psalms, David was inspired to know, that though his earthly kingdom should perish, his spiritual would ever endure, in the power, beneficence, and glory of Christ's. In repeating and amplifying that promise, he speaks not only as a type, but "being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne," he "foretold the sufferings of Christ and the glory that should follow. His incarnation, humiliating sorrows, persecution, and cruel death are disclosed in the plaintive cries of a despairing sufferer; and His resurrection and ascension, His eternal priesthood, His royal dignity, His prophetical office, the purchase and bestowal of the gifts of the Spirit, the conversion of the nations, the establishment, increase, and perpetuity of the Church, the end of time, and the blessedness of the righteous who acknowledge, and the ruin of the wicked who reject this King in Zion, are predicted in the language of assured confidence and joy." While these great themes have supplied the people of God with a popular theology and a guide in religious experience and Christian morality, clothed in the language of devotion, they have provided an inspired liturgy in which the pious, of all creeds and sects, have, for nearly three thousand years, poured out their prayers and praises. The pious Jew, before the coming of Christ, mourned over the adversity, or celebrated the future glories, of Zion, in the words of her ancient king. Our Saviour, with His disciples, sang one of these hymns on the night on which He was betrayed [[MAT.26.30]]; He took from one the words in which He uttered the dreadful sorrows of His soul [[MAT.27.46]], and died with those of another on His lips [[LUK.23.46]]. Paul and Silas in the dungeon [[ACT.16.25]], primitive Christians in their covert places of worship, or the costly churches of a later day, and the scattered and feeble Christian flocks in the prevalence of darkness and error through the Middle Ages, fed their faith and warmed their love with these consoling songs. Now, throughout the Christian world, in untold forms of version, paraphrase, and imitation, by Papists and Protestants, Prelatists and Presbyterians, Independents, Baptists, Methodists--men of all lands and all creeds, in public and private worship, God is still adored in the sentiments expressed in these venerable Psalms. From the tone of sorrow and suffering which pervade their earlier portions we are gradually borne on amid alternate conflicts and triumphs, mournful complaints and awakening confidence; as we approach the close the tones of sorrow grow feebler, and those of praise wax louder and stronger--till, in the exulting strains of the last Psalm, the chorus of earth mingles with the hallelujahs of the multitude, which no man can number, in the sanctuary above.
+
+    Next: Psalms Chapter 1
+
+@PSA.1.2
+  note:
+    law--all of God's word then written, especially the books of Moses (compare [[PSA.119.1]], [[PSA.119.55]], [[PSA.119.97]], &c.).
+
+@PSA.1.3
+  note:
+    like a tree-- ([[JER.17.7-8]]).
+
+    planted--settled, fast.
+
+    by--or, "over."
+
+    the rivers--canals for irrigation.
+
+    shall prosper--literally, "make prosper," brings to perfection. The basis of this condition and character is given ([[PSA.32.1]]).
+
+@PSA.1.4
+  note:
+    not so--either as to conduct or happiness.
+
+    like the chaff--which, by Eastern modes of winnowing against the wind, was utterly blown away.
+
+@PSA.1.5
+  note:
+    stand in the judgment--be acquitted. They shall be driven from among the good ([[MAT.25.45-46]]).
+
+@PSA.1.6
+  note:
+    knoweth the way--attends to and provides for them ([[PSA.101.6]]; [[PRO.12.10]]; [[HOS.13.5]]).
+
+    way of the wicked--All their plans will end in disappointment and ruin ([[PSA.37.13]]; [[PSA.146.8]]; [[PRO.4.19]]).
+
+    Next: Psalms Chapter 2
+
+@PSA.2.2
+  note:
+    The kings and rulers lead on their subjects.
+
+    set themselves--take a stand.
+
+    take counsel--literally, "sit together," denoting their deliberation.
+
+    anointed--Hebrew, "Messiah"; Greek, "Christ" ([[JHN.1.41]]). Anointing, as an emblem of the gifts of the Holy Spirit, was conferred on prophets ([[ISA.6.1]]); priests ([[EXO.30.30]]); and kings ([[1SA.10.1]]; [[1SA.16.13]]; [[1KI.1.39]]). Hence this title well suited Him who holds all these offices, and was generally used by the Jews before His coming, to denote Him ([[DAN.9.26]]). While the prophet has in view men's opposition generally, he here depicts it in its culminating aspect as seen in the events of Christ's great trial. Pilate and Herod, and the rulers of the Jews ([[MAT.27.1]]; [[LUK.23.1-25]]), with the furious mob, are vividly portrayed.
+
+@PSA.2.3
+  note:
+    The rebellious purposes of men are more distinctly announced by this representation of their avowal in words, as well as actions.
+
+    bands . . . and . . . cords--denote the restraints of government.
+
+@PSA.2.4
+  note:
+    By a figure whose boldness is only allowable to an inspired writer, God's conduct and language in view of this opposition are now related.
+
+    He that sitteth in the heavens--enthroned in quiet dignities (compare [[PSA.29.10]]; [[ISA.40.22]]).
+
+    shall laugh--in supreme contempt; their vain rage excites His derision. He is still the Lord, literally, "Sovereign," though they rebel.
+
+@PSA.2.5
+  note:
+    Then shall he speak--His righteous indignation as well as contempt is roused. For God to speak is for Him to act, for what He resolves He will do ([[GEN.1.3]]; [[PSA.33.9]]).
+
+    vex them--agitate or terrify them ([[PSA.83.15]]).
+
+@PSA.2.6
+  note:
+    The purpose here declared, in its execution, involves their overthrow.
+
+    Yet--literally, "and," in an adversative sense.
+
+    I have set--anointed, or firmly placed, with allusion in the Hebrew to "casting an image in a mould." The sense is not materially varied in either case.
+
+    my king--appointed by Me and for Me ([[NUM.27.18]]).
+
+    upon my holy hill of Zion--Zion, selected by David as the abode of the ark and the seat of God's visible residence ([[1KI.8.1]]); as also David, the head of the Church and nation, and type of Christ, was called holy, and the Church itself came to be thus named ([[PSA.9.11]]; [[PSA.51.18]]; [[PSA.99.2]]; [[ISA.8.18]]; [[ISA.18.7]], &c.).
+
+@PSA.2.7
+  note:
+    The king thus constituted declares the fundamental law of His kingdom, in the avowal of His Sonship, a relation involving His universal dominion.
+
+    this day have I begotten thee--as [[2SA.7.14]], "he shall be My son," is a solemn recognition of this relation. The interpretation of this passage to describe the inauguration of Christ as Mediatorial King, by no means impugns the Eternal Sonship of His divine nature. In [[ACT.13.33]], Paul's quotation does not imply an application of this passage to the resurrection; for "raised up" in [[ACT.13.32]] is used as in [[ACT.2.30]]; [[ACT.3.22]], &c., to denote bringing Him into being as a man; and not that of resurrection, which it has only when, as in [[ACT.2.34]], allusion is made to His death ([[ROM.1.4]]). That passage says He was declared as to His divine nature to be the Son of God, by the resurrection, and only teaches that that event manifested a truth already existing. A similar recognition of His Sonship is introduced in [[HEB.5.5]], by these ends, and by others in [[MAT.3.17]]; [[MAT.17.5]].
+
+@PSA.2.8
+  note:
+    The hopes of the rebels are thus overthrown, and not only so; the kingdom they opposed is destined to be coextensive with the earth.
+
+    heathen--or, "nations" ([[PSA.2.1]]).
+
+    and the uttermost parts of the earth-- ([[PSA.22.27]]); denotes universality.
+
+@PSA.2.9
+  note:
+    His enemies shall be subject to His terrible power ([[JOB.4.9]]; [[2TH.2.8]]), as His people to His grace ([[PSA.110.2-3]]).
+
+    rod of iron--denotes severity ([[REV.2.27]]).
+
+    a potter's vessel--when shivered cannot be mended, which will describe utter destruction.
+
+@PSA.2.10
+  note:
+    kings . . . judges--For rulers generally ([[PSA.148.11]]), who have been leaders in rebellion, should be examples of penitent submission, and with fear for His terrible judgments, mingled with trust in His mercy, acknowledge--
+
+@PSA.2.12
+  note:
+    Kiss the Son--the authority of the Son.
+
+    perish from the way--that is, suddenly and hopelessly.
+
+    kindled but a little--or, "in a little time."
+
+    put their trust in him--or take refuge in Him ([[PSA.5.11]]). Men still cherish opposition to Christ in their hearts and evince it in their lives. Their ruin, without such trust, is inevitable ([[HEB.10.29]]), while their happiness in His favor is equally sure.
+
+    Next: Psalms Chapter 3
+
+@PSA.3.2
+  note:
+    say of my soul--that is, "of me" (compare [[PSA.25.3]]). This use of "soul" is common; perhaps it arose from regarding the soul as man's chief part.
+
+    no help . . . in God--rejected by Him. This is the bitterest reproach for a pious man, and denotes a spirit of malignant triumph.
+
+    Selah--This word is of very obscure meaning. It probably denotes rest or pause, both as to the music and singing, intimating something emphatic in the sentiment (compare [[PSA.9.16]]).
+
+@PSA.3.3
+  note:
+    But--literally, "and" ([[PSA.2.6]]). He repels the reproach by avowing his continued trust.
+
+    shield--a favorite and often-used figure for protection.
+
+    my glory--its source.
+
+    lifter up of mine head--one who raises me from despondency.
+
+@PSA.3.4
+  note:
+    cried . . . heard--Such has been my experience. The latter verb denotes a gracious hearing or answering.
+
+    out of--or, "from."
+
+    his holy hill--Zion ([[PSA.2.6]]). His visible earthly residence.
+
+@PSA.3.5
+  note:
+    the Lord sustained me--literally, "will sustain me," as if his language or thought when he laid down, and the reason of his composure.
+
+@PSA.3.6
+  note:
+    ten thousands of people--or, "myriads," any very great number (compare [[2SA.16.18]]).
+
+@PSA.3.7
+  note:
+    Arise, O Lord--God is figuratively represented as asleep to denote His apparent indifference ([[PSA.7.6]]). The use of "cheekbone" and "teeth" represents his enemies as fierce, like wild beasts ready to devour ([[PSA.27.2]]), and smiting their cheekbone ([[1KI.22.24]]) denotes violence and insult.
+
+    thou hast broken--God took his part, utterly depriving the enemy of power to injure.
+
+@PSA.3.8
+  note:
+    An ascription of praise to a delivering God, whose favor is an efficient benefit.
+
+    Next: Psalms Chapter 4
+
+@PSA.4.2
+  note:
+    sons of men--men of note or prominence (compare [[2CH.21.9]]).
+
+    turn my glory--or, "royal dignity."
+
+    into shame--or, "reproach."
+
+    vanity--a foolish and hopeless enterprise ([[PSA.2.1]]).
+
+    leasing--a lie.
+
+@PSA.4.3
+  note:
+    godly--an object as well as subject of divine favor (compare [[PSA.105.14-15]]).
+
+@PSA.4.4
+  note:
+    Stand in awe-- ([[EPH.4.26]]), from Septuagint, "be angry." Both clauses are qualified by "not."
+
+@PSA.4.5
+  note:
+    Not only repent, but manifest penitence by sacrifices or righteousness or righteous sacrifices, &c.
+
+@PSA.4.6
+  note:
+    Contrast true with vain confidence.
+
+    light of thy countenance upon us--figure for favor ([[NUM.6.26]]; [[PSA.44.3]]; [[PSA.81.16]]).
+
+@PSA.4.7
+  note:
+    corn and wine--literally, "new corn and wine."
+
+    increased--an abundant harvest giving great joy ([[ISA.9.3]]).
+
+@PSA.4.8
+  note:
+    both lay me down, &c.--or, will lie down at once, and sleep in sure confidence and quiet repose ([[PSA.3.5]]).
+
+    Next: Psalms Chapter 5
+
+@PSA.5.2
+  note:
+    Hearken--incline the ear ([[PSA.10.17]]; compare [[PSA.61.2]]) --give close attention.
+
+    my cry--that is, for help ([[PSA.61.2]]; [[JER.8.19]]).
+
+    my King--thus by covenant relation interested in my cause.
+
+@PSA.5.3
+  note:
+    direct--literally, "set in order," as the showbread was placed or set in order ([[EXO.40.23]]).
+
+@PSA.5.4
+  note:
+    For, &c.--God only regards sincere worshippers.
+
+    evil--or, "the evil man."
+
+    dwell--lodge, remain under protection.
+
+@PSA.5.5
+  note:
+    foolish--vainglorious and insolent.
+
+    iniquity--especially such as denotes a negation, or defect, that is, of moral principle.
+
+@PSA.5.6
+  note:
+    leasing--a lie.
+
+    the bloody . . . man--literally, "man of blood"--murderer.
+
+@PSA.5.7
+  note:
+    But--as in [[PSA.2.6]], literally, "and."
+
+    house-- ([[1CH.9.23]]), the tabernacle.
+
+    temple--literally, "palace," applied to God's residence, the Holy of Holies ([[1SA.3.3]]; [[2SA.22.7]]); the inner part of the tabernacle.
+
+    toward--not in; the high priest alone was allowed to enter.
+
+@PSA.5.8
+  note:
+    enemies--literally, "watchers" ([[PSA.27.11]]), hence special need of guidance.
+
+    in thy righteousness--an attribute implying faithfulness in promises as well as threatenings.
+
+    make thy way straight--that is, make the way of providence plain.
+
+@PSA.5.9
+  note:
+    The wicked are not reliable because by nature they are full of wickedness, or literally, "wickednesses," of every kind ([[ROM.8.7]]).
+
+    sepulchre--a dwelling-place of corruption, emitting moral putridness.
+
+    flatter--or, "make smooth."
+
+    their tongue--speaks deceitfully.
+
+@PSA.5.10
+  note:
+    Destroy--or, "condemn" them to destruction as guilty.
+
+@PSA.5.11
+  note:
+    defendest--(compare Margin).
+
+    love thy name--Thy manifested perfections ([[PSA.9.10]]).
+
+@PSA.5.12
+  note:
+    with favour--or, "acceptance," alluding to the favor shown to an acceptable offering and worshipper ([[LEV.7.18]]; [[LEV.19.7]]).
+
+    shield--(compare [[PSA.3.3]]).
+
+    Next: Psalms Chapter 6
+
+@PSA.6.2
+  note:
+    I am weak--as a culled plant ([[ISA.24.4]]).
+
+    my bones--the very frame.
+
+    are vexed-- ([[PSA.2.5]]) --shaken with fear.
+
+@PSA.6.3
+  note:
+    how long?--shall this be so (compare [[PSA.79.5]]).
+
+    but--or, "and."
+
+    thou--The sentence is incomplete as expressive of strong emotion.
+
+@PSA.6.4
+  note:
+    Return--that is, to my relief; or, "turn," as now having His face averted.
+
+    for thy mercies' sake--to illustrate Thy mercy.
+
+@PSA.6.5
+  note:
+    (Compare [[PSA.115.17-18]]; [[ISA.38.18]]). There is no incredulity as to a future state. The contrast is between this scene of life, and the grave or Sheol, the unseen world of the dead.
+
+    give . . . thanks--or, "praise for mercies."
+
+@PSA.6.6
+  note:
+    By a strong figure the abundance as well as intensity of grief is depicted.
+
+@PSA.6.7
+  note:
+    consumed--or, "has failed," denoting general debility ([[PSA.13.3]]; [[PSA.38.10]]).
+
+    waxeth old--or, "dim."
+
+    grief--mingled with indignation.
+
+@PSA.6.8
+  note:
+    Assured of God's hearing, he suddenly defies his enemies by an address indicating that he no longer fears them.
+
+@PSA.6.10
+  note:
+    and knows they will be disappointed and in their turn (compare [[PSA.6.3]]) be terror-stricken or confounded.
+
+    Next: Psalms Chapter 7
+
+@PSA.7.3
+  note:
+    if I have done this--that is, the crime charged in the "words of Cush" (compare [[1SA.24.9]]).
+
+@PSA.7.4
+  note:
+    If I have injured my friend.
+
+    yea, I have delivered, &c.--This makes a good sense, but interrupts the course of thought, and hence it is proposed to render, "if I have spoiled my enemy"--in either case (compare [[1SA.24.4-17]]; [[1SA.31.8]], [[1SA.31.11]]).
+
+@PSA.7.5
+  note:
+    This is the consequence, if such has been his conduct.
+
+    mine honour--(compare [[PSA.3.3]]; [[PSA.4.2]]) --my personal and official dignity.
+
+@PSA.7.6
+  note:
+    God is involved as if hitherto careless of him ([[PSA.3.7]]; [[PSA.9.18]]).
+
+    rage--the most violent, like a flood rising over a river's banks.
+
+    the judgment . . . commanded--or, "ordained"; a just decision.
+
+@PSA.7.7
+  note:
+    compass thee--as those seeking justice.
+
+    return thou on high--assume the judgment seat, to be honored as a just Ruler by them.
+
+@PSA.7.8
+  note:
+    Though not claiming innocence in general, he can confidently do so in this case, and in demanding from the Judge of all the earth a judgment, he virtually asks acquittal.
+
+@PSA.7.9
+  note:
+    the hearts and reins--the affections and motives of men, or the seat of them (compare [[PSA.16.7]]; [[PSA.26.2]]); as we use heart and bosom or breast.
+
+@PSA.7.10
+  note:
+    defence--literally, "shield" ([[PSA.5.12]]).
+
+@PSA.7.11
+  note:
+    judgeth--as in [[PSA.7.8]].
+
+    the wicked--Though not expressed, they are implied, for they alone are left as objects of anger.
+
+@PSA.7.12
+  note:
+    They are here distinctly pointed out, though by changing the person, a very common mode of speech, one is selected as a representative of wicked men generally. The military figures are of obvious meaning.
+
+@PSA.7.13
+  note:
+    against the persecutors--Some render "for burning," but the former is the best sense. Arrows for burning would be appropriate in besieging a town, not in warring against one man or a company in open fight.
+
+@PSA.7.14
+  note:
+    The first clause expresses the general idea that wicked men labor to do evil, the others carry out the figure fully.
+
+@PSA.7.15
+  note:
+    psa 7:15Sa1 18:17; [[1SA.31.2]] illustrate the statement whether alluded to or not. These verses are expository of [[PSA.7.14]], showing how the devices of the wicked end in disappointment, falsifying their expectations.
+
+@PSA.7.17
+  note:
+    his righteousness-- ([[PSA.5.8]]). Thus illustrated in the defense of His servant and punishment of the wicked.
+
+    Next: Psalms Chapter 8
+
+@PSA.8.2
+  note:
+    So manifest are God's perfections, that by very weak instruments He conclusively sets forth His praise. Infants are not only wonderful illustrations of God's power and skill, in their physical constitution, instincts, and early developed intelligence, but also in their spontaneous admiration of God's works, by which they put to shame--
+
+    still--or, silence men who rail and cavil against God. A special illustration of the passage is afforded in [[MAT.21.16]], when our Saviour stilled the cavillers by quoting these words; for the glories with which God invested His incarnate Son, even in His humiliation, constitute a most wonderful display of the perfections of His wisdom, love, and power. In view of the scope of [[PSA.8.4-8]] (see below), this quotation by our Saviour may be regarded as an exposition of the prophetical character of the words.
+
+    sucklings--among the Hebrews were probably of an age to speak (compare [[1SA.1.22-24]]; [[MRK.7.27]]).
+
+    ordained--founded, or prepared, and perfected, which occurs in [[MAT.21.16]]; taken from the Septuagint, has the same meaning.
+
+    strength--In the quotation in the New Testament, praise occurs as the consequence or effect put for the cause (compare [[PSA.118.14]]).
+
+    avenger--as in [[PSA.44.16]]; one desirous of revenge, disposed to be quarrelsome, and so apt to cavil against God's government.
+
+@PSA.8.3
+  note:
+    The allusion to the magnificence of the visible heavens is introduced for the purpose of illustrating God's condescension, who, though the mighty Creator of these glorious worlds of light, makes man the object of regard and recipient of favor.
+
+@PSA.8.4
+  note:
+    man--literally, "frail man," an allusion to his essential infirmity.
+
+    son of man--only varies the form of speech.
+
+    visitest--in favor ([[PSA.65.10]]). This favor is now more fully illustrated.
+
+@PSA.8.5
+  note:
+    God has placed man next in dignity to angels, and but a little lower, and has crowned him with the empire of the world.
+
+    glory and honour--are the attributes of royal dignity ([[PSA.21.5]]; [[PSA.45.3]]). The position assigned man is that described ([[GEN.1.26-28]]) as belonging to Adam, in his original condition, the terms employed in detailing the subjects of man's dominion corresponding with those there used. In a modified sense, in his present fallen state, man is still invested with some remains of this original dominion. It is very evident, however, by the apostle's inspired expositions ([[HEB.2.6-8]]; [[1CO.15.27-28]]) that the language here employed finds its fulfilment only in the final exaltation of Christ's human nature. There is no limit to the "all things" mentioned, God only excepted, who "puts all things under." Man, in the person and glorious destiny of Jesus of Nazareth, the second Adam, the head and representative of the race, will not only be restored to his original position, but exalted far beyond it. "The last enemy, death," through fear of which, man, in his present estate, is "all his lifetime in bondage" [[HEB.2.15]], "shall be destroyed" [[1CO.15.26]]. Then all things will have been put under his feet, "principalities and powers being made subject to him" [[1PE.3.22]]. This view, so far from being alien from the scope of the passage, is more consistent than any other; for man as a race cannot well be conceived to have a higher honor put upon him than to be thus exalted in the person and destiny of Jesus of Nazareth. And at the same time, by no other of His glorious manifestations has God more illustriously declared those attributes which distinguish His name than in the scheme of redemption, of which this economy forms such an important and essential feature. In the generic import of the language, as describing man's present relation to the works of God's hands, it may be regarded as typical, thus allowing not only the usual application, but also this higher sense which the inspired writers of the New Testament have assigned it.
+
+@PSA.8.9
+  note:
+    Appropriately, the writer closes this brief but pregnant and sublime song of praise with the terms of admiration with which it was opened.
+
+    Next: Psalms Chapter 9
+
+@PSA.9.3
+  note:
+    When . . . are turned back--It is the result of God's power alone. He, as a righteous Judge ([[PSA.7.11]]), vindicates His people. He rebukes by acts as well as words ([[PSA.6.1]]; [[PSA.18.15]]), and so effectually as to destroy the names of nations as well as persons.
+
+@PSA.9.6
+  note:
+    Literally, "As to the enemy finished are his ruins for ever. Thou [God] hast destroyed," &c. ([[1SA.15.3]], [[1SA.15.7]]; [[1SA.27.8-9]]). The wicked are utterly undone. Their ruins shall never be repaired.
+
+@PSA.9.7
+  note:
+    God's eternal possession of a throne of justice is contrasted with the ruin of the wicked.
+
+@PSA.9.9
+  note:
+    The oppressed, and all who know Him ([[PSA.5.3]]; [[PSA.7.1]]), find Him a sure refuge.
+
+@PSA.9.11
+  note:
+    (Compare [[PSA.2.6]]; [[PSA.3.4]]).
+
+@PSA.9.12
+  note:
+    for blood--that is, murders ([[PSA.5.6]]), including all the oppressions of His people.
+
+    maketh inquisition--(compare [[GEN.9.5]]). He will avenge their cause.
+
+@PSA.9.13
+  note:
+    gates--or, "regions."
+
+    of death--Gates being the entrance is put for the bounds.
+
+@PSA.9.14
+  note:
+    gates . . . Zion--The enclosure of the city (compare [[PSA.48.12]]; [[ISA.23.12]]), or, church, as denoted by this phrase contrasted with that of death, carries out the idea of exaltation as well as deliverance. Signal favors should lead us to render signal and public thanks.
+
+@PSA.9.15
+  note:
+    The undesigned results of the devices of the wicked prove them to be of God's overruling or ordering, especially when those results are destructive to the wicked themselves.
+
+@PSA.9.16
+  note:
+    Higgaion--means "meditation," and, combined with Selah, seems to denote a pause of unusual solemnity and emphasis (compare [[PSA.3.2]]). Though Selah occurs seventy-three times, this is the only case in which Higgaion is found. In the view which is given here of the retribution on the wicked as an instance of God's wise and holy ordering, we may well pause in adoring wonder and faith.
+
+@PSA.9.17
+  note:
+    shall be turned--or, "shall turn," retreating under God's vengeance, and driven by Him to the extreme of destruction, even hell itself. Those who forget God are classed with the depraved and openly profane.
+
+@PSA.9.18
+  note:
+    (Compare [[PSA.13.1-6]]).
+
+    the needy--literally, "poor," as deprived of anything; hence miserable.
+
+    expectation of the poor--or, "meek," "humble," made so by affliction.
+
+@PSA.9.19
+  note:
+    Arise--(compare [[PSA.4.7]]).
+
+    let not man-- ([[PSA.8.4]]).
+
+    let . . . be judged--and of course condemned.
+
+@PSA.9.20
+  note:
+    By their effectual subjection, make them to realize their frail nature ([[PSA.8.4]]), and deter them from all conceit and future rebellion.
+
+    Next: Psalms Chapter 10
+
+@PSA.10.2
+  note:
+    Literally, "In pride of the wicked they (the poor or humble, [[PSA.10.17]]; [[PSA.12.5]]) shall be taken in the devices they (the proud) have imagined."
+
+@PSA.10.3
+  note:
+    heart's--or, "soul's."
+
+    desire--that is, his success in evil.
+
+    and blesseth, &c.--he (the wicked) blesseth the covetous, he despiseth the Lord.
+
+@PSA.10.4
+  note:
+    The face expresses the self-conceit, whose fruit is practical atheism ([[PSA.14.1]]).
+
+@PSA.10.5
+  note:
+    Such is his confidence in the permanence of his way or course of life, that he disregards God's providential government (out of sight, because he will not look, [[ISA.26.11]]), sneers at his enemies, and boasts perpetual freedom from evil.
+
+@PSA.10.7
+  note:
+    The malignity and deceit ([[PSA.140.3]]) of such are followed by acts combining cunning, fraud, and violence (compare [[PRO.1.11]], [[PRO.1.18]]), aptly illustrated by the habits of the lion, and of hunters taking their prey. "Poor," in [[PSA.10.8]], [[PSA.10.10]], [[PSA.10.14]], represents a word peculiar to this Psalm, meaning the sad or sorrowful; in [[PSA.10.9]], as usual, it means the pious or meek sufferer.
+
+@PSA.10.8
+  note:
+    eyes . . . privily--He watches with half-closed eyes, appearing not to see.
+
+@PSA.10.10
+  note:
+    croucheth--as a lion gathers himself into as small compass as possible to make the greater spring.
+
+    fall by his strong ones--The figure of the lion is dropped, and this phrase means the accomplices of the chief or leading wicked man.
+
+@PSA.10.11
+  note:
+    As before, such conduct implies disbelief or disregard of God's government.
+
+@PSA.10.12
+  note:
+    (Compare [[PSA.9.19]]; [[PSA.3.7]]).
+
+    the humble--(Compare [[PSA.10.17]], and Margin.)
+
+    lift up thine hand--exert thy power.
+
+@PSA.10.13
+  note:
+    It is in vain to suppose God will overlook sin, however forbearing; for He carefully examines or beholds all wickedness, and will mark it by His providential (Thine hand) punishment.
+
+@PSA.10.14
+  note:
+    mischief and spite--provocation and trouble of the sufferer (compare [[PSA.6.7]]; [[PSA.7.14]]).
+
+    committeth--or, "leaves (his burden) on Thee."
+
+@PSA.10.15
+  note:
+    arm--power.
+
+    till thou find none--So far from not requiting ([[PSA.10.11]], [[PSA.10.13]]), God will utterly destroy the wicked and his deeds ([[PSA.9.5-6]]; [[PSA.34.16]]; [[PSA.37.36]]).
+
+@PSA.10.16
+  note:
+    God reigns. The wicked, if for a time successful, shall be cut off. He hears and confirms the hearts of His suffering people ([[PSA.112.7]]), executes justice for the feeble, and represses the pride and violence of conceited, though frail, men (compare [[PSA.9.16]]).
+
+    Next: Psalms Chapter 11
+
+@PSA.11.2
+  note:
+    privily--literally, "in darkness," treacherously.
+
+@PSA.11.3
+  note:
+    Literally, "The foundations (that is, of good order and law) will be destroyed, what has the righteous done (to sustain them)?" All his efforts have failed.
+
+@PSA.11.4
+  note:
+    temple . . . heaven--The connection seems to denote God's heavenly residence; the term used is taken from the place of His visible earthly abode ([[PSA.2.6]]; [[PSA.3.4]]; [[PSA.5.7]]). Thence He inspects men with close scrutiny.
+
+@PSA.11.5
+  note:
+    The trial of the righteous results in their approval, as it is contrasted with God's hatred to the wicked.
+
+@PSA.11.6
+  note:
+    Their punishment is described by vivid figures denoting abundant, sudden, furious, and utter destruction (compare [[GEN.19.24]]; [[JOB.18.15]]; [[PSA.7.15]]; [[PSA.9.15]]).
+
+    cup--is a frequent figure for God's favor or wrath ([[PSA.16.5]]; [[PSA.23.5]]; [[MAT.20.22-23]]).
+
+@PSA.11.7
+  note:
+    his countenance--literally, "their faces," a use of the plural applied to God, as in [[GEN.1.26]]; [[GEN.3.22]]; [[GEN.11.7]]; [[ISA.6.8]], &c., denoting the fulness of His perfections, or more probably originating in a reference to the trinity of persons. "Faces" is used as "eyes" ([[PSA.11.4]]), expressing here God's complacency towards the upright (compare [[PSA.34.15-16]]).
+
+    Next: Psalms Chapter 12
+
+@PSA.12.2
+  note:
+    The want of it is illustrated by the prevalence of deceit and instability.
+
+@PSA.12.3
+  note:
+    Boasting ([[DAN.7.25]]) is, like flattery, a species of lying.
+
+    lips, and . . . tongue--for persons.
+
+@PSA.12.5
+  note:
+    The writer intimates his confidence by depicting God's actions (compare [[PSA.9.19]]; [[PSA.10.12]]) as coming to save the poor at whom the wicked sneer ([[PSA.10.5]]).
+
+@PSA.12.6
+  note:
+    The words--literally, "saying of" ([[PSA.12.5]]).
+
+    seven times--thoroughly ([[DAN.3.19]]).
+
+@PSA.12.7
+  note:
+    them--(Margin.)
+
+@PSA.12.8
+  note:
+    The wicked roam undisturbed doing evil, when vileness and vile men are exalted.
+
+    Next: Psalms Chapter 13
+
+@PSA.13.2
+  note:
+    The counsels or devices of his heart afford no relief.
+
+@PSA.13.3
+  note:
+    lighten mine eyes--dim with weakness, denoting approaching death (compare [[1SA.14.27-29]]; [[PSA.6.7]]; [[PSA.38.10]]).
+
+@PSA.13.4
+  note:
+    rejoice--literally, "shout as in triumph."
+
+    I am moved--cast down from a firm position ([[PSA.10.6]]).
+
+@PSA.13.5
+  note:
+    Trust is followed by rejoicing in the deliverance which God effects, and, instead of his enemy, he can lift the song of triumph.
+
+    Next: Psalms Chapter 14
+
+@PSA.14.2
+  note:
+    looked--in earnest enquiry.
+
+    understand--as opposed to "fool" [[PSA.14.1]].
+
+@PSA.14.3
+  note:
+    filthy--literally, "spoiled," or, "soured," "corrupted" ([[JOB.15.16]]; [[ROM.3.12]]).
+
+@PSA.14.4
+  note:
+    Their conduct evinces indifference rather than ignorance of God; for when He appears in judgment, they are stricken with great fear.
+
+    who eat up my people--to express their beastly fury ([[PRO.30.14]]; [[HAB.3.14]]). To "call on the Lord" is to worship Him.
+
+@PSA.14.7
+  note:
+    captivity--denotes any great evil.
+
+    Zion--God's abode, from which He revealed His purposes of mercy, as He now does by the Church (compare [[PSA.3.4]]; [[PSA.20.2]]), and which He rules and in which He does all other things for the good of His people ([[EPH.1.22]]).
+
+    Next: Psalms Chapter 15
+
+@PSA.15.2
+  note:
+    walketh--(Compare [[PSA.1.1]]).
+
+    uprightly--in a complete manner, as to all parts of conduct ([[GEN.17.1]]), not as to degree.
+
+    worketh--or, "does."
+
+    righteousness--what is right.
+
+    in his heart--sincerely ([[PRO.23.7]]).
+
+@PSA.15.3
+  note:
+    He neither slanders nor spreads slander.
+
+@PSA.15.4
+  note:
+    Love and hate are regulated by a regard to God.
+
+    sweareth . . . hurt--or what so results (compare [[LEV.5.4]]).
+
+@PSA.15.5
+  note:
+    (Compare [[LEV.25.37]]; [[DEU.23.19-20]]).
+
+    usury is derived from a verb meaning "to bite." All gains made by the wrongful loss of others are forbidden.
+
+    taketh reward, &c.--The innocent would not otherwise be condemned (compare [[EXO.23.8]]; [[DEU.16.19]]). Bribery of all sorts is denounced.
+
+    doeth these, &c.--Such persons admitted to God's presence and favor shall never be moved ([[PSA.10.6]]; [[PSA.13.5]]).
+
+    Next: Psalms Chapter 16
+
+@PSA.16.2
+  note:
+    my soul--must be supplied; expressed in similar cases ([[PSA.42.5]], [[PSA.42.11]]).
+
+    my goodness . . . thee--This obscure passage is variously expounded. Either one of two expositions falls in with the context. "My goodness" or merit is not on account of Thee--that is, is not for Thy benefit. Then follows the contrast of [[PSA.16.3]] (but is), in respect, or for the saints, &c.--that is, it enures to them. Or, my goodness--or happiness is not besides Thee--that is, without Thee I have no other source of happiness. Then, "to the saints," &c., means that the same privilege of deriving happiness from God only is theirs. The first is the most consonant with the Messianic character of the Psalm, though the latter is not inconsistent with it.
+
+@PSA.16.3
+  note:
+    saints--or, persons consecrated to God, set apart from others to His service.
+
+    in the earth--that is, land of Palestine, the residence of God's chosen people--figuratively for the Church.
+
+    excellent--or, "nobles," distinguished for moral excellence.
+
+@PSA.16.4
+  note:
+    He expresses his abhorrence of those who seek other sources of happiness or objects of worship, and, by characterizing their rites by drink offerings of blood, clearly denotes idolaters. The word for "sorrows" is by some rendered "idols"; but, though a similar word to that for idols, it is not the same. In selecting such a term, there may be an allusion, by the author, to the sorrows produced by idolatrous practices.
+
+@PSA.16.5
+  note:
+    God is the chief good, and supplies all need ([[DEU.10.9]]).
+
+    portion of mine inheritance and of my cup--may contain an allusion to the daily supply of food, and also to the inheritance of Levi ([[DEU.18.1-2]]).
+
+    maintainest--or, drawest out my lot--enlargest it. [[PSA.16.7]] carries out this idea more fully.
+
+@PSA.16.7
+  note:
+    given me counsel--cared for me.
+
+    my reins--the supposed seat of emotion and thought ([[PSA.7.9]]; [[PSA.26.2]]).
+
+    instruct me--or, excite to acts of praise ([[ISA.53.11-12]]; [[HEB.12.2]]).
+
+@PSA.16.8
+  note:
+    With God's presence and aid he is sure of safety ([[PSA.10.6]]; [[PSA.15.5]]; [[JHN.12.27-28]]; [[HEB.5.7-8]]).
+
+@PSA.16.9
+  note:
+    glory--as heart ([[PSA.7.5]]), for self. In [[ACT.2.26]], after the Septuagint, "my tongue" as "the glory of the frame"--the instrument for praising God.
+
+    flesh--If taken as opposed to soul ([[PSA.16.10]]), it may mean the body; otherwise, the whole person (compare [[PSA.63.1]]; [[PSA.84.2]]).
+
+    rest in hope--(compare Margin).
+
+@PSA.16.10
+  note:
+    soul--or, "self." This use of "soul" for the person is frequent ([[GEN.12.5]]; [[GEN.46.26]]; [[PSA.3.2]]; [[PSA.7.2]]; [[PSA.11.1]]), even when the body may be the part chiefly affected, as in [[PSA.35.13]]; [[PSA.105.18]]. Some cases are cited, as [[LEV.22.4]]; [[NUM.6.6]]; [[NUM.9.6]], [[NUM.9.10]]; [[NUM.19.13]]; [[HAG.2.13]], &c., which seem to justify assigning the meaning of body, or dead body; but it will be found that the latter sense is given by some adjunct expressed or implied. In those cases person is the proper sense.
+
+    wilt not leave . . . hell--abandon to the power of ([[JOB.39.14]]; [[PSA.49.10]]). Hell as ([[GEN.42.38]]; [[PSA.6.5]]; [[JON.2.2]]) the state or region of death, and so frequently--or the grave itself ([[JOB.14.13]]; [[JOB.17.13]]; [[ECC.9.10]], &c.). So the Greek Hades (compare [[ACT.2.27]], [[ACT.2.31]]). The context alone can settle whether the state mentioned is one of suffering and place of the damned (compare [[PSA.9.17]]; [[PRO.5.5]]; [[PRO.7.27]]).
+
+    wilt . . . suffer--literally, "give" or "appoint."
+
+    Holy One-- ([[PSA.4.3]]), one who is the object of God's favor, and so a recipient of divine grace which he exhibits--pious.
+
+    to see--or, "experience"--undergo ([[LUK.2.26]]).
+
+    corruption--Some render the word, the pit, which is possible, but for the obvious sense which the apostle's exposition ([[ACT.2.27]]; [[ACT.13.36-37]]) gives. The sense of the whole passage is clearly this: by the use of flesh and soul, the disembodied state produced by death is indicated; but, on the other hand, no more than the state of death is intended; for the last clause of [[PSA.16.10]] is strictly parallel with the first, and Holy One corresponds to soul, and corruption to hell. As Holy One, or David ([[ACT.13.36-37]]), which denotes the person, including soul and body, is used for body, of which only corruption can be predicated (compare [[ACT.2.31]]); so, on the contrary, soul, which literally means the immaterial part, is used for the person. The language may be thus paraphrased, "In death I shall hope for resurrection; for I shall not be left under its dominion and within its bounds, or be subject to the corruption which ordinarily ensues."
+
+@PSA.16.11
+  note:
+    Raised from the dead, he shall die no more; death hath no more dominion over him.
+
+    Thou wilt show me--guide me to attain.
+
+    the path of life--or, "lives"--the plural denoting variety and abundance--immortal blessedness of every sort--as "life" often denotes.
+
+    in thy presence--or, "before Thy faces." The frequent use of this plural form for "faces" may contain an allusion to the Trinity ([[NUM.6.25-26]]; [[PSA.17.15]]; [[PSA.31.16]]).
+
+    at thy right hand--to which Christ was exalted ([[PSA.110.1]]; [[ACT.2.33]]; [[COL.3.1]]; [[HEB.1.3]]). In the glories of this state, He shall see of the travail ([[ISA.53.10-11]]; [[PHP.2.9]]) of His soul, and be satisfied.
+
+    Next: Psalms Chapter 17
+
+@PSA.17.3
+  note:
+    proved . . . visited . . . tried--His character was most rigidly tested, at all times, and by all methods, affliction and others ([[PSA.7.10]]).
+
+    purposed that, &c.--or, my mouth does not exceed my purpose; I am sincere.
+
+@PSA.17.4
+  note:
+    works of men--sinful practices.
+
+    by the word of thy lips--as a guide ([[PSA.119.9]], [[PSA.119.11]], [[PSA.119.95]]).
+
+    destroyer--violent man.
+
+@PSA.17.5
+  note:
+    May be read as an assertion "my steps or goings have held on to Thy paths."
+
+@PSA.17.6
+  note:
+    wilt hear me--that is, graciously ([[PSA.3.4]]).
+
+@PSA.17.7
+  note:
+    Show--set apart as special and eminent ([[EXO.8.18]]; [[PSA.4.3]]).
+
+    thy right hand--for Thy power.
+
+@PSA.17.8
+  note:
+    Similar figures, denoting the preciousness of God's people in His sight, in [[DEU.32.10-11]]; [[MAT.23.37]].
+
+@PSA.17.9
+  note:
+    compass me--(compare [[PSA.118.10-12]]).
+
+@PSA.17.10
+  note:
+    enclosed . . . fat--are become proud in prosperity, and insolent to God ([[DEU.32.15]]; [[PSA.73.7]]).
+
+@PSA.17.11
+  note:
+    They pursue us as beasts tracking their prey.
+
+@PSA.17.12
+  note:
+    The figure made more special by that of a lion lurking.
+
+@PSA.17.13
+  note:
+    disappoint--literally, "come before," or, "encounter him." Supply "with" before "sword" ([[PSA.17.13]]), and "hand" ([[PSA.17.14]]). These denote God's power.
+
+@PSA.17.14
+  note:
+    men . . . world--all men of this present time. They appear, by fulness of bread and large families, to be prosperous; but ([[PSA.17.15]]) he implies this will be transient, contrasting his better portion in a joyful union with God hereafter.
+
+    Next: Psalms Chapter 18
+
+@PSA.18.2
+  note:
+    The various terms used describe God as an object of the most implicit and reliable trust.
+
+    rock--literally, "a cleft rock," for concealment.
+
+    strength--a firm, immovable rock.
+
+    horn of my salvation--The horn, as the means of attack or defense of some of the strongest animals, is a frequent emblem of power or strength efficiently exercised (compare [[DEU.33.17]]; [[LUK.1.69]]).
+
+    tower--literally, "high place," beyond reach of danger.
+
+@PSA.18.3
+  note:
+    to be praised--for past favors, and worthy of confidence.
+
+@PSA.18.4
+  note:
+    sorrows--literally, "bands as of a net" ([[PSA.116.3]]).
+
+    floods--denotes "multitude."
+
+@PSA.18.5
+  note:
+    death--and hell (compare [[PSA.16.10]]) are personified as man's great enemies (compare [[REV.20.13-14]]).
+
+    prevented--encountered me, crossed my path, and endangered my safety. He does not mean he was in their power.
+
+@PSA.18.6
+  note:
+    He relates his methods to procure relief when distressed, and his success.
+
+    temple--(Compare [[PSA.11.4]]).
+
+@PSA.18.7
+  note:
+    God's coming described in figures drawn from His appearance on Sinai (compare [[DEU.32.22]]).
+
+@PSA.18.8
+  note:
+    smoke out . . . his nostrils--bitter in His wrath (compare [[PSA.74.1]]).
+
+    by it--that is, the fire ([[EXO.19.18]]).
+
+@PSA.18.9
+  note:
+    darkness--or, a dense cloud ([[EXO.19.16]]; [[DEU.5.22]]).
+
+@PSA.18.10
+  note:
+    cherub--angelic agents (compare [[GEN.3.24]]), the figures of which were placed over the ark ([[1SA.4.4]]), representing God's dwelling; used here to enhance the majesty of the divine advent. Angels and winds may represent all rational and irrational agencies of God's providence (compare [[PSA.104.3-4]]).
+
+    did fly--Rapidity of motion adds to the grandeur of the scene.
+
+@PSA.18.11
+  note:
+    dark waters--or, clouds heavy with vapor.
+
+@PSA.18.12
+  note:
+    Out of this obscurity, which impresses the beholder with awe and dread, He reveals Himself by sudden light and the means of His terrible wrath ([[JOS.10.11]]; [[PSA.78.47]]).
+
+@PSA.18.13
+  note:
+    The storm breaks forth--thunder follows lightning, and hail with repeated lightning, as often seen, like balls or coals of fire, succeed ([[EXO.9.23]]).
+
+@PSA.18.14
+  note:
+    The fiery brightness of lightning, in shape like burning arrows rapidly shot through the air, well represents the most terrible part of an awful storm. Before the terrors of such a scene the enemies are confounded and overthrown in dismay.
+
+@PSA.18.15
+  note:
+    The tempest of the air is attended by appropriate results on earth. The language, though not expressive of any special physical changes, represents the utter subversion of the order of nature. Before such a God none can stand.
+
+@PSA.18.16
+  note:
+    from above--As seated on a throne, directing these terrible scenes, God--
+
+    sent--His hand ([[PSA.144.7]]), reached down to His humble worshipper, and delivered him.
+
+    many waters--calamities ([[JOB.30.14]]; [[PSA.124.4-5]]).
+
+@PSA.18.18
+  note:
+    prevented-- ([[PSA.18.3]]).
+
+@PSA.18.19
+  note:
+    a large place--denotes safety or relief, as contrasted with the straits of distress ([[PSA.4.1]]). All his deliverance is ascribed to God, and this sublime poetical representation is given to inspire the pious with confidence and the wicked with dread.
+
+@PSA.18.20
+  note:
+    The statements of innocence, righteousness, &c., refer, doubtless, to his personal and official conduct and his purposes, during all the trials to which he was subjected in Saul's persecutions and Absalom's rebellions, as well as the various wars in which he had been engaged as the head and defender of God's Church and people.
+
+@PSA.18.23
+  note:
+    upright before him--In my relation to God I have been perfect as to all parts of His law. The perfection does not relate to degree.
+
+    mine iniquity--perhaps the thought of his heart to kill Saul ([[1SA.24.6]]). That David does not allude to all his conduct, in all relations, is evident from [[PSA.51.1]], &c.
+
+@PSA.18.25
+  note:
+    God renders to men according to their deeds in a penal, not vindictive, sense ([[LEV.26.23-24]]).
+
+    merciful--or, "kind" ([[PSA.4.3]]).
+
+@PSA.18.26
+  note:
+    froward--contrary to.
+
+@PSA.18.27
+  note:
+    the afflicted people--that is, the humbly pious.
+
+    high looks--pride ([[PSA.101.5]]; [[PSA.131.1]]).
+
+@PSA.18.28
+  note:
+    To give one light is to make prosperous ([[JOB.18.5-6]]; [[JOB.21.17]]).
+
+    thou--is emphatic, as if to say, I can fully confide in Thee for help.
+
+@PSA.18.29
+  note:
+    And this on past experience in his military life, set forth by these figures.
+
+@PSA.18.30
+  note:
+    God's perfection is the source of his own, which has resulted from his trust on the one hand, and God's promised help on the other.
+
+    tried--"as metals are tried by fire and proved genuine" ([[PSA.12.6]]). Shield ([[PSA.3.3]]). Girding was essential to free motion on account of the looseness of Oriental dresses; hence it is an expressive figure for describing the gift of strength.
+
+@PSA.18.33
+  note:
+    God's help farther described. He gives swiftness to pursue or elude his enemies ([[HAB.3.19]]), strength, protection, and a firm footing.
+
+@PSA.18.35
+  note:
+    thy gentleness--as applied to God--condescension--or that which He gives, in the sense of humility (compare [[PRO.22.4]]).
+
+@PSA.18.36
+  note:
+    enlarged my steps--made ample room (compare [[PRO.4.12]]).
+
+@PSA.18.37
+  note:
+    In actual conflict, with God's aid, the defeat of his enemies is certain. A present and continued success is expressed.
+
+@PSA.18.39
+  note:
+    that rose up against me--literally, "insurgents" ([[PSA.3.1]]; [[PSA.44.5]]).
+
+@PSA.18.40
+  note:
+    given me the necks--literally, "backs of the necks"; made them retreat ([[EXO.23.27]]; [[JOS.7.8]]).
+
+@PSA.18.42
+  note:
+    This conquest was complete.
+
+@PSA.18.43
+  note:
+    Not only does He conquer civil foes, but foreigners, who are driven from their places of refuge.
+
+@PSA.18.44
+  note:
+    submit, &c.--(compare Margin)--that is, show a forced subjection.
+
+@PSA.18.46
+  note:
+    The Lord liveth--contrasts Him with idols ([[1CO.8.4]]).
+
+@PSA.18.47
+  note:
+    avengeth me--His cause is espoused by God as His own.
+
+@PSA.18.48
+  note:
+    liftest me up--to safety and honors.
+
+@PSA.18.49
+  note:
+    Paul ([[ROM.15.9]]) quotes from this doxology to show that under the Old Testament economy, others than the Jews were regarded as subjects of that spiritual government of which David was head, and in which character his deliverances and victories were typical of the more illustrious triumphs of David's greater Son. The language of [[PSA.18.50]] justifies this view in its distinct allusion to the great promise (compare [[2SA.7.12]]). In all David's successes he saw the pledges of a fulfilment of that promise, and he mourned in all his adversities, not only in view of his personal suffering, but because he saw in them evidences of danger to the great interests which were committed to his keeping. It is in these aspects of his character that we are led properly to appreciate the importance attached to his sorrows and sufferings, his joys and successes.
+
+    Next: Psalms Chapter 19
+
+@PSA.19.2
+  note:
+    uttereth--pours forth as a stream; a perpetual testimony.
+
+@PSA.19.3
+  note:
+    Though there is no articulate speech or words, yet without these their voice is heard (compare Margin).
+
+@PSA.19.4
+  note:
+    Their line--or, "instruction"--the influence exerted by their tacit display of God's perfections. Paul ([[ROM.10.8]]), quoting from the Septuagint, uses "sound," which gives the same sense.
+
+@PSA.19.5
+  note:
+    The sun, as the most glorious heavenly body, is specially used to illustrate the sentiment; and his vigorous, cheerful, daily, and extensive course, and his reviving heat (including light), well display the wondrous wisdom of his Maker.
+
+@PSA.19.7
+  note:
+    The law is described by six names, epithets, and effects. It is a rule, God's testimony for the truth, His special and general prescription of duty, fear (as its cause) and judicial decision. It is distinct and certain, reliable, right, pure, holy, and true. Hence it revives those depressed by doubts, makes wise the unskilled ([[2TI.3.15]]), rejoices the lover of truth, strengthens the desponding ([[PSA.13.4]]; [[PSA.34.6]]), provides permanent principles of conduct, and by God's grace brings a rich reward.
+
+@PSA.19.12
+  note:
+    The clearer our view of the law, the more manifest are our sins. Still for its full effect we need divine grace to show us our faults, acquit us, restrain us from the practice, and free us from the power, of sin. Thus only can our conduct be blameless, and our words and thoughts acceptable to God.
+
+    Next: Psalms Chapter 20
+
+@PSA.20.2
+  note:
+    strengthen thee--sustain in conflict; even physical benefits may be included, as courage for war, &c., as such may proceed from a sense of divine favor, secured in the use of spiritual privileges.
+
+@PSA.20.3
+  note:
+    all thy offerings--or gifts, vegetable offerings.
+
+    accept--literally, "turn to ashes" (compare [[1KI.18.38]]).
+
+    Selah--(See on [[PSA.3.2]]).
+
+@PSA.20.4
+  note:
+    thy counsel--or plan.
+
+@PSA.20.5
+  note:
+    salvation--that wrought and experienced by him.
+
+    set up our banners-- ([[NUM.2.3]], [[NUM.2.10]]). In usual sense, or, as some render, "may we be made great."
+
+@PSA.20.6
+  note:
+    He speaks as if suddenly assured of a hearing.
+
+    his anointed--not only David personally, but as the specially appointed head of His Church.
+
+    his holy heaven--or, literally, "the heavens of His holiness," where He resides ([[PSA.2.6]]; [[PSA.11.4]]).
+
+    saving . . . hand--His power which brings salvation.
+
+@PSA.20.7
+  note:
+    remember--or cause to remember, mention thankfully ([[1SA.17.45]]; [[PSA.33.16]]).
+
+@PSA.20.8
+  note:
+    They--that is, who trust in horses, &c.
+
+    stand upright--literally, "we have straightened ourselves up from our distress and fears."
+
+@PSA.20.9
+  note:
+    let the king hear--as God's representative, delivered to deliver. Perhaps a better sense is, "LORD, save the king; hear us when we call," or pray.
+
+    Next: Psalms Chapter 21
+
+@PSA.21.2
+  note:
+    The sentiment affirmed in the first clause is reaffirmed by the negation of its opposite in the second.
+
+@PSA.21.3
+  note:
+    preventest--literally, "to meet here in good sense," or "friendship" ([[PSA.59.10]]; compare opposite, [[PSA.17.13]]).
+
+    blessings of goodness--which confer happiness.
+
+    crown of pure gold--a figure for the highest royal prosperity.
+
+@PSA.21.4
+  note:
+    (Compare [[2SA.7.13-16]]). The glory and blessedness of the king as head of his line, including Christ, as well as in being God's specially selected servant, exceeded that of all others.
+
+@PSA.21.6
+  note:
+    made him most blessed--or set him "to be blessings," as Abraham ([[GEN.12.2]]).
+
+    with thy countenance--by sight of thee ([[PSA.16.11]]), or by Thy favor expressed by the light of Thy countenance ([[NUM.6.25]]), or both.
+
+@PSA.21.7
+  note:
+    The mediate cause is the king's faith, the efficient, God's mercy.
+
+@PSA.21.8
+  note:
+    The address is now made to the king.
+
+    hand--denotes power, and
+
+    right hand--a more active and efficient degree of its exercise.
+
+    find out--reach, lay hold of, indicating success in pursuit of his enemies.
+
+@PSA.21.9
+  note:
+    The king is only God's agent.
+
+    anger--literally, "face," as appearing against them.
+
+    as a fiery oven--as in it.
+
+@PSA.21.10
+  note:
+    fruit--children ([[PSA.37.25]]; [[HOS.9.16]]).
+
+@PSA.21.11
+  note:
+    This terrible overthrow, reaching to posterity, is due to their crimes ([[EXO.20.5-6]]).
+
+@PSA.21.12
+  note:
+    turn their back--literally, "place them [as to the] shoulder."
+
+    against the face of them--The shooting against their faces would cause them to turn their backs in flight.
+
+@PSA.21.13
+  note:
+    The glory of all is ascribable to God alone.
+
+    Next: Psalms Chapter 22
+
+@PSA.22.2
+  note:
+    The long distress is evinced by--
+
+    am not silent--literally, "not silence to me," either meaning, I continually cry; or, corresponding with "thou hearest not," or answerest not, it may mean, there is no rest or quiet to me.
+
+@PSA.22.3
+  note:
+    Still he not only refrains from charging God foolishly, but evinces his confidence in God by appealing to Him.
+
+    thou art holy--or possessed of all the attributes which encourage trust, and the right object of the praises of the Church: hence the sufferer need not despair.
+
+@PSA.22.4
+  note:
+    Past experience of God's people is a ground of trust. The mention of "our fathers" does not destroy the applicability of the words as the language of our Saviour's human nature.
+
+@PSA.22.6
+  note:
+    He who was despised and rejected of His own people, as a disgrace to the nation, might well use these words of deep abasement, which express not His real, but esteemed, value.
+
+@PSA.22.7
+  note:
+    For the Jews used one of the gestures ([[MAT.27.39]]) here mentioned, when taunting Him on the cross, and ([[MAT.27.43]]) reproached Him almost in the very, language of this passage.
+
+    shoot out--or, "open."
+
+    the lip--(Compare [[PSA.35.21]]).
+
+@PSA.22.8
+  note:
+    trusted on the Lord--literally, "rolled"--that is, his burden ([[PSA.37.5]]; [[PRO.16.3]]) on the Lord. This is the language of enemies sporting with his faith in the hour of his desertion.
+
+@PSA.22.9
+  note:
+    Though ironically spoken, the exhortation to trust was well founded on his previous experience of divine aid, the special illustration of which is drawn from the period of helpless infancy.
+
+    didst make me hope--literally, "made me secure."
+
+@PSA.22.11
+  note:
+    From this statement of reasons for the appeal, he renews it, pleading his double extremity, the nearness of trouble, and the absence of a helper.
+
+@PSA.22.12
+  note:
+    His enemies, with the vigor of bulls and rapacity of lions, surround him, eagerly seeking his ruin. The force of both figures is greater without the use of any particle denoting comparison.
+
+@PSA.22.14
+  note:
+    Utter exhaustion and hopeless weakness, in these circumstances of pressing danger, are set forth by the most expressive figures; the solidity of the body is destroyed, and it becomes like water; the bones are parted; the heart, the very seat of vitality, melts like wax; all the juices of the system are dried up; the tongue can no longer perform its office, but lies parched and stiffened (compare [[GEN.49.4]]; [[2SA.14.14]]; [[PSA.58.8]]). In this, God is regarded as the ultimate source, and men as the instruments.
+
+@PSA.22.15
+  note:
+    the dust of death--of course, denotes the grave. We need not try to find the exact counterpart of each item of the description in the particulars of our Saviour's sufferings. Figurative language resembles pictures of historical scenes, presenting substantial truth, under illustrations, which, though not essential to the facts, are not inconsistent with them. Were any portion of Christ's terrible sufferings specially designed, it was doubtless that of the garden of Gethsemane.
+
+@PSA.22.16
+  note:
+    Evildoers are well described as dogs, which, in the East, herding together, wild and rapacious, are justly objects of great abhorrence. The last clause has been a subject of much discussion (involving questions as to the genuineness of the Hebrew word translated "pierce)" which cannot be made intelligible to the English reader. Though not quoted in the New Testament, the remarkable aptness of the description to the facts of the Saviour's history, together with difficulties attending any other mode of explaining the clause in the Hebrew, justify an adherence to the terms of our version and their obvious meaning.
+
+@PSA.22.17
+  note:
+    His emaciated frame, itself an item of his misery, is rendered more so as the object of delighted contemplation to his enemies. The verbs, "look" and "stare," often occur as suggestive of feelings of satisfaction (compare [[PSA.27.13]]; [[PSA.54.7]]; [[PSA.118.7]]).
+
+@PSA.22.18
+  note:
+    This literally fulfilled prediction closes the sad picture of the exposed and deserted sufferer.
+
+@PSA.22.19
+  note:
+    He now turns with unabated desire and trust to God, who, in His strength and faithfulness, is contrasted with the urgent dangers described.
+
+@PSA.22.20
+  note:
+    my soul--or self (compare [[PSA.3.2]]; [[PSA.16.10]]).
+
+    my darling--literally, "my only one," or, "solitary one," as desolate and afflicted ([[PSA.25.16]]; [[PSA.35.17]]).
+
+@PSA.22.21
+  note:
+    Deliverance pleaded in view of former help, when in the most imminent danger, from the most powerful enemy, represented by the unicorn or wild buffalo.
+
+    the lion's mouth--(Compare [[PSA.22.13]]). The lion often used as a figure representing violent enemies; the connecting of the mouth intimates their rapacity.
+
+@PSA.22.22
+  note:
+    He declares his purpose to celebrate God's gracious dealings and publish His manifested perfections ("name," [[PSA.5.11]]), &c., and forthwith he invites the pious (those who have a reverential fear of God) to unite in special praise for a deliverance, illustrating God's kind regard for the lowly, whom men neglect [[PSA.22.24]]. To hide the face (or eyes) expresses a studied neglect of one's cause, and refusal of aid or sympathy (compare [[PSA.30.7]]; [[ISA.1.15]]).
+
+@PSA.22.25
+  note:
+    My praise shall be of thee--or, perhaps better, "from thee," that is, God gives grace to praise Him. With offering praise, he further evinces his gratitude by promising the payment of his vows, in celebrating the usual festival, as provided in the law ([[DEU.12.18]]; [[DEU.16.11]]), of which the pious or humble, and they that seek the Lord (His true worshippers) shall partake abundantly, and join him in praise [[PSA.22.26]]. In the enthusiasm produced by his lively feelings, he addresses such in words, assuring them of God's perpetual favor [[PSA.22.26]]. The dying of the heart denotes death ([[1SA.25.37]]); so its living denotes life.
+
+@PSA.22.27
+  note:
+    His case illustrates God's righteous government. Beyond the existing time and people, others shall be brought to acknowledge and worship God; the fat ones, or the rich as well as the poor, the helpless who cannot keep themselves alive, shall together unite in celebrating God's delivering power, and transmit to unborn people the records of His grace.
+
+@PSA.22.30
+  note:
+    it shall be accounted to the Lord for, &c.--or, "it shall be told of the Lord to a generation." God's wonderful works shall be told from generation to generation.
+
+@PSA.22.31
+  note:
+    that he hath done this--supply "it," or "this"--that is, what the Psalm has unfolded.
+
+    Next: Psalms Chapter 23
+
+@PSA.23.2
+  note:
+    green pastures--or, "pastures of tender grass," are mentioned, not in respect to food, but as places of cool and refreshing rest.
+
+    the still waters--are, literally, "waters of "stillness," whose quiet flow invites to repose. They are contrasted with boisterous streams on the one hand, and stagnant, offensive pools on the other.
+
+@PSA.23.3
+  note:
+    To restore the soul is to revive or quicken it ([[PSA.19.7]]), or relieve it ([[LAM.1.11]], [[LAM.1.19]]).
+
+    paths of righteousness--those of safety, as directed by God, and pleasing to Him.
+
+    for his name's sake--or, regard for His perfections, pledged for His people's welfare.
+
+@PSA.23.4
+  note:
+    In the darkest and most trying hour God is near.
+
+    the valley of the shadow of death--is a ravine overhung by high precipitous cliffs, filled with dense forests, and well calculated to inspire dread to the timid, and afford a covert to beasts of prey. While expressive of any great danger or cause of terror, it does not exclude the greatest of all, to which it is most popularly applied, and which its terms suggest.
+
+    thy rod and thy staff--are symbols of a shepherd's office. By them he guides his sheep.
+
+@PSA.23.5
+  note:
+    Another figure expresses God's provided care.
+
+    a table--or, "food," anointing
+
+    oil--the symbol of gladness, and the overflowing
+
+    cup--which represents abundance--are prepared for the child of God, who may feast in spite of his enemies, confident that this favor will ever attend him. This beautiful Psalm most admirably sets before us, in its chief figure, that of a shepherd, the gentle, kind, and sure care extended to God's people, who, as a shepherd, both rules and feeds them. The closing verse shows that the blessings mentioned are spiritual.
+
+    Next: Psalms Chapter 24
+
+@PSA.24.2
+  note:
+    Poetically represents the facts of [[GEN.1.9]].
+
+@PSA.24.3
+  note:
+    The form of a question gives vivacity. Hands, tongue, and heart are organs of action, speech, and feeling, which compose character.
+
+    hill of the Lord--(compare [[PSA.2.6]], &c.). His Church--the true or invisible, as typified by the earthly sanctuary.
+
+@PSA.24.4
+  note:
+    lifted up his soul--is to set the affections ([[PSA.25.1]]) on an object; here,
+
+    vanity--or, any false thing, of which swearing falsely, or to falsehood, is a specification.
+
+@PSA.24.5
+  note:
+    righteousness--the rewards which God bestows on His people, or the grace to secure those rewards as well as the result.
+
+@PSA.24.6
+  note:
+    Jacob--By "Jacob," we may understand God's people (compare [[ISA.43.22]]; [[ISA.44.2]], &c.), corresponding to "the generation," as if he had said, "those who seek Thy face are Thy chosen people."
+
+@PSA.24.7
+  note:
+    The entrance of the ark, with the attending procession, into the holy sanctuary is pictured to us. The repetition of the terms gives emphasis.
+
+@PSA.24.10
+  note:
+    Lord of hosts--or fully, Lord God of hosts ([[HOS.12.5]]; [[AMO.4.13]]), describes God by a title indicative of supremacy over all creatures, and especially the heavenly armies ([[JOS.5.14]]; [[1KI.22.19]]). Whether, as some think, the actual enlargement of the ancient gates of Jerusalem be the basis of the figure, the effect of the whole is to impress us with a conception of the matchless majesty of God.
+
+    Next: Psalms Chapter 25
+
+@PSA.25.2
+  note:
+    not be ashamed--by disappointment of hopes of relief.
+
+@PSA.25.3
+  note:
+    The prayer generalized as to all who wait on God--that is, who expect His favor. On the other hand, the disappointment of the perfidious, who, unprovoked, have done evil, is invoked (compare [[2SA.22.9]]).
+
+@PSA.25.4
+  note:
+    On the ground of former favor, he invokes divine guidance, according to God's gracious ways of dealing and faithfulness.
+
+@PSA.25.6
+  note:
+    Confessing past and present sins, he pleads for mercy, not on palliations of sin, but on God's well-known benevolence.
+
+@PSA.25.8
+  note:
+    upright--acting according to His promise.
+
+    sinners--the general term, limited by the
+
+    meek--who are penitent.
+
+    the way--and his way--God's way of providence.
+
+@PSA.25.9
+  note:
+    in judgment--rightly.
+
+@PSA.25.10
+  note:
+    paths--similar sense--His modes of dealing (compare [[PSA.25.4]]).
+
+    mercy and truth-- ([[JOB.14.1-22]]), God's grace in promising and faithfulness in performing.
+
+@PSA.25.11
+  note:
+    God's perfections of love, mercy, goodness, and truth are manifested (his name, compare [[PSA.9.10]]) in pardoning sin, and the greatness of sin renders pardon more needed.
+
+@PSA.25.12
+  note:
+    What he asks for himself is the common lot of all the pious.
+
+@PSA.25.13
+  note:
+    inherit the earth--(compare [[MAT.5.5]]). The phrase, alluding to the promise of Canaan, expresses all the blessings included in that promise, temporal as well as spiritual.
+
+@PSA.25.14
+  note:
+    The reason of the blessing explained--the pious enjoy communion with God (compare [[PRO.3.21]], [[PRO.3.12]]), and, of course, learn His gracious terms of pardon.
+
+@PSA.25.15
+  note:
+    His trust in God is fixed.
+
+    net--is frequently used as a figure for dangers by enemies ([[PSA.9.15]]; [[PSA.10.9]]).
+
+@PSA.25.16
+  note:
+    A series of earnest appeals for aid because God had seemed to desert him (compare [[PSA.13.1]]; [[PSA.17.13]], &c.), his sins oppressed him, his enemies had enlarged his troubles and were multiplied, increasing in hate and violence ([[PSA.9.8]]; [[PSA.18.48]]).
+
+@PSA.25.20
+  note:
+    keep my soul-- ([[PSA.16.1]]).
+
+    put my trust--flee for refuge ([[PSA.2.12]]).
+
+@PSA.25.21
+  note:
+    In conscious innocence of the faults charged by his enemies, he confidently commits his cause to God. Some refer--
+
+    integrity, &c.--to God, meaning His covenant faithfulness. This sense, though good, is an unusual application of the terms.
+
+@PSA.25.22
+  note:
+    Extend these blessings to all Thy people in all their distresses.
+
+    Next: Psalms Chapter 26
+
+@PSA.26.2
+  note:
+    He asks the most careful scrutiny of his affections and thoughts ([[PSA.7.9]]), or motives.
+
+@PSA.26.3
+  note:
+    As often, the ground of prayer for present help is former favor.
+
+@PSA.26.4
+  note:
+    As exemplified by the fruits of divine grace, presented in his life, especially in his avoiding the wicked and his purposes of cleaving to God's worship.
+
+@PSA.26.6
+  note:
+    wash mine hands--expressive symbol of freedom from sinful acts (compare [[MAT.27.24]]).
+
+@PSA.26.8
+  note:
+    the habitation of thy house--where Thy house rests, as the tabernacle was not yet permanently fixed.
+
+    honour dwelleth--conveys an allusion to the Holy of Holies.
+
+@PSA.26.9
+  note:
+    Gather not, &c.--Bring me not to death.
+
+    bloody men--(compare [[PSA.5.6]]).
+
+@PSA.26.10
+  note:
+    Their whole conduct is that of violence and fraud.
+
+@PSA.26.11
+  note:
+    But, &c.--He contrasts his character and destiny with that of the wicked (compare [[PSA.26.1-2]]).
+
+@PSA.26.12
+  note:
+    even place--free from occasions of stumbling--safety in his course is denoted. Hence he will render to God his praise publicly.
+
+    Next: Psalms Chapter 27
+
+@PSA.27.2
+  note:
+    eat . . . my flesh-- ([[JOB.19.22]]; [[PSA.14.4]]). The allusion to wild beasts illustrates their rapacity.
+
+    they stumbled--"they" is emphatic; not I, but they were destroyed.
+
+@PSA.27.3
+  note:
+    In the greatest dangers.
+
+    in this--that is, then, in such extremity.
+
+@PSA.27.4
+  note:
+    The secret of his confidence is his delight in communion with God ([[PSA.16.11]]; [[PSA.23.6]]), beholding the harmony of His perfections, and seeking His favor in His temple or palace; a term applicable to the tabernacle (compare [[PSA.5.7]]). There he is safe ([[PSA.31.21]]; [[PSA.61.5]]). The figure is changed in the last clause, but the sentiment is the same.
+
+@PSA.27.6
+  note:
+    head be lifted up--I shall be placed beyond the reach of my enemies. Hence he avows his purpose of rendering joyful thank offerings.
+
+@PSA.27.7
+  note:
+    Still pressing need extorts prayer for help.
+
+    cry with my voice--denotes earnestness. Other things equal, Christians in earnest pray audibly, even in secret.
+
+@PSA.27.8
+  note:
+    The meaning is clear, though the construction in a literal translation is obscure. The English Version supplies the implied clause. To seek God's face is to seek His favor ([[PSA.105.4]]).
+
+@PSA.27.9
+  note:
+    Hide not, &c.-- ([[PSA.4.6]]; [[PSA.22.24]]). Against rejection he pleads former mercy and love.
+
+@PSA.27.10
+  note:
+    In the extremity of earthly destitution ([[PSA.31.11]]; [[PSA.38.11]]), God provides (compare [[MAT.25.35]]).
+
+@PSA.27.11
+  note:
+    thy way--of providence.
+
+    a plain path-- ([[PSA.26.12]]).
+
+    enemies--literally, "watchers for my fall" ([[PSA.5.8]]).
+
+@PSA.27.12
+  note:
+    will--literally, "soul," "desire" ([[PSA.35.25]]).
+
+    enemies--literally, "oppressors." Falsehood aids cruelty against him.
+
+    breathe out--as being filled with it ([[ACT.9.1]]).
+
+@PSA.27.13
+  note:
+    The strong emotion is indicated by the incomplete sentence, for which the English Version supplies a proper clause; or, omitting that, and rendering, "yet I believed," &c., the contrast of his faith and his danger is expressed.
+
+    to see--is to experience ([[PSA.22.17]]).
+
+@PSA.27.14
+  note:
+    Wait, &c.--in confident expectation. The last clause is, literally, "and wait," &c., as if expecting new measures of help.
+
+    Next: Psalms Chapter 28
+
+@PSA.28.2
+  note:
+    lift up my hands--a gesture of prayer ([[PSA.63.4]]; [[PSA.141.2]]).
+
+    oracle--place of speaking ([[EXO.25.22]]; [[NUM.7.89]]), where God answered His people (compare [[PSA.5.7]]).
+
+@PSA.28.3
+  note:
+    Draw me not away--implies punishment as well as death (compare [[PSA.26.9]]). Hypocrisy is the special wickedness mentioned.
+
+@PSA.28.4
+  note:
+    The imprecation is justified in [[PSA.28.5]]. The force of the passage is greatly enhanced by the accumulation of terms describing their sin.
+
+    endeavours--points out their deliberate sinfulness.
+
+@PSA.28.5
+  note:
+    Disregard of God's judgments brings a righteous punishment.
+
+    destroy . . . build . . . up--The positive strengthened by the negative form.
+
+@PSA.28.6
+  note:
+    supplications--or, "cries for mercy."
+
+@PSA.28.7
+  note:
+    The repetition of "heart" denotes his sincerity.
+
+@PSA.28.8
+  note:
+    The distinction made between the people.
+
+    their strength--and the anointed--may indicate Absalom's rebellion as the occasion.
+
+@PSA.28.9
+  note:
+    The special prayer for the people sustains this view.
+
+    feed them--as a shepherd ([[PSA.23.1]], &c.).
+
+    Next: Psalms Chapter 29
+
+@PSA.29.2
+  note:
+    name--as ([[PSA.5.11]]; [[PSA.8.1]]).
+
+    beauty of holiness--the loveliness of a spiritual worship, of which the perceptible beauty of the sanctuary worship was but a type.
+
+@PSA.29.3
+  note:
+    The voice of the Lord--audible exhibition of His power in the tempest, of which thunder is a specimen, but not the uniform or sole example.
+
+    the waters--the clouds or vapors ([[PSA.18.11]]; [[JER.10.13]]).
+
+@PSA.29.4
+  note:
+    powerful . . . majesty--literally, "in power, in majesty."
+
+@PSA.29.5
+  note:
+    The tall and large cedars, especially of Lebanon, are shivered, utterly broken. The waving of the mountain forests before the wind is expressed by the figure of skipping or leaping.
+
+@PSA.29.7
+  note:
+    divideth--literally, "hews off." The lightning, like flakes and splinters hewed from stone or wood, flies through the air.
+
+@PSA.29.8
+  note:
+    the wilderness--especially Kadesh, south of Judea, is selected as another scene of this display of divine power, as a vast and desolate region impresses the mind, like mountains, with images of grandeur.
+
+@PSA.29.9
+  note:
+    Terror-stricken animals and denuded forests close the illustration. In view of this scene of awful sublimity, God's worshippers respond to the call of [[PSA.29.2]], and speak or cry, "Glory!" By "temple," or "palace" (God's residence, [[PSA.5.7]]), may here be meant heaven, or the whole frame of nature, as the angels are called on for praise.
+
+@PSA.29.10
+  note:
+    Over this terrible raging of the elements God is enthroned, directing and restraining by sovereign power; and hence the comfort of His people. "This awful God is ours, our Father and our Love."
+
+    Next: Psalms Chapter 30
+
+@PSA.30.2
+  note:
+    healed me--Affliction is often described as disease ([[PSA.6.2]]; [[PSA.41.4]]; [[PSA.107.20]]), and so relief by healing.
+
+@PSA.30.3
+  note:
+    The terms describe extreme danger.
+
+    soul--or, "myself."
+
+    grave--literally, "hell," as in [[PSA.16.10]].
+
+    hast kept me . . . pit--quickened or revived me from the state of dying (compare [[PSA.28.1]]).
+
+@PSA.30.4
+  note:
+    remembrance--the thing remembered or memorial.
+
+    holiness--as the sum of God's perfections (compare [[PSA.22.3]]), used as name ([[EXO.3.15]]; [[PSA.135.13]]).
+
+@PSA.30.5
+  note:
+    Relatively, the longest experience of divine anger by the pious is momentary. These precious words have consoled millions.
+
+@PSA.30.6
+  note:
+    What particular prosperity is meant we do not know; perhaps his accession to the throne. In his self-complacent elation he was checked by God's hiding His face (compare [[PSA.22.24]]; [[PSA.27.9]]).
+
+@PSA.30.7
+  note:
+    troubled--confounded with fear ([[PSA.2.5]]).
+
+@PSA.30.8
+  note:
+    As in [[PSA.6.5]]; [[PSA.88.10]]; [[ISA.38.18]], the appeal for mercy is based on the destruction of his agency in praising God here, which death would produce. The terms expressing relief are poetical, and not to be pressed, though "dancing" is the translation of a word which means a lute, whose cheerful notes are contrasted with mourning, or ([[AMO.5.16]]) wailing.
+
+@PSA.30.11
+  note:
+    sackcloth--was used, even by kings, in distress ([[1CH.21.16]]; [[ISA.37.1]]) but "gladness," used for a garment, shows the language to be figurative.
+
+@PSA.30.12
+  note:
+    Though "my" is supplied before "glory" it is better as in [[PSA.16.9]], to receive it as used for tongue, the organ of praise. The ultimate end of God's mercies to us is our praise to Him.
+
+    Next: Psalms Chapter 31
+
+@PSA.31.2
+  note:
+    He seeks help in God's righteous government ([[PSA.5.8]]), and begs for an attentive hearing, and speedy and effectual aid. With no other help and no claim of merit, he relies solely on God's regard to His own perfections for a safe guidance and release from the snares of his enemies. On the terms "rock," &c., (compare [[PSA.17.2]]; [[PSA.18.2]], [[PSA.18.50]]; [[PSA.20.6]]; [[PSA.23.3]]; [[PSA.25.21]]).
+
+@PSA.31.5
+  note:
+    commit my spirit--my life, or myself. Our Saviour used the words on the Cross [[LUK.23.46]], not as prophetical, but, as many pious men have done, as expressive of His unshaken confidence in God. The Psalmist rests on God's faithfulness to His promises to His people, and hence avows himself one of them, detesting all who revere objects of idolatry (compare [[DEU.32.21]]; [[1CO.8.4]]).
+
+@PSA.31.7
+  note:
+    hast known my soul, &c.--had regard to me in trouble.
+
+@PSA.31.8
+  note:
+    shut me up . . . enemy--abandon to ([[1SA.23.11]]).
+
+    large room--place of safety (compare [[PSA.18.19]]).
+
+@PSA.31.9
+  note:
+    mine eye, &c.--denotes extreme weakness (compare [[PSA.6.7]]).
+
+    grief--mingled sorrow and indignation ([[PSA.6.7]]).
+
+    soul and . . . belly--the whole person.
+
+@PSA.31.10
+  note:
+    Though the effects ascribed to grief are not mere figures of speech--
+
+    spent . . . consumed--must be taken in the modified sense of wasted and decayed.
+
+    iniquity--or, suffering by it (see on [[PSA.40.12]]).
+
+@PSA.31.11
+  note:
+    among--or, literally, "from," or, "by" my enemies. The latter clauses describe the progress of his disgrace to the lowest degree, till,
+
+@PSA.31.12
+  note:
+    he is forgotten as one dead, and contemned as a useless broken vessel.
+
+@PSA.31.13
+  note:
+    For--introduces further reasons for his prayer, the unjust, deliberate, and murderous purposes of his foes.
+
+@PSA.31.14
+  note:
+    In his profession of trust he includes the terms of the prayer expressing it.
+
+@PSA.31.15
+  note:
+    times--course of life.
+
+    deliver . . . hand--opposed to "shut me up," &c., of [[PSA.31.8]].
+
+@PSA.31.16
+  note:
+    Make . . . shine--(Compare [[NUM.6.25]]; [[PSA.4.6]]). Deprecating from himself, he imprecates on the wicked God's displeasure, and prays that their virulent persecution of him may be stopped.
+
+@PSA.31.19
+  note:
+    God displays openly His purposed goodness to His people.
+
+@PSA.31.20
+  note:
+    the secret of thy presence--or, covering of Thy countenance; the protection He thus affords; compare [[PSA.27.5]] for a similar figure; "dwelling" used there for "presence" here. The idea of security further presented by the figure of a tent and a fortified city [[PSA.31.21]].
+
+@PSA.31.22
+  note:
+    For I said--literally, "And I said," in an adversative sense. I, thus favored, was despondent.
+
+    in my haste--in my terror.
+
+    cut off . . . eyes--from all the protection of Thy presence.
+
+@PSA.31.23
+  note:
+    the Lord . . . proud doer--literally, "the Lord is keeping faith," that is, with His people, and is repaying, &c. Then let none despair, but take courage; their hopes shall not be in vain.
+
+    Next: Psalms Chapter 32
+
+@PSA.32.2
+  note:
+    imputeth--charge to him, and treat him accordingly.
+
+    no guile--or, deceit, no false estimate of himself, nor insincerity before God (compare [[ROM.8.1]]).
+
+@PSA.32.3
+  note:
+    A vivid description of felt, but unacknowledged, sin.
+
+    When--literally, "for," as in [[PSA.32.4]].
+
+@PSA.32.4
+  note:
+    thy hand--of God, or power in distressing him ([[PSA.38.2]]).
+
+    moisture--vital juices of the body, the parching heat of which expresses the anguish of the soul. On the other figures, compare [[PSA.6.2]], [[PSA.6.7]]; [[PSA.31.9-11]]. If composed on the occasion of the fifty-first Psalm, this distress may have been protracted for several months.
+
+@PSA.32.5
+  note:
+    A prompt fulfilment of the purposed confession is followed by a prompt forgiveness.
+
+@PSA.32.6
+  note:
+    For this--that is, my happy experience.
+
+    godly--pious in the sense of [[PSA.4.3]].
+
+    a time-- ([[ISA.55.6]]); when God's Spirit inclines us to seek pardon, He is ready to forgive.
+
+    floods, &c.--denotes great danger ([[PSA.18.17]]; [[PSA.66.12]]).
+
+@PSA.32.7
+  note:
+    His experience illustrates the statement of [[PSA.32.6]].
+
+@PSA.32.8
+  note:
+    Whether, as most likely, the language of David (compare [[PSA.51.13]]), or that of God, this is a promise of divine guidance.
+
+    I will . . . mine eye--or, My eye shall be on thee, watching and directing thy way.
+
+@PSA.32.9
+  note:
+    The latter clause, more literally, "in that they come not near thee"; that is, because they will not come, &c., unless forced by bit and bridle.
+
+@PSA.32.10
+  note:
+    The sorrows of the impenitent contrasted with the peace and safety secured by God's mercy.
+
+@PSA.32.11
+  note:
+    The righteous and upright, or those conforming to the divine teaching for securing the divine blessing, may well rejoice with shouting.
+
+    Next: Psalms Chapter 33
+
+@PSA.33.3
+  note:
+    a new song--fresh, adapted to the occasion ([[PSA.40.3]]; [[PSA.96.1]]).
+
+    play skilfully--(Compare [[1SA.16.17]]).
+
+@PSA.33.4
+  note:
+    Reasons for praise: first, God's truth, faithfulness, and mercy, generally; then, His creative power which all must honor.
+
+@PSA.33.6
+  note:
+    In "word" and "breath"--or, "spirit," there may be an allusion to the Son ([[JHN.1.1]]) and Holy Spirit.
+
+@PSA.33.9
+  note:
+    he spake--literally, "said."
+
+    it was--The addition of "done" weakens the sense (compare [[GEN.1.3-10]]).
+
+@PSA.33.10
+  note:
+    In God's providence He thwarts men's purposes and executes His own.
+
+    heathen--literally, "nations."
+
+@PSA.33.12
+  note:
+    The inference from the foregoing in [[PSA.33.12]] is illustrated by God's special providence, underlying which is His minute knowledge of all men.
+
+@PSA.33.13
+  note:
+    looketh--intently ([[ISA.14.16]]).
+
+@PSA.33.15
+  note:
+    fashioneth--or, "forms," and hence knows and controls ([[PRO.21.1]]).
+
+    alike--without exception.
+
+    considereth--or, "understands"; God knows men's motives.
+
+@PSA.33.16
+  note:
+    Men's usual reliances in their greatest exigencies are, in themselves, useless.
+
+@PSA.33.17
+  note:
+    On the war horse (compare [[JOB.39.19-25]]).
+
+    a vain thing--a lie, which deceives us.
+
+@PSA.33.18
+  note:
+    Contrasted is God's guidance and power to save from the greatest earthly evil and its most painful precursor, and hence from all.
+
+@PSA.33.20
+  note:
+    waiteth--in earnest expectation.
+
+@PSA.33.21
+  note:
+    his holy name--(Compare [[PSA.5.12]]; [[PSA.22.22]]; [[PSA.30.4]]). Our faith measures mercy ([[MAT.9.29]]); and if of grace, it is no more of debt ([[ROM.11.6]]).
+
+    Next: Psalms Chapter 34
+
+@PSA.34.2
+  note:
+    make her boast--"glory" ([[PSA.105.3]]; compare [[GAL.6.14]]).
+
+    humble--"the pious," as in [[PSA.9.12]]; [[PSA.25.9]].
+
+@PSA.34.3
+  note:
+    magnify the Lord--ascribe greatness to Him, an act of praise.
+
+    together--"alike" ([[PSA.33.15]]), or, equally, without exception.
+
+@PSA.34.4
+  note:
+    delivered . . . fears--as well as actual evil ([[PSA.64.1]]).
+
+@PSA.34.5
+  note:
+    God's favor to the pious generally, and to himself specially, is celebrated.
+
+    looked--with desire for help.
+
+    lightened--or, "brightened," expressing joy, opposed to the downcast features of those who are ashamed or disappointed ([[PSA.25.2-3]]).
+
+@PSA.34.6
+  note:
+    This poor man--literally, "humble," himself as a specimen of such.
+
+@PSA.34.7
+  note:
+    angel--of the covenant ([[ISA.63.9]]), of whom as a leader of God's host ([[JOS.5.14]]; [[1KI.22.19]]), the phrase--
+
+    encampeth, &c.--is appropriate; or, "angel" used collectively for angels ([[HEB.1.14]]).
+
+@PSA.34.8
+  note:
+    taste and see--try and experience.
+
+@PSA.34.9
+  note:
+    that fear him--who are pious--fear and love ([[PRO.1.7]]; [[PRO.9.10]]).
+
+    saints--consecrated to His service ([[ISA.40.31]]).
+
+@PSA.34.10
+  note:
+    not want any good--"good" is emphatic; they may be afflicted (compare [[PSA.34.10]]); but this may be a good ([[2CO.4.17-18]]; [[HEB.12.10-11]]).
+
+@PSA.34.11
+  note:
+    children--subjects of instruction ([[PRO.1.8]], [[PRO.1.10]]).
+
+@PSA.34.12
+  note:
+    What man--Whoever desires the blessings of piety, let him attend.
+
+@PSA.34.13
+  note:
+    Sins of thought included in those of speech ([[LUK.6.45]]), avoiding evil and doing good in our relations to men are based on a right relation to God.
+
+@PSA.34.15
+  note:
+    eyes of the Lord are upon-- ([[PSA.32.8]]; [[PSA.33.18]]).
+
+@PSA.34.16
+  note:
+    face . . . against--opposed to them ([[LEV.17.10]]; [[LEV.20.3]]).
+
+    cut off the remembrance--utterly destroy ([[PSA.109.13]]).
+
+@PSA.34.17
+  note:
+    Humble penitents are objects of God's special tender regard ([[PSA.51.19]]; [[ISA.57.15]]).
+
+@PSA.34.20
+  note:
+    bones--framework of the body.
+
+@PSA.34.21
+  note:
+    Contrast in the destiny of righteous and wicked; the former shall be delivered and never come into condemnation ([[JHN.5.24]]; [[ROM.8.1]]); the latter are left under condemnation and desolate.
+
+    Next: Psalms Chapter 35
+
+@PSA.35.3
+  note:
+    fight against--literally, "devour my devourers."
+
+    stop the way against--literally, "shut up" (the way), to meet or oppose, &c.
+
+    I . . . thy salvation--who saves thee.
+
+@PSA.35.4
+  note:
+    (Compare [[PSA.9.17]]).
+
+    devise my hurt--purpose for evil to me.
+
+@PSA.35.5
+  note:
+    (Compare [[PSA.1.4]]) --a terrible fate; driven by wind on a slippery path in darkness, and hotly pursued by supernatural violence ([[2SA.24.16]]; [[ACT.12.23]]).
+
+@PSA.35.7
+  note:
+    net in a pit--or, "pit of their net"--or, "net-pit," as "holy hill" for "hill of holiness" ([[PSA.2.6]]); a figure from hunting ([[PSA.7.15]]). Their imprecations on impenitent rebels against God need no vindication; His justice and wrath are for such; His mercy for penitents. Compare [[PSA.7.16]]; [[PSA.11.5]], on the peculiar fate of the wicked here noticed.
+
+@PSA.35.10
+  note:
+    All my bones--every part.
+
+    him that spoileth him--(Compare [[PSA.10.2]]).
+
+@PSA.35.11
+  note:
+    False witnesses--literally, "Witnesses of injustice and cruelty" (compare [[PSA.11.5]]; [[PSA.25.19]]).
+
+@PSA.35.12
+  note:
+    Though they rendered evil for good, he showed a tender sympathy in their affliction.
+
+    spoiling--literally, "bereavement." The usual modes of showing grief are made, as figures, to express his sorrow.
+
+@PSA.35.13
+  note:
+    prayer . . . bosom--may denote either the posture--the head bowed--(compare [[1KI.18.42]]) --or, that the prayer was in secret. Some think there is a reference to the result--the prayer would benefit him if not them.
+
+@PSA.35.14
+  note:
+    behaved--literally, "went on"--denoting his habit.
+
+    heavily--or, "squalidly," his sorrowing occasioning neglect of his person. Altogether, his grief was that of one for a dearly loved relative.
+
+@PSA.35.15
+  note:
+    On the contrary, they rejoiced in his affliction. Halting, or, "lameness," as in [[PSA.38.17]] for any distress.
+
+    abjects--either as cripples (compare [[2SA.4.4]]), contemptible; or, degraded persons, such as had been beaten (compare [[JOB.30.1-8]]).
+
+    I knew it not--either the persons, or, reasons of such conduct.
+
+    tear me, and ceased not--literally, "were not silent"--showing that the tearing meant slandering.
+
+@PSA.35.16
+  note:
+    mockers--who were hired to make sport at feasts ([[PRO.28.21]]).
+
+@PSA.35.17
+  note:
+    darling--(Compare [[PSA.22.20-21]]).
+
+@PSA.35.18
+  note:
+    (Compare [[PSA.22.22]]).
+
+@PSA.35.19
+  note:
+    enemies wrongfully--by false and slanderous imputations.
+
+    wink with the eye--an insulting gesture ([[PRO.6.13]]).
+
+    without a cause--manifests more malice than having a wrong cause.
+
+@PSA.35.20
+  note:
+    deceitful matters--or, "words of deceit."
+
+    quiet in the land--the pious lovers of peace.
+
+@PSA.35.21
+  note:
+    On the gesture compare [[PSA.22.7]]; and on the expressions of malicious triumph, compare [[PSA.10.13]]; [[PSA.28.3]].
+
+@PSA.35.23
+  note:
+    (Compare [[PSA.7.6]]; [[PSA.26.1]]; [[2TH.1.6]]). God's righteous government is the hope of the pious and terror of the wicked.
+
+@PSA.35.25
+  note:
+    swallowed him up--utterly destroyed him ([[PSA.21.9]]; [[LAM.2.16]]).
+
+@PSA.35.26
+  note:
+    clothed--covered wholly ([[JOB.8.22]]).
+
+@PSA.35.27
+  note:
+    favour . . . cause--delight in it, as vindicated by Thee.
+
+    Let the Lord, &c.--Let Him be greatly praised for His care of the just.
+
+@PSA.35.28
+  note:
+    In this praise of God's equitable government ([[PSA.5.8]]) the writer promises ever to engage.
+
+    Next: Psalms Chapter 36
+
+@PSA.36.2
+  note:
+    This reflection detailed.
+
+    until his iniquity--literally, "for finding his iniquity for hating"; that is, he persuades himself God will not so find it--"for hating" involving the idea of punishing. Hence his words of iniquity and deceit, and his bold rejection of all right principles of conduct. The climax is that he deliberately adopts and patronizes evil. The negative forms affirm more emphatically their contraries.
+
+@PSA.36.5
+  note:
+    mercy . . . and . . . faithfulness--as mercy and truth ([[PSA.25.10]]).
+
+@PSA.36.6
+  note:
+    righteousness [and] judgments--qualities of a good government ([[PSA.5.8]]; [[PSA.31.1]]). These all are set forth, by the figures used, as unbounded.
+
+@PSA.36.7
+  note:
+    shadow of thy wings--(Compare [[DEU.32.11]]; [[PSA.91.1]]).
+
+@PSA.36.8
+  note:
+    fatness--richness.
+
+    thy house--residence--for the privileges and blessings of communion with God ([[PSA.23.6]]; [[PSA.27.4]]).
+
+    river of thy pleasures--plenteous supply; may allude to Eden.
+
+@PSA.36.9
+  note:
+    Light is an emblem of all blessings, given of God as a means to gain more.
+
+@PSA.36.10
+  note:
+    that know thee--right knowledge of God is the source of right affections and conduct.
+
+@PSA.36.11
+  note:
+    foot of . . . hand . . . wicked--all kinds of violent dealing.
+
+@PSA.36.12
+  note:
+    There--in the acting of violence, they are overthrown. A signal defeat.
+
+    Next: Psalms Chapter 37
+
+@PSA.37.3
+  note:
+    Trust--sure of safety.
+
+    shalt thou dwell--or, "dwell thou"; repose quietly.
+
+    verily . . . fed--or, "feed on truth," God's promise ([[PSA.36.5]]; compare [[HOS.12.1]]).
+
+@PSA.37.4
+  note:
+    desires-- ([[PSA.20.5]]; [[PSA.21.2]]), what is lawful and right, really good ([[PSA.84.11]]).
+
+@PSA.37.5
+  note:
+    Commit thy way-- ([[PRO.16.3]]). Works--what you have to do and cannot set forth as a burden.
+
+    trust . . . in him--literally, "on Him." He will do what you cannot (compare [[PSA.22.8]]; [[PSA.31.6]]). He will not suffer your character to remain under suspicion.
+
+@PSA.37.7
+  note:
+    Rest in--literally, "Be silent to the Lord."
+
+    and wait--Be submissive--avoid petulance and murmurings, anger and rash doing.
+
+@PSA.37.9
+  note:
+    Two reasons: The prosperity of the wicked is short; and the pious, by humble trust, will secure all covenant blessing, denoted here by "inherit the earth" (compare [[PSA.25.13]]).
+
+@PSA.37.10
+  note:
+    shall not be--literally, "is not"--is not to be found.
+
+@PSA.37.11
+  note:
+    peace--includes prosperity.
+
+@PSA.37.12
+  note:
+    gnasheth . . . teeth--in beastly rage.
+
+@PSA.37.13
+  note:
+    (Compare [[PSA.2.4]]).
+
+    seeth--knows certainly.
+
+    his day--of punishment, long delayed, shall yet come ([[HEB.10.37]]).
+
+@PSA.37.14
+  note:
+    sword, and . . . bow--for any instruments of violence.
+
+    slay--literally, "slaughter" ([[1SA.25.11]]).
+
+    poor and needy--God's people ([[PSA.10.17]]; [[PSA.12.5]]). The punishment of the wicked as drawn on themselves--often mentioned (compare [[PSA.7.15-16]]; [[PSA.35.8]]).
+
+@PSA.37.16
+  note:
+    riches--literally, "noise and tumult," as incidental to much wealth (compare [[PSA.39.6]]). Thus the contrast with the "little" of one man is more vivid.
+
+@PSA.37.17
+  note:
+    Even the members of the body needed to hold weapons are destroyed.
+
+@PSA.37.18
+  note:
+    God, who knows His people's changes, provides against evil and supplies all their need.
+
+@PSA.37.20
+  note:
+    While the wicked, however mighty, are destroyed, and that utterly, as smoke which vanishes and leaves no trace.
+
+@PSA.37.21
+  note:
+    payeth not--not able; having grown poor (compare [[DEU.15.7]]). Ability of the one and inability of the other do not exclude moral dispositions. God's blessing or cursing makes the difference.
+
+@PSA.37.22
+  note:
+    cut off--opposed to "inherit the earth" (compare [[LEV.7.20-21]]).
+
+@PSA.37.23
+  note:
+    steps--way, or, "course of life"; as ordered by God, failures will not be permanent.
+
+@PSA.37.26
+  note:
+    his seed is blessed--literally, "for a blessing" ([[GEN.12.2]]; [[PSA.21.6]]). This position is still true as the rule of God's economy ([[1TI.4.8]]; [[1TI.6.6]]).
+
+@PSA.37.27
+  note:
+    The exhortation is sustained by the assurance of God's essential rectitude in that providential government which provides perpetual blessings for the good, and perpetual misery for the wicked.
+
+@PSA.37.30
+  note:
+    The righteous described as to the elements of character, thought, word, and action.
+
+@PSA.37.31
+  note:
+    steps--or, "goings"--for conduct which is unwavering ([[PSA.18.36]]).
+
+@PSA.37.32
+  note:
+    The devices of the wicked against the good fail because God acquits them.
+
+@PSA.37.34
+  note:
+    On the contrary, the good are not only blessed, but made to see the ruin of their foes.
+
+@PSA.37.35
+  note:
+    of which a picture is given, under the figure of a flourishing tree (compare Margin), which soon withers.
+
+@PSA.37.36
+  note:
+    he was not--(Compare [[PSA.37.10]]).
+
+@PSA.37.37
+  note:
+    By "the end" is meant reward ([[PRO.23.18]]; [[PRO.24.14]]), or expectation of success, as in [[PSA.37.38]], which describes the end of the wicked in contrast, and that is cut off (compare [[PSA.73.17]]).
+
+@PSA.37.38
+  note:
+    together--at once; entirely ([[PSA.4.8]]).
+
+@PSA.37.39
+  note:
+    strength-- ([[PSA.27.1]]; [[PSA.28.8]]).
+
+    trouble--straits ([[PSA.9.9]]; [[PSA.10.1]]). In trust and quietness is the salvation of the pious from all foes and all their devices.
+
+    Next: Psalms Chapter 38
+
+@PSA.38.2
+  note:
+    arrows . . . and thy hand--the sharp and heavy afflictions he suffered ([[DEU.32.23]]).
+
+@PSA.38.4
+  note:
+    iniquities--afflictions in punishment of sin ([[2SA.16.12]]; [[PSA.31.10]]; [[PSA.40.12]]).
+
+    gone over mine head--as a flood.
+
+@PSA.38.5
+  note:
+    The loathsomeness, corruption, and wasting torture of severe physical disease set forth his mental anguish [[PSA.38.6]]. It is possible some bodily disease was connected. The
+
+    loins are the seat of strength. His exhaustion left him only the power to groan [[PSA.38.9]].
+
+@PSA.38.9
+  note:
+    That God can hear ([[ROM.8.26]]).
+
+@PSA.38.10
+  note:
+    My heart panteth--as if barely surviving.
+
+    light . . . from me--utter exhaustion ([[PSA.6.7]]; [[PSA.13.3]]).
+
+@PSA.38.11
+  note:
+    Friends desert, but foes increase in malignity.
+
+@PSA.38.12
+  note:
+    seek after my life-- ([[1SA.20.1]]; [[1SA.22.23]]).
+
+@PSA.38.13
+  note:
+    He patiently submits, uttering no reproaches or replies ([[JHN.19.9]]) to their insulting speeches;
+
+@PSA.38.15
+  note:
+    for he is confident the
+
+    Lord--literally, "Sovereign" (to whom he was a servant), would answer his prayer ([[PSA.3.4]]; [[PSA.4.1]]), and not permit their triumph in his partial halting, of which he was in danger.
+
+@PSA.38.18
+  note:
+    Consciousness of sin makes suffering pungent, and suffering, rightly received, leads to confession.
+
+@PSA.38.19
+  note:
+    Still, while humbled before God, he is the victim of deadly enemies, full of malice and treachery.
+
+    enemies are lively--literally, "of life," who would take my life, that is, deadly.
+
+@PSA.38.21
+  note:
+    (Compare [[PSA.22.19]]; [[PSA.35.3]]). All terms of frequent use. In this Psalm the language is generally susceptible of application to Christ as a sufferer, David, as such, typifying Him. This does not require us to apply the confessions of sin, but only the pains or penalties which He bore for us.
+
+    Next: Psalms Chapter 39
+
+@PSA.39.2
+  note:
+    even from good-- ([[GEN.31.24]]), everything.
+
+@PSA.39.3
+  note:
+    His emotions, as a smothered flame, burst forth.
+
+@PSA.39.4
+  note:
+    Some take these words as those of fretting, but they are not essentially such. The tinge of discontent arises from the character of his suppressed emotions. But, addressing God, they are softened and subdued.
+
+    make me to know mine end--experimentally appreciate.
+
+    how frail I am--literally, "when I shall cease."
+
+@PSA.39.5
+  note:
+    His prayer is answered in his obtaining an impressive view of the vanity of the life of all men, and their transient state. Their pomp is a mere image, and their wealth is gathered they know not for whom.
+
+@PSA.39.7
+  note:
+    The interrogation makes the implied negative stronger. Though this world offers nothing to our expectation, God is worthy of all confidence.
+
+@PSA.39.8
+  note:
+    Patiently submissive, he prays for the removal of his chastisement, and that he may not be a reproach.
+
+@PSA.39.11
+  note:
+    From his own case, he argues to that of all, that the destruction of man's enjoyments is ascribable to sin.
+
+@PSA.39.12
+  note:
+    Consonant with the tenor of the Psalm, he prays for God's compassionate regard to him as a stranger here; and that, as such was the condition of his fathers, so, like them, he may be cheered instead of being bound under wrath and chastened in displeasure.
+
+    Next: Psalms Chapter 40
+
+@PSA.40.3
+  note:
+    a new song--(See on [[PSA.33.3]]).
+
+    fear, and . . . trust--revere with love and faith.
+
+@PSA.40.4
+  note:
+    Blessed-- ([[PSA.1.1]]; [[PSA.2.12]]).
+
+    respecteth--literally, "turns towards," as an object of confidence.
+
+    turn aside--from true God and His law to falsehood in worship and conduct.
+
+@PSA.40.5
+  note:
+    be reckoned up in order--(compare [[PSA.5.3]]; [[PSA.33.14]]; [[ISA.44.7]]), too many to be set forth regularly. This is but one instance of many. The use of the plural accords with the union of Christ and His people. In suffering and triumph, they are one with Him.
+
+@PSA.40.6
+  note:
+    In Paul's view this passage has more meaning than the mere expression of grateful devotion to God's service. He represents Christ as declaring that the sacrifices, whether vegetable or animal, general or special expiatory offerings, would not avail to meet the demands of God's law, and that He had come to render the required satisfaction, which he states was effected by "the offering of the body of Christ" [[HEB.10.10]], for that is the "will of God" which Christ came to fulfil or do, in order to effect man's redemption. We thus see that the contrast to the unsatisfactory character assigned the Old Testament offerings in [[PSA.40.6]] is found in the compliance with God's law (compare [[PSA.40.7-8]]). Of course, as Paul and other New Testament writers explain Christ's work, it consisted in more than being made under the law or obeying its precepts. It required an "obedience unto death" [[PHP.2.8]], and that is the compliance here chiefly intended, and which makes the contrast with [[PSA.40.6]] clear.
+
+    mine ears hast thou opened--Whether allusion is made to the custom of boring a servant's ear, in token of voluntary and perpetual enslavement ([[EXO.21.6]]), or that the opening of the ear, as in [[ISA.48.8]]; [[ISA.50.5]] (though by a different word in Hebrew) denotes obedience by the common figure of hearing for obeying, it is evident that the clause is designed to express a devotion to God's will as avowed more fully in [[PSA.40.8]], and already explained. Paul, however, uses the words, "a body hast thou prepared me" [[HEB.10.5]], which are found in the Septuagint in the place of the words, "mine ears hast thou opened." He does not lay any stress on this clause, and his argument is complete without it. It is, perhaps, to be regarded rather as an interpretation or free translation by the Septuagint, than either an addition or attempt at verbal translation. The Septuagint translators may have had reference to Christ's vicarious sufferings as taught in other Scriptures, as in [[ISA.53.4-11]]; at all events, the sense is substantially the same, as a body was essential to the required obedience (compare [[ROM.7.4]]; [[1PE.2.24]]).
+
+@PSA.40.7
+  note:
+    Then--in such case, without necessarily referring to order of time.
+
+    Lo, I come--I am prepared to do, &c.
+
+    in the volume of the book--roll of the book. Such rolls, resembling maps, are still used in the synagogues.
+
+    written of me--or on me, prescribed to me ([[2KI.22.13]]). The first is the sense adopted by Paul. In either case, the Pentateuch, or law of Moses, is meant, and while it contains much respecting Christ directly, as [[GEN.3.15]]; [[GEN.49.10]]; [[DEU.18.15]], and, indirectly, in the Levitical ritual, there is nowhere any allusion to David.
+
+@PSA.40.9
+  note:
+    I have preached--literally, "announced good tidings." Christ's prophetical office is taught. He "preached" the great truths of God's government of sinners.
+
+@PSA.40.11
+  note:
+    may be rendered as an assertion, that God will not withhold ([[PSA.16.1]]).
+
+@PSA.40.12
+  note:
+    evils--inflicted by others.
+
+    iniquities--or penal afflictions, and sometimes calamities in the wide sense. This meaning of the word is very common ([[PSA.31.11]]; [[PSA.38.4]]; compare [[GEN.4.13]], Cain's punishment; [[GEN.19.15]], that of Sodom; [[1SA.28.10]], of the witch of En-dor; also [[2SA.16.12]]; [[JOB.19.29]]; [[ISA.5.18]]; [[ISA.53.11]]). This meaning of the word is also favored by the clause, "taken hold of me," which follows, which can be said appropriately of sufferings, but not of sins (compare [[JOB.27.20]]; [[PSA.69.24]]). Thus, the difficulties in referring this Psalm to Christ, arising from the usual reading of this verse, are removed. Of the terrible afflictions, or sufferings, alluded to and endured for us, compare [[LUK.22.39-44]], and the narrative of the scenes of Calvary.
+
+    my heart faileth me-- ([[MAT.26.38]]), "My soul is exceeding sorrowful, even unto death."
+
+    cannot look up--literally, "I cannot see," not denoting the depression of conscious guilt, as [[LUK.18.13]], but exhaustion from suffering, as dimness of eyes (compare [[PSA.6.7]]; [[PSA.13.3]]; [[PSA.38.10]]). The whole context thus sustains the sense assigned to iniquities.
+
+@PSA.40.13
+  note:
+    (Compare [[PSA.22.19]]).
+
+@PSA.40.14
+  note:
+    The language is not necessarily imprecatory, but rather a confident expectation ([[PSA.5.11]]), though the former sense is not inconsistent with Christ's prayer for the forgiveness of His murderers, inasmuch as their confusion and shame might be the very means to prepare them for humbly seeking forgiveness (compare [[ACT.2.37]]).
+
+@PSA.40.15
+  note:
+    for a reward--literally, "in consequence of."
+
+    Aha--(Compare [[PSA.35.21]], [[PSA.35.25]]).
+
+@PSA.40.16
+  note:
+    (Compare [[PSA.35.27]]).
+
+    love thy salvation--delight in its bestowal on others as well as themselves.
+
+@PSA.40.17
+  note:
+    A summary of his condition and hopes.
+
+    thinketh upon--or provides for me. "He was heard," "when he had offered up prayers and supplications with strong crying and tears, unto Him that was able to save him from death" [[HEB.5.7]].
+
+    Next: Psalms Chapter 41
+
+@PSA.41.2
+  note:
+    shall be blessed--literally, "led aright," or "safely," prospered ([[PSA.23.3]]).
+
+    upon the earth--or land of promise ([[PSA.25.13]]; [[PSA.27.3-9]], &c.).
+
+@PSA.41.3
+  note:
+    The figures of [[PSA.41.3]] are drawn from the acts of a kind nurse.
+
+@PSA.41.4
+  note:
+    I said--I asked the mercy I show.
+
+    heal my soul--(Compare [[PSA.30.2]]). "Sin and suffering are united," is one of the great teachings of the Psalms.
+
+@PSA.41.5
+  note:
+    A graphic picture of the conduct of a malignant enemy.
+
+@PSA.41.6
+  note:
+    to see me--as if to spy out my case.
+
+    he speaketh . . . itself--or, "he speaketh vanity as to his heart"--that is, does not speak candidly, "he gathereth iniquity to him," collects elements for mischief, and then divulges the gains of his hypocrisy.
+
+@PSA.41.7
+  note:
+    So of others, all act alike.
+
+@PSA.41.8
+  note:
+    An evil disease--literally, "a word of Belial," some slander.
+
+    cleaveth--literally, "poured on him."
+
+    that he lieth--who has now laid down, "he is utterly undone and our victory is sure."
+
+@PSA.41.9
+  note:
+    mine . . . friend--literally, "the man of my peace."
+
+    eat . . . bread--who depended on me or was well treated by me.
+
+    hath lifted up heel--in scornful violence. As David and his fortunes typified Christ and His (compare Introduction), so these words expressed the treatment he received, and also that of his Son and Lord; hence, though not distinctly prophetical, our Saviour ([[JHN.13.18]]) applies them to Judas, "that the Scripture may be fulfilled." This last phrase has a wide use in the New Testament, and is not restricted to denote special prophecies.
+
+@PSA.41.10
+  note:
+    A lawful punishment of criminals is not revenge, nor inconsistent with their final good (compare [[PSA.40.14-15]]).
+
+@PSA.41.11
+  note:
+    favourest--or tenderly lovest me ([[GEN.34.19]]), evinced by relief from his enemies, and, farther, God recognizes his innocence by upholding him.
+
+@PSA.41.12
+  note:
+    settest . . . before thy face--under thy watch and care, as God before man's face ([[PSA.16.8]]) is an object of trust and love.
+
+@PSA.41.13
+  note:
+    Blessed--praised, usually applied to God. The word usually applied to men denotes happiness ([[PSA.1.1]]; [[PSA.32.1]]). With this doxology the first book closes.
+
+    Next: Psalms Chapter 42
+
+@PSA.42.2
+  note:
+    appear before God--in acts of worship, the terms used in the command for the stated personal appearance of the Jews at the sanctuary.
+
+@PSA.42.3
+  note:
+    Where is thy God?--implying that He had forsaken him (compare [[2SA.16.7]]; [[PSA.3.2]]; [[PSA.22.8]]).
+
+@PSA.42.4
+  note:
+    The verbs are properly rendered as futures, "I will remember," &c.,--that is, the recollection of this season of distress will give greater zest to the privileges of God's worship, when obtained.
+
+@PSA.42.5
+  note:
+    Hence he chides his despondent soul, assuring himself of a time of joy.
+
+    help of his countenance--or, "face" (compare [[NUM.6.25]]; [[PSA.4.6]]; [[PSA.16.11]]).
+
+@PSA.42.6
+  note:
+    Dejection again described.
+
+    therefore--that is, finding no comfort in myself, I turn to Thee, even in this distant "land of Jordan and the (mountains) Hermon, the country east of Jordan.
+
+    hill Mizar--as a name of a small hill contrasted with the mountains round about Jerusalem, perhaps denoted the contempt with which the place of exile was regarded.
+
+@PSA.42.7
+  note:
+    The roar of successive billows, responding to that of floods of rain, represented the heavy waves of sorrow which overwhelmed him.
+
+@PSA.42.8
+  note:
+    Still he relies on as constant a flow of divine mercy which will elicit his praise and encourage his prayer to God.
+
+@PSA.42.9
+  note:
+    in view of which [[PSA.42.8]], he dictates to himself a prayer based on his distress, aggravated as it was by the cruel taunts and infidel suggestions of his foes.
+
+@PSA.42.11
+  note:
+    This brings on a renewed self-chiding, and excites hopes of relief.
+
+    health--or help.
+
+    of my countenance--(compare [[PSA.42.5]]) who cheers me, driving away clouds of sorrow from my face.
+
+    my God--It is He of whose existence and favor my foes would have me doubt.
+
+    Next: Psalms Chapter 43
+
+@PSA.43.2
+  note:
+    God of my strength--by covenant relation my stronghold ([[PSA.18.1]]).
+
+    cast me off--in scorn.
+
+    because--or, "in," that is, in such circumstances of oppression.
+
+@PSA.43.3
+  note:
+    light--as in [[PSA.27.1]].
+
+    truth--or, "faithfulness" ([[PSA.25.5]]), manifest it by fulfilling promises. Light and truth are personified as messengers who will bring him to the privileged place of worship.
+
+    tabernacles--plural, in allusion to the various courts.
+
+@PSA.43.4
+  note:
+    the altar--as the chief place of worship. The mention of the harp suggests the prominence of praise in his offering.
+
+    Next: Psalms Chapter 44
+
+@PSA.44.2
+  note:
+    plantedst them--that is, "our fathers," who are also, from the parallel construction of the last clause, to be regarded as the object of "cast them out," which means--literally, "send" them out, or, "extend them." Heathen and people denote the nations who were driven out to make room for the Israelites.
+
+@PSA.44.4
+  note:
+    Thou art my King--literally, "he who is my King," sustaining the same covenant relation as to the "fathers."
+
+@PSA.44.5
+  note:
+    The figure drawn from the habits of the ox.
+
+@PSA.44.6
+  note:
+    God is not only our sole help, but only worthy of praise.
+
+@PSA.44.7
+  note:
+    put . . . to shame--(compare [[PSA.6.10]]), disgraced.
+
+@PSA.44.8
+  note:
+    thy name--as in [[PSA.5.11]].
+
+@PSA.44.9
+  note:
+    But--contrasting, cast off as abhorrent ([[PSA.43.2]]).
+
+    goest not forth--literally, "will not go" ([[2SA.5.23]]). In several consecutive verses the leading verb is future, and the following one past (in Hebrew), thus denoting the causes and effects. Thus ([[PSA.44.10-12]]), when defeated, spoiling follows; when delivered as sheep, dispersion follows, &c.
+
+@PSA.44.11
+  note:
+    The Babylonian captivity not necessarily meant. There were others (compare [[1KI.8.46]]).
+
+@PSA.44.13
+  note:
+    (Compare [[DEU.28.37]]; [[PSA.79.4]]).
+
+@PSA.44.15
+  note:
+    shame of . . . face--blushes in disgrace.
+
+@PSA.44.16
+  note:
+    Its cause, the taunts and presence of malignant enemies ([[PSA.8.2]]).
+
+@PSA.44.17
+  note:
+    They had not apostatized totally--were still God's people.
+
+@PSA.44.18
+  note:
+    declined--turned aside from God's law.
+
+@PSA.44.19
+  note:
+    sore broken--crushed.
+
+    place of dragons--desolate, barren, rocky wilderness ([[PSA.63.10]]; [[ISA.13.22]]),
+
+    shadow of death--(Compare [[PSA.23.4]]).
+
+@PSA.44.20
+  note:
+    A solemn appeal to God to witness their constancy.
+
+    stretched out . . . hands--gesture of worship ([[EXO.9.29]]; [[PSA.88.9]]).
+
+@PSA.44.22
+  note:
+    Their protracted sufferings as God's people attests the constancy. Paul ([[ROM.8.36]]) uses this to describe Christian steadfastness in persecution.
+
+@PSA.44.23
+  note:
+    This style of addressing God, as indifferent, is frequent ([[PSA.3.7]]; [[PSA.9.19]]; [[PSA.13.1]], &c.). However low their condition, God is appealed to, on the ground, and for the honor, of His mercy.
+
+    Next: Psalms Chapter 45
+
+@PSA.45.2
+  note:
+    To rich personal attractions is added grace of the lips, captivating powers of speech. This is given, and becomes a source of power and proves a blessing. Christ is a prophet ([[LUK.4.22]]).
+
+@PSA.45.3
+  note:
+    The king is addressed as ready to go forth to battle.
+
+    sword--(Compare [[REV.1.16]]; [[REV.19.15]]).
+
+    mighty--(Compare [[ISA.9.6]]).
+
+    glory and . . . majesty--generally used as divine attributes ([[PSA.96.6]]; [[PSA.104.1]]; [[PSA.111.3]]), or as specially conferred on mortals ([[PSA.21.5]]), perhaps these typically.
+
+@PSA.45.4
+  note:
+    ride prosperously--or conduct a successful war.
+
+    because of--for the interests of truth, &c.
+
+    meekness . . . righteousness--without any connection--that is, a righteousness or equity of government, distinguished by meekness or condescension ([[PSA.18.35]]).
+
+    right hand--or power, as its organ.
+
+    shall teach thee--point the way to terrible things; that is, in conquest of enemies.
+
+@PSA.45.5
+  note:
+    The result.
+
+    people--Whole nations are subdued.
+
+@PSA.45.6
+  note:
+    No lawful construction can be devised to change the sense here given and sustained by the ancient versions, and above all by Paul ([[HEB.1.8]]). Of the perpetuity of this government, compare [[2SA.7.13]]; [[PSA.10.16]]; [[PSA.72.5]]; [[PSA.89.4]]; [[PSA.110.4]]; [[ISA.9.7]].
+
+@PSA.45.7
+  note:
+    As in [[PSA.45.6]] the divine nature is made prominent, here the moral qualities of the human are alleged as the reason or ground of the mediatorial exultation. Some render "O God, thy God," instead of
+
+    God, thy God--but the latter is sustained by the same form ([[PSA.50.7]]), and it was only of His human nature that the anointing could be predicated (compare [[ISA.61.3]]).
+
+    oil of gladness--or token of gladness, as used in feasts and other times of solemn joy (compare [[1KI.1.39-40]]).
+
+    fellows--other kings.
+
+@PSA.45.8
+  note:
+    The king thus inaugurated is now presented as a bridegroom, who appears in garments richly perfumed, brought out from
+
+    ivory palaces--His royal residence; by which, as indications of the happy bridal occasion, He has been gladdened.
+
+@PSA.45.9
+  note:
+    In completion of this picture of a marriage festival, female attendants or bridesmaids of the highest rank attend Him, while the queen, in rich apparel ([[PSA.45.13]]), stands ready for the nuptial procession.
+
+@PSA.45.10
+  note:
+    She is invited to the union, for forming which she must leave her father's people. She representing, by the form of the allegory, the Church, this address is illustrated by all those scriptures, from [[GEN.12.1]] on, which speak of the people of God as a chosen, separate, and peculiar people. The relation of subjection to her spouse at once accords with the law of marriage, as given in [[GEN.3.16]]; [[GEN.18.12]]; [[EPH.5.22]]; [[1PE.3.5-6]], and the relation of the Church to Christ ([[EPH.5.24]]). The love of the husband is intimately connected with the entire devotion to which the bride is exhorted.
+
+@PSA.45.12
+  note:
+    daughter of Tyre-- ([[PSA.9.14]]); denotes the people. Tyre, celebrated for its great wealth, is selected to represent the richest nations, an idea confirmed by the next clause. These gifts are brought as means to conciliate the royal parties, representing the admitted subjection of the offerers. This well sets forth the exalted position of the Church and her head, whose moral qualities receive the homage of the world. The contribution of material wealth to sustain the institutions of the Church may be included (compare "riches of the Gentiles," [[PSA.72.10]]; [[ISA.60.5-10]]).
+
+@PSA.45.13
+  note:
+    the king's daughter--a term of dignity. It may also intimate, with some allusion to the teaching of the allegory, that the bride of Christ, the Church, is the daughter of the great king, God.
+
+    within--Not only is her outward raiment costly, but all her apparel is of the richest texture.
+
+    wrought gold--gold embroidery, or cloth in which gold is woven.
+
+@PSA.45.14
+  note:
+    The progress of the procession is described; according to the usual custom the bride and attendants are conducted to the palace. Some for the words--
+
+    in raiment of needlework--propose another rendering, "on variegated (or embroidered) cloths"--that is, in the manner of the East, richly wrought tapestry was spread on the ground, on which the bride walked. As the dress had been already mentioned, this seems to be a probable translation.
+
+@PSA.45.15
+  note:
+    shall they be brought--in solemn form (compare [[JOB.10.19]]; [[JOB.21.22]]). The entrance into the palace with great joy closes the scene. So shall the Church be finally brought to her Lord, and united amid the festivities of the holy beings in heaven.
+
+@PSA.45.16
+  note:
+    As earthly monarchs govern widely extended empires by viceroys, this glorious king is represented as supplying all the principalities of earth with princes of his own numerous progeny.
+
+@PSA.45.17
+  note:
+    The glories of this empire shall be as wide as the world and lasting as eternity.
+
+    therefore--Because thus glorious, the praise shall be universal and perpetual. Some writers have taxed their ingenuity to find in the history and fortunes of Christ and His Church exact parallels for every part of this splendid allegory, not excepting its gorgeous Oriental imagery. Thus, by the dresses of the king and queen, are thought to be meant the eminent endowments and graces of Christ and His people. The attendant women, supposed (though inconsistently it might seem with the inspired character of the work) to be concubines, are thought to represent the Gentile churches, and the bride the Jewish, &c. But it is evident that we cannot pursue such a mode of interpretation. For, following the allegory, we must suspend to the distant future the results of a union whose consummation as a marriage is still distant (compare [[REV.21.9]]). In fact, the imagery here and elsewhere sets before us the Church in two aspects. As a body, it is yet incomplete, the whole is yet ungathered. As a moral institution, it is yet imperfect. In the final catastrophe it will be complete and perfect. Thus, as a bride adorned, &c., it will be united with its Lord. Thus the union of Christ and the Church triumphant is set forth. On the other hand, in regard to its component parts, the relation of Christ as head, as husband, &c., already exists, and as these parts form an institution in this world, it is by His union with it, and the gifts and graces with which He endows it, that a spiritual seed arises and spreads in the world. Hence we must fix our minds only on the one simple but grand truth, that Christ loves the Church, is head over all things for it, raises it in His exaltation to the highest moral dignity--a dignity of which every, even the meanest, sincere disciple will partake. As to the time, then, in which this allegorical prophecy is to fulfilled, it may be said that no periods of time are specially designated. The characteristics of the relation of Christ and His Church are indicated, and we may suppose that the whole process of His exaltation from the declaration of His Sonship, by His resurrection, to the grand catastrophe of the final judgment, with all the collateral blessings to the Church and the world, lay before the vision of the inspired prophet.
+
+    Next: Psalms Chapter 46
+
+@PSA.46.2
+  note:
+    The most violent civil commotions are illustrated by the greatest physical commotions.
+
+@PSA.46.3
+  note:
+    swelling--well represents the pride and haughtiness of insolent foes.
+
+@PSA.46.4
+  note:
+    God's favor is denoted by a river (compare [[PSA.36.8]]; Zac 14:8; [[REV.22.1]]).
+
+    city of God, the holy place--His earthly residence, Jerusalem and the temple (compare [[PSA.2.6]]; [[PSA.3.4]]; [[PSA.20.2]]; [[PSA.48.2]], &c.). God's favor, like a river whose waters are conducted in channels, is distributed to all parts of His Church.
+
+    most High--denoting His supremacy ([[PSA.17.2]]).
+
+@PSA.46.5
+  note:
+    right early--literally, "at the turn of morning," or change from night to day, a critical time ([[PSA.30.5]]; compare [[ISA.37.36]]).
+
+@PSA.46.6
+  note:
+    (Compare [[PSA.46.2]]).
+
+    earth melted--all powers dissolved by His mere word ([[PSA.75.3]]; [[HOS.2.22]]).
+
+@PSA.46.7
+  note:
+    with us--on our side; His presence is terror to our enemies, safety to us.
+
+    refuge--high place ([[PSA.9.9]]; compare also [[PSA.24.6]], [[PSA.24.10]]).
+
+@PSA.46.8
+  note:
+    what desolations--literally, "who hath put desolations," destroying our enemies.
+
+@PSA.46.9
+  note:
+    The usual weapons of war ([[PSA.7.12]]), as well as those using them, are brought to an end.
+
+@PSA.46.10
+  note:
+    Be still, &c.--literally, "Leave off to oppose Me and vex My people. I am over all for their safety." (Compare [[ISA.2.11]]; [[EPH.1.22]]).
+
+    Next: Psalms Chapter 47
+
+@PSA.47.2
+  note:
+    His universal sovereignty now exists, and will be made known.
+
+@PSA.47.3
+  note:
+    under us--that is, His saints; Israel's temporal victories were types of the spiritual conquests of the true Church.
+
+@PSA.47.4
+  note:
+    He shall . . . inheritance--the heathen to be possessed by His Church ([[PSA.2.8]]), as Canaan by the Jews.
+
+    excellency of Jacob--literally, "pride," or, that in which he glories (not necessarily, though often, in a bad sense), the privileges of the chosen people--
+
+    whom he loved--His love being the sole cause of granting them.
+
+@PSA.47.5
+  note:
+    God, victorious over His enemies, reascends to heaven, amid the triumphant praises of His people, who celebrate His sovereign dominion. This sovereignty is what the Psalm teaches; hence he adds,
+
+    sing . . . praises with understanding--literally, "sing and play an instructive (Psalm)." The whole typifies Christ's ascension (compare [[PSA.68.18]]).
+
+@PSA.47.8
+  note:
+    The instruction continued.
+
+    throne of . . . holiness--or, "holy throne" (see on [[PSA.2.6]]; [[PSA.23.4]]).
+
+@PSA.47.9
+  note:
+    princes--who represent peoples. For--
+
+    even--supply, "as," or, "to"--that is, they all become united under covenant with Abraham's God.
+
+    shields--as in [[HOS.4.18]], "rulers" [Margin].
+
+    Next: Psalms Chapter 48
+
+@PSA.48.2
+  note:
+    situation--literally, "elevation."
+
+    joy of, &c.--source of joy.
+
+    sides of the north--poetically for eminent, lofty, distinguished, as the ancients believed the north to be the highest part of the earth (compare [[ISA.14.13]]).
+
+@PSA.48.3
+  note:
+    palaces--literally, "citadels."
+
+    refuge-- ([[PSA.9.10]]; [[PSA.18.3]]). He was so known in them because they enjoyed His presence.
+
+@PSA.48.4
+  note:
+    For--The reason is given. Though the kings (perhaps of Moab and Ammon, compare [[PSA.83.3-5]]) combined, a conviction of God's presence with His people, evinced by the unusual courage with which the prophets (compare [[2CH.20.12-20]]) had inspired them, seized on their minds, and smitten with sudden and intense alarm, they fled astonished.
+
+@PSA.48.7
+  note:
+    ships of Tarshish--as engaged in a distant and lucrative trade, the most valuable. The phrase may illustrate God's control over all material agencies, whether their literal destruction be meant or not.
+
+@PSA.48.8
+  note:
+    This present experience assures of that perpetual care which God extends to His Church.
+
+@PSA.48.9
+  note:
+    thought of--literally, "compared," or considered, in respect of former dealings.
+
+    in the . . . temple--in acts of solemn worship (compare [[2CH.20.28]]).
+
+@PSA.48.10
+  note:
+    According . . . praise--that is, As Thy perfections manifested (compare [[PSA.8.1]]; [[PSA.20.1-7]]), demand praise, it shall be given, everywhere.
+
+    thy right hand, &c.--Thy righteous government is displayed by Thy power.
+
+@PSA.48.11
+  note:
+    the daughters, &c.--the small towns, or the people, with the chief city, or rulers of the Church.
+
+    judgments--decisions and acts of right government.
+
+@PSA.48.12
+  note:
+    The call to survey Zion, or the Church, as a fortified city, is designed to suggest "how well our God secures His fold." This security is perpetual, and its pledge is His guidance through this life.
+
+    Next: Psalms Chapter 49
+
+@PSA.49.4
+  note:
+    incline--to hear attentively ([[PSA.17.6]]; [[PSA.31.2]]).
+
+    parable--In Hebrew and Greek "parable" and "proverb" are translations of the same word. It denotes a comparison, or form of speech, which under one image includes many, and is expressive of a general truth capable of various illustrations. Hence it may be used for the illustration itself. For the former sense, "proverb" (that is, one word for several) is the usual English term, and for the latter, in which comparison is prominent, "parable" (that is, one thing laid by another). The distinction is not always observed, since here, and in [[PSA.78.2]]; "proverb" would better express the style of the composition (compare also [[PRO.26.7]], [[PRO.26.9]]; [[HAB.2.6]]; [[JHN.16.25]], [[JHN.16.29]]). Such forms of speech are often very figurative and also obscure (compare [[MAT.13.12-15]]). Hence the use of the parallel word--
+
+    dark saying--or, "riddle" (compare Eze 17:2).
+
+    open--is to explain.
+
+    upon the harp--the accompaniment for a lyric.
+
+@PSA.49.5
+  note:
+    iniquity--or, "calamity" ([[PSA.40.12]]).
+
+    of my heels--literally "my supplanters" ([[GEN.27.36]]), or oppressors: "I am surrounded by the evils they inflict."
+
+@PSA.49.6
+  note:
+    They are vainglorious.
+
+@PSA.49.7
+  note:
+    yet unable to save themselves or others.
+
+@PSA.49.8
+  note:
+    it ceaseth for ever--that is, the ransom fails, the price is too precious, costly.
+
+@PSA.49.9
+  note:
+    corruption--literally, "pit," or, "grave," thus showing that "soul" is used for "life" [[PSA.49.8]].
+
+@PSA.49.10
+  note:
+    For he seeth--that is, corruption; then follows the illustration.
+
+    wise . . . fool-- ([[PSA.14.1]]; [[PRO.1.32]]; [[PRO.10.1]]).
+
+    likewise--alike altogether-- ([[PSA.4.8]]) --die--all meet the same fate.
+
+@PSA.49.11
+  note:
+    Still infatuated and flattered with hopes of perpetuity, they call their lands, or "celebrate their names on account of (their) lands."
+
+@PSA.49.12
+  note:
+    Contrasted with this vanity is their frailty. However honored, man
+
+    abideth not--literally, "lodgeth not," remains not till morning, but suddenly perishes as (wild) beasts, whose lives are taken without warning.
+
+@PSA.49.13
+  note:
+    Though their way is folly, others follow the same course of life.
+
+@PSA.49.14
+  note:
+    Like sheep--(compare [[PSA.49.12]]) unwittingly, they
+
+    are laid--or, "put," &c.
+
+    death shall feed on--or, better, "shall rule"
+
+    them--as a shepherd (compare "feed," [[PSA.28.9]], Margin).
+
+    have dominion over--or, "subdue"
+
+    them in the morning--suddenly, or in their turn.
+
+    their beauty--literally, "form" or shape.
+
+    shall consume--literally, "is for the consumption," that is, of the grave.
+
+    from their dwelling--literally, "from their home (they go) to it," that is, the grave.
+
+@PSA.49.15
+  note:
+    The pious, delivered from "the power of the grave."
+
+    power--literally, "the hand," of death, are taken under God's care.
+
+@PSA.49.16
+  note:
+    applies this instruction. Be not anxious ([[PSA.37.1]], &c.), since death cuts off the prosperous wicked whom you dread.
+
+@PSA.49.18
+  note:
+    Though . . . lived, &c.--literally, "For in his life he blessed his soul," or, "himself" ([[LUK.12.19]], [[LUK.16.25]]); yet ([[PSA.49.19]]); he has had his portion.
+
+    men will praise . . . thyself--Flatterers enhance the rich fool's self-complacency; the form of address to him strengthens the emphasis of the sentiment.
+
+@PSA.49.20
+  note:
+    (Compare [[PSA.49.12]]). The folly is more distinctly expressed by "understandeth not," substituted for "abideth not."
+
+    Next: Psalms Chapter 50
+
+@PSA.50.4
+  note:
+    above--literally, "above" ([[GEN.1.7]]).
+
+    heavens . . . earth--For all creatures are witnesses ([[DEU.4.26]]; [[DEU.30.19]]; [[ISA.1.2]]).
+
+@PSA.50.5
+  note:
+    my saints-- ([[PSA.4.3]]).
+
+    made--literally, "cut"
+
+    a covenant, &c.--alluding to the dividing of a victim of sacrifice, by which covenants were ratified, the parties passing between the divided portions (compare [[GEN.15.10]], [[GEN.15.18]]).
+
+@PSA.50.6
+  note:
+    The inhabitants of heaven, who well know God's character, attest His righteousness as a judge.
+
+@PSA.50.7
+  note:
+    I will testify--that is, for failure to worship aught.
+
+    thy God--and so, by covenant as well as creation, entitled to a pure worship.
+
+@PSA.50.8
+  note:
+    However scrupulous in external worship, it was offered as if they conferred an obligation in giving God His own, and with a degrading view of Him as needing it [[PSA.50.9-13]]. Reproving them for such foolish and blasphemous notions, He teaches them to offer, or literally, "sacrifice," thanksgiving, and pay, or perform, their vows--that is, to bring, with the external symbolical service, the homage of the heart, and faith, penitence, and love. To this is added an invitation to seek, and a promise to afford, all needed help in trouble.
+
+@PSA.50.16
+  note:
+    the wicked--that is, the formalists, as now exposed, and who lead vicious lives (compare [[ROM.2.21]], [[ROM.2.23]]). They are unworthy to use even the words of God's law. Their hypocrisy and vice are exposed by illustrations from sins against the seventh, eighth, and ninth commandments.
+
+@PSA.50.21
+  note:
+    God, no longer (even in appearance) disregarding such, exposes their sins and threatens a terrible punishment.
+
+@PSA.50.22
+  note:
+    forget God--This denotes unmindfulness of His true character.
+
+@PSA.50.23
+  note:
+    offereth praise-- ([[PSA.50.14]]), so that the external worship is a true index of the heart.
+
+    ordereth . . . aright--acts in a straight, right manner, opposed to turning aside ([[PSA.25.5]]). In such, pure worship and a pure life evince their true piety, and they will enjoy God's presence and favor.
+
+    Next: Psalms Chapter 51
+
+@PSA.51.2
+  note:
+    Wash me--Purity as well as pardon is desired by true penitents.
+
+@PSA.51.3
+  note:
+    For . . . before me--Conviction precedes forgiveness; and, as a gift of God, is a plea for it ([[2SA.12.13]]; [[PSA.32.5]]; [[1JN.1.9]]).
+
+@PSA.51.4
+  note:
+    Against thee--chiefly, and as sins against others are violations of God's law, in one sense only.
+
+    that . . . judgest--that is, all palliation of his crime is excluded; it is the design in making this confession to recognize God's justice, however severe the sentence.
+
+@PSA.51.5
+  note:
+    His guilt was aggravated by his essential, native sinfulness, which is as contrary to God's requisitions of inward purity as are outward sins to those for right conduct.
+
+@PSA.51.6
+  note:
+    thou shalt make, &c.--may be taken to express God's gracious purpose in view of His strict requisition; a purpose of which David might have availed himself as a check to his native love for sin, and, in not doing so, aggravated his guilt.
+
+    truth . . . and . . .wisdom--are terms often used for piety (compare [[JOB.28.28]]; [[PSA.119.30]]).
+
+@PSA.51.7
+  note:
+    A series of prayers for forgiveness and purifying.
+
+    Purge . . . hyssop--The use of this plant in the ritual ([[EXO.12.22]]; [[NUM.19.6]], [[NUM.19.18]]) suggests the idea of atonement as prominent here; "purge" refers to vicarious satisfaction ([[NUM.19.17-20]]).
+
+@PSA.51.8
+  note:
+    Make . . . joy--by forgiving me, which will change distress to joy.
+
+@PSA.51.9
+  note:
+    Hide, &c.--Turn from beholding.
+
+@PSA.51.10
+  note:
+    Create--a work of almighty power.
+
+    in me--literally, "to me," or, "for me"; bestow as a gift, a heart free from taint of sin ([[PSA.24.4]]; [[PSA.73.1]]).
+
+    renew--implies that he had possessed it; the essential principle of a new nature had not been lost, but its influence interrupted ([[LUK.22.32]]); for [[PSA.51.11]] shows that he had not lost God's presence and Spirit ([[1SA.16.13]]), though he had lost the "joy of his salvation" ([[PSA.51.12]]), for whose return he prays.
+
+    right spirit--literally, "constant," "firm," not yielding to temptation.
+
+@PSA.51.12
+  note:
+    free spirit--"thy" ought not to be supplied, for the word "free" is, literally, "willing," and "spirit" is that of David. "Let a willing spirit uphold me," that is, with a soul willingly conformed to God's law, he would be preserved in a right course of conduct.
+
+@PSA.51.13
+  note:
+    Then--Such will be the effect of this gracious work.
+
+    ways--of providence and human duty ([[PSA.18.21]], [[PSA.18.30]]; [[PSA.32.8]]; [[LUK.22.32]]).
+
+@PSA.51.14
+  note:
+    Deliver--or, "Free me" ([[PSA.39.8]]) from the guilt of murder ([[2SA.12.9-10]]; [[PSA.5.6]]).
+
+    righteousness--as in [[PSA.7.17]]; [[PSA.31.1]].
+
+@PSA.51.15
+  note:
+    open . . . lips--by removing my sense of guilt.
+
+@PSA.51.16
+  note:
+    Praise is better than sacrifice ([[PSA.50.14]]), and implying faith, penitence, and love, glorifies God. In true penitents the joys of pardon mingle with sorrow for sin.
+
+@PSA.51.18
+  note:
+    Do good, &c.--Visit not my sin on Thy Church.
+
+    build . . . walls--is to show favor; compare [[PSA.89.40]], for opposite form and idea.
+
+@PSA.51.19
+  note:
+    God reconciled, material sacrifices will be acceptable ([[PSA.4.5]]; compare [[ISA.1.11-17]]).
+
+    Next: Psalms Chapter 52
+
+@PSA.52.2
+  note:
+    tongue--for self.
+
+    mischiefs--evil to others ([[PSA.5.9]]; [[PSA.38.12]]).
+
+    working deceitfully-- ([[PSA.10.7]]), as a keen, smoothly moving razor, cutting quietly, but deeply.
+
+@PSA.52.4
+  note:
+    all-devouring--literally, "swallowing," which utterly destroy (compare [[PSA.21.9]]; [[PSA.35.25]]).
+
+@PSA.52.5
+  note:
+    likewise--or, "so," "also," as you have done to others God will do to you ([[PSA.18.27]]). The following terms describe the most entire ruin.
+
+@PSA.52.6
+  note:
+    shall . . . fear--regard with religious awe.
+
+    laugh at him--for his folly;
+
+@PSA.52.7
+  note:
+    for trusting in riches and being strong in "wickedness."
+
+    wickedness--literally, "mischief" ([[PSA.52.2]]), instead of trusting in God.
+
+    the man--literally, "the mighty man," or "hero" ([[PSA.52.1]]).
+
+@PSA.52.8
+  note:
+    The figure used is common ([[PSA.1.3]]; [[JER.11.16]]).
+
+    green--fresh.
+
+    house, &c.--in communion with God (compare [[PSA.27.4-5]]).
+
+    for ever and ever--qualifies "mercy."
+
+@PSA.52.9
+  note:
+    hast done--that is, what the context supplies, "preserved me" (compare [[PSA.22.31]]).
+
+    wait . . . name--hope in Thy perfections, manifested for my good ([[PSA.5.11]]; [[PSA.20.1]]).
+
+    for it is good--that is, Thy name, and the whole method or result of its manifestation ([[PSA.54.6]]; [[PSA.69.16]]).
+
+    Next: Psalms Chapter 53
+
+@PSA.53.5
+  note:
+    Instead of assurances of God's presence with the pious, and a complaint of the wicked, [[PSA.14.5-6]] portrays the ruin of the latter, whose "bones" even "are scattered" (compare [[PSA.141.7]]), and who are put to shame as contemptuously rejected of God.
+
+    Next: Psalms Chapter 54
+
+@PSA.54.2
+  note:
+    (Compare [[PSA.4.1]]; [[PSA.5.1]]).
+
+@PSA.54.3
+  note:
+    strangers--perhaps Ziphites.
+
+    oppressors--literally, "terrible ones" ([[ISA.13.11]]; [[ISA.25.3]]). Such were Saul and his army.
+
+    not set . . . them--acted as atheists, without God's fear (compare [[PSA.16.8]]).
+
+@PSA.54.4
+  note:
+    (Compare [[PSA.30.10]]).
+
+    with them--on their side, and for me (compare [[PSA.46.11]]).
+
+@PSA.54.5
+  note:
+    He shall . . . evil--or, "Evil shall return on" ([[PSA.7.16]]) my enemies or watchers, that is, to do me evil ([[PSA.6.7]]).
+
+    in thy truth--Thy verified promise.
+
+@PSA.54.6
+  note:
+    I will freely, &c.--or, present a freewill offering ([[LEV.7.16]]; [[NUM.15.3]]).
+
+@PSA.54.7
+  note:
+    mine eye . . . desire--(compare [[PSA.59.10]]; [[PSA.112.8]]), expresses satisfaction in beholding the overthrow of his enemies as those of God, without implying any selfish or unholy feeling (compare [[PSA.52.6-7]]).
+
+    Next: Psalms Chapter 55
+
+@PSA.55.2
+  note:
+    The terms of the last clause express full indulgence of grief.
+
+@PSA.55.3
+  note:
+    oppression--literally, "persecution."
+
+    they . . . iniquity--literally, "they make evil doings slide upon me."
+
+@PSA.55.4
+  note:
+    express great alarm.
+
+@PSA.55.5
+  note:
+    come upon--or literally, "into."
+
+@PSA.55.6
+  note:
+    be at rest--literally, "dwell," that is, permanently.
+
+@PSA.55.7
+  note:
+    Even a wilderness is a safer place than exposure to such evils, terrible as storm and tempest.
+
+@PSA.55.9
+  note:
+    Destroy--literally, "swallow" ([[PSA.21.9]]).
+
+    divide their tongues--or, "confound their speech," and hence their counsels ([[GEN.11.7]]).
+
+    the city--perhaps Jerusalem, the scene of anarchy.
+
+@PSA.55.10
+  note:
+    which is described in detail (compare [[PSA.7.14-16]]).
+
+@PSA.55.11
+  note:
+    Wickedness--literally, "Mischief," evils resulting from others ([[PSA.5.9]]; [[PSA.52.2]], [[PSA.52.7]]).
+
+    streets--or literally, "wide places," markets, courts of justice, and any public place.
+
+@PSA.55.12
+  note:
+    This description of treachery does not deny, but aggravates, the injury from enemies.
+
+@PSA.55.13
+  note:
+    guide--literally, "friend" ([[PRO.16.28]]; [[PRO.17.9]]).
+
+    acquaintance--in Hebrew, a yet more intimate associate.
+
+@PSA.55.14
+  note:
+    in company--literally, "with a crowd," in a festal procession.
+
+@PSA.55.15
+  note:
+    Let death, &c.--or, "Desolations are on them."
+
+    let them go--literally, "they will go."
+
+    quick--or, living in the midst of life, death will come (compare [[NUM.16.33]]).
+
+    among them--or, "within them," in their hearts ([[PSA.5.9]]; [[PSA.49.11]]).
+
+@PSA.55.16
+  note:
+    God answers his constant and repeated prayers.
+
+@PSA.55.18
+  note:
+    many with me--that is, by the context, fighting with me.
+
+@PSA.55.19
+  note:
+    God hears the wicked in wrath.
+
+    abideth--or, "sitteth."
+
+    of old--enthroned as a sovereign.
+
+    Because . . . no changes--Prosperity hardens them ([[PSA.73.5]]).
+
+@PSA.55.20
+  note:
+    The treachery is aggravated by hypocrisy. The changes of number, [[PSA.55.15]], [[PSA.55.23]], and here, enliven the picture, and imply that the chief traitor and his accomplices are in view together.
+
+@PSA.55.22
+  note:
+    thy burden--literally, "gift," what is assigned you.
+
+    he shall sustain--literally, "supply food," and so all need ([[PSA.37.25]]; [[MAT.6.11]]).
+
+    to be moved--from the secure position of His favor (compare [[PSA.10.6]]).
+
+@PSA.55.23
+  note:
+    bloody . . . days--(compare [[PSA.5.6]]; [[PSA.51.14]]), deceit and murderous dispositions often united. The threat is directed specially (not as a general truth) against the wicked, then in the writer's view.
+
+    Next: Psalms Chapter 56
+
+@PSA.56.2
+  note:
+    enemies--watchers ([[PSA.54.5]]).
+
+    most High--As it is not elsewhere used absolutely for God, some render the word here, arrogantly, or proudly, as qualifying "those who fight," &c.
+
+@PSA.56.3
+  note:
+    in--or literally, "unto."
+
+    thee--to whom he turns in trouble.
+
+@PSA.56.4
+  note:
+    in God . . . his word--By His grace or aid ([[PSA.60.12]]; [[PSA.108.13]]), or, "I will boast in God as to His word"; in either case His word is the special matter and cause of praise.
+
+    flesh--for mankind ([[PSA.65.2]]; [[ISA.31.3]]), intimating frailty.
+
+@PSA.56.5
+  note:
+    A vivid picture of the conduct of malicious enemies.
+
+@PSA.56.7
+  note:
+    Shall they escape? &c.--or better, "Their escape is by iniquity."
+
+    cast . . . people--humble those who so proudly oppose Thy servant.
+
+@PSA.56.8
+  note:
+    God is mindful of his exile and remembers his tears. The custom of bottling the tears of mourners as a memorial, which has existed in some Eastern nations, may explain the figure.
+
+@PSA.56.9
+  note:
+    God is for me--or, "on my side" ([[PSA.118.6]]; [[PSA.124.1-2]]); hence he is sure of the repulse of his foes.
+
+@PSA.56.12
+  note:
+    I will render praises--will pay what I have vowed.
+
+@PSA.56.13
+  note:
+    The question implies an affirmative answer, drawn from past experience.
+
+    falling--as from a precipice.
+
+    before God--in His favor during life.
+
+    Next: Psalms Chapter 57
+
+@PSA.57.2
+  note:
+    performeth--or, completes what He has begun.
+
+@PSA.57.3
+  note:
+    from . . . swallow me up--that pants in rage after me ([[PSA.56.2]]).
+
+    mercy and . . . truth-- ([[PSA.25.10]]; [[PSA.36.5]]), as messengers ([[PSA.43.3]]) sent to deliver him.
+
+@PSA.57.4
+  note:
+    The mingled figures of wild beasts ([[PSA.10.9]]; [[PSA.17.12]]) and weapons of war ([[PSA.11.2]]) heighten the picture of danger.
+
+    whose . . . tongue--or slanders.
+
+@PSA.57.5
+  note:
+    This doxology illustrates his view of the connection of his deliverance with God's glory.
+
+@PSA.57.6
+  note:
+    (Compare [[PSA.7.15]]; [[PSA.9.15-16]]).
+
+@PSA.57.7
+  note:
+    I will . . . praise--both with voice and instrument.
+
+@PSA.57.8
+  note:
+    Hence--he addresses his glory, or tongue ([[PSA.16.9]]; [[PSA.30.12]]), and his psaltery, or lute, and harp.
+
+    I myself . . . early--literally, "I will awaken dawn," poetically expressing his zeal and diligence.
+
+@PSA.57.9
+  note:
+    As His mercy and truth, so shall His praise, fill the universe.
+
+    Next: Psalms Chapter 58
+
+@PSA.58.2
+  note:
+    This they did not design; but
+
+    weigh . . . violence--or give decisions of violence. Weigh is a figure to express the acts of judges.
+
+    in the earth--publicly.
+
+@PSA.58.3
+  note:
+    describe the wicked generally, who sin naturally, easily, malignantly, and stubbornly.
+
+@PSA.58.4
+  note:
+    stoppeth her--literally, "his."
+
+    ear--that is, the wicked man (the singular used collectively), who thus becomes like the deaf adder which has no ear.
+
+@PSA.58.6
+  note:
+    He prays for their destruction, under the figure of ravenous beasts ([[PSA.3.7]]; [[PSA.7.2]]).
+
+@PSA.58.7
+  note:
+    which run continually--literally, "they shall go to themselves," utterly depart, as rapid mountain torrents.
+
+    he bendeth . . . his arrows--prepares it. The term for preparing a bow applied to arrows ([[PSA.64.3]]).
+
+    let them . . . pieces--literally, "as if they cut themselves off"--that is, become blunted and of no avail.
+
+@PSA.58.8
+  note:
+    Other figures of this utter ruin; the last denoting rapidity. In a shorter time than pots feel the heat of thorns on fire--
+
+@PSA.58.9
+  note:
+    he shall take them away as with a whirlwind--literally, "blow him (them) away."
+
+    both living . . . wrath--literally, "as the living" or fresh as the heated or burning--that is, thorns--all easily blown away, so easily and quickly the wicked. The figure of the "snail" perhaps alludes to its loss of saliva when moving. Though obscure in its clauses, the general sense of the passage is clear.
+
+@PSA.58.10
+  note:
+    wash . . . wicked--denoting great slaughter. The joy of triumph over the destruction of the wicked is because they are God's enemies, and their overthrow shows that He reigneth (compare [[PSA.52.5-7]]; [[PSA.54.7]]). In this assurance let heaven and earth rejoice ([[PSA.96.10]]; [[PSA.97.1]], &c.).
+
+    Next: Psalms Chapter 59
+
+@PSA.59.2
+  note:
+    (Compare [[PSA.5.5]]; [[PSA.6.8]]).
+
+@PSA.59.4
+  note:
+    prepare, &c.--literally, "set themselves as in array."
+
+    awake--(Compare [[PSA.3.7]]; [[PSA.7.6]]), appeals to God in His covenant relation to His people ([[PSA.9.18]]).
+
+@PSA.59.6
+  note:
+    They are as ravening dogs seeking prey, and as such,
+
+    belch out--that is, slanders, their impudent barkings.
+
+@PSA.59.7
+  note:
+    for who, say they--For the full expression with the supplied words, compare [[PSA.64.5]].
+
+@PSA.59.8
+  note:
+    (Compare [[PSA.2.4]]; [[PSA.37.13]]).
+
+@PSA.59.9
+  note:
+    By judicious expositors, and on good grounds, this is better rendered, "O my strength, on Thee will I wait" ([[PSA.59.17]]).
+
+    defence--(Compare [[PSA.18.3]]).
+
+@PSA.59.10
+  note:
+    prevent me-- ([[PSA.21.3]]).
+
+    see my desire--in their overthrow ([[PSA.54.7]]).
+
+    enemies--as in [[PSA.5.8]].
+
+@PSA.59.11
+  note:
+    Slay them not--at once ([[JDG.2.21-23]]); but perpetuate their punishment ([[GEN.4.12]]; [[NUM.32.13]]), by scattering or making them wander, and humble them.
+
+@PSA.59.12
+  note:
+    let them even be . . . taken in their pride--while evincing it--that is, to be punished for their lies, &c.
+
+@PSA.59.13
+  note:
+    Though delayed for wise reasons, the utter destruction of the wicked must come at last, and God's presence and power in and for His Church will be known abroad ([[1SA.17.46]]; [[PSA.46.10-11]]).
+
+@PSA.59.14
+  note:
+    Meanwhile let the rapacious dogs prowl, they cannot hurt the pious; yea, they shall wander famished and sleepless.
+
+@PSA.59.15
+  note:
+    grudge if, &c.--literally, "they shall stay all night," that is, obtain nothing.
+
+@PSA.59.16
+  note:
+    Contrast the lot of God's servant, who employs his time in God's praise.
+
+    sing aloud . . . in the morning--when they retire famishing and disappointed, or it may denote delightful diligence in praise, as in [[PSA.30.5]].
+
+    Next: Psalms Chapter 60
+
+@PSA.60.3
+  note:
+    drink . . . wine of astonishment--literally, "of staggering"--that is, made us weak (compare [[PSA.75.8]]; [[ISA.51.17]], [[ISA.51.22]]).
+
+@PSA.60.4
+  note:
+    Yet to God's banner they will rally, and pray that, led and sustained by His power (right hand, [[PSA.17.7]]; [[PSA.20.6]]), they may be safe.
+
+@PSA.60.5
+  note:
+    hear me--or, "hear us."
+
+@PSA.60.6
+  note:
+    God hath spoken in--or, "by."
+
+    his holiness-- ([[PSA.89.35]]; [[AMO.4.2]]), on the pledge of His attributes ([[PSA.22.3]]; [[PSA.30.4]]). Taking courage from God's promise to give them possession ([[EXO.23.31]]; [[DEU.11.24]]) (and perhaps renewed to him by special revelation), with triumphant joy he describes the conquest as already made.
+
+    Shechem, and . . . Succoth--as widely separated points, and--
+
+@PSA.60.7
+  note:
+    Gilead . . . and Manasseh--as large districts, east and west of Jordan, represent the whole land.
+
+    divide . . . and mete out--means to have entire control over.
+
+    Ephraim--denotes the military ([[DEU.33.17]]); and--
+
+    Judah--(the lawgiver, [[GEN.49.10]]), the civil power. Foreign nations are then presented as subdued.
+
+@PSA.60.8
+  note:
+    Moab--is a my washpot--the most ordinary vessel.
+
+    over--or, "at"
+
+    Edom--(as a slave) he casts his shoe.
+
+    Philistia, triumph, &c.--or, rather, "shout."
+
+    for me--acknowledges subjection (compare [[PSA.108.9]], "over Philistia will I triumph").
+
+@PSA.60.9
+  note:
+    He feels assured that, though once angry, God is now ready to favor His people.
+
+    who will lead me-- or, who has led me, as if the work were now begun.
+
+@PSA.60.10
+  note:
+    Wilt not thou?--or, "Is it not Thou?"
+
+@PSA.60.11
+  note:
+    Hence he closes with a prayer for success, and an assurance of a hearing.
+
+    Next: Psalms Chapter 61
+
+@PSA.61.2
+  note:
+    heart is overwhelmed--literally, "covered over with darkness," or, "distress."
+
+    to the rock-- ([[PSA.18.2]]; [[PSA.40.2]]).
+
+    higher than I--which otherwise I cannot ascend.
+
+@PSA.61.3
+  note:
+    shelter . . . and strong tower--repeat the same sentiment.
+
+@PSA.61.4
+  note:
+    I will abide--So I desire to do (compare [[PSA.23.6]]).
+
+    trust in the covert, &c.--make my refuge, in the shadow (compare [[PSA.17.8]]; [[PSA.36.7]]).
+
+@PSA.61.5
+  note:
+    the heritage--or, part in the spiritual blessings of Israel ([[PSA.21.2-4]]).
+
+    vows--implies prayers.
+
+@PSA.61.6
+  note:
+    the king--himself and his royal line ending in Christ. Mercy and truth personified, as in [[PSA.40.11]]; [[PSA.57.3]].
+
+@PSA.61.7
+  note:
+    abide before God--literally, "sit as a king in God's presence," under His protection.
+
+@PSA.61.8
+  note:
+    Thus for new blessings will new vows of praise ever be paid.
+
+    Next: Psalms Chapter 62
+
+@PSA.62.2
+  note:
+    The titles applied to God often occur ([[PSA.9.9]]; [[PSA.18.2]]).
+
+    be greatly moved-- ([[PSA.10.6]]). No injury shall be permanent, though devised by enemies.
+
+@PSA.62.3
+  note:
+    Their destruction will come; as a tottering wall they already are feeble and failing.
+
+    bowing wall shall ye be--better supply "are." Some propose to apply these phrases to describe the condition of "a man"--that is, the pious suffer: thus, "Will ye slay him," &c.; but the other is a good sense.
+
+@PSA.62.4
+  note:
+    his excellency--or, elevation to which God had raised him ([[PSA.4.2]]). This they try to do by lies and duplicity ([[PSA.5.9]]).
+
+@PSA.62.5
+  note:
+    (Compare [[PSA.62.1-2]]).
+
+@PSA.62.6
+  note:
+    not be moved--not at all; his confidence has increased.
+
+@PSA.62.7
+  note:
+    rock of my strength--or strongest support ([[PSA.7.10]]; [[PSA.61.3]]).
+
+@PSA.62.8
+  note:
+    pour out your heart--give full expression to feeling ([[1SA.1.15]]; [[JOB.30.16]]; [[PSA.42.4]]).
+
+    ye people--God's people.
+
+@PSA.62.9
+  note:
+    No kind of men are reliable, compared with God ([[ISA.2.22]]; [[JER.17.5]]).
+
+    altogether--alike, one as the other ([[PSA.34.3]]).
+
+@PSA.62.10
+  note:
+    Not only are oppression and robbery, which are wicked means of wealth, no grounds of boasting; but even wealth, increasing lawfully, ought not to engross the heart.
+
+@PSA.62.11
+  note:
+    once; twice--(as in [[JOB.33.14]]; [[JOB.40.5]]), are used to give emphasis to the sentiment. God's power is tempered by His mercy, which it also sustains.
+
+@PSA.62.12
+  note:
+    for thou renderest--literally, "that Thou renderest," &c., connected with "I heard this," as the phrase--"that power," &c. [[PSA.62.11]] --teaching that by His power He can show both mercy and justice.
+
+    Next: Psalms Chapter 63
+
+@PSA.63.2
+  note:
+    The special object of desire was God's perfections as displayed in his worship ([[PSA.27.4]]).
+
+@PSA.63.3
+  note:
+    Experiencing God's mercy, which exceeds all the blessings of life, his lips will be opened for his praise ([[PSA.51.15]]).
+
+@PSA.63.4
+  note:
+    Thus--literally, "Truly."
+
+    will I bless--praise Thee ([[PSA.34.1]]).
+
+    lift up my hands--in worship (compare [[PSA.28.2]]).
+
+    in thy name--in praise of Thy perfections.
+
+@PSA.63.5
+  note:
+    Full spiritual blessings satisfy his desires, and acts of praise fill his thoughts and time.
+
+@PSA.63.6
+  note:
+    night--as well as day. Past favors assure him of future, and hence he presses earnestly near to God, whose power sustains him ([[PSA.17.8]]; [[PSA.60.5]]).
+
+@PSA.63.9
+  note:
+    those . . . to destroy it--or literally, "to ruin," or, "for ruin"; that is, such as seek to injure me (are) for ruin, appointed to it (compare [[PSA.35.8]]).
+
+    shall go . . . earth--into the grave, or, to death; as their bodies are represented as a portion for--
+
+@PSA.63.10
+  note:
+    foxes--literally, "jackals."
+
+@PSA.63.11
+  note:
+    the king--that is, David himself, and all who reverence God, "shall share a glorious part," while treacherous foes shall be for ever silenced ([[PSA.62.4]]).
+
+    Next: Psalms Chapter 64
+
+@PSA.64.2
+  note:
+    insurrection--literally, "uproar," noisy assaults, as well as their secret counsels.
+
+@PSA.64.3
+  note:
+    Similar figures for slander ([[PSA.57.4]]; [[PSA.59.7]]).
+
+    bend--literally, "tread," or, "prepared." The allusion is to the mode of bending a bow by treading on it; here, and in [[PSA.58.7]], transferred to arrows.
+
+@PSA.64.4
+  note:
+    the perfect--one innocent of the charges made ([[PSA.18.23]]).
+
+    fear not-- ([[PSA.55.19]]), not regarding God.
+
+@PSA.64.5
+  note:
+    A sentiment here more fully presented, by depicting their deliberate malice.
+
+@PSA.64.6
+  note:
+    This is further evinced by their diligent efforts and deeply laid schemes.
+
+@PSA.64.7
+  note:
+    The contrast is heightened by representing God as using weapons like theirs.
+
+@PSA.64.8
+  note:
+    their . . . tongue to fall, &c.--that is, the consequences of their slanders, &c. (compare [[PSA.10.2]]; [[PSA.31.16]]).
+
+    all that see . . . away--Their partners in evil shall be terrified.
+
+@PSA.64.9
+  note:
+    Men, generally, will acknowledge God's work, and the righteous, rejoicing in it, shall be encouraged to trust Him ([[PSA.58.10]]).
+
+    Next: Psalms Chapter 65
+
+@PSA.65.2
+  note:
+    All are encouraged to pray by God's readiness to hear.
+
+@PSA.65.3
+  note:
+    God's mercy alone delivers us from the burden of iniquities, by purging or expiating by an atonement the transgressions with which we are charged, and which are denoted by--
+
+    Iniquities--or, literally, "Words of iniquities."
+
+@PSA.65.4
+  note:
+    dwell in thy courts; . . . [and] satisfied with the goodness . . . temple--denote communion with God ([[PSA.15.1]]; [[PSA.23.6]]; compare [[PSA.5.7]]). This is a blessing for all God's people, as denoted by the change of number.
+
+@PSA.65.5
+  note:
+    terrible things--that is, by the manifestation of justice and wrath to enemies, accompanying that of mercy to His people ([[PSA.63.9-11]]; [[PSA.64.7-9]]).
+
+    the confidence--object of it.
+
+    of all . . . earth--the whole world; that is, deservedly such, whether men think so or not.
+
+@PSA.65.6
+  note:
+    God's great power and goodness are the grounds of this confidence. These are illustrated in His control of the mightiest agencies of nature and nations affecting men with awe and dread ([[PSA.26.7]]; [[PSA.98.1]], &c.), and in His fertilizing showers, causing the earth to produce abundantly for man and beast.
+
+@PSA.65.8
+  note:
+    outgoings of . . . rejoice--all people from east to west.
+
+@PSA.65.9
+  note:
+    visitest--in mercy (compare [[PSA.8.4]]).
+
+    river of God--His exhaustless resources.
+
+@PSA.65.11
+  note:
+    thy paths--ways of providence ([[PSA.25.4]], [[PSA.25.10]]).
+
+@PSA.65.12
+  note:
+    wilderness--places, though not inhabited by men, fit for pasture ([[LEV.16.21-22]]; [[JOB.24.5]]).
+
+    pastures--is literally, "folds," or "enclosures for flocks"; and in [[PSA.65.13]] it may be "lambs," the same word used and so translated in [[PSA.37.20]]; so that "the flocks are clothed with lambs" (a figure for abundant increase) would be the form of expression.
+
+    Next: Psalms Chapter 66
+
+@PSA.66.2
+  note:
+    his name--as in [[PSA.29.2]].
+
+    make his praise glorious--literally, "place honor, His praise," or, "as to His praise"; that is, let His praise be such as will glorify Him, or, be honorable to Him.
+
+@PSA.66.3
+  note:
+    A specimen of the praise.
+
+    How terrible--(Compare [[PSA.65.8]]).
+
+    submit--(Compare Margin), show a forced subjection ([[PSA.18.44]]), produced by terror.
+
+@PSA.66.5
+  note:
+    The terrible works illustrated in Israel's history ([[EXO.14.21]]). By this example let rebels be admonished.
+
+@PSA.66.7
+  note:
+    behold the nations--watch their conduct.
+
+@PSA.66.8
+  note:
+    Here is, perhaps, cited a case of recent deliverance.
+
+@PSA.66.9
+  note:
+    holdeth . . . in life--literally, "putteth our soul in life"; that is, out of danger ([[PSA.30.3]]; [[PSA.49.15]]).
+
+    to be moved--(Compare [[PSA.10.6]]; [[PSA.55.22]]).
+
+@PSA.66.10
+  note:
+    Out of severe trials, God had brought them to safety (compare [[ISA.48.10]]; [[1PE.1.7]]).
+
+@PSA.66.11
+  note:
+    affliction--literally, "pressure," or, as in [[PSA.55.3]], "oppression," which, laid on the
+
+    loins--the seat of strength ([[DEU.33.11]]), enfeebles the frame.
+
+@PSA.66.12
+  note:
+    men to ride over our heads--made us to pass.
+
+    through fire, &c.--figures describing prostration and critical dangers (compare [[ISA.43.2]]; Eze 36:12).
+
+    wealthy--literally, "overflowing," or, "irrigated," and hence fertile.
+
+@PSA.66.13
+  note:
+    These full and varied offerings constitute the payment of vows ([[LEV.22.18-23]]).
+
+@PSA.66.15
+  note:
+    I will offer--literally, "make to ascend," alluding to the smoke of burnt offering, which explains the use of "incense."
+
+    incense--elsewhere always denoting the fumes of aromatics.
+
+@PSA.66.16
+  note:
+    With these he unites his public thanks, inviting those who fear God ([[PSA.60.4]]; [[PSA.61.5]], His true worshippers) to hear. He vindicates his sincerity, inasmuch as God would not hear hypocrites, but had heard him.
+
+@PSA.66.17
+  note:
+    he was extolled with my tongue--literally, "exaltation (was) under my tongue," as a place of deposit, whence it proceeded; that is, honoring God was habitual.
+
+@PSA.66.18
+  note:
+    If I regard iniquity in my heart--literally, "see iniquity with pleasure."
+
+    Next: Psalms Chapter 67
+
+@PSA.67.2
+  note:
+    thy way--of gracious dealing ([[ISA.55.8]]), as explained by--
+
+    saving health--or literally, "salvation."
+
+@PSA.67.3
+  note:
+    Thanks will be rendered for the blessings of His wise and holy government (compare [[ISA.2.3-4]]; [[ISA.11.4]]).
+
+@PSA.67.6
+  note:
+    The blessings of a fruitful harvest are mentioned as types of greater and spiritual blessings, under which all nations shall fear and love God.
+
+    Next: Psalms Chapter 68
+
+@PSA.68.3
+  note:
+    the righteous--all truly pious, whether of Israel or not.
+
+@PSA.68.4
+  note:
+    extol him . . . heavens--literally, "cast up for Him who rideth in the deserts," or "wilderness" (compare [[PSA.68.7]]), alluding to the poetical representation of His leading His people in the wilderness as a conqueror, before whom a way is to be prepared, or "cast up" (compare [[ISA.40.3]]; [[ISA.62.10]]).
+
+    by his name JAH--or, "Jehovah," of which it is a contraction ([[EXO.15.3]]; [[ISA.12.2]]) (Hebrew).
+
+    name--or, "perfections" ([[PSA.9.10]]; [[PSA.20.1]]), which--
+
+@PSA.68.5
+  note:
+    are illustrated by the protection to the helpless, vindication of the innocent, and punishment of rebels, ascribed to Him.
+
+@PSA.68.6
+  note:
+    setteth the solitary in families--literally, "settleth the lonely" (as wanderers) "at home." Though a general truth, there is perhaps allusion to the wandering and settlement of the Israelites.
+
+    rebellious dwell in a dry land--removed from all the comforts of home.
+
+@PSA.68.7
+  note:
+    (Compare [[EXO.19.16-18]]).
+
+    thou wentest--in the pillar of fire.
+
+    thou didst march--literally, "in Thy tread," Thy majestic movement.
+
+@PSA.68.8
+  note:
+    even Sinai itself--literally, "that Sinai," as in [[JDG.5.5]].
+
+@PSA.68.9
+  note:
+    a plentiful rain--a rain of gifts, as manna and quails.
+
+@PSA.68.10
+  note:
+    Thy congregation--literally, "troop," as in [[2SA.23.11]], [[2SA.23.13]] --the military aspect of the people being prominent, according to the figures of the context.
+
+    therein--that is, in the land of promise.
+
+    the poor--Thy humble people ([[PSA.68.9]]; compare [[PSA.10.17]]; [[PSA.12.5]]).
+
+@PSA.68.11
+  note:
+    gave the word--that is, of triumph.
+
+    company--or, choir of females, celebrating victory ([[EXO.15.20]]).
+
+@PSA.68.12
+  note:
+    Kings of armies--that is, with their armies.
+
+    she that . . . at home--Mostly women so remained, and the ease of victory appears in that such, without danger, quietly enjoyed the spoils.
+
+@PSA.68.13
+  note:
+    Some translate this, "When ye shall lie between the borders, ye shall," &c., comparing the peaceful rest in the borders or limits of the promised land to the proverbial beauty of a gentle dove. Others understand by the word rendered "pots," the smoked sides of caves, in which the Israelites took refuge from enemies in the times of the judges; or, taking the whole figuratively, the rows of stones on which cooking vessels were hung; and thus that a contrast is drawn between their former low and afflicted state and their succeeding prosperity. In either case, a state of quiet and peace is described by a beautiful figure.
+
+@PSA.68.14
+  note:
+    Their enemies dispersed, the contrast of their prosperity with their former distress is represented by that of the snow with the dark and somber shades of Salmon.
+
+@PSA.68.15
+  note:
+    Mountains are often symbols of nations ([[PSA.46.2]]; [[PSA.65.6]]). That of Bashan, northeast of Palestine, denotes a heathen nation, which is described as a "hill of God," or a great hill. Such are represented as envious of the hill (Zion) on which God resides;
+
+@PSA.68.17
+  note:
+    and, to the assertion of God's purpose to make it His dwelling, is added evidence of His protecting care. He is described as in the midst of His heavenly armies--
+
+    thousands of angels--literally, "thousands of repetitions," or, "thousands of thousands"--that is, of chariots. The word "angels" was perhaps introduced in our version, from [[DEU.33.2]], and [[GAL.3.19]]. They are, of course, implied as conductors of the chariots.
+
+    as . . . Sinai, in the holy place--that is, He has appeared in Zion as once in Sinai.
+
+@PSA.68.18
+  note:
+    From the scene of conquest He ascends to His throne, leading--
+
+    captivity captive--or, "many captives captive" ([[JDG.5.12]]).
+
+    received gifts for men--accepting their homage, even when forced, as that of rebels.
+
+    that the Lord God might dwell--or literally, "to dwell, O Lord God" (compare [[PSA.68.16]]) --that is, to make this hill, His people or Church, His dwelling. This Psalm typifies the conquests of the Church under her divine leader, Christ. He, indeed, "who was with the Church in the wilderness" ([[ACT.7.38]]) is the Lord, described in this ideal ascension. Hence Paul ([[EPH.4.8]]) applies this language to describe His real ascension, when, having conquered sin, death, and hell, the Lord of glory triumphantly entered heaven, attended by throngs of adoring angels, to sit on the throne and wield the scepter of an eternal dominion. The phrase "received gifts for (or literally, among) men" is by Paul, "gave gifts to men." Both describe the acts of a conqueror, who receives and distributes spoils. The Psalmist uses "receiving" as evincing the success, Paul "gave" as the act, of the conqueror, who, having subdued his enemies, proceeds to reward his friends. The special application of the passage by Paul was in proof of Christ's exaltation. What the Old Testament represents of His descending and ascending corresponds with His history. He who descended is the same who has ascended. As then ascension was an element of His triumph, so is it now; and He, who, in His humiliation, must be recognized as our vicarious sacrifice and the High Priest of our profession, must also be adored as Head of His Church and author of all her spiritual benefits.
+
+@PSA.68.19
+  note:
+    God daily and fully supplies us. The issues or escapes from death are under His control, who is the God that saves us, and destroys His and our enemies.
+
+@PSA.68.21
+  note:
+    wound the head--or, "violently destroy" ([[NUM.24.8]]; [[PSA.110.6]]).
+
+    goeth on still in . . . trespasses--perseveringly impenitent.
+
+@PSA.68.22
+  note:
+    Former examples of God's deliverance are generalized: as He has done, so He will do.
+
+    from Bashan--the farthest region; and--
+
+    depths of the sea--the severest afflictions. Out of all, God will bring them. The figures of [[PSA.68.23]] denote the completeness of the conquest, not implying any savage cruelty (compare [[2KI.9.36]]; [[ISA.63.1-6]]; [[JER.15.3]]).
+
+@PSA.68.24
+  note:
+    The triumphal procession, after the deliverance, is depicted.
+
+    They have seen--impersonally, "There have been seen."
+
+    the goings of my God--as leading the procession; the ark, the symbol of His presence, being in front. The various bands of music ([[PSA.68.25]]) follow, and all who are--
+
+@PSA.68.26
+  note:
+    from--or literally, "of"
+
+    the fountain of Israel--that is, lineal descendants of Jacob, are invited to unite in the doxology. Then by one of the nearest tribes, one of the most eminent, and two of the most remote, are represented the whole nation of Israel, passing forward ([[NUM.7.1-89]]).
+
+@PSA.68.28
+  note:
+    Thanks for the past, and confident prayer for the future victories of Zion are mingled in a song of praise.
+
+@PSA.68.29
+  note:
+    thy temple--literally, "over"
+
+    Jerusalem--His palace or residence ([[PSA.5.7]]) symbolized His protecting presence among His people, and hence is the object of homage on the part of others.
+
+@PSA.68.30
+  note:
+    The strongest nations are represented by the strongest beasts (compare Margin).
+
+@PSA.68.31
+  note:
+    Princes--or, literally, "fat ones," the most eminent from the most wealthy, and the most distant nation, represent the universal subjection.
+
+    stretch out her hands--or, "make to run her hands," denoting haste.
+
+@PSA.68.32
+  note:
+    To Him who is presented as riding in triumph through His ancient heavens and proclaiming His presence--to Him who, in nature, and still more in the wonders of His spiritual government, out of His holy place ([[PSA.43.3]]), is terrible, who rules His Church, and, by His Church, rules the world in righteousness--let all nations and kingdoms give honor and power and dominion evermore.
+
+    Next: Psalms Chapter 69
+
+@PSA.69.3
+  note:
+    (Compare [[PSA.6.6]]).
+
+    mine eyes fail--in watching ([[PSA.119.82]]).
+
+@PSA.69.4
+  note:
+    hate me, &c.--(Compare [[JHN.15.25]]). On the number and power of his enemies (compare [[PSA.40.12]]).
+
+    then I restored . . . away--that is, he suffered wrongfully under the imputation of robbery.
+
+@PSA.69.5
+  note:
+    This may be regarded as an appeal, vindicating his innocence, as if he had said, "If sinful, thou knowest," &c. Though David's condition as a sufferer may typify Christ's, without requiring that a parallel be found in character.
+
+@PSA.69.6
+  note:
+    for my sake--literally, "in me," in my confusion and shame.
+
+@PSA.69.7
+  note:
+    This plea contemplates his relation to God as a sufferer in His cause. Reproach, domestic estrangement ([[MRK.3.21]]; [[JHN.7.5]]), exhaustion in God's service ([[JHN.2.17]]), revilings and taunts of base men were the sufferings.
+
+@PSA.69.10
+  note:
+    wept (and chastened) my soul--literally, "wept away my soul," a strongly figurative description of deep grief.
+
+@PSA.69.12
+  note:
+    sit in the gate--public place ([[PRO.31.31]]).
+
+@PSA.69.13
+  note:
+    With increasing reliance on God, he prays for help, describing his distress in the figures of [[PSA.69.1-2]].
+
+@PSA.69.16
+  note:
+    These earnest terms are often used, and the address to God, as indifferent or averse, is found in [[PSA.3.7]]; [[PSA.22.24]]; [[PSA.27.9]], &c.
+
+@PSA.69.19
+  note:
+    Calling God to witness his distress, he presents its aggravation produced by the want of sympathizing friends (compare [[ISA.63.5]]; [[MRK.14.50]]).
+
+@PSA.69.21
+  note:
+    Instead of such, his enemies increase his pain by giving him most distasteful food and drink. The Psalmist may have thus described by figure what Christ found in reality (compare [[JHN.19.29-30]]).
+
+@PSA.69.22
+  note:
+    With unimportant verbal changes, this language is used by Paul to describe the rejection of the Jews who refused to receive the Saviour ([[ROM.11.9-10]]). The purport of the figures used is that blessings shall become curses, the "table" of joy (as one of food) a "snare," their
+
+    welfare--literally, "peaceful condition," or security, a "trap." Darkened eyes and failing strength complete the picture of the ruin falling on them under the invoked retribution.
+
+@PSA.69.23
+  note:
+    continually to shake--literally, "to swerve" or bend in weakness.
+
+@PSA.69.24
+  note:
+    An utter desolation awaits them. They will not only be driven from their homes, but their homes--or, literally, "palaces," indicative of wealth--shall be desolate (compare [[MAT.23.38]]).
+
+@PSA.69.26
+  note:
+    Though smitten of God ([[ISA.53.4]]), men were not less guilty in persecuting the sufferer ([[ACT.2.23]]).
+
+    talk to the grief--in respect to, about it, implying derision and taunts.
+
+    wounded--or, literally, "mortally wounded."
+
+@PSA.69.27
+  note:
+    iniquity--or, "punishment of iniquity" ([[PSA.40.12]]).
+
+    come . . . righteousness--partake of its benefits.
+
+@PSA.69.28
+  note:
+    book of the living--or "life," with the next clause, a figurative mode of representing those saved, as having their names in a register (compare [[EXO.32.32]]; [[ISA.4.3]]).
+
+@PSA.69.29
+  note:
+    poor and sorrowful--the afflicted pious, often denoted by such terms (compare [[PSA.10.17]]; [[PSA.12.5]]).
+
+    set me . . . high--out of danger.
+
+@PSA.69.30
+  note:
+    Spiritual are better than mere material offerings ([[PSA.40.6]]; [[PSA.50.8]]); hence a promise of the former, and rather contemptuous terms are used of the latter.
+
+@PSA.69.32
+  note:
+    Others shall rejoice. "Humble" and poor, as in [[PSA.69.29]].
+
+    your heart, &c.--address to such (compare [[PSA.22.26]]).
+
+@PSA.69.33
+  note:
+    prisoners--peculiarly liable to be despised.
+
+@PSA.69.34
+  note:
+    The call on the universe for praise is well sustained by the prediction of the perpetual and extended blessings which shall come upon the covenant-people of God. Though, as usual, the imagery is taken from terms used of Palestine, the whole tenor of the context indicates that the spiritual privileges and blessings of the Church are meant.
+
+    Next: Psalms Chapter 71
+
+@PSA.145.3
+  note:
+    (Compare [[PSA.18.3]]; [[PSA.48.1]]).
+
+    greatness--as displayed in His works.
+
+@PSA.145.4
+  note:
+    shall declare--literally, "they shall declare," that is, all generations.
+
+@PSA.145.5
+  note:
+    I will speak--or, "muse" ([[PSA.77.12]]; [[PSA.119.15]]).
+
+    thy wondrous works--or, "words of thy wonders," that is, which described them ([[PSA.105.27]], Margin).
+
+@PSA.145.6
+  note:
+    terrible acts--which produce dread or fear.
+
+@PSA.145.7
+  note:
+    memory-- ([[PSA.6.5]]), remembrance, or what causes to be remembered.
+
+    righteousness--as in [[PSA.143.1]], goodness according to covenant engagement.
+
+@PSA.145.8
+  note:
+    (Compare [[PSA.103.8]]; [[PSA.111.4]]).
+
+    over all, &c.--rests on all His works.
+
+@PSA.145.10
+  note:
+    bless--as in [[PSA.145.1]], to praise with reverence, more than merely to praise.
+
+@PSA.145.11
+  note:
+    The declaration of God's glory is for the extension of His knowledge and perfections in the world.
+
+@PSA.145.13
+  note:
+    (Compare [[DAN.4.3]], [[DAN.4.34]]).
+
+@PSA.145.14
+  note:
+    (Compare [[PSA.37.17]]; [[PSA.54.4]]).
+
+@PSA.145.15
+  note:
+    eyes of . . . thee--or, look with expecting faith ([[PSA.104.27-28]]).
+
+@PSA.145.17
+  note:
+    holy . . . works--literally, "merciful" or "kind, goodness" ([[PSA.144.2]]) is the corresponding noun.
+
+    righteous--in a similar relation of meaning to "righteousness" ([[PSA.145.7]]).
+
+@PSA.145.18
+  note:
+    (Compare [[PSA.34.7]], [[PSA.34.10]]).
+
+@PSA.145.20
+  note:
+    Those who fear Him ([[PSA.145.19]]) are those who are here said to love Him.
+
+@PSA.145.21
+  note:
+    (Compare [[PSA.33.21]]).
+
+    all flesh-- ([[PSA.65.2]]). The Psalm ends, as it began, with ascriptions of praise, in which the pious will ever delight to join.
+
+    Next: Psalms Chapter 147
+
+@PSA.147.2
+  note:
+    (Compare [[PSA.107.3]]; [[ISA.11.12]]).
+
+@PSA.147.3
+  note:
+    Though applicable to the captive Israelites, this is a general and precious truth.
+
+    wounds--(Compare Margin).
+
+@PSA.147.4
+  note:
+    God's power in nature ([[ISA.40.26-28]], and often) is presented as a pledge of His power to help His people.
+
+    telleth . . . stars--what no man can do ([[GEN.15.5]]).
+
+@PSA.147.6
+  note:
+    That power is put forth for the good of the meek and suffering pious, and confusion of the wicked ([[PSA.146.8-9]]).
+
+@PSA.147.7
+  note:
+    His providence supplies bountifully the wild animals in their mountain homes.
+
+    Sing . . . Lord--literally, "Answer the Lord," that is, in grateful praise to His goodness, thus declared in His acts.
+
+@PSA.147.10
+  note:
+    The advantages afforded, as in war by the strength of the horse or the agility of man, do not incline God to favor any; but those who fear and, of course, trust Him, will obtain His approbation and aid.
+
+@PSA.147.13
+  note:
+    strengthened . . . gates--or, means of defense against invaders,
+
+@PSA.147.14
+  note:
+    maketh . . . borders--or, territories ([[GEN.23.17]]; [[ISA.54.12]]).
+
+    filleth thee, &c.--(Compare Margin).
+
+@PSA.147.15
+  note:
+    God's Word, as a swift messenger, executes His purpose, for with Him to command is to perform ([[GEN.1.3]]; [[PSA.33.9]]), and He brings about the wonders of providence as easily as men cast crumbs.
+
+@PSA.147.17
+  note:
+    morsels--used as to food ([[GEN.18.5]]), perhaps here denotes hail.
+
+@PSA.147.19
+  note:
+    This mighty ruler and benefactor of heaven and earth is such especially to His chosen people, to whom alone ([[DEU.4.32-34]]) He has made known His will, while others have been left in darkness. Therefore unite in the great hallelujah.
+
+    Next: Psalms Chapter 148
+
+@PSA.148.2
+  note:
+    hosts--(compare [[PSA.103.21]]).
+
+@PSA.148.4
+  note:
+    heavens of heavens--the very highest.
+
+    waters--clouds, resting above the visible heavens (compare [[GEN.1.7]]).
+
+@PSA.148.5
+  note:
+    praise the name--as representing His perfections.
+
+    he commanded--"He" is emphatic, ascribing creation to God alone.
+
+@PSA.148.6
+  note:
+    The perpetuity of the frame of nature is, of course, subject to Him who formed it.
+
+    a decree . . . pass--His ordinances respecting them shall not change ([[JER.36.31]]), or perish ([[JOB.34.20]]; [[PSA.37.36]]).
+
+@PSA.148.7
+  note:
+    The call on the earth, as opposed to heaven, includes seas or depths, whose inhabitants the dragon, as one of the largest (on leviathan, see on [[PSA.104.26]]), is selected to represent. The most destructive and ungovernable agents of inanimate nature are introduced.
+
+@PSA.148.8
+  note:
+    fulfilling his word--or, law, may be understood of each. Next the most distinguished productions of the vegetable world.
+
+@PSA.148.9
+  note:
+    fruitful trees--or, "trees of fruit," as opposed to forest trees. Wild and domestic, large and small animals are comprehended.
+
+@PSA.148.11
+  note:
+    Next all rational beings, from the highest in rank to little children.
+
+    princes--or, military leaders.
+
+@PSA.148.13
+  note:
+    Let them--all mentioned.
+
+    excellent--or, exalted ([[ISA.12.4]]).
+
+    his glory--majesty ([[PSA.45.3]]).
+
+    above the earth and heaven--Their united splendors fail to match His.
+
+@PSA.148.14
+  note:
+    exalteth the horn--established power ([[PSA.75.5-6]]).
+
+    praise of--or literally, "for"
+
+    his saints--that is, occasions for them to praise Him. They are further described as "His people," and "near unto Him," sustaining by covenanted care a peculiarly intimate relation.
+
+    Next: Psalms Chapter 149
+
+@PSA.149.2
+  note:
+    God had signalized His relation as a sovereign, in restoring them to their land.
+
+@PSA.149.3
+  note:
+    in the dance-- ([[PSA.30.11]]). The dance is connected with other terms, expressive of the great joy of the occasion. The word may be rendered "lute," to which the other instruments are joined.
+
+    sing praises--or, sing and play.
+
+@PSA.149.4
+  note:
+    taketh pleasure--literally, "accepts," alluding to acceptance of propitiatory offerings (compare [[PSA.147.11]]).
+
+    beautify, &c.--adorn the humble with faith, hope, joy, and peace.
+
+@PSA.149.5
+  note:
+    in glory--the honorable condition to which they are raised.
+
+    upon their beds--once a place of mourning ([[PSA.6.6]]).
+
+@PSA.149.6
+  note:
+    high praises--or, "deeds." They shall go forth as religious warriors, as once religious laborers ([[NEH.4.17]]).
+
+@PSA.149.7
+  note:
+    The destruction of the incorrigibly wicked attends the propagation of God's truth, so that the military successes of the Jews, after the captivity, typified the triumphs of the Gospel.
+
+@PSA.149.9
+  note:
+    the judgment written--either in God's decrees, or perhaps as in [[DEU.32.41-43]].
+
+    this honour--that is, to be thus employed, will be an honorable service, to be assigned
+
+    his saints--or, godly ones ([[PSA.16.3]]).
+
+    Next: Psalms Chapter 150
+
+@PSA.150.2
+  note:
+    mighty acts-- ([[PSA.145.4]]).
+
+    excellent greatness--or, abundance of greatness.
+
+@PSA.150.3
+  note:
+    trumpet--used to call religious assemblies;
+
+@PSA.150.4
+  note:
+    organs--or pipe, a wind instrument, and the others were used in worship.
+
+@PSA.150.5
+  note:
+    cymbals--suited to loud praise ([[NEH.12.27]]).
+
+@PSA.150.6
+  note:
+    LIVING VOICES SHALL TAKE UP THE FAILING SOUNDS OF DEAD INSTRUMENTS, AND AS THEY CEASE ON EARTH, THOSE OF INTELLIGENT RANSOMED SPIRITS AND HOLY ANGELS, AS WITH THE SOUND OF MIGHTY THUNDERS, WILL PROLONG ETERNALLY THE PRAISE, SAYING: "ALLELUIA! SALVATION, AND GLORY, AND HONOR, AND POWER, UNTO THE LORD OUR GOD;" "ALLELUIA! FOR THE LORD GOD OMNIPOTENT REIGNETH." AMEN!
+
+    Next: Proverbs Introduction

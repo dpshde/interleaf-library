@@ -1,0 +1,606 @@
+# Source: Tyndale Open Study Notes (Galatians)
+# Upstream: https://bible.helloao.org/api/c/tyndale/complete.simple.json
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Tyndale Open Study Notes — Galatians"
+v11n eng
+by source:tyndale
+
+@GAL
+  note: #introduction
+    Is a person saved by faith alone, or by a combination of faith plus works? Paul’s letter to the Galatians proclaims that salvation is through faith alone. It also emphasizes freedom in Christ to live by the power of the Spirit, knowing that our relationship with God is not based on our performance but on the finished work of Jesus Christ. So we are truly free, not to serve our sinful nature, but to love and serve our Lord and others.
+
+    Setting
+
+    When Paul and Barnabas set out from Antioch of Syria on their first missionary journey, they headed across the northeast corner of the Mediterranean Sea through Cyprus, across the Taurus Mountains of Pamphylia, and into the south of the Roman province of Galatia. There Paul and Barnabas established churches in Antioch of Pisidia, Iconium, Lystra, and Derbe ([[ACT.13.13-14.28]]). Many believed the Good News, but the message also aroused opposition and persecution. Paul and Barnabas then returned to Antioch of Syria, reporting on what God had accomplished “and how he had opened the door of faith to the Gentiles, too” ([[ACT.14.27]]).
+
+    From the results of Paul’s ministry in Galatia and from Peter’s experience with Cornelius and his household in Caesarea (see [[ACT.10.1-48]]), it became clear that salvation was available to Gentiles as well as Jews on the basis of faith in Jesus Christ. Gentiles did not have to become Jews in order to become full members of God’s family. They had only to put their faith in Jesus Christ for salvation.
+
+    Even so, in the period before the council in Jerusalem (AD 49 or 50; [[ACT.15.1-41]]), controversy over the relationship of Jews and Gentiles in the church became more heated. When Peter returned to Jerusalem from his groundbreaking work among Gentiles in Caesarea, he faced immediate criticism and pressure from Jewish compatriots who opposed his eating with uncircumcised Gentiles. He answered with an account of the Spirit’s work, which temporarily stilled the criticism ([[ACT.11.1-18]]).
+
+    Some Jewish Christians continued to believe that Gentiles should practice Judaism in order to be Christians. Those who believed this are often referred to as “Judaizers.” Some of these Judaizers went to Galatia and began claiming that Paul’s teaching about the Good News was inadequate. They denigrated Paul’s status as an apostle, declaring that he had learned the Good News from the “real” apostles in Jerusalem. They asserted that Paul had changed the message, and that his version of the gospel had never received the apostles’ sanction. The Judaizers argued that Paul’s law-free gospel was incomplete, and they claimed that the real gospel required Gentiles to be circumcised and to keep other aspects of the law. Largely in response to the challenge brought by the Judaizers, Paul wrote his letter to the Galatians.
+
+    Summary
+
+    After briefly identifying himself and greeting his recipients ([[GAL.1.1-5]]), Paul launches directly into his thesis: The Good News that he preaches is the only true Good News (1:6-7), he is a genuine apostle of Christ (1:1, 10), and his opponents will suffer God’s judgment for their false message (1:8-9). The rest of the letter centers around these assertions.
+
+    Paul first demonstrates that he is a genuine apostle of Christ, preaching the true Good News (1:11–2:21). To this end, Paul reminds the Galatians of the kind of person he used to be (1:13-14) and recounts his conversion experience and his calling by God (1:15-16a). Paul received the Good News as a direct revelation from Christ (1:11-12) rather than from the other apostles in Jerusalem (1:16-24). Still, the other apostles recognized Paul’s apostleship and message (2:1-10), and they had nothing to add or change. Further, Paul displayed his genuineness in an instance when Peter and some others compromised the Good News contrary to their own principles (2:11-21).
+
+    Paul then makes an argument that his presentation of the Good News is scriptural and true (3:1–5:12). The Galatians had experienced the Spirit by faith (3:1-5), so they—like all who have faith in Christ—would experience the same blessing that Abraham received (3:6-9). By contrast, trying to be righteous by keeping the law only brings a curse (3:10-12). Christ rescued us from that curse and made God’s blessing available to all who have faith in him (3:13-14). God’s promise to Abraham shows that the promise is given on the basis of faith, not law (3:15-18). God’s demand for righteousness was fulfilled by Christ, not by keeping the law, and those who have faith in Christ become recipients of God’s promise to Abraham.
+
+    The law’s purpose is not to make people righteous or to make them recipients of God’s promises. Instead, it brings awareness of sin and points to Christ and faith in him (3:19-22). Now that Christ has come, those who have faith in him are God’s children and heirs of his promises (3:23–4:7). In light of this, the Galatians’ return to trusting in the law was a dreadful return to slavery (4:8-11), so Paul personally appeals to them to reconsider (4:12-20). He draws an analogy between Hagar and Sarah and the old and new covenants, showing that Christ brings freedom, not slavery (4:21-31). God’s people must live in freedom (5:1), reject a reliance on obedience to the law for salvation (5:2-4), and live by faith (5:5-6), because a message of salvation through the law is not from God (5:7-12).
+
+    Finally, Paul shows the Galatians that Christian freedom is not a license to sin, as some might claim. Instead, it is the only way to overcome sin, to live in Christ’s love, and to experience the Spirit’s power (5:13–6:10). Freedom provides an opportunity to love rather than to sin (5:13-15), and the only way to overcome sin is to live by the power of the Holy Spirit (5:16-18). Living by human effort cannot overcome sin, because the sinful nature can produce only sinful actions (5:19-21). By contrast, living in the power of the Holy Spirit produces good fruit (5:22-23). Paul gives several examples of the Spirit’s leading in the lives of God’s children (5:24–6:10).
+
+    Paul ends his letter with a postscript in his own hand (6:11-18). He appeals again to the cross of Christ, reiterates his central message, bestows God’s mercy and peace on those who follow his teaching, reasserts his apostolic authority, and closes with a benediction that extends “the grace of our Lord Jesus Christ” to the recipients of his letter.
+
+    Author
+
+    Galatians has always been recognized as a genuine letter of Paul. It harmonizes well with the account of Paul’s mission in Acts and the other letters, and it authentically reflects Paul’s conflict with Jewish Christians who sought to make keeping the Jewish law a necessary element of Christian faith for Gentiles. Galatians has a message similar to that of Romans, but as an earlier letter, Galatians gives us a glimpse at the early stages of this intense, personal conflict. Here we feel the heartbeat of Paul’s care for the church.
+
+    Recipients
+
+    Some biblical scholars believe that Paul wrote to an ethnic group called “Galatians,” who lived in north central Asia Minor and were related to Gauls and Celts. Others believe that the recipients of Paul’s letter were groups of churches within the Roman province of Galatia, a much larger area than ethnic Galatia. The Roman province included in its southern districts a number of cities that Paul visited on his first missionary journey (Antioch of Pisidia, Iconium, Lystra, and Derbe).
+
+    Paul does not seem to have spent extended time in ethnic Galatia to the north (see possible references in [[ACT.16.6]]; [[ACT.18.23]]), whereas we do have record of extensive and repeated missionary activity by Paul in the southern part of the Roman province of Galatia ([[ACT.13.13-14.25]]; [[ACT.16.1-5]]). The available evidence suggests that the Galatians to whom Paul wrote this letter were most likely those whom Paul evangelized on his first missionary journey.
+
+    Date
+
+    Paul wrote Galatians either shortly before the council at Jerusalem ([[ACT.15.1-29]]) in AD 49 or 50, or sometime after the council, perhaps during his third missionary journey (AD 53–57).
+
+    Traditionally, scholars saw 2:1-10 as Paul’s description of the council at Jerusalem. However, close examination reveals serious differences between ch 2 and [[ACT.15.1-41]]. It is hard to reconcile Paul’s account of two visits to Jerusalem (2:1) with the fact that the council in [[ACT.15.1-41]] was really his third visit. Neglecting to mention his second visit ([[ACT.11.30]]; [[ACT.12.25]]) would seriously weaken Paul’s argument that he had minimal contact with the apostles in Jerusalem. Furthermore, if this letter were written after the council, it would be hard to imagine why Paul doesn’t mention the council’s decision, which directly addresses the issue in Galatians. After the council, in fact, Paul gladly carried news of its decision to the churches he visited ([[ACT.16.4]]). It is thus difficult to believe that [[GAL.2.1-10]] describes [[ACT.15.1-41]] and that Galatians was written after the council at Jerusalem.
+
+    By contrast, there are relatively few difficulties in identifying the occasion described in [[GAL.2.1-10]] with [[ACT.11.30]] and 12:25. This would suggest that Paul wrote Galatians shortly before the council, perhaps in AD 48 or 49, right at the time when the controversy over circumcision was escalating in the church (see [[ACT.15.1-2]]).
+
+    Meaning and Message
+
+    The problem that arose in Galatia was a familiar one in the first-century church, and it remains a problem in the church today. Are we truly saved by the work of Jesus Christ on the cross, or is something more necessary on our part?
+
+    Paul’s letter to the Galatians establishes the completeness of the Good News—that salvation is available to all purely by faith in the Lord Jesus Christ and not by observing the law. It also establishes the unity of God’s people: No division exists between Jews and Gentiles or between other classes of people. We all come to God and gain new life by the same means: through faith in Christ. Galatians establishes our liberty in Christ: We fulfill Christ’s law not by human effort but by living in faith and love by the Holy Spirit. Finally, the letter establishes our need for the grace of God, which rescues us from the curse of sin, gives us new life and the promised Holy Spirit, and makes us God’s children, empowered to fulfill Christ’s law of love.
+
+@GAL.1.1-2
+  note:
+    1:1–2:21 Paul’s opponents had questioned his integrity and authority as an apostle, so he opens his letter by defending his apostleship.1:1-5 As in all his letters, Paul identifies himself and greets the recipients. This greeting is notable for (1) Paul’s strong assertion of his apostolic authority (1:1); and (2) the lack of thanks, prayer, or praise, which are replaced by rebuke (1:6-10).1:1 Paul, an apostle: Apostles were commissioned representatives having authority delegated by a sending agent, often a church body or council (e.g., [[2CO.8.23]]; [[PHP.2.25]]). But Paul was not made an apostle by the Jerusalem church. Rather, he was directly commissioned by Jesus Christ himself and had Christ’s authority ([[ACT.9.1-15]]; [[ACT.26.12-20]]; see also [[ROM.1.5]]), which gave him equal authority with the other apostles. • Paul traced his commission to God the Father, who raised Jesus from the dead. The resurrection made Paul’s commission possible.
+
+@GAL.1.2
+  note:
+    1:2 the brothers and sisters here join me: Paul probably wrote from Antioch of Syria. Antioch was the hub of Paul’s ministry and the earliest center of Gentile Christianity (see [[ACT.11.20-26]]). Paul did not stand alone (as his opponents in Galatia might have suggested), but in fellowship with a significant New Testament church. • The churches of Galatia were probably founded by Paul during his first missionary journey ([[ACT.13.4-14.26]]; see Galatians Book Introduction, “Recipients”).
+
+@GAL.1.3-5
+  note:
+    1:3-5 Paul followed the usual practice for first-century letters, including this greeting and wish of well-being as well as introducing the main topic, the Good News.1:3 May God . . . give you grace and peace: This typical greeting by Paul (see also study note on [[1CO.1.3]]) uses elements of Greek and Hebrew greetings: “grace” (Greek charis), is similar to “greetings” (Greek chairein); “peace” mirrors Hebrew shalom. Thus Paul included both Jewish and Gentile Christians (cp. [[GAL.3.28]]). The Galatians were at risk of losing God’s grace and peace (3:1-4; 5:1-4).
+
+@GAL.1.4-5
+  note:
+    1:4-5 This summary of the Good News is the basis for the rebuke that follows (1:6-10). This might be a creed or confession of faith that Paul used to remind the Galatians of the message they had earlier embraced.1:4 Because Jesus completely rescued us from our sins, there is no place for efforts to save ourselves. • Christian faith rescues us from this evil world in which we live (see 4:8-12; 5:13-26).
+
+@GAL.1.5
+  note:
+    1:5 All glory must go to God for salvation, because it is his work alone.
+
+@GAL.1.6-10
+  note:
+    1:6-10 I am shocked: In most of his letters, Paul followed his greeting with gratitude for his readers and a prayer for them (e.g., [[ROM.1.8-10]]; [[1CO.1.4-5]]; [[PHP.1.3-6]]; [[COL.1.3-5]]; [[2TH.1.3-12]]), but he found nothing to praise in the Galatian church.1:6 The Galatians were turning away . . . from God by rejecting the Good News Paul proclaimed and looking instead to the law. God called them to himself through the loving mercy of Christ, not through the law (2:16). • God, who called you: Cp. 1:15; [[ROM.8.30]]; [[ROM.9.24]]; [[ROM.11.29]]. • a different way that pretends to be the Good News: Some were teaching that Gentile Christians had to be circumcised to be considered members of God’s family. Paul rejected any requirement besides faith in Jesus (cp. [[GAL.5.2-4]]).
+
+@GAL.1.7
+  note:
+    1:7 The “different way” (1:6) was a distortion, not the Good News of salvation at all. The only way to be saved is by faith in Christ. Adding any requirements makes the message no longer the Good News. • those who deliberately twist the truth concerning Christ: The Judaizers knew they were changing the Good News to fit their views.
+
+@GAL.1.8-9
+  note:
+    1:8-9 Let God’s curse fall on anyone (literally Let that person be anathema): The Greek word anathema was often used to translate the Hebrew kherem, which in the Old Testament means something dedicated to God for total destruction (see [[LEV.27.28-29]]; cp. [[ROM.9.3]]; [[1CO.12.3]]; [[1CO.16.22]]). Paul was invoking God’s strongest wrath on those who distort the Good News ([[GAL.1.7]]). • including us or even an angel from heaven: No one is authorized to change the Good News (cp. 2:6-10, 11-14).
+
+@GAL.1.9
+  note:
+    1:9 The Good News . . . you welcomed was precisely the message Paul had preached to them (1:8; cp. [[2TH.2.15]]).
+
+@GAL.1.10
+  note:
+    1:10 The tone and content of this letter make it clear that trying to win the approval of people was not Paul’s goal. Paul was probably criticized by the Judaizers for trying to please people by presenting only the part of the Good News pertaining to faith and grace, and not what they perceived to be the whole message including the law. • Being Christ’s servant requires fidelity to Christ, regardless of how people respond (cp. [[ACT.5.29]]; [[EPH.6.5-6]]; [[1TH.2.3-6]]).
+
+@GAL.1.11
+  note:
+    1:11–2:21 The Judaizers who had come to Galatia preaching faith plus circumcision questioned Paul’s apostleship and attempted to discredit his message. Paul defended his apostolic authority, demonstrating from past events that his message was the true Good News.1:11 the gospel message I preach: Paul’s message was that people are made right with God by grace through faith, not by obeying the law (see 2:16-17; [[ROM.10.9-13]]; [[EPH.2.8-9]]).
+
+@GAL.1.12
+  note:
+    1:12 no human source . . . no one taught me: Jewish scholars primarily depended on teachers. The Judaizers argued that Paul had received his commission and message from the other apostles, but then had unfaithfully changed the message. • I received it by direct revelation from Jesus Christ: See 1:17; [[ACT.9.3-15]]; [[ACT.26.12-18]]. Paul’s unique experience gave him distinctive authority and insight. But he learned other matters, such as the life of Christ, from others (e.g., [[GAL.1.18]]; [[1CO.11.23-26]]; [[1CO.15.3-11]]).
+
+@GAL.1.13-14
+  note:
+    1:13-14 To prove that his message did not come from human reason (1:11), Paul describes what he was like before he encountered Christ: He was a highly successful Jew (see [[ACT.8.1-3]]; [[ACT.22.1-5]]; [[ACT.26.4-5]]; [[PHP.3.4-7]]). His antagonism to God’s church and strict adherence to Judaism demonstrated his faith in the law before Christ confronted him ([[GAL.1.15-16]]).
+
+@GAL.1.14
+  note:
+    1:14 zeal for the traditions of my ancestors: Cp. [[MRK.7.6-13]].
+
+@GAL.1.15-16
+  note:
+    1:15-16 even before I was born: Cp. [[JER.1.5]]; see also [[PSA.139.13-16]]; [[ISA.49.1-6]]; [[ROM.9.10-13]]. • God chose me and called me: For the account of Paul’s conversion, see [[ACT.9.1-19]]; [[ACT.22.1-21]]; [[ACT.26.9-23]]. • Paul’s calling was specifically to proclaim the Good News about Jesus to the Gentiles ([[GAL.2.7]]), and he even educated other apostles in what that means (e.g., 2:11-21). • to reveal his Son to me (or in me): This might refer to Paul’s encounter with Christ ([[ACT.9.1-19]]; cp. [[1CO.9.1]]; [[1CO.15.8]]); in me might also suggest an internal revelation (cp. [[GAL.2.20]]; [[GAL.4.6-7]]) and implies that Paul’s changed heart revealed Christ to others.
+
+@GAL.1.16
+  note:
+    1:16b-20 Paul was taught by the Lord directly and did not . . . consult with any human being, even the other apostles. Paul was independent from the other apostles yet in harmony with them (2:1-10).
+
+@GAL.1.17
+  note:
+    1:17 those who were apostles before I was: Paul put his own apostleship in the same category as the original disciples (see [[1CO.9.1]]; [[1CO.15.5-9]]; cp. [[ACT.1.22]]; [[ACT.10.41]]). • Paul’s trip to Arabia is not mentioned elsewhere; his understanding of the Good News was apparently formed during that time. Paul knew the Scriptures (see [[ACT.22.3]]), the claims of the first Christians (see [[ACT.8.1]]), and what others had told him since his conversion.
+
+@GAL.1.18-20
+  note:
+    1:18-20 Peter and James had fifteen days to talk with Paul about his message, which was clearly in harmony with theirs. Paul did not receive a commission from the Jerusalem church—his apostleship did not derive from Jerusalem.1:18 three years later (or in the third year): Either three years after Paul’s conversion or after his return from Arabia. This event is probably the visit recorded in [[ACT.9.26-30]]. • to get to know Peter: Peter had something Paul did not: deep personal acquaintance with Jesus during Jesus’ earthly ministry. • Fifteen days was much too short a time for Paul to become dependent on Peter as his mentor, but plenty of time for the content of each man’s preaching to be thoroughly discussed.
+
+@GAL.1.20
+  note:
+    1:20 I declare before God: Paul here takes an oath to emphasize the truthfulness of his account of his trip to Jerusalem.
+
+@GAL.1.21-22
+  note:
+    1:21-22 Paul was not working under the supervision of the apostles in Jerusalem nor of the churches . . . in Judea.
+
+@GAL.1.23-24
+  note:
+    1:23-24 Paul’s conversion was a source of rejoicing in the Jerusalem church. This change (cp. 1:13-14) and his message were both the work of God (cp. [[ACT.9.31]]). Paul was not out of sync with the church in Jerusalem.
+
+@GAL.2.1-10
+  note:
+    2:1-10 During Paul’s second visit to Jerusalem, the other apostles affirmed his message. Traditionally, this passage has been seen as a description of the church council ([[ACT.15.1-41]]), but it is much more likely that Paul was talking about his previous visit to Jerusalem ([[ACT.11.30]]; [[ACT.12.25]]; see Galatians Book Introduction, “Date of Writing”).2:1 Counting fourteen years from Paul’s conversion (1:15-17), instead of from his previous visit (1:18), fits well with Acts. • That Barnabas was familiar to the Galatians suggests that the Galatians were evangelized during the first missionary journey ([[ACT.13.4-14.26]]; see Galatians Book Introduction, “Recipients”). • Titus: See “Titus” Profile.
+
+@GAL.2.2
+  note:
+    2:2 If 2:1-10 correlates with the visit of [[ACT.11.30]], God might have revealed his will through Agabus’s prophecy and the church’s decision to send aid ([[ACT.11.27-29]]). • If Paul needed the endorsement of the leaders in Jerusalem, he would have met with them publicly; that they met privately indicates that no one thought he needed public endorsement. • those considered to be leaders of the church: Paul’s tone downplays their importance, perhaps to counteract the false teachers’ undue regard for them. • Paul shared his message with the apostles in Jerusalem, not for endorsement, but to ensure agreement, so that the church would not split into Jewish and Gentile factions. • for fear that all my efforts had been wasted: A split between Jewish and Gentile Christians would undermine the fundamental unity that Christ had secured ([[GAL.3.28]]).
+
+@GAL.2.3
+  note:
+    2:3 The Jerusalem apostles affirmed Paul’s message without qualification. They stood together on the same Good News—that God’s grace comes through faith in Christ, not through keeping the law. Clearly the Jerusalem apostles did not think that circumcision was necessary for a Gentile like Titus.
+
+@GAL.2.4-5
+  note:
+    2:4-5 The false Christians entered the church there (either Jerusalem or Antioch) to subvert Paul’s message that Gentiles are free from Jewish requirements such as circumcision.2:4 By labeling some so-called believers as false, Paul denied that they were Christians at all. They did not understand or truly receive the Good News, in contrast with the apostles in Jerusalem (2:3). • were secretly brought in: Paul implies that a larger group of Jewish “Christians” opposed his preaching (cp. [[ACT.15.5]]) and stood behind the false teachers who entered the church. • Requiring Gentile Christians to observe Jewish law would enslave them to regulations (see [[GAL.3.23-4.11]]) and deny the Good News of Christ.
+
+@GAL.2.5
+  note:
+    2:5 we refused to give in to them for a single moment: Titus was not circumcised (2:3), and Paul did not require circumcision of Gentile Christians. • to preserve the truth: The false teaching would destroy the gospel message by adding other requirements and impeaching the effectiveness of Christ’s death and God’s grace (cp. 2:11-21).
+
+@GAL.2.6-10
+  note:
+    2:6-10 Paul’s message was in harmony with the Jerusalem apostles, but their affirmation was not the source of Paul’s authority (1:12, 16-20).2:6 The Jerusalem apostles’ reputation as great leaders was probably derived from their personal acquaintance with Jesus’ earthly ministry, which did not give them greater apostolic authority than Paul had. What mattered most was Christ’s personal commission (see [[1CO.9.1]]; cp. [[2CO.12.11-12]]). • God has no favorites: The Judaizers probably regarded the Jerusalem apostles’ earthly relationship with Jesus as an advantage. Paul argues that such favoritism is inconsistent with God’s character (cp. [[LEV.19.15-16]]; [[DEU.1.17]]; [[2CH.19.7]]; [[JOB.13.10]]; [[PSA.82.1-2]]; [[PRO.18.5]]; [[MAL.2.8-9]]).
+
+@GAL.2.7-8
+  note:
+    2:7-8 The apostles in Jerusalem saw that Paul and Peter had different scopes of ministry (for Peter’s, see [[ACT.1.1-5.42]]; [[ACT.9.1-10.48]]; for Paul’s, see [[ACT.13.1-28.31]]), but they both preached the same gospel.
+
+@GAL.2.9
+  note:
+    2:9 James: See “James, Brother of Jesus” Profile. • they accepted Barnabas and me as their co-workers (literally they gave me and Barnabas a right hand of fellowship): This symbolic handshake showed full acceptance for Paul and Barnabas, their ministry, and their message.
+
+@GAL.2.10
+  note:
+    2:10 The mention of helping the poor connects this narrative with [[ACT.11.30]]; [[ACT.12.25]]. The Christians in Judea suffered years of deep poverty, and Paul was eager to have the Gentile churches alleviate some of that difficulty and build unity with the Jewish church (see [[ROM.15.25-27]]; [[1CO.16.1-4]]; [[2CO.8.1-9.15]]).
+
+@GAL.2.11-21
+  note:
+    2:11-21 In Antioch, Peter and others compromised the Good News in contradiction of their own principles (this incident is not recorded in Acts). Paul’s rebuke of Peter showed that Paul’s apostleship was independent of Jerusalem and faithful to the Good News of Christ.2:11 when Peter came to Antioch: This occasion, not recorded in Acts, probably occurred following the return of Paul and Barnabas from their first missionary journey ([[ACT.14.26-28]]). Paul probably wrote this letter soon afterward. • what he did was very wrong (or he stood condemned): Peter’s actions were inconsistent with what he knew to be true—that God accepts Gentiles by faith, not by keeping the law (see Acts 10–11). • Paul had to oppose Peter to his face. Paul wanted to keep the Good News from being corrupted ([[GAL.2.21]]), which required showing publicly that Peter’s own public action was wrong (cp. [[1TI.5.20]]).
+
+@GAL.2.12
+  note:
+    2:12 That Peter ate with the Gentile believers was consistent with what God had shown him ([[ACT.10.9-16]], 34-35). • The friends of James wanted to reassert Jewish scruples and prevent the free communion between Gentiles and Jews from continuing. • Peter wouldn’t eat with the Gentiles anymore: When Peter refused to share regular meals and the Lord’s Supper (cp. [[1CO.11.20-22]], 33-34) with fellow Christians, he divided the Jewish and Gentile Christians and implied that the Jews’ observances made them more acceptable to God. Peter’s example, if uncorrected, would have undermined the Good News of salvation by grace through faith. • He was afraid: The friends of James intimidated Peter, who had previously withstood the same sort of criticism with power and eloquence ([[ACT.11.2-18]]). Peter might have been trying to avoid creating a barrier for the evangelism of Jews, or he might have been concerned for the safety and well-being of the Jewish Christians in Judea, who experienced persecution from non-Christian Jews (cp. 5:11; 6:12). In any case, his actions were inexcusable.
+
+@GAL.2.13
+  note:
+    2:13 Peter’s hypocrisy drew other Jewish believers into error regarding the Good News.
+
+@GAL.2.14-21
+  note:
+    2:14-21 The actions of Peter and the others implied that faith in Christ was not enough. Paul eloquently argues against such a compromise of the truth of the gospel message, showing that the law plays no role in defining a Christian’s position before God, which is by grace through faith ([[EPH.2.8-9]]). • It is not clear where Paul’s public rebuke of Peter ends and his message to the Galatians resumes (see study note on [[GAL.2.16]]). While Paul was recounting his address to Peter, he was also speaking to the Galatians. His rebuke of Peter was also a rebuke of them (see 3:1).2:14 By living like a Gentile—eating with Gentiles and not observing Jewish food laws—Peter communicated God’s acceptance of Gentiles on equal terms with Jews, on the basis of faith in Christ (see [[ACT.10.34-43]]; [[ACT.11.17-18]]). • why are you now trying to make these Gentiles follow the Jewish traditions? Both Jews and Gentiles would draw this conclusion from Peter’s actions.
+
+@GAL.2.15
+  note:
+    2:15 Gentiles were ‘sinners’ in that they did not have the law and could not obey God’s commands. Paul was using the categories of Jewish thinking (cp. [[MAT.15.21-28]]; [[MAT.26.45]]; [[LUK.6.32-34]]; [[LUK.18.9-14]]) with strong irony in light of the sinful condition of all people ([[GAL.2.16]]; [[ROM.3.23]]).
+
+@GAL.2.16
+  note:
+    2:16 Jews and Gentiles alike are sinners; the Good News requires both Jews and Gentiles to acknowledge that they are sinful (see [[ROM.2.1-5]]; [[ROM.3.1-20]]) and in need of God’s grace ([[ROM.3.21-26]]). Peter later demonstrated his agreement with this message ([[ACT.15.7-11]]).
+
+@GAL.2.17-21
+  note:
+    2:17-21 The false teachers probably claimed that Paul’s law-free Good News would lead to lawlessness, that people would flaunt their sinfulness, and that Christ would thus be seen as leading people into sin (2:17). Paul shows that this is false, because those who place their faith in Christ are empowered by the Holy Spirit to live holy, God-honoring lives (see 5:13-26).
+
+@GAL.2.18
+  note:
+    2:18 I am a sinner (or lawbreaker): Turning away from faith and back to the law brings a person under the jurisdiction of the law, where all stand under God’s judgment ([[ROM.3.10-12]], 23-24; see [[HEB.6.1-8]]), and is itself a serious sin against Christ ([[GAL.5.2-4]]; cp. [[HEB.6.4-6]]). See also study note on 2:19. • if I rebuild: By insisting on keeping Jewish laws concerning food and circumcision ([[GAL.2.11-13]]). • Christ tore down the system of law through his death ([[EPH.2.14-16]]).
+
+@GAL.2.19
+  note:
+    2:19 when I tried to keep the law, it condemned me: Attempting to gain acceptance with God through keeping the law inevitably leads to sin (5:2-4; see [[ROM.7.5]], 8-11), whereas living by the Spirit leads away from sin ([[GAL.5.16]], 22-24). • I died to the law: The NLT adds an explanation that this means I stopped trying to meet all its requirements. Those who trust in Christ participate in his death (2:20); they are no longer under the law’s judgment (see [[ROM.6.2]], 10-11; 7:2-6), and they stop seeing the law as a means of their salvation. Instead, Christians live for God in a new relationship with God through Christ ([[GAL.3.23-4.11]]; see [[ROM.6.10-11]]; [[ROM.14.7-8]]; [[2CO.5.15]]).
+
+@GAL.2.20
+  note:
+    2:20 A law-free Good News does not lead to lawlessness, as Paul’s opponents argued (2:17), because lawlessness is a response of the unredeemed. The redeemed Christian has been crucified with Christ. See also [[COL.2.11-14]], 20-23. A Christian has laid aside the old self, which strove to achieve merit by keeping the law (cp. [[ROM.7.4-6]]). • It is no longer I who live, but Christ lives in me: Christians, having experienced Christ’s death and resurrection ([[ROM.6.1-14]]), have new hearts (see [[JER.31.31-34]]; [[JER.32.38-41]]; [[EZK.11.19-20]]; [[EZK.36.24-31]]) by the indwelling power of the Spirit (see [[ROM.8.9-11]]; [[EPH.3.16-19]]; [[COL.1.27]]; [[COL.3.1-17]]). • I live in this earthly body: Christianity does not teach that the body is evil or that we have to escape from this world to have fellowship with God. Instead, by trusting in the Son of God, we fulfill God’s purposes for our lives. • who loved me and gave himself for me: Christ’s self-giving love makes new life possible ([[GAL.1.4]]; [[ROM.8.32-39]]; [[2TH.2.16-17]]).
+
+@GAL.2.21
+  note:
+    2:21 Perhaps Paul’s opponents in Galatia suggested that his message would make God’s grace to Israel meaningless, since it was connected with the law (cp. [[ROM.3.1-2]], 31). Instead, it was Paul’s opponents who treated the grace of God as meaningless by voiding the need for Christ to die.
+
+@GAL.3.1-5
+  note:
+    3:1–5:12 Paul now defends the truth of his message—that right relationship with God comes by faith in Christ alone—and proves the fallacy of the message that Gentiles must keep the law in order to be acceptable to God.3:1-9 Paul compares the Galatians’ spiritual experience (3:1-5) with Abraham’s (3:6-9), showing that they were made right with God in the same way, through faith and not through the law ([[EPH.2.8-9]]).3:1 Oh, foolish Galatians! Their foolishness was both intellectual and spiritual (cp. [[LUK.24.25]]; see [[1SA.25.1-38]]) as they turned away from Christ ([[GAL.1.6]]) and put faith in the law. • The Galatians were deceived by the teachers’ evil spell (cp. [[GEN.3.1-7]])—not literal witchcraft, but enticing arguments. • For the meaning of Jesus Christ’s death was made as clear to you as if you had seen a picture of his death on the cross (literally Before your eyes Jesus Christ was publicly portrayed as crucified): Paul’s proclamation of the Good News clearly portrayed Christ’s death and explained its significance (see [[ROM.10.14-17]]).
+
+@GAL.3.2
+  note:
+    3:2 The Galatians, like all Christians, received the Spirit by faith in Christ, not by obeying the law of Moses (see [[ACT.2.38-39]]; [[ROM.8.9-11]]; [[2CO.1.22]]; [[EPH.1.11-14]]; cp. [[ACT.10.44-48]]; [[ACT.11.15-18]]). God accepted the Galatians because of their faith in the message . . . about Christ (cp. [[ROM.10.14-17]]), which made their turning to the law absurd ([[GAL.3.3-4]]).
+
+@GAL.3.3
+  note:
+    3:3 by . . . human effort (literally by flesh): Paul makes a pun: The Galatians were trying to become perfect by human effort through keeping the law about circumcising the flesh of the male foreskin.
+
+@GAL.3.4
+  note:
+    3:4 Have you experienced (or suffered) so much for nothing? This could refer to suffering, but what is known about the Galatian church does not suggest this. Paul was probably referring to the spiritual experiences the Galatians had through the Holy Spirit ([[GAL.3.3]], 5). Turning to the law for right standing with God would mean regarding the work of the Spirit as meaningless.
+
+@GAL.3.5
+  note:
+    3:5 work miracles: See [[1CO.12.4-11]]. The Holy Spirit is present with believers and in the church because of faith in the message . . . about Christ.
+
+@GAL.3.6-9
+  note:
+    3:6-9 Abraham’s experience shows that faith has always been the basis for relationship with God and for receiving what God has promised.3:6 This quote is from [[GEN.15.6]], where God established his covenant with Abraham (see [[GEN.15.1-21]]; [[GEN.17.1-27]]). This statement is foundational in defining God’s relationship with humanity (see [[HAB.2.4]]; [[ROM.4.1-8]], 17-22).
+
+@GAL.3.7
+  note:
+    3:7 Gentile Christians—including the Galatians—are among the real children of Abraham, not by keeping the law of Moses, but by faith in God (see [[ROM.4.9-17]], 23-25; cp. [[MAT.12.48-50]]).
+
+@GAL.3.8
+  note:
+    3:8 the Scriptures looked forward: By faith, Abraham foresaw the coming Messiah (cp. [[JHN.8.56]]) and received the message that “All nations will be blessed through you” ([[GEN.12.3]]; [[GEN.18.18]]; [[GEN.22.18]]).Through Abraham’s offspring, the Messiah, God would accept all nations on the same basis as Abraham himself—by faith.
+
+@GAL.3.10-12
+  note:
+    3:10-12 By relying on circumcision, the Galatians depended on the law. Those who look to the law for right standing with God are under a curse. They cannot keep the whole law, so they cannot receive blessing under its terms.3:10 Paul here quotes [[DEU.27.26]], which summarized the curse that Israel would experience if they failed to keep all the stipulations of God’s covenant (see [[DEU.27.9-26]]; cp. [[DEU.28.15-68]]; [[DEU.31.26]]; [[JOS.1.8]]; [[MAL.2.2]]; see also [[GEN.3.14-19]]; [[GEN.4.10-12]]). It is impossible for sinful human beings to obey God’s will completely (see [[ROM.3.9-20]]).
+
+@GAL.3.11
+  note:
+    3:11 So it is clear from Scripture, even if it was not clear to the Galatians or the false teachers who were insisting on circumcision for Gentile believers. • “It is through faith that a righteous person has life”: Paul quotes [[HAB.2.4]], in which the prophet was waiting in faith for God’s promise to be fulfilled.
+
+@GAL.3.12
+  note:
+    3:12 The law itself is not opposed to faith (see 3:19-25; [[ROM.7.7-13]]), but trying to be righteous by keeping the law opposes righteousness by faith in Christ. Paul quotes [[LEV.18.5]] to show that life under the law comes by obeying rather than believing. Right standing with God is impossible on that basis ([[GAL.3.10-11]]).
+
+@GAL.3.13-14
+  note:
+    3:13-14 In contrast with those who depend on the law (3:10-12), those who look to God through faith in Christ freely receive God’s life and blessings.3:13 rescued us (or ransomed us): Christ paid a ransom to buy back his people (see 4:4-5; [[1PE.1.18-20]]). • “Cursed is everyone who is hung on a tree”: Paul quotes [[DEU.21.23]], in which executed criminals exposed for public shame were under God’s curse (see study note on [[DEU.21.22]]). Jesus, when he was crucified, took upon himself God’s curse that should have fallen upon all sinners (cp. [[2CO.5.21]]).
+
+@GAL.3.14
+  note:
+    3:14 Christ Jesus has blessed the Gentiles with the same blessing . . . promised to Abraham, as described in 3:6-13. Paul equates this blessing with receiving the promised Holy Spirit (3:2-6; see also [[ROM.8.1-17]], 23; [[EPH.1.13-14]]).
+
+@GAL.3.15-18
+  note:
+    3:15-18 Christ, not the law, has fulfilled the promise and covenant given to Abraham.3:15 An irrevocable agreement, such as a person’s last will and testament, is unalterable after the person has died, and it must be executed exactly as written.
+
+@GAL.3.16
+  note:
+    3:16 The promises to Abraham were primarily inherited by Abraham and his child (literally his seed)—the promised Messiah, the ultimate descendant of Abraham. “Seed” can refer to a single descendant or to many descendants (see [[GEN.12.7]]; [[GEN.13.15]]). Although the promise has a plural sense (see [[GAL.3.29]]; [[GEN.13.15-16]]; [[GEN.15.5-6]]; [[GEN.17.7-8]]), this singular noun points to the one descendant, Christ, who completely fulfilled the promise. The heirs of the promise are not Jacob’s physical children, but the spiritual children of Christ by the Spirit through faith.
+
+@GAL.3.17
+  note:
+    3:17 Just as irrevocable agreements cannot be canceled (3:15), the terms of God’s covenant with Abraham were not changed by the giving of the law. • 430 years: See study note on [[EXO.12.40]].
+
+@GAL.3.18
+  note:
+    3:18 The inheritance (see 4:1-7) cannot come through keeping the law, because that would nullify God’s promise to Abraham, which was accepted by faith before the law.
+
+@GAL.3.19-22
+  note:
+    3:19-22 Paul’s argument so far might lead his readers to believe that the law had no purpose. Here, however, Paul emphasizes the law’s proper role in order to correct false teaching about the law.3:19 If people do not receive God’s inheritance through the law, why, then, was the law given? It was to show people their sins and make it clear that sinful actions are offenses against God. People cannot rely on their own goodness to save them, but must turn to God in faith (see [[ROM.3.19-20]]; [[ROM.4.15]]; [[ROM.5.20]]; [[ROM.7.7-13]]). • until the coming of the child who was promised: See [[GAL.3.16]]. While the promise is permanent, the law was temporary. With Christ’s coming, the law was fulfilled (see [[MAT.5.17-20]]; cp. [[MAT.3.13-15]]; [[JHN.19.30]]) and God’s acceptance is based entirely on faith in Christ. • through angels: [[DEU.33.2]] in the Greek version describes the Lord’s coming from Sinai “with myriads of holy ones, angels with him at his right hand.” See also [[PSA.68.17]]; [[ACT.7.38]], 53; [[HEB.2.2]]. • Moses, who was the mediator: See [[EXO.20.19]]; [[DEU.5.24-27]].
+
+@GAL.3.20
+  note:
+    3:20 The law, given through angels and a mediator, required agreement between God and the people. The law was conditional, with blessings and curses attached to keeping or not keeping its statutes. In contrast, God gave his promise to Abraham directly; he did not use a mediator. It was God’s unilateral and unconditional commitment. • God, who is one: Paul used the basic Jewish creed ([[DEU.6.4]]) to convince Gentile Christians not to become Jewish converts.
+
+@GAL.3.21-25
+  note:
+    3:21-25 See [[ROM.7.7-13]].3:21 No conflict of purpose exists between law and promise, or between law and faith. Law partners with the promise in bringing people to faith in Christ. Law has its proper roles of declaring people prisoners of sin (3:19, 22) and of restraining sin (3:23-25). In Galatia, the Judaizers tried to convince Gentile Christians that the law could do something it was never intended to do—give . . . new life and make people right with God. God does these things on the basis of faith in his promise, which was fulfilled in Jesus Christ (see 3:22).
+
+@GAL.3.22
+  note:
+    3:22 we are all prisoners of sin: See [[ROM.3.9]]; [[ROM.7.1-13]]; [[ROM.11.32]]. Keeping the law is of no use in bringing salvation; only believing in Jesus Christ can bring freedom.
+
+@GAL.3.23-29
+  note:
+    3:23-29 Paul contrasts the condition of God’s people under the law before Christ with their condition now under Christ.3:23 Because sin had imprisoned us (3:22), the law was a guard, keeping God’s people in protective custody . . . until the way of faith in Christ was revealed. It made God’s requirements explicit, and thus highlights the need for a Savior. The law also restrains sin by making the consequences of sin explicit.
+
+@GAL.3.24
+  note:
+    3:24 The law is like a child’s guardian (Greek paidagōgos, “tutor”). In Greco-Roman culture, a guardian was a faithful slave responsible for training and protecting the heir until he came of age.
+
+@GAL.3.25
+  note:
+    3:25 the way of faith has come: The principle of righteousness by faith was always operative (cp. 3:6-9), but the object of that faith and the means of appropriating it are now clear to everyone through Jesus Christ. • we no longer need the law as our guardian: In Greco-Roman culture, a freeborn child who came of age was no longer under the discipline of a guardian, but was free to rule himself. So, too, those who are “of age” through faith in Christ are free from the guardianship of the law. They serve Christ directly as he leads by his word and Spirit.
+
+@GAL.3.26-29
+  note:
+    3:26-29 Because of Christ, our condition under faith contrasts with our condition under the law (3:23-24).3:26 Those who are children of God through faith in Christ Jesus (see also 4:4-7; [[JHN.1.12]]; [[ROM.9.8]]) have come of age as heirs of his promises (see [[GAL.3.24-25]], 29) and have received the down payment of that inheritance (3:14; [[EPH.1.14]]). The Galatians were foolish ([[GAL.3.1]]) in trying to gain access to God through circumcision. As God’s children by faith, they already had the best possible access to God.
+
+@GAL.3.27
+  note:
+    3:27 united with Christ in baptism: See [[ROM.6.3-4]]. Baptism represents death of an old life and birth into a new one. In the new life, the law’s curse no longer has any force (cp. [[ROM.7.1-6]]). • have put on Christ, like putting on new clothes: Christ covers us and gives us a new identity. Cp. [[COL.3.12]]; [[1TH.5.8]].
+
+@GAL.3.28
+  note:
+    3:28 There is no longer: Everyone comes to Christ and receives God’s promises in exactly the same way (cp. [[1CO.12.12-13]]; [[EPH.2.14]]; [[COL.3.11]]). • male and female: Cp. [[GEN.1.27]]. • you are all one: The community of believers is one body, the body of Christ (see [[ROM.12.4-5]]; [[1CO.12.27]]; [[EPH.2.15-16]], 19-22). • in Christ Jesus: See [[COL.2.6-3.11]].
+
+@GAL.3.29
+  note:
+    3:29 Because Christ is the ideal descendant of Abraham (3:16), it follows that those who are one with Christ (3:27-28) are children of Abraham and heirs of all that was promised to him.
+
+@GAL.4.1-7
+  note:
+    4:1-7 Paul supports his argument that the law’s purpose for God’s children was fulfilled when Christ came, so that we are no longer bound by it.4:1-3 A child inheriting an estate might receive a large fortune, but before coming of age, the child must obey guardians and trustees until the time set by the father. Similarly, before Christ came, God’s people were under the guardianship of the law (see 3:23-24).
+
+@GAL.4.3
+  note:
+    4:3 Before Christ came, God’s people were like underage heirs to a large estate (4:1-2). They would inherit a great fortune (4:5), but they were still subject to their guardian (3:23-25). • the basic spiritual principles of this world: This probably refers to the principles of law that govern the world apart from Christ; these principles were fully expressed in the law of Moses (3:23-24; cp. 4:5).
+
+@GAL.4.4-5
+  note:
+    4:4-5 God set the right time in the course of history for Christ to come (cp. [[LUK.4.18-19]]; [[EPH.4.8-10]]). • Christ was fully human (born of a woman) and subject to the law. Christ fulfilled the law (see [[MAT.3.13-15]]; [[MAT.5.17]]) so that now God’s children have freedom and are no longer bound as slaves to it. • to buy freedom: By fulfilling the law and bearing its curse, Christ ransomed us from its claims ([[GAL.3.13]]; see also [[ROM.3.24]]; [[COL.1.13-14]]). • so that he could adopt us: See also [[ROM.8.15-17]].
+
+@GAL.4.6
+  note:
+    4:6 The Holy Spirit provides an inner testimony to assure us that we are God’s children (see [[ROM.8.16]]; [[EPH.1.13-14]]). • Those who have the Spirit of his Son are able to address God as Father, just as Christ did ([[MRK.14.36]]; cp. [[MAT.6.9]]).
+
+@GAL.4.8-11
+  note:
+    4:8-11 Paul reminds the Galatians of their former paganism; he argues that practicing circumcision (and the law in general) would be a return to the same kind of slavery that they experienced before they knew God.4:8 The Gentile Galatians had previously practiced pagan idolatry; they worshiped the elements and the seasons (cp. [[ROM.1.25]]) and were slaves to the fear of offending these so-called gods ([[1CO.8.5-6]]).
+
+@GAL.4.9
+  note:
+    4:9 now that you know God: Christians have a relationship with God that is like a child to a parent rather than a slave to a master (4:5-7). • why do you want to go back? Paul was perplexed (cp. 4:19-20) that Christians who had this standing would want to return to their old life of slavery. • now that God knows you: God is the agent of salvation and had taken the initiative in laying their souls bare (cp. [[PSA.139.1-6]], 23-24; [[LUK.2.34-35]]; [[HEB.4.12]]) and forgiving them freely. • By turning to circumcision, the Galatians would be returning to the same useless spiritual principles of this world that they had known under paganism. In both cases, one must work to satisfy an unyielding master.
+
+@GAL.4.10-11
+  note:
+    4:10-11 Circumcision was not the Galatians’ only attempt to follow the law; it was one example of a whole way of thinking. They had also begun celebrating the Jewish festivals, thinking that it would make them more acceptable to God. To Paul, it was another indication that they did not understand, or had turned their backs on, the Good News of God’s grace through Christ.
+
+@GAL.4.11
+  note:
+    4:11 I fear for you: The Galatians were in danger of turning away from Christ by relying upon the law. If they did, Paul’s hard work would have been for nothing. The Good News would have done them no good (cp. [[HEB.6.4-6]]; [[2PE.2.20-22]]). See [[ACT.13.44-14.24]] for a description of Paul’s work for the sake of the Christians in that region.
+
+@GAL.4.12-20
+  note:
+    4:12-20 Turning aside from scriptural arguments, Paul appeals personally to the Galatians by reminding them of their close relationship with him.4:12 live as I do: Paul, the scrupulous Jew, abandoned his own efforts at righteousness and received the free grace of God in Christ. Now he calls these Gentiles to adopt his position rather than take on the practices he had abandoned. Paul’s exhortations throughout the rest of the letter (4:12–6:10) grow out of this single command. • You did not mistreat me: Likewise, the Galatians should not mistreat Paul now but should continue in their warm acceptance of his ministry and message.
+
+@GAL.4.13-14
+  note:
+    4:13-14 I was sick: Paul might have had a chronic physical ailment, but it is not certain what it was (cp. [[2CO.12.7]]). Paul’s condition was serious and apparently caused difficulty or even offense to the new church in Galatia. Physical trouble was often regarded by both Jews and Gentiles as a sign of God’s judgment (cp. [[JHN.9.1-2]]; [[ACT.28.4]]). The Galatians saw past Paul’s outward condition and received him as God’s messenger (literally angel; Greek angelos). • or even Christ Jesus himself: Cp. [[LUK.10.16]].
+
+@GAL.4.15
+  note:
+    4:15 The Galatians had been joyful and grateful in response to Paul’s preaching of the Good News. • your own eyes: Some conclude from this phrase that Paul’s eyes were diseased, but Paul might have been using eyes as a word-picture of a precious asset (cp. [[DEU.32.10]]; [[PSA.17.8]]; [[MAT.18.9]]). In their gratitude to Paul for the message of good news, the Galatians would have . . . given him their most valuable possession.
+
+@GAL.4.16
+  note:
+    4:16 The contrast couldn’t be greater between the Galatians’ acceptance of Paul and his message at the beginning of their Christian life, and their current suspicion or even rejection of him.
+
+@GAL.4.17
+  note:
+    4:17 are so eager: The Greek word can have the positive meaning of zeal and eagerness or the negative meaning of jealousy and envy. The same word is also translated will pay attention and “is eager” (4:18). • They are trying to shut you off from me: Perhaps the Judaizers were so eager because they envied the Galatians’ devotion to Paul and wanted it for themselves (cp. 2 Corinthians; see also [[LUK.11.46-52]]). Another possibility is that the Judaizers wanted the Galatians to become dependent on them as interpreters of the law.
+
+@GAL.4.18
+  note:
+    4:18 Paul’s statement might mean that it was fine for people to seek the Galatians’ loyalty, but those other teachers were not in fact eager to do good things for them. Alternatively, this verse could be translated It is good to be always sought eagerly for good things, and not just when I’m with you. In this case it would mean that it was good for the Galatians to continue eagerly embracing Paul and his message and not change their attitude toward him in his absence.
+
+@GAL.4.19
+  note:
+    4:19 The Galatians were Paul’s spiritual children (cp. [[1CO.4.14-15]]; [[PHM.1.10]]). The process of bringing them to Christ had been like going through labor pains, a hard labor with a definite and joyful conclusion. Now Paul felt that it wasn’t finished after all. • until Christ is fully developed in your lives: Paul uses wordplay, switching the metaphor so that the Galatians would give birth to Christ’s image if they continued in the faith that Paul delivered to them. However, if they took up the law, they would produce a stillbirth. Paul must continue his hard work as a midwife in order to prevent this from happening.
+
+@GAL.4.20
+  note:
+    4:20 Had Paul been personally present, he would have been able to “read” his hearers and thus shape his appeal to their exact spiritual and emotional condition. From afar, he wasn’t sure if the tone he was using would be effective.
+
+@GAL.4.21-31
+  note:
+    4:21-31 Paul now returns to arguing from Scripture, using the contrast between Hagar and Sarah and between their children. Paul argues for a similar contrast between those who are slaves under the law and those who are free in Christ. • Paul’s argument uses the allegorical techniques of rabbinic Judaism (see study note on 4:24). Having been trained as a rabbi ([[ACT.22.3]]), Paul could out-argue the Judaizers using their own methods.4:21 do you know what the law actually says? They were trying to achieve righteousness by the law, but they did not truly understand its meaning (cp. [[LUK.24.25-27]]; [[1TI.1.7]]).
+
+@GAL.4.22-23
+  note:
+    4:22-23 The son of the slave wife was Ishmael, born to Sarah’s servant Hagar (see [[GEN.16.15]]). Sarah gave Hagar to Abraham in a human attempt to obtain the heir (see [[GEN.16.1-4]]) that God had promised (see [[GEN.15.1-6]]). Sarah’s son, Isaac, was the son of the freeborn wife (see [[GEN.21.2-3]]); he was miraculously conceived as God’s own fulfillment of his promise (see [[GEN.17.15-21]]).
+
+@GAL.4.24-25
+  note:
+    4:24-25 Paul connects Abraham’s human attempt to fulfill God’s promises (4:23) with the human attempt in Galatia and elsewhere to attain salvation by keeping the law. Hagar’s status as a slave-wife corresponds with Israel’s enslaved status under the law. This status contrasts with the status of those who have faith in Christ (4:26-27).4:24 serve as an illustration (literally are being allegorized): In allegorical writing, every character and event is symbolic of a deeper meaning. Allegorical interpretations often ignore the historical meaning of the text and invent fanciful meanings. Here, by contrast, Paul understood the story correctly in its historical context and recognized the story as history. But he interpreted the characters of the historical story as symbolizing the current situation. Paul’s opponents were apparently also using allegorical methods of interpretation, so Paul refuted faulty allegory with true allegory (cp. [[1CO.9.22]]). • God’s two covenants: The old covenant was formed through Moses; the new covenant came through Jesus Christ. • Hagar represents Mount Sinai: Just as Hagar was a slave-wife who represents human effort, Mount Sinai brought slavery to following the law.
+
+@GAL.4.25
+  note:
+    4:25 Both Hagar and Mount Sinai were symbols of Jerusalem, which stood for Judaism in Paul’s day. Judaism continued to trust in the law and in physical descent from Abraham for their status before God (cp. [[JHN.8.31-59]]); they rejected Christ and continued to live in slavery to the law ([[GAL.3.23-24]]; [[GAL.4.1-3]]). • Mount Sinai in Arabia: The traditional location for Mount Sinai is in the Sinai Peninsula in Egypt. However, some have suggested that in Arabia means that Mount Sinai was in Midian, where Moses once lived (see [[EXO.3.1]]).
+
+@GAL.4.26
+  note:
+    4:26 Just as Hagar represents slavery to human effort based on Mount Sinai (4:24-25), Sarah represents freedom in the heavenly Jerusalem, the ideal city of God. Abraham’s true children by faith (3:29) now live in the reality of God’s reign in Christ. • she is our mother: Sarah’s child, Isaac, was the freeborn recipient of all of God’s promises apart from the law. Similarly, Jews and Gentiles who live by faith in Christ are Sarah’s true children—they receive God’s promises to Abraham freely apart from the law (3:26-29; 4:4-7).
+
+@GAL.4.27
+  note:
+    4:27 The quoted passage, [[ISA.54.1]], promised Israel that they would be fruitful after the Exile. Because those who have faith in Christ are Sarah’s children ([[GAL.4.26]]), they fulfill the promise that Sarah (the childless woman) would be more abundantly fruitful than the slave-wife Hagar. To the Judaizers, those who don’t follow the law may have been considered “barren,” but through faith they are abundantly fruitful as the bride of Christ ([[2CO.11.2]]; [[EPH.5.31-33]]).
+
+@GAL.4.28-31
+  note:
+    4:28-31 Paul applies the allegory of Hagar and Sarah (4:21-27) to the situation in Galatia. Isaac represents those who are born through God’s promise (3:8) by the power of the Spirit (3:2-5; cp. [[EPH.1.13-14]]) and who trust in God for salvation through Christ by faith alone. Ishmael represents those who believe that human effort by keeping the law will make them acceptable to God ([[GAL.3.10-11]]). This identification would have been shocking to the Judaizers, who thought of themselves as the legitimate children of Abraham because of their insistence on law-keeping.
+
+@GAL.4.29
+  note:
+    4:29 Ishmael persecuted Isaac, the child of the promise, at Isaac’s weaning ceremony (see [[GEN.21.9]]). Similarly, in Galatia, those who want you to keep the law were persecuting those who trusted in God’s promise, the message of God’s grace through faith in Christ alone (cp. [[ACT.13.50-51]]; [[ACT.14.1-7]]).
+
+@GAL.4.30-31
+  note:
+    4:30-31 Sarah’s demand regarding Ishmael, quoted from [[GEN.21.10]], becomes a principle (see [[GEN.21.12]]) for dealing with the current son of the slave woman—anyone who refuses to abandon slavery to the law. God does not allow those who seek righteousness through human effort to share in his inheritance (see [[ROM.9.30-33]]). Those who come to God through Christ alone, by faith and not by keeping the law, are children of the free woman who inherit God’s blessings.
+
+@GAL.5.1
+  note:
+    5:1 Paul succinctly summarizes his message to the Galatians, decrying their foolish behavior and offering a positive alternative—freedom. • So Christ has truly set us free: Christians are free to walk by faith in Christ alone (cp. Rom 8). • don’t get tied up (literally don’t take on a yoke): In Judaism, it was a duty and an honor to “take the yoke of the law.” God’s children in Christ are not called to bear this heavy burden (see [[LUK.11.46]]; [[ACT.15.10]]); instead, they enjoy Christ’s yoke of freedom ([[MAT.11.28-30]]).
+
+@GAL.5.2-6
+  note:
+    5:2-6 The Judaizers taught that keeping the law would earn God’s favor (cp. [[ACT.15.1]]), but that path actually leads to alienation from God. Real righteousness comes to those who live in Christ by the power of the Spirit.5:2 Paul reminded the Galatians of who was talking to them: the apostle of Christ who represented the Lord to the Gentiles and who had first proclaimed the Good News to them.
+
+@GAL.5.3
+  note:
+    5:3 Those who seek righteousness through the law must obey every regulation of it (see 2:15-16; cp. [[JAS.2.10]]).
+
+@GAL.5.4
+  note:
+    5:4 People who think circumcision is necessary for salvation are putting faith in the law and in themselves, not in Christ. Such people are cut off from Christ, outside of his grace (cp. [[ROM.5.2]]); they are under the judgment of the law. They have fallen away from the benefits of God’s grace (cp. [[GAL.1.6]]; [[1PE.5.12]]).
+
+@GAL.5.5
+  note:
+    5:5 The alternative to living by faith in the law is to live by complete reliance on the Spirit to make us pleasing to God. • eagerly wait to receive by faith the righteousness God has promised to us (or eagerly await by faith the hope that righteousness gives us): We receive God’s righteousness at our salvation ([[ROM.5.9-11]]; [[ROM.10.10]]), in an ongoing way through the Spirit’s sanctification ([[ROM.8.1-14]]), and fully at the resurrection when Christ returns ([[ROM.8.18-30]]). It is God’s power that provides righteousness, and he fulfills his promise ([[GAL.3.14]], 22).
+
+@GAL.5.6
+  note:
+    5:6 Faith in Christ Jesus provides access to all of God’s favor and grace, so no further benefit is available through human effort. Faith is expressed by exercising love toward others (cp. [[ROM.13.10]]; [[ROM.14.17-19]]; [[2CO.8.8-13]]).
+
+@GAL.5.7
+  note:
+    5:7 The life of faith is like running a race (cp. [[1CO.9.24-27]]; [[PHP.3.13-14]]; [[2TI.4.7-8]]). The law became a hindrance to the Galatians in this race rather than a help (cp. [[LUK.11.52]]).
+
+@GAL.5.8
+  note:
+    5:8 The Galatians thought that their commitment to the law would please God, but God wasn’t calling them to this slavery. God called them to freedom.
+
+@GAL.5.9
+  note:
+    5:9 This verse was apparently a well-known adage (literally A little yeast makes the whole loaf rise; cp. [[MAT.13.33]]; [[MAT.16.6]], 11-12; [[1CO.5.6-7]]). A little reliance on the law for acceptance by God soon results in forgetting that Christ saves by his work alone.
+
+@GAL.5.10
+  note:
+    5:10 that person, whoever he is: Perhaps Paul did not know who the false teachers were, or perhaps he meant that their credentials were unimportant (cp. 2:6). • confusing you: The false teaching distorted the Good News, so Paul wrote to clear up their thinking.
+
+@GAL.5.11
+  note:
+    5:11 if I were still preaching: This statement probably refers to Paul’s preaching as an ardent zealot of Judaism before his conversion to Christ (1:13-14; [[ACT.7.58-8.3]]). As a Christian, Paul had never preached that Gentiles must be circumcised. • why am I still being persecuted? If Paul had been preaching a law-based religion, the zealous Jews would not have been persecuting him wherever he went. They found the rejection of the necessity of their laws to be scandalous (cp. [[ROM.9.33]]; [[1CO.1.23]]).
+
+@GAL.5.12
+  note:
+    5:12 mutilate themselves (literally cut themselves off; cp. [[PHP.3.2]]): Paul uses biting sarcasm and wordplay with multiple levels of meaning: (1) Paul might be alluding to pagan priests in the province of Galatia who castrated themselves in devotion to pagan gods. An insistence on circumcision for Christians is essentially no different. It involved cutting the flesh to become acceptable to God by physical deeds rather than by faith in Christ. (2) Depending on circumcision mutilated the false teachers’ standing before God, so they might as well mutilate themselves physically. (3) In the old covenant, emasculated men were not allowed to enter the congregation ([[DEU.23.1]]); similarly, those who rely on circumcision have no place in the new covenant community. Paul probably wished that the Judaizers would cut themselves off by removing themselves from the community.
+
+@GAL.5.13
+  note:
+    5:13–6:10 Having shown that justification comes by faith alone, Paul now addresses the question, “If we don’t keep the law, then what will guide our conduct?” His answer is that righteousness comes from the Spirit. The Judaizers probably warned that Paul’s message of freedom (5:1) would put believers on a slippery slope to moral ruin. Paul argues that freedom is not a license to sin, because love guides Christians. Liberty should be used to serve one another in love (cp. 2:20; [[2CO.5.14-15]]).
+
+@GAL.5.14
+  note:
+    5:14 the whole law can be summed up (or the whole law is fulfilled): Christ’s followers fulfill the law by exercising love toward every neighbor ([[LEV.19.18]]; see [[MAT.7.12]]; [[LUK.6.27-36]]; [[LUK.10.25-37]]; [[JHN.13.34-35]]; [[JHN.15.9-17]]; [[ROM.13.8-10]]).
+
+@GAL.5.15
+  note:
+    5:15 The opposite of love is biting and devouring one another (cp. [[PSA.35.25]]; [[PRO.30.14]]; [[JER.8.17]]). People who do not love are characterized by strife and bitterness. They will end up destroying one another. By contrast, love gives life to others ([[JHN.3.16]]; [[JHN.15.12-13]]).
+
+@GAL.5.16-26
+  note:
+    5:16-26 A law-free faith will not lead to moral ruin because having the Holy Spirit to guide people’s lives changes their hearts to follow the will of God and not sin (cp. [[JER.31.33]]; [[HEB.8.10]]).
+
+@GAL.5.17
+  note:
+    5:17 We cannot simply decide to keep the law and not sin: A war rages between God’s Spirit and our sinful nature (see [[ROM.7.14-25]]; [[1PE.2.11]]; cp. [[GEN.4.7]]). The answer is not human effort at law-keeping, but living by God’s Spirit. When we are resurrected, we will finally be freed from sin (see [[ROM.8.18-25]]).
+
+@GAL.5.18
+  note:
+    5:18 Those who are directed by the Spirit are under the Spirit’s authority and not under obligation to the law. They do not answer to the law but to the Spirit of God. It was not Paul’s intent to justify civil disobedience (see [[ROM.13.1-7]]; [[TIT.3.1]]; cp. [[1PE.2.13-17]]). He was addressing the means of obtaining spiritual righteousness before God.
+
+@GAL.5.19-26
+  note:
+    5:19-26 These two lists contrast life dominated by the sinful nature (5:19-21) with life led by the Spirit (5:22-26). Living by the Spirit means observing a higher ethical standard than can be achieved under the law.5:19 When you follow . . . the results are (literally The works of the flesh are): An emphasis on law-keeping and sinful actions both flow from trying to live apart from the power of God’s Spirit. • very clear: Basic understanding of right and wrong is universal (cp. [[ROM.1.32]]; [[ROM.2.14-15]]; [[1CO.5.1]]), though some people suppress this awareness ([[ROM.1.18-21]]). • The list begins with sexual immorality; in contrast, the list of Christian virtues begins with love ([[GAL.5.22]]). All kinds of sexual misconduct were common (cp. [[ROM.1.24-27]]; [[1CO.5.1]]; [[1CO.6.15-18]]; [[2CO.12.21]]; [[2PE.3.10]], 18). Sexual immorality was connected in paganism with fertility worship (cp. [[REV.2.14]], 20). • Moral impurity removes holiness and makes fellowship with a holy God impossible (see [[MAT.23.27]]; [[ROM.6.19]]; [[2CO.12.21]]; [[EPH.5.3]]; [[COL.3.5]]; [[1TH.4.7]]).
+
+@GAL.5.20
+  note:
+    5:20 Idolatry, the worship of false gods, was common in Galatia and was often accompanied by sorcery (see [[ACT.19.19]]; cp. [[1SA.15.23]]; [[REV.9.21]]; [[REV.18.23]]; [[REV.21.8]]; [[REV.22.15]]) and sexual immorality (cp. [[1CO.6.9]], 15-20). • Hostility arises from angry pride rather than the Spirit’s humility and love ([[GAL.5.22-23]]). • Quarreling refers not to standing up for what is right, but to stirring up discord and looking for a fight ([[1CO.3.3]]; [[2CO.12.20]]; [[1TI.6.4]]; [[TIT.3.9]]). Those who are guided by the Holy Spirit seek to speak the truth in love with a peacemaking attitude ([[GAL.5.22]]; [[EPH.4.15]]; [[2TI.2.23-26]]). • Jealousy (Greek zēlos, “zeal”) has both a positive sense (“passionate commitment”) and, as here, a negative one (“intense desire for another’s things”); cp. [[JAS.3.14-16]]. • Outbursts of anger (or fits of rage) contrast with self-control ([[GAL.5.23]]; see, e.g., [[ACT.19.28]]; [[2CO.12.20]]; [[1TI.3.3]]; [[TIT.1.7]]). • Selfish ambition (or Selfishness) is the antithesis of Christian love (cp. [[ROM.2.8]]; [[PHP.2.3]]; [[JAS.3.14]], 16). • Division (Greek haireseis, “heresies, factions, sects”) refers to people using differing beliefs or practices to divide the community (cp. [[1CO.11.17-19]]; [[2PE.2.1-3]]).
+
+@GAL.5.21
+  note:
+    5:21 Drunkenness has no place in the Christian life (see [[LUK.21.34]]; [[1CO.11.20-22]]; [[EPH.5.18]]). • wild parties: Festivals in honor of pagan gods were often accompanied by drunken orgies (cp. [[1PE.4.3]]). • other sins like these: This list is only representative of the vices of the sinful nature (cp. [[MRK.7.20-23]]; [[ROM.1.29-31]]; [[1CO.6.9-10]]; [[EPH.5.3-5]]; [[COL.3.5-8]]; [[1TI.1.9-10]]; [[2TI.3.2-5]]; [[JAS.3.13-18]]; [[REV.21.8]]). People living that sort of life are not living by the Spirit, and thereby demonstrate no relationship with God by faith. Such people will not inherit the Kingdom of God: They are still slaves of their sinful nature ([[GAL.4.8-9]], 22-25; cp. [[ROM.6.16-22]]; [[1CO.6.9-10]]) and are not under God’s rule.
+
+@GAL.5.22
+  note:
+    5:22 Unlike following the sinful nature (5:19-21), letting the Holy Spirit guide (5:16) produces a life pleasing to God, which human effort and the law cannot do (cp. [[JHN.15.1-8]]). • These virtues directly address the issues in the church of Galatia. • love: The greatest Christian virtue encompasses all the others ([[1CO.13.4-7]]). Only the Spirit of God can produce in us love for those who hate us ([[MAT.5.43-48]]; [[LUK.6.35-36]]). • Joy produced by the Spirit does not depend on circumstances ([[ROM.15.13]]; [[2CO.6.10]]; [[2CO.8.2]]; [[1TH.1.6]]). • Peace with God creates internal well-being ([[ROM.5.1]]; [[EPH.2.15]]; [[PHP.4.6-7]]; [[COL.1.20]]) that spills into our relationships with others so that we become peacemakers ([[MAT.5.9]]; [[ROM.8.6]]; [[ROM.12.18]]; [[ROM.14.17-19]]; [[2CO.13.11]]; [[EPH.4.3]]; [[EPH.6.15]]). • Patience (or tolerance, or long-suffering) gives us forbearance toward other people and endurance under unfavorable circumstances ([[EPH.4.2]]; [[2TI.4.2]]; [[JAS.5.10-11]]). God is patient with us ([[EXO.34.6]]; [[PSA.103.8]]; [[ROM.2.4]]; [[ROM.9.22]]; [[1TI.1.16]]; [[2PE.3.15]]) and promises his presence with those who are patient with others ([[ISA.57.15]]). • Kindness connotes generosity, a giving spirit that reflects how God treats us ([[ROM.2.4]]; [[ROM.11.22]]; [[TIT.3.4-6]]). • goodness: Cp. [[ROM.15.14]]; [[EPH.5.9]]; [[2TH.1.11]]. • Faithfulness (or faith) means exercising good faith and fidelity in our relationships, just as God does with us ([[1CO.1.9]]; [[1CO.10.13]]; [[2TH.3.3]]).
+
+@GAL.5.23
+  note:
+    5:23 Gentleness is antithetical to the vices of 5:20 and requires strength (see [[PRO.15.1]], 4; [[MAT.11.28-29]]; [[EPH.4.2]]). • self-control: The Holy Spirit does not give moral license but empowers people to avoid sin (cp. [[GAL.5.13]]; [[ROM.6.14-18]]; [[1TH.4.3-7]]; [[1PE.2.16]]; see also [[ACT.24.25]]; [[TIT.1.8]]). • There is no law against these things! Paul is stating the obvious, but also making the point that those who are virtuous by the Spirit do not need law to govern them.
+
+@GAL.5.24
+  note:
+    5:24 Those who have faith in Christ are crucified with him (cp. 2:19-20; Rom 6) and become new people ([[ROM.6.1-2]]; [[2CO.5.17]]; [[COL.3.5-15]]): They have died to their sinful nature and to the law ([[GAL.2.19]]; [[ROM.7.4-6]]; [[2CO.5.14]]; [[COL.3.1-4]]). • passions and desires: As in 5:19-21.
+
+@GAL.5.25
+  note:
+    5:25 Christians do not live by the law but follow the Spirit’s leading.
+
+@GAL.5.26
+  note:
+    5:26 The Galatian church was apparently having trouble with factions (see also study note on 5:20; cp. 1 Cor 3) instead of following the Spirit’s leading.
+
+@GAL.6.1-10
+  note:
+    6:1-10 Living by the Spirit (5:13–6:10) results in doing good (6:1-5) and reaping rewards from one’s work (6:6-10).6:1-5 Paul outlines how to treat other Christians with love when they sin.6:1 Perhaps some of the Galatians were proud of their obedience to the law or their spiritual freedom and willpower. But those who are truly godly are not proud of their accomplishments but humbly help others. • be careful: We are all susceptible to the same temptation to sin ([[ROM.3.9-20]]).
+
+@GAL.6.2
+  note:
+    6:2 Carrying each other’s burdens (6:1) fulfills the law of Christ to love one another (5:13-14; see also [[LEV.19.18]]; [[MAT.22.36-40]]; [[JHN.13.34]]; [[JHN.15.12]]; [[1JN.3.23]]).
+
+@GAL.6.3
+  note:
+    6:3 Those with a proud attitude wrongly assume they are too important to help the weak (see study note on 6:1).
+
+@GAL.6.4
+  note:
+    6:4 Instead of regarding ourselves as better than others, we should examine our own work and ensure that we obey Christ in everything (cp. [[1CO.3.12-15]]).
+
+@GAL.6.5
+  note:
+    6:5 If believers carry their own load (6:4), they will have no occasion to treat a brother or sister with contempt (6:3).
+
+@GAL.6.6-10
+  note:
+    6:6-10 In financially supporting those who teach them God’s message (6:6), believers harvest a spiritual crop.6:6 Supporting Christian teachers applies 5:13 and 6:2 (cp. [[1TI.5.17-18]]).
+
+@GAL.6.7
+  note:
+    6:7 you cannot mock the justice of God: God cannot be fooled by spiritual pretenses. All people will harvest the consequences of their actions (what you plant; see also [[JOB.4.8]]; [[PSA.126.5]]; [[PRO.22.8]]; [[HOS.8.7]]; [[HOS.10.12-15]]; [[LUK.19.21-23]]; [[1CO.3.12-15]]; [[1CO.9.11]]; [[2CO.9.6]]).
+
+@GAL.6.8
+  note:
+    6:8 Living to please the Spirit is only possible in the Spirit’s power (3:3; 5:16). Those who trust in human effort and those who think they can do as they wish are in the same position: They live to satisfy their own sinful nature. Such people harvest decay and death. Those who live by the Spirit’s power and trust in God will harvest everlasting life.
+
+@GAL.6.9
+  note:
+    6:9 Let’s not get tired: Either by letting sinful behavior creep in or by grasping for a legal code of conduct rather than being in step with the Spirit (5:25). • At just the right time we will reap: This assurance is a source of strength for Christians to continue doing good work (cp. [[ROM.8.28]]). • if we don’t give up: The fulfillment of God’s promises to believers requires their steadfast perseverance in faith (see also [[LUK.18.1]]; [[2CO.4.1]]).
+
+@GAL.6.10
+  note:
+    6:10 Therefore: This statement forms an inclusio (bookends) for the section (5:13–6:10) by stating the same theme as 5:13: Freedom in the Spirit compels us to do good to others in love. • Doing good to those in the family of faith demonstrates God’s faithfulness to his children: He provides for all their needs.
+
+@GAL.6.11-18
+  note:
+    6:11-18 Paul took up the pen from his amanuensis (secretary) and added a postscript in his own handwriting to show that the letter was authentically his and to make a final appeal.
+
+@GAL.6.12-13
+  note:
+    6:12-13 For all of their theological reasoning, the false teachers’ motivation was self-serving: They felt pressure from non-Christian Jews and were more concerned with their own reputation than with honoring God.
+
+@GAL.6.14
+  note:
+    6:14 In contrast with the false teachers (6:12-13), Paul’s motivation was to increase, not his own reputation, but God’s glory. Boasting about law-keeping would detract from recognition of the cross of our Lord Jesus Christ. • In the Greco-Roman world, the cross was a senseless scandal to those who did not believe (5:11; [[1CO.1.23]]; cp. [[JHN.6.53-61]]), but it is the basis for a Christian’s faith and hope ([[1CO.1.17-18]]; [[1CO.15.3]]; [[PHP.2.8-11]]; [[COL.1.20-22]]; [[COL.2.14-15]]).
+
+@GAL.6.15
+  note:
+    6:15 The Galatians had missed the point of the Good News, that a new creation has come in Christ by the Spirit, not by human effort (cp. [[2CO.5.16-17]]).
+
+@GAL.6.16
+  note:
+    6:16 This principle is putting trust in Christ for salvation (6:14-15) • they are the new people of God (literally and [or even] upon the Israel of God): The Greek conjunction kai, usually translated “and,” often means “even.” If it means and, then the Israel of God is a separate group from all who live by this principle; if it means even, then they are the same group. The Jewish people still have an identity before God ([[ROM.9.1-5]]; [[ROM.10.1-4]]; [[ROM.11.1-32]]). Gentiles who believe have been grafted in, and Jews who disbelieve have been pruned out of the spiritual Israel ([[ROM.11.17-24]]; cp. [[PHP.3.2-3]]; [[COL.2.11-12]]). Paul thus considers all Christians to be the true Israel (see [[ROM.2.28-29]]; [[ROM.9.6-8]]; cp. [[GAL.4.21-31]]). The phrase the Israel of God does not appear elsewhere in the New Testament or in other literature; perhaps the false teachers promised this identification to Gentiles who would accept circumcision. If so, then Paul turned their argument on its head: The believing Gentiles in Galatia didn’t need circumcision, for they were already God’s Israel—his true people—through faith in Christ.
+
+@GAL.6.17
+  note:
+    6:17 don’t let anyone trouble me with these things: No one has a right to criticize Paul or his message because of his proven status as Christ’s servant. • Paul’s scars (Greek stigmata) probably resulted from the severe persecution he had endured as a servant of Christ (see [[ACT.14.19]]; [[2CO.6.4-10]]; [[2CO.11.21-33]]). In contrast with the physical mark of circumcision that the false teachers in Galatia wanted to impose on Gentile Christians, Paul’s scars of suffering were proof that he was Christ’s servant (cp. [[EXO.21.6]]).
+
+@GAL.6.18
+  note:
+    6:18 Paul prayed at the end as at the beginning (1:3-4). More than law, the Galatians needed the grace of our Lord Jesus Christ to be with their spirit.

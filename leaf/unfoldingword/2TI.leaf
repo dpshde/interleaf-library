@@ -1,0 +1,1670 @@
+# Source: unfoldingWord Translation Notes (2TI)
+# Upstream: https://git.door43.org/unfoldingWord/en_tn/raw/branch/master/tn_2TI.tsv
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "unfoldingWord Translation Notes — 2 Timothy"
+v11n eng
+by source:unfoldingword-tn
+
+@2TI
+  note: #introduction #translation-note
+    Introduction to 2 Timothy
+
+    Part 1: General Introduction
+
+    Outline of 2 Timothy
+
+    1. Opening ([[2TI.1.1-2]])
+    2. Thanksgiving ([[2TI.1.3-5]])
+    3. Exhortation to remain faithful ([[2TI.1.6-18]])
+    4. Encouragement to persevere ([[2TI.2.1-13]])
+    5. Instructions for opposing false teaching ([[2TI.2.14-4.8]])
+    6. Travel plans and news ([[2TI.4.9-18]])
+    7. Greetings ([[2TI.4.19-21]])
+    8. Letter closing ([[2TI.4.22]])
+
+    Who wrote the book of 2 Timothy?
+
+    The author identifies himself as Paul the apostle. Paul was originally from the city of Tarsus, but he lived in Jerusalem. He had been known as Saul in his early life. Before becoming a Christian, Saul was a Pharisee, and he persecuted Christians. After he became a Christian, Paul traveled several times throughout the Roman Empire, telling people about Jesus. Eventually he was arrested and taken to Rome, the capital of the empire. After several years in jail, he was released. Sometime later, he was arrested again and, eventually, executed. Most likely, Paul composed this letter during this final time in prison.
+
+    Paul wrote this letter to Timothy, Paul’s disciple and his close friend. Most likely, Timothy was in Ephesus during this time. Paul may have written other letters to Timothy; this is the second one that we still have. That is why it is known as 2 Timothy or Second Timothy.
+
+    What is the book of 2 Timothy about?
+
+    When Paul wrote this letter, he knew that he would soon die. He wrote to encourage Timothy to continue serving God as a leader no matter what would happen to Paul. More specifically, he warned Timothy against false teachers, urged him to teach what is true, cautioned him about evil people, and asked him to visit. Throughout the letter, it is clear that Paul cared deeply for Timothy and wanted him to continue to serve God well even after Paul had died.
+
+    How should the title of this book be translated?
+
+    Translators may choose to call this book by its traditional title, “2 Timothy” or “Second Timothy.” Or they may choose a different title, such as “Paul’s Second Letter to Timothy” or “A Second Letter from Paul to Timothy.” (See: translate-names)
+
+    Part 2: Important Religious and Cultural Concepts
+
+    Who were the false teachers?
+
+    The only information we have about who these false teachers were and what they taught comes from this letter and from the letters called 1 Timothy and Titus. These false teachers were Christians, or at least claimed to be Christians. They taught by using texts and stories that Paul considered unreliable, they spoke about and debated things that Paul considered unimportant, and they caused divisions and controversies. According to 1 Timothy, they told people not to marry and to avoid eating certain kinds of food. According to 2 Timothy, some of them taught that the resurrection had already happened. Since the only information about the false teachers and what they taught comes from this letter and 1 Timothy and Titus, it is best not to specify precisely what false teaching this was. You should preserve what Paul said about the false teaching without making it fit into a type of false teaching that might be familiar in your area.
+
+    Part 3: Important Translation Issues
+
+    What did Paul mean by the expression “in Christ Jesus”?
+
+    Paul uses the spatial metaphor “in Christ Jesus” seven times in this letter. This metaphor emphasizes that believers are as closely united to Christ as if they were inside him. Paul believes that this is true for all believers, and sometimes he uses “in Christ Jesus” simply to identify that what he is speaking about is true for those who believe in Jesus. At other times he emphasizes union with Christ as the means or the basis for some statement or exhortation. See the notes on specific verses for help in understanding the contextual meaning of “in Christ Jesus.” (See: figs-metaphor)
+
+    What does Paul mean when he uses the word “faith”?
+
+    Paul uses the abstract noun “faith” eight times in this letter. The word “faith” could refer to the act of having “faith” or to the content of the “faith,” that is, what it is that Christians believe. In many places in 2 Timothy, Christians have different understandings of which meaning Paul intended. In each of these places, a translation note provides examples of how to express the two possible meanings and the UST models how to express the idea when the word “faith” refers to the act of believing. (See: faith)
+
+    Who receives the “love” that Paul mentions in the letter?
+
+    Paul uses the abstract noun “love” four times in this letter. He could mean that believers should love each other or that they should love God or that they should love both God and each other. If possible, though, you should express the idea so that it could include all of these possibilities. If you must express whom people are to love, it is recommended that you indicate that it is fellow believers. The UST models how to express the idea in that way. (See: love)
+
+    To whom does Paul refer with the words “we,” “us,” and “our”?
+
+    Paul always uses the first-person plural to refer to both himself and Timothy, and he often includes other believers as well. So, you should always use the inclusive form of the first-person plural in your translation if your language marks that distinction. (See: figs-exclusive)
+
+    When is “you” singular, and when is “you” plural?
+
+    Since this letter is addressed to an individual, Timothy, every form of “you” throughout the letter is singular except for “you” in the final blessing in [[2TI.4.22]]. A note will point out this occurrence of a plural form of “you.” (See: figs-yousingular)
+
+    What are the major textual issues in the text of the book of 1 Timothy?
+
+    In the following verses, ancient manuscripts do not all have the same words. The ULT uses the words that are found in most of the earliest manuscripts. When you translate these verses, you should compare the ULT with any translations with which your readers may be familiar, enabling you to see what your readers may expect. Unless there is a good reason to use the alternate words, you should follow the ULT. See the footnotes and notes at each of these verses for more information. (See: translate-textvariants)
+
+    * “a teacher” ([[2TI.1.11]]). Some ancient manuscripts have this: “a teacher of the Gentiles.”
+    * “Suffer together” ([[2TI.2.3]]). Some ancient manuscripts have this: “You, therefore, suffer.”
+    * “God” ([[2TI.2.14]]). Some ancient manuscripts have this: “the Lord.”
+    * “and by his appearing” ([[2TI.4.1]]). Some ancient manuscripts have this: “according to his appearing.”
+    * “The Lord” ([[2TI.4.22]]). Some ancient manuscripts have this: “The Lord Jesus Christ.”
+    * “you” ([[2TI.4.22]]). Some ancient manuscripts have this: “you. Amen.”
+
+@2TI.1
+  note: #chapter-intro #translation-note
+    2 Timothy 1 Chapter Introduction
+
+    Structure and Formatting
+
+    1. Opening ([[2TI.1.1-2]])
+    2. Thanksgiving ([[2TI.1.3-5]])
+    3. Exhortation to remain faithful ([[2TI.1.6-18]])
+    * Paul urges Timothy not to be ashamed and to preserve the gospel ([[2TI.1.6-14]])
+    * Paul gives examples of unfaithful and faithful people ([[2TI.1.15-18]])
+
+    Religious and Cultural Concepts in This Chapter
+
+    Timothy’s “gift”
+
+    In [[2TI.1.6]], Paul speaks about the “gift” that Timothy received. He received it when Paul laid his hands on Timothy to commission him. It is clear from the context that this “gift” is a special skill or ability that Timothy had. Most likely, this skill or ability enabled Timothy to teach and lead believers well. Since Paul does not state or even imply what the “gift” was, you should use a general word or phrase that refers to a special skill or ability.
+
+    The “deposit”
+
+    In [[2TI.1.12]] and [[2TI.1.14]], Paul refers to a “deposit.” These two uses of the word “deposit” can be understood in two ways:
+
+    1. In verse 12, Paul is referring to something he “deposits” with God, which would be his life or his eternal blessings. In verse 14, Paul is referring to something that God has “deposited” with Timothy, which would be the gospel or his ministry.
+    2. In verse 12 and in verse 14, Paul is referring to something that God has “deposited” with himself and Timothy, which would be the gospel or their ministries.
+
+    See the notes on these verses for more information and translation options.
+
+    Translation Issues in This Chapter
+
+    Spiritual children
+
+    In [[2TI.1.2]], Paul calls Timothy a “beloved child.” By that, he means that Timothy is like a son to him in the context of their faith in Jesus. The phrase implies that Paul is a mentor to Timothy and that Timothy is a good student. Since the use of family language for fellow believers is an important metaphor in the New Testament, if possible, preserve the metaphor or express the idea in simile form. See the notes on this verse for translation options. (See: figs-metaphor)
+
+@2TI.1.1
+  note: #figs-123person #translation-note
+    Quote: Παῦλος, ἀπόστολος
+    In this culture, letter writers would give their own names first, referring to themselves in the third person. If it would be helpful in your language, you could use the first person here. Or if your language has a particular way of introducing the author of a letter, and if it would be helpful to your readers, you could use it here. Alternate translation: [From Paul. I am an apostle]
+  note: #figs-abstractnouns #translation-note
+    Quote: διὰ θελήματος Θεοῦ
+    If your language does not use an abstract noun for the idea of **will**, you could express the same idea in another way. Alternate translation: [because that is what God wanted] or [because of what God decided]
+  note: #figs-explicit #translation-note
+    Quote: ζωῆς τῆς
+    Here Paul is referring to new, eternal **life** with God. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [of eternal life that is] or [of new life with God that is]
+  note: #figs-abstractnouns #translation-note
+    Quote: ζωῆς τῆς
+    If your language does not use an abstract noun for the idea of **life**, you could express the same idea in another way. Alternate translation: [about living forever, which people do]
+  note: #figs-metaphor #translation-note
+    Quote: ζωῆς τῆς ἐν Χριστῷ Ἰησοῦ
+    Here Paul uses the spatial metaphor **in Christ Jesus** to describe **life** that can only be experienced when someone is in union with **Christ Jesus**. If it would be helpful in your language, you could use a phrase that indicates that this **life** can only be experienced when people are united to **Christ Jesus**. Alternate translation: [of life that is received in union with Christ Jesus] or [of life that is gained when people are united to Christ Jesus]
+  note: #figs-explicit #translation-note
+    Quote: κατ’
+    Here the phrase **according to** could indicate: (1) that the purpose for which Paul is an **apostle** is to tell others about **the promise of life**. Alternate translation: [for the purpose of declaring]; or (2) that the reason why Paul is an **apostle** is **the promise of life**. Alternate translation: [because of]; or (3) that God’s **will** contains or includes **the promise of life**. Alternate translation: [which will contains]
+  note: #figs-possession #translation-note
+    Quote: ἐπαγγελίαν ζωῆς
+    Here Paul is using the possessive form to describe a **promise** that promises **life**. If this is not clear in your language, you could express the idea in another way. Alternate translation: [the promise that guarantees life]
+
+@2TI.1.2
+  note: #guidelines-sonofgodprinciples #translation-note
+    Quote: Θεοῦ Πατρὸς
+    **Father** is an important title for God the **Father** that describes his relationship with **Jesus** his Son.
+  note: #figs-123person #translation-note
+    Quote: Τιμοθέῳ
+    In this culture, after giving their own names, letter writers would name those to whom they sent the letter, referring to them in the third person. If that is confusing in your language, you could use the second person here. Or if your language has a particular way of introducing the recipient of a letter, and if it would be helpful to your readers, you could use it here. Alternate translation: [This letter is for you, Timothy]
+  note: #figs-abstractnouns #translation-note
+    Quote: χάρις, ἔλεος, εἰρήνη
+    If your language does not use abstract nouns for the ideas of **Grace**, **mercy**, and **peace**, you could express the same ideas in another way. Alternate translation: [May you be treated graciously, mercifully, and peacefully by God the Father and by Christ Jesus our Lord]
+  note: #translate-blessing #translation-note
+    Quote: χάρις, ἔλεος, εἰρήνη, ἀπὸ Θεοῦ Πατρὸς καὶ Χριστοῦ Ἰησοῦ τοῦ Κυρίου ἡμῶν
+    After stating his name and the name of the person to whom he is writing, Paul adds a blessing for Timothy. Use a form that people would recognize as a blessing in your language. Alternate translation: [May you experience grace, mercy, and peace from God the Father and Christ Jesus our Lord] or [I pray that grace, mercy, and peace from God the Father and Christ Jesus our Lord will always be with you]
+  note: #figs-activepassive #translation-note
+    Quote: ἀγαπητῷ τέκνῳ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was Paul. Alternate translation: [child whom I love]
+  note: #figs-metaphor #translation-note
+    Quote: ἀγαπητῷ τέκνῳ
+    Paul speaks of his close relationship to Timothy as though Timothy were his **beloved child**. Paul means that he considers himself to be Timothy’s spiritual father, and Paul loves Timothy in the way a father loves his child. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [who is like a beloved child to me] or [a beloved spiritual son]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    In this letter, Paul uses the words **our**, “we,” and “us” to refer either to Timothy and himself or else to all believers, which would also include the two of them. So, use the inclusive forms of those words throughout your translation if your language marks that distinction.
+
+@2TI.1.3
+  note: #figs-idiom #translation-note
+    Quote: νυκτὸς καὶ ἡμέρας
+    Here the phrase **night and day** indicates that Paul prays during both the night and the day. This means that he was praying very often every day. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [all the time] or [during every night and every day]
+  note: #figs-yousingular #translation-note
+    Quote: σοῦ
+    In this letter, the words **you**, “your,” and “yourself” are singular because they refer to Timothy. There is only one exception. A note will discuss this one exception in [[2TI.4.22]].
+  note: #figs-abstractnouns #translation-note
+    Quote: χάριν ἔχω
+    If your language does not use an abstract noun for the idea of **gratitude**, you could express the same idea in another way. Alternate translation: [I am grateful] or [I am thankful]
+  note: #figs-idiom #translation-note
+    Quote: ἐν καθαρᾷ συνειδήσει
+    A **conscience** that is **pure** is one that does not convict a person of doing anything wrong. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [with a clear conscience] or [with a conscience that is not guilty]
+  note: #figs-abstractnouns #translation-note
+    Quote: ὡς ἀδιάλειπτον ἔχω τὴν περὶ σοῦ μνείαν
+    If your language does not use an abstract noun for the idea of **remembrance**, you could express the same idea in another way. Alternate translation: [as I remember you constantly] or [as I think about you constantly]
+  note: #figs-idiom #translation-note
+    Quote: ᾧ λατρεύω ἀπὸ προγόνων
+    Here Paul means that he serves God in the same way that his **ancestors** did. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [whom I serve in the way I received from my ancestors] or [whom my ancestors served and I serve as well]
+
+@2TI.1.4
+  note: #figs-explicit #translation-note
+    Quote: μεμνημένος σου τῶν δακρύων
+    Here Paul implies that Timothy shed **tears** when Paul had to leave Timothy. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [remembering your tears when we separated] or [remembering your tears when I said goodbye to you]
+  note: #figs-metonymy #translation-note
+    Quote: σου τῶν δακρύων
+    Here the word **tears** represents the act of shedding **tears**, that is, crying. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [your weeping] or [your sadness]
+  note: #figs-abstractnouns #translation-note
+    Quote: χαρᾶς πληρωθῶ
+    If your language does not use an abstract noun for the idea of **joy**, you could express the same idea in another way. Alternate translation: [may become joyful]
+  note: #figs-activepassive #translation-note
+    Quote: χαρᾶς πληρωθῶ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [joy may fill me]
+  note: #figs-metaphor #translation-note
+    Quote: χαρᾶς πληρωθῶ
+    Paul speaks of himself as if he were a container that could be **filled with joy**. He means that he will experience very much **joy**. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [I may have very much joy] or [I may rejoice a lot]
+
+@2TI.1.5
+  note: #translate-names #translation-note
+    Quote: Λωΐδι & Εὐνίκῃ
+    The words **Lois** and **Eunice** are the names of women.
+  note: #figs-activepassive #translation-note
+    Quote: πέπεισμαι
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [I am sure] or [I am confident]
+  note: #figs-abstractnouns #translation-note
+    Quote: τῆς ἐν σοὶ ἀνυποκρίτου πίστεως, ἥτις ἐνῴκησεν πρῶτον
+    If your language does not use an abstract noun for the idea of **faith**, you could express the same idea in another way. Alternate translation: [that you sincerely believe, which was true first]
+  note: #figs-personification #translation-note
+    Quote: τῆς ἐν σοὶ ἀνυποκρίτου πίστεως, ἥτις ἐνῴκησεν πρῶτον ἐν τῇ μάμμῃ σου, Λωΐδι, καὶ τῇ μητρί σου, Εὐνίκῃ; πέπεισμαι δὲ ὅτι καὶ ἐν σοί
+    Here Paul speaks as if **faith** were a living thing that could be or dwell **in** some location. In this context, he means that Timothy, **Lois**, and **Eunice** all have faith. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [of the sincere faith that you have, which your grandmother Lois and your mother Eunice had first, and I am persuaded that you also have it]
+  note: #translate-kinship #translation-note
+    Quote: τῇ μάμμῃ σου
+    Paul does not indicate whether this **grandmother** is the mother of Timothy’s father or mother. If you must specify, the connection with Timothy’s mother might imply that she was the mother of Timothy’s mother. Alternate translation: [your maternal grandmother]
+  note: #figs-abstractnouns #translation-note
+    Quote: ὑπόμνησιν λαβὼν
+    If your language does not use an abstract noun for the idea of **remembrance**, you could express the same idea in another way. Alternate translation: [having remembered] or [having been reminded]
+
+@2TI.1.6
+  note: #translate-symaction #translation-note
+    Quote: διὰ τῆς ἐπιθέσεως τῶν χειρῶν μου
+    Here Paul is speaking of a ceremony during which he put his **hands** on Timothy. When he did that, he was commissioning Timothy to use his gift and to proclaim the gospel. If it would be helpful in your language, you could refer to a comparable action in your culture, or you could explain what this action means. Alternate translation: [through the laying on of my hands to commission you] or [once I authorized you by laying my hands on you]
+  note: #figs-explicit #translation-note
+    Quote: δι’ ἣν αἰτίαν
+    Here the phrase **which reason** refers back to the fact of Timothy’s sincere faith (see [[2TI.1.5]]). If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [Because of your sincere faith]
+  note: #figs-explicit #translation-note
+    Quote: τὸ χάρισμα τοῦ Θεοῦ, ὅ ἐστιν ἐν σοὶ
+    Here Paul implies that this **gift** is a specific ability or skill that **God** had given Timothy for his ministry. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [the skill that you have as a gift from God] or [the gift of God in you, your special ability,]
+  note: #figs-metaphor #translation-note
+    Quote: τὸ χάρισμα τοῦ Θεοῦ, ὅ ἐστιν ἐν σοὶ
+    Paul speaks of Timothy as if he were a container that could hold **the gift of God**. He means that Timothy has this gift. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the gift of God that you have]
+  note: #figs-metaphor #translation-note
+    Quote: ἀναζωπυρεῖν τὸ χάρισμα
+    Here Paul speaks of Timothy’s **gift** as if it were a fire that he needed **to rekindle**. He could mean that: (1) Timothy needs to use his **gift** more than he has in the past. Alternate translation: [to make even more use of the gift]; or (2) Timothy needs to start using his **gift** again, with the implication being that he has stopped using it consistently. Alternate translation: [to be eager once more to use the gift]
+
+@2TI.1.7
+  note: #grammar-connect-logic-result #translation-note
+    Quote: γὰρ
+    Here the word **For** introduces a reason why Timothy should rekindle his gift ([[2TI.1.6]]). If it would be helpful in your language, you could use a word or phrase that introduces a reason or basis for an exhortation, or you could leave **For** untranslated. Alternate translation: [You should do that because] or [I remind you of that because]
+  note: #figs-abstractnouns #translation-note
+    Quote: δειλίας, ἀλλὰ δυνάμεως, καὶ ἀγάπης, καὶ σωφρονισμοῦ
+    If your language does not use abstract nouns for the ideas of **fear**, **power**, **love**, and **self-control**, you could express the same ideas in another way. Alternate translation: [that makes us cowardly, but one that makes us powerful, loving, and self-controlled]
+  note: #figs-explicit #translation-note
+    Quote: πνεῦμα δειλίας, ἀλλὰ δυνάμεως, καὶ ἀγάπης, καὶ σωφρονισμοῦ
+    Here the word **spirit** could refer to: (1) the **spirit** of a person, meaning the inner life of a person, that is, how that person thinks, feels, and makes decisions. Alternate translation: [an attitude of fear, but of power and of love and of disposition] or [a heart of fear, but a heart of power and of love and of disciple]; or (2) the Holy Spirit. Alternate translation: [the Holy Spirit to make us cowardly, but to make us powerful and loving and self-controlled]
+  note: #figs-explicit #translation-note
+    Quote: σωφρονισμοῦ
+    Here the word **self-control** could refer to: (1) the ability to control or restrain one’s desires. Alternate translation: [of moderation] or [of personal restraint]; or (2) the ability to make wise decisions. Alternate translation: [of prudence] or [of clear thinking]
+
+@2TI.1.8
+  note: #figs-abstractnouns #translation-note
+    Quote: κατὰ δύναμιν Θεοῦ
+    If your language does not use an abstract noun for the idea of **power**, you could express the same idea in another way. Alternate translation: [as God empowers you] or [which God will make you able to do]
+  note: #figs-activepassive #translation-note
+    Quote: μὴ & ἐπαισχυνθῇς τὸ μαρτύριον τοῦ Κυρίου ἡμῶν, μηδὲ ἐμὲ, τὸν δέσμιον αὐτοῦ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [do not let the testimony of our Lord, nor me, his prisoner, shame you]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: οὖν
+    Here the word **Therefore** includes an exhortation that is based on what Paul said in the previous verse about having power, love, and self-control instead of fear. If it would be helpful in your language, you could use a different word or phrase that introduces an exhortation based on a previous statement. Alternate translation: [So then] or [Because you have that spirit]
+  note: #figs-explicit #translation-note
+    Quote: συνκακοπάθησον
+    Here the phrase **suffer together** could indicate that Timothy should suffer with: (1) Paul. Alternate translation: [suffer together with me]; or (2) all Christians who suffer. Alternate translation: [suffer together with other believers]
+  note: #figs-possession #translation-note
+    Quote: τὸ μαρτύριον τοῦ Κυρίου ἡμῶν
+    Here Paul is using the possessive form to describe **testimony** that is about **our Lord**. If this is not clear in your language, you could express the idea in another way. Alternate translation: [the testimony concerning our Lord] or [testifying about our Lord]
+  note: #figs-possession #translation-note
+    Quote: τὸν δέσμιον αὐτοῦ
+    Here Paul is using the possessive form to describe himself as a **prisoner** because of how he serves Jesus. If this is not clear in your language, you could express the idea in another way. Alternate translation: [a prisoner for his sake] or [a prisoner because I serve the Lord]
+  note: #figs-explicit #translation-note
+    Quote: τῷ εὐαγγελίῳ
+    Here Paul implies that Timothy should be willing to suffer as he believes in and proclaims **the gospel**. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [as you preach the gospel] or [for the sake of believing and proclaiming the gospel]
+
+@2TI.1.9
+  note: #figs-metonymy #translation-note
+    Quote: κλήσει ἁγίᾳ
+    Here the phrase **holy calling** could refer to: (1) the result of being called, which is to be **holy**. Alternate translation: [to be holy people]; or (2) the way in which God called, which is a **holy** way. Alternate translation: [with a holy calling] or [by means of a holy calling]
+  note: #figs-abstractnouns #translation-note
+    Quote: οὐ κατὰ τὰ ἔργα ἡμῶν, ἀλλὰ κατὰ ἰδίαν πρόθεσιν καὶ χάριν, τὴν δοθεῖσαν ἡμῖν
+    If your language does not use abstract nouns for the ideas of **works**, **purpose**, or **grace**, you could express the same ideas in another way. Alternate translation: [not according to the things we do, but according to what he decided ahead of time and graciously did, which he did for us]
+  note: #figs-idiom #translation-note
+    Quote: πρὸ χρόνων αἰωνίων
+    Here Paul is indicating that God did this **before** God made the world and before time began to be counted. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [before time began] or [before God made anything]
+  note: #figs-activepassive #translation-note
+    Quote: τὴν δοθεῖσαν
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [which God gave]
+  note: #figs-metaphor #translation-note
+    Quote: ἐν Χριστῷ Ἰησοῦ πρὸ χρόνων αἰωνίων
+    Here Paul uses the spatial metaphor **in Christ Jesus** to describe the union of believers with **Christ Jesus**. In this case, being **in Christ Jesus**, or united to Christ, is the only way in which believers are given grace. If it would be helpful in your language, you could use a phrase that indicates that the grace is given to believers as part of their union with **Christ Jesus**. Alternate translation: [before eternal times in union with Christ Jesus] or [before eternal times as part of being united to Christ Jesus]
+
+@2TI.1.10
+  note: #figs-explicit #translation-note
+    Quote: διὰ τῆς ἐπιφανείας τοῦ Σωτῆρος ἡμῶν, Χριστοῦ Ἰησοῦ
+    Here the word **appearance** refers to when Jesus became a human being, lived on earth, died, and rose again. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [through how our Savior Christ Jesus became a man and lived, died, and rose again] or [through the incarnation of our Savior Christ Jesus]
+  note: #figs-explicit #translation-note
+    Quote: ζωὴν
+    Here Paul is referring to new, eternal life with God. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [eternal life] or [new life with God]
+  note: #figs-abstractnouns #translation-note
+    Quote: ζωὴν καὶ ἀφθαρσίαν
+    If your language does not use abstract nouns for the ideas of **life** and **immortality**, you could express the same ideas in another way. Alternate translation: [being able to live and be immortal]
+  note: #figs-hendiadys #translation-note
+    Quote: ζωὴν καὶ ἀφθαρσίαν
+    The two words **life** and **immortality** express a single idea. The word **immortality** describes what kind of **life** Paul is speaking about. If it would be more natural in your language, you could express this meaning in a different way. Alternate translation: [immortal life]
+  note: #figs-abstractnouns #translation-note
+    Quote: καταργήσαντος μὲν τὸν θάνατον
+    If your language does not use an abstract noun for the idea of **death**, you could express the same idea in another way. Alternate translation: [both having enabled dead people to be dead no longer]
+  note: #figs-activepassive #translation-note
+    Quote: φανερωθεῖσαν δὲ νῦν
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [which now God has revealed] or [which now God has allowed people to know]
+  note: #figs-metaphor #translation-note
+    Quote: φωτίσαντος δὲ ζωὴν καὶ ἀφθαρσίαν διὰ τοῦ εὐαγγελίου
+    Here Paul speaks as if Jesus used **the gospel** to shine a **light** on **life and immortality**. He means that, by using **the gospel**, Jesus revealed how people can have **life and immortality**. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [and having taught us about life and immortality through the gospel] or [and having revealed life and immortality through the gospel]
+
+@2TI.1.11
+  note: #translate-textvariants #translation-note
+    Quote: διδάσκαλος
+    Many ancient manuscripts read **a teacher**. The ULT follows that reading. Other ancient manuscripts read “a teacher of the Gentiles.” If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+  note: #translation-note #writing-pronouns
+    Quote: εἰς ὃ
+    Here the pronoun **which** refers back to “the gospel” in the previous verse. If this is not clear for your readers, you could refer to “the gospel” more directly. Alternate translation: [for which gospel]
+  note: #translate-unknown #translation-note
+    Quote: κῆρυξ
+    A **herald** is someone who is sent out to announce a message. If your readers would not be familiar with a person who performs this kind of task, you could use the name of something similar in your area or you could use a more general term. Alternate translation: [an announcer] or [a messenger]
+  note: #figs-activepassive #translation-note
+    Quote: ἐτέθην ἐγὼ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God appointed me]
+
+@2TI.1.12
+  note: #figs-explicit #translation-note
+    Quote: δι’ ἣν αἰτίαν
+    Here the phrase **which reason** refers back to the fact that Paul was appointed to be a herald, apostle, and teacher (see [[2TI.1.11]]). If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [because of which appointment] or [and so]
+  note: #figs-explicit #translation-note
+    Quote: καὶ ταῦτα πάσχω
+    Here Paul does not mention the specific **things** that he is suffering, but from the context of the letter, Timothy would have known that he was referring to suffering as a prisoner (see [[2TI.2.9]]). If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [I also suffer as a prisoner] or [I also suffer while I am in jail]
+  note: #figs-activepassive #translation-note
+    Quote: οὐκ ἐπαισχύνομαι
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who would do the action, it is clear from the context that it would be the things that Paul is suffering. Alternate translation: [that does not shame me]
+  note: #figs-activepassive #translation-note
+    Quote: πέπεισμαι
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [I am confident] or [I know]
+  note: #figs-possession #translation-note
+    Quote: τὴν παραθήκην μου φυλάξαι
+    Here Paul is using the possessive form to describe a **deposit** that could be: (1) something that Paul has entrusted to God. Alternate translation: [to guard the deposit from me]; or (2) something that God has entrusted to Paul. Alternate translation: [to guard the deposit given to me]
+  note: #figs-metaphor #translation-note
+    Quote: τὴν παραθήκην μου φυλάξαι
+    Here Paul speaks as if God were guarding a **deposit** of money or goods. He means that God will protect or preserve the **deposit**. What the **deposit** represents depends on what you chose in the previous note about who gave the **deposit** to whom. If the **deposit**: (1) was given by Paul to God, then it could represent Paul himself, the rewards he will receive, or his resurrection life. Alternate translation: [to protect my true life] or [to preserve me]; or (2) was given by God to Paul, then it could represent the gospel or Paul’s ministry. Alternate translation: [to protect the gospel given to me] or [to preserve my ministry]
+  note: #figs-explicit #translation-note
+    Quote: ἐκείνην τὴν ἡμέραν
+    Here Paul is referring to the exact moment when Jesus will return to this world, which will also be the end of the current time period. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [that day when Jesus will return] or [Jesus’ second coming]
+  note: #translation-note #writing-pronouns
+    Quote: ᾧ
+    The pronoun **whom** could refer: (1) to God generally. Alternate translation: [God, in whom]; or (2) to Jesus specifically. Alternate translation: [Jesus, in whom]
+
+@2TI.1.13
+  note: #figs-explicit #translation-note
+    Quote: τῇ ἐν Χριστῷ Ἰησοῦ
+    Here, the phrase **in Christ Jesus** could describe: (1) both **faith** and **love**. Alternate translation: [that are both in Christ Jesus]; or (2) just **love**. Alternate translation: [that is in Christ Jesus]
+  note: #figs-metaphor #translation-note
+    Quote: τῇ ἐν Χριστῷ Ἰησοῦ
+    Paul uses the spatial metaphor **in Christ Jesus** to describe the union of believers with Christ. In this case, being **in Christ Jesus**, or united to **Christ Jesus**, explains how Timothy can have **faith** and **love**. If it would be helpful in your language, you could use a phrase that indicates that Timothy can have **faith** and **love** as one who has been united to **Christ Jesus**. Alternate translation: [that are obtained in union with Christ Jesus] or [that come from being united to Christ Jesus]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐν πίστει καὶ ἀγάπῃ τῇ ἐν Χριστῷ Ἰησοῦ
+    If your language does not use abstract nouns for the ideas of **faith** and **love**, you could express the same ideas in another way. Alternate translation: [believing and loving, which you can do in Christ Jesus]
+  note: #figs-metaphor #translation-note
+    Quote: ὑγιαινόντων λόγων
+    Here Paul speaks as if **words** could be **healthy**. He means that these **words** are good and reliable in every way and have no defect or corruption. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [of words that are like healthy food] or [of correct words]
+  note: #figs-metonymy #translation-note
+    Quote: ὑγιαινόντων λόγων
+    Here, the word **words** represents things spoken using words. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [of healthy statements] or [of healthy declarations]
+  note: #figs-explicit #translation-note
+    Quote: ὑποτύπωσιν ἔχε
+    Here Paul indicates that he wants Timothy to maintain the basic form and content of the **healthy words**. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [Maintain the form] or [Preserve the core content]
+
+@2TI.1.14
+  note: #translation-note
+    Quote: διὰ Πνεύματος Ἁγίου
+    Alternate translation: [with the help of the Holy Spirit]
+  note: #figs-metaphor #translation-note
+    Quote: τοῦ ἐνοικοῦντος ἐν ἡμῖν
+    Here Paul speaks as if believers were buildings and as if the **Holy Spirit** were **dwelling in** them. He means that the Holy Spirit is with believers in a special way and empowers them. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [who is always with us as if he were dwelling in us] or [the one who is with us to give us power]
+  note: #figs-explicit #translation-note
+    Quote: τὴν καλὴν παραθήκην φύλαξον
+    Here, the phrase **good deposit** refers to something that has been entrusted to Timothy and that he must **Guard**. More specifically, the **good deposit** is the gospel, which God entrusted to Timothy. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [guard the good deposit of the gospel] or [guard the good gospel, which God entrusted to you,]
+
+@2TI.1.15
+  note: #translate-names #translation-note
+    Quote: Φύγελος & Ἑρμογένης
+    The words **Phygelus** and **Hermogenes** are the names of men.
+  note: #figs-explicit #translation-note
+    Quote: οἱ ἐν τῇ Ἀσίᾳ
+    Here the phrase **the ones in Asia** could refer to: (1) believers who are living in **Asia**. Alternate translation: [the believers living in Asia]; or (2) believers who are from **Asia** but who were with Paul where he was imprisoned, which was probably in Rome. Alternate translation: [the believers from Asia] or [the ones who came with me from Asia]
+  note: #figs-explicitinfo #translation-note
+    Quote: οἶδας τοῦτο, ὅτι
+    Here the word **this** refers directly ahead to the phrase **all the ones in Asia turned away from me**. Paul expressed the idea in this way because it was powerful in his language. If using the word **this** to refer to what someone is about to say would be redundant in your language, you could omit the redundant information and make the expression powerful in another way. Alternate translation: [You surely know that]
+  note: #figs-hyperbole #translation-note
+    Quote: πάντες οἱ ἐν τῇ Ἀσίᾳ
+    Paul says **all** here as an overstatement to emphasize how many believers turned away from him. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [most of the people who believe in Asia]
+  note: #figs-explicit #translation-note
+    Quote: ἀπεστράφησάν με
+    Here Paul implies that these people **turned away** because Paul was accused of doing what was wrong, and he was put in jail. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [turned away from me when I was accused] or [turned away from me because I am in prison]
+  note: #figs-metaphor #translation-note
+    Quote: ἀπεστράφησάν με
+    Here Paul speaks of people who stopped listening to him and helping him as if they had **turned away from** him. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [turned their backs on me] or [abandoned me]
+
+@2TI.1.16
+  note: #figs-abstractnouns #translation-note
+    Quote: δῴη ἔλεος ὁ Κύριος
+    If your language does not use an abstract noun for the idea of **mercy**, you could express the same idea in another way. Alternate translation: [May the Lord be merciful]
+  note: #translate-blessing #translation-note
+    Quote: δῴη ἔλεος ὁ Κύριος τῷ Ὀνησιφόρου οἴκῳ
+    Here Paul asks God to bless the family of **Onesiphorus**. Use a form that people would recognize as a blessing in your language. Alternate translation: [I ask the Lord to give mercy to the household of Onesiphorus] or [I pray that the household of Onesiphorus will receive mercy from the Lord]
+  note: #figs-metonymy #translation-note
+    Quote: τὴν ἅλυσίν μου
+    Here, **chain** represents imprisonment or being in jail. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [my imprisonment] or [me being in prison]
+  note: #figs-activepassive #translation-note
+    Quote: τὴν ἅλυσίν μου οὐκ ἐπησχύνθη
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [my chain did not shame him]
+  note: #translate-names #translation-note
+    Quote: Ὀνησιφόρου
+    The word **Onesiphorus** is the name of a man.
+
+@2TI.1.17
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: ἀλλὰ
+    Here the word **but** introduces what Onesiphorus did instead of being ashamed of Paul. If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast, or you could leave **but** untranslated. Alternate translation: [but instead,] or [and rather,]
+  note: #figs-explicit #translation-note
+    Quote: ἐν Ῥώμῃ
+    Here Paul implies that he was in prison in **Rome**. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [in Rome, where I am,]
+
+@2TI.1.18
+  note: #translate-blessing #translation-note
+    Quote: δῴη αὐτῷ ὁ Κύριος, εὑρεῖν ἔλεος παρὰ Κυρίου
+    Here Paul again asks God to bless Onesiphorus. Use a form that people would recognize as a blessing in your language. See how you translated the similar blessing in [[2TI.1.16]]. Alternate translation: [I ask the Lord to give to him to find mercy from the Lord] or [I pray that he will have mercy from the Lord]
+  note: #figs-infostructure #translation-note
+    Quote: δῴη αὐτῷ ὁ Κύριος, εὑρεῖν ἔλεος παρὰ Κυρίου ἐν ἐκείνῃ τῇ ἡμέρᾳ), καὶ ὅσα ἐν Ἐφέσῳ διηκόνησεν, βέλτιον σὺ γινώσκεις
+    If it would be helpful in your language, you could reverse the order of these sentences since the second sentence continues to describe what Onesiphorus did, as the previous verse does. Alternate translation: [And as much as he served in Ephesus, you know very well. May the Lord give to him to find mercy from the Lord in that day]
+  note: #figs-metaphor #translation-note
+    Quote: εὑρεῖν ἔλεος παρὰ Κυρίου
+    Here Paul speaks of **mercy** as if it were an object that Onesiphorus could **find**. He means that he wants Onesiphorus to experience **mercy**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [to receive mercy from the Lord]
+  note: #figs-abstractnouns #translation-note
+    Quote: εὑρεῖν ἔλεος παρὰ Κυρίου
+    If your language does not use an abstract noun for the idea of **mercy**, you could express the same idea in another way. Alternate translation: [to be treated mercifully by the Lord]
+  note: #figs-explicit #translation-note
+    Quote: ἐν ἐκείνῃ τῇ ἡμέρᾳ
+    Here Paul is referring to the exact moment when Jesus will return to this world, which will also be when he judges everyone. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [on that day when Jesus will return] or [at the final judgment]
+  note: #figs-explicit #translation-note
+    Quote: ὅσα & διηκόνησεν
+    Here Paul could be implying that Onesiphorus **served**: (1) Paul specifically. Alternate translation: [as much as he served me]; or (2) believers in general. Alternate translation: [as much as he served believers]
+
+@2TI.2
+  note: #chapter-intro #translation-note
+    2 Timothy 2 Chapter Introduction
+
+    Structure and Formatting
+
+    4. Encouragement to persevere ([[2TI.2.1-13]])
+    * Paul instructs Timothy in how to serve Jesus ([[2TI.2.1-7]])
+    * Paul and the gospel he preaches ([[2TI.2.8-10]])
+    * A trustworthy saying ([[2TI.2.11-13]])
+    5. Instructions for opposing false teaching ([[2TI.2.14-4.8]])
+    * Paul instructs Timothy to teach what is right and avoid false teaching ([[2TI.2.14-19]])
+    * God’s people as a house ([[2TI.2.20-21]])
+    * Paul explains the traits that should characterize Timothy ([[2TI.2.22-26]])
+
+    In [[2TI.2.11-13]], Paul either quotes a poetic hymn or composes his own poetry. Because these verses are poetry, the ULT sets each line farther to the right than the rest of the text to make it easier to distinguish them from prose. Consider how you might express these verses as poetry in your language.
+
+    Religious and Cultural Concepts in This Chapter
+
+    False teaching
+
+    In [[2TI.2.16-18]], Paul refers to false teaching. He describes the teaching as “profane empty sayings” that lead to ungodliness. He further indicates that the false teaching can spread like an infectious disease and destroy people’s faith in Jesus. Finally, in [[2TI.2.23]], Paul refers to “foolish and ignorant controversies” that cause debates and divisions within the church. However, Paul writes very little about the content of this false teaching. The only information he gives is that two men who are false teachers say that the resurrection has already happened (see [[2TI.2.18]]). This could mean that everyone already has their resurrected bodies, that there is only a spiritual resurrection, or that people who are on earth have somehow missed the resurrection. Paul does not give enough information to know which of these options is what the false teachers were saying. So, it is best to refer to the false teaching in very general terms, as Paul does, without including any information that might be implied.
+
+    Translation Issues in This Chapter
+
+    The three illustrations in [[2TI.2.4-6]]
+
+    In these three verses, Paul describes a soldier, an athlete, and a farmer. He describes these people as illustrations to show how Timothy should behave as a leader and teacher in the church. Since Paul tells Timothy to think carefully about these illustrations so that he can understand them (see [[2TI.2.7]]), it is best not to explain the illustrations in your translation. However, if it would be helpful in your language, you could include footnotes that explain what the illustrations might mean. Here are likely interpretations:
+
+    1. The soldier avoids becoming involved in matters of regular life. That way, he can please his commander. In the same way, Timothy should focus on pleasing Jesus. To do so, he will need to avoid becoming involved in many things that most people care about.
+    2. The athlete can only be declared the winner if he or she competes according to the rules. In the same way, Timothy must do what God has required. Only then will he successfully lead and teach other believers.
+    3. The farmer who works hard should receive a share of the crop before anyone else does. In the same way, if Timothy works hard to serve Jesus, he deserves to receive a reward. This reward could be payment and support from the believers he leads, or it could be the rewards that God will give him at the final judgment.
+
+    A house and the containers in it
+
+    In [[2TI.2.19-21]], Paul speaks about a house and the containers within it in order to teach Timothy about the church. In [[2TI.2.19]], Paul indicates that “the firm foundation of God” stands despite the false teachers. The firm foundation could represent the gospel, which is the basis for the church, or it could represent the church itself. In [[2TI.2.20]], Paul refers to “containers” that are found within “a great house.” The implication is that this “great house” is built on the “firm foundation” and so, represents God’s people, the church. Paul then speaks about the “containers,” some of which are valuable and durable and some of which are cheap and breakable. The valuable and durable containers are used for honorable tasks, while the cheap and breakable containers are used for dishonorable tasks. The valuable and durable containers probably represent people who serve God well, while the cheap and breakable containers probably represent people, including the false teachers, who are failing to serve God well. Then in [[2TI.2.21]] Paul urges people to cleanse themselves so that they can be like the valuable and durable containers. Since this is an extended metaphor that Paul partly explains in [[2TI.2.21]], you should preserve the figure of speech in some form. See the notes on these verses for translation options. (See: figs-exmetaphor)
+
+    Translation Issues in This Chapter
+
+    The poetry in [[2TI.2.11-13]]
+
+    In these verses, Paul either quotes or composes a short work of poetry. Some scholars think that Paul is quoting part of an early hymn. These verses describe the union of believers with Jesus and how Jesus responds when Christians deny and are unfaithful to him. Consider what form your language uses for poetry and for hymns. If possible, express these verses using that form. (See: writing-poetry)
+
+@2TI.2.1
+  note: #grammar-connect-logic-result #translation-note
+    Quote: σὺ οὖν
+    Here the word **therefore** could introduce: (1) an inference from [[2TI.1.15-18]]. In this case, Paul wants Timothy to act like Onesiphorus and not like Phygelus and Hermogenes. Alternate translation: [Like those who have not abandoned me, you too] or [In contrast to Phygelus and Hermogenes, you]; or (2) an inference from most or all of chapter 1. Alternate translation: [Given all that, you]; or (3) further exhortation to Timothy that is not based on anything specific. Alternate translation: [Now you]
+  note: #figs-metaphor #translation-note
+    Quote: τέκνον μου
+    Paul speaks of his close relationship to Timothy as though Timothy were his **child**. Paul means that he is Timothy’s spiritual father, and Paul loves Timothy in the way a father loves his child. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [who are like a child to me] or [my spiritual son]
+  note: #figs-metaphor #translation-note
+    Quote: τῇ ἐν Χριστῷ Ἰησοῦ
+    Here Paul uses the spatial metaphor **in Christ Jesus** to describe the union of believers with Christ Jesus. In this case, being **in Christ Jesus**, or united to **Christ Jesus**, is the way in which Timothy is given **grace**. If it would be helpful in your language, you could use a phrase that indicates that the **grace** is given to Timothy as part of his union with **Christ Jesus**. Alternate translation: [that is given in union with Christ Jesus] or [that you have because you are united to Christ Jesus]
+  note: #figs-explicit #translation-note
+    Quote: ἐν τῇ χάριτι
+    Here the word **in** could introduce: (1) the circumstance in which Timothy is **strengthened**. Alternate translation: [while you experience the grace]; or (2) the means by which Timothy is **strengthened**. Alternate translation: [by the grace]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐν τῇ χάριτι τῇ ἐν Χριστῷ Ἰησοῦ
+    If your language does not use an abstract noun for the idea of **grace**, you could express the same idea in another way. Alternate translation: [in the way that God acts graciously toward you in Christ Jesus]
+  note: #figs-activepassive #translation-note
+    Quote: ἐνδυναμοῦ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who does the action, you could indicate that it is: (1) God. Alternate translation: [let God strengthen you]; or (2) Timothy himself. Alternate translation: [strengthen yourself]
+
+@2TI.2.2
+  note: #figs-explicit #translation-note
+    Quote: διὰ πολλῶν μαρτύρων
+    Here the phrase **through many witnesses** could indicate that: (1) many people have witnessed or testified to the truth of what Paul has taught Timothy. Alternate translation: [that many witnesses have affirmed]; or (2) Timothy has been taught by Paul in the presence of many people who can witness or testify to what Paul said. Alternate translation: [in the presence of many witnesses]
+  note: #figs-gendernotations #translation-note
+    Quote: πιστοῖς ἀνθρώποις
+    Although the term **men** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [to faithful men and women]
+  note: #figs-metaphor #translation-note
+    Quote: ταῦτα παράθου
+    Paul speaks of his teachings as if they were objects that Timothy could physically **place** before other people. He means that Timothy should give these people the same teachings that Paul gave to Timothy. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [pass these things on to] or [speak these things to]
+
+@2TI.2.3
+  note: #figs-explicit #translation-note
+    Quote: συνκακοπάθησον
+    Here the phrase **Suffer together** could indicate that Timothy should suffer with: (1) Paul. Alternate translation: [Suffer together with me]; or (2) all Christians who suffer. Alternate translation: [Suffer together with other believers]
+  note: #translate-textvariants #translation-note
+    Quote: συνκακοπάθησον
+    Many ancient manuscripts read **Suffer together**. The ULT follows that reading. Other ancient manuscripts read “You, therefore, suffer.” If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+  note: #figs-metaphor #translation-note
+    Quote: ὡς καλὸς στρατιώτης Ἰησοῦ Χριστοῦ
+    Here Paul speaks as if Timothy were a **soldier** who fights for and serves **Jesus Christ**. A **good soldier** is one who obeys his commander even if that means suffering and pain. So, Timothy will be like **a good soldier** when he obeys Jesus even if that means that he will **Suffer together** with Paul. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [as if you were a good soldier and Jesus Christ were your commander] or [as someone who faithfully serves Jesus Christ no matter what happens]
+
+@2TI.2.4
+  note: #figs-exmetaphor #translation-note
+    Quote: οὐδεὶς στρατευόμενος ἐμπλέκεται ταῖς τοῦ βίου πραγματίαις, ἵνα τῷ στρατολογήσαντι ἀρέσῃ
+    Here Paul continues to speak about a **soldier** to help Timothy understand how to behave. Just as a soldier focuses on pleasing his commander, so Timothy should focus on pleasing Jesus. To do so, he will have to avoid becoming **entangled in the affairs of life**. Since Paul tells Timothy in [[2TI.2.7]] to think carefully about the examples that he gives in this verse and in [[2TI.2.5-6]], you should not explain the meaning of this metaphor here. However, if it would be helpful in your language, you could use a form that indicates that Paul is using a metaphor or giving an example. Alternate translation: [Imagine that you are a soldier. No one serving as a soldier is entangled in the affairs of life, so that he may please the one having enlisted him]
+  note: #figs-explicit #translation-note
+    Quote: ταῖς τοῦ βίου πραγματίαις
+    Here the phrase **the affairs of life** refers to the normal things that people who are not soldiers do and care about, including having a job and owning a home. If it would be helpful in your language, you could refer to those things more explicitly. Alternate translation: [in the normal tasks of everyday life] or [in the everyday jobs of civilian life]
+  note: #translation-note
+    Quote: τῷ στρατολογήσαντι
+    Alternate translation: [his leader] or [the one who commands him]
+  note: #figs-activepassive #translation-note
+    Quote: ἐμπλέκεται
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [entangles himself]
+  note: #figs-metaphor #translation-note
+    Quote: ἐμπλέκεται ταῖς τοῦ βίου πραγματίαις
+    Paul speaks of **the affairs of life** as if they were a net that could trap people and keep them from being able to move freely. He means that **the affairs of life** would prevent a soldier from doing what he is supposed to do. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [is trapped by the affairs of life] or [is distracted by the affairs of life]
+
+@2TI.2.5
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: δὲ καὶ
+    Here the phrase **But also** introduces another example or metaphor that Paul uses to explain how Timothy should serve Jesus. If it would be helpful in your language, you could use a word or phrase that introduces another example, or you could leave **But also** untranslated. Alternate translation: [Further] or [Similarly]
+  note: #figs-explicit #translation-note
+    Quote: μὴ νομίμως ἀθλήσῃ
+    Here Paul refers to the rules that governed a competition. The athletes had to obey the rules, or they would be removed from the competition and not have an opportunity to win. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [he has not competed according to the rules of the competition]
+  note: #figs-activepassive #translation-note
+    Quote: οὐ στεφανοῦται
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who would do the action, it is clear from the context that it would be the officials or referees who were judging the competition. Alternate translation: [the officials will not crown him]
+  note: #translate-unknown #translation-note
+    Quote: οὐ στεφανοῦται
+    In Paul’s culture, when athletes won competitions, they were **crowned** with wreaths made from the leaves of plants. If your readers would not be familiar with this custom, you could refer to how athletes are recognized as winners in your culture, or you could use a more general statement. Alternate translation: [he is not given an award] or [he is not declared the winner]
+  note: #figs-doublenegatives #translation-note
+    Quote: οὐ στεφανοῦται, ἐὰν μὴ νομίμως ἀθλήσῃ
+    If it would be helpful in your language, you could state the meaning in positive form. Alternate translation: [he can only be crowned if he has competed lawfully]
+  note: #figs-explicit #translation-note
+    Quote: ἀθλῇ
+    Here the word **competes** refers specifically to competing in an athletic event. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [competes in an athletic event] or [competes as an athlete]
+  note: #figs-metaphor #translation-note
+    Quote: ἐὰν & ἀθλῇ τις, οὐ στεφανοῦται, ἐὰν μὴ νομίμως ἀθλήσῃ
+    Here Paul speaks about an athlete who **competes** in a sport. He speaks about this to help Timothy understand how to behave. Just as an athlete will only receive the crown given to the winner if he competes **lawfully**, so Timothy will only be rewarded if he serves Jesus **lawfully**, that is, as Jesus desires. Since Paul tells Timothy in [[2TI.2.7]] to think carefully about the examples that he gives in this verse and in [[2TI.2.4]] and [[2TI.2.6]], you should not explain the meaning of this metaphor here. However, if it would be helpful in your language, you could use a form that indicates that Paul is using a metaphor or giving an example. Alternate translation: [imagine that you are an athlete. If anyone competes as an athlete, he is not crowned if he has not competed lawfully]
+  note: #figs-hypo #translation-note
+    Quote: ἐὰν & ἀθλῇ τις, οὐ στεφανοῦται, ἐὰν μὴ νομίμως ἀθλήσῃ
+    Here Paul uses an imaginary situation to show what happens when athletes do not compete **lawfully**. Use a natural method in your language for introducing an imaginary situation. Alternate translation: [suppose someone did not compete lawfully. In that case, he would not be crowned]
+
+@2TI.2.6
+  note: #figs-explicit #translation-note
+    Quote: πρῶτον τῶν καρπῶν μεταλαμβάνειν
+    Here Paul implies that other people will **share in the fruits**, but the farmer is one who should **share in** them **first**. In other words, he is the one who deserves to receive the benefits of his work before anyone else does. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [to share in the fruits before anyone else does] or [to receive the first share of the fruits]
+  note: #figs-genericnoun #translation-note
+    Quote: τὸν κοπιῶντα γεωργὸν
+    The word **farmer** represents farmers in general, not one particular farmer. If it would be helpful in your language, you could express the idea in another way. Alternate translation: [any hardworking farmer]
+  note: #figs-metaphor #translation-note
+    Quote: τὸν κοπιῶντα γεωργὸν δεῖ πρῶτον τῶν καρπῶν μεταλαμβάνειν
+    Here Paul speaks about a **farmer** who is **hardworking**. He speaks about this to help Timothy understand how to behave. Just as this kind of **farmer** should be **first to share in the fruits**, so Timothy will be **first** to receive rewards if he works hard to serve Jesus. Since Paul tells Timothy in [[2TI.2.7]] to think carefully about the examples that he gives in this verse and in [[2TI.2.4-5]], you should not explain the meaning of this metaphor here. However, if it would be helpful in your language, you could use a form that indicates that Paul is using a metaphor or giving an example. Alternate translation: [Now imagine that you are a farmer. It is necessary for the hardworking farmer first to share in the fruits]
+
+@2TI.2.7
+  note: #figs-abstractnouns #translation-note
+    Quote: δώσει & σοι & σύνεσιν
+    If your language does not use an abstract noun for the idea of **understanding**, you could express the same idea in another way. Alternate translation: [will help you to understand]
+  note: #figs-explicit #translation-note
+    Quote: νόει ὃ λέγω
+    Here Paul means that Timothy should **Think about** what Paul has written about soldiers, athletes, and farmers ([[2TI.2.4-6]]). He wants Timothy to apply these examples to himself as he serves Jesus. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [Think about the examples I have given] or [Think about what I have said about soldiers, athletes, and farmers]
+  note: #figs-explicit #translation-note
+    Quote: ἐν πᾶσιν
+    Here the phrase **in everything** could refer to: (1) everything related to the three examples that Paul has given to Timothy in the previous verses. Alternate translation: [about everything that I have just said] or [about all those examples]; or (2) everything that Timothy needs to know to serve Jesus well. Alternate translation: [about everything that you need to know] or [about all things related to serving him]
+
+@2TI.2.8
+  note: #figs-possession #translation-note
+    Quote: κατὰ τὸ εὐαγγέλιόν μου
+    Here Paul is using the possessive form to describe the **gospel** that God gave to him to preach. If this is not clear in your language, you could express the idea in another way. Alternate translation: [according to the gospel message that I preach] or [according to the gospel that was given to me]
+  note: #figs-explicit #translation-note
+    Quote: μνημόνευε
+    Here the word **Remember** indicates that Timothy should think consistently about **Jesus Christ**. It does not imply that Timothy might completely forget about **Jesus Christ**. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [Concentrate on] or [Consistently think about]
+  note: #figs-idiom #translation-note
+    Quote: ἐγηγερμένον
+    Here the word **raised** refers to someone who died coming back to life. If it would be helpful in your language, you could use a comparable idiom or state the meaning plainly. Alternate translation: [having been restored to life]
+  note: #figs-activepassive #translation-note
+    Quote: ἐγηγερμένον
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, Paul implies that God did it. Alternate translation: [whom God has raised]
+  note: #figs-events #translation-note
+    Quote: ἐγηγερμένον ἐκ νεκρῶν, ἐκ σπέρματος Δαυείδ
+    Jesus was born **from the seed of David** before he was **raised from the dead**. If it would be helpful in your language, you could reverse the order of these clauses to express the ideas in sequential order. Alternate translation: [from the seed of David, having been raised from the dead]
+  note: #figs-nominaladj #translation-note
+    Quote: ἐκ νεκρῶν
+    Paul is using the adjective **dead** as a noun in order to refer to people who are **dead**. Your language may use adjectives in the same way. If not, you could translate this with a noun phrase. Alternate translation: [from among the dead people] or [from the corpses]
+  note: #figs-metaphor #translation-note
+    Quote: ἐκ σπέρματος Δαυείδ
+    Here Paul speaks as if Jesus were a plant that grew from a **seed** that came from **David**. He means that Jesus is a descendant of **David**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [who is descended from David]
+
+@2TI.2.9
+  note: #figs-metonymy #translation-note
+    Quote: μέχρι δεσμῶν
+    Here, **chains** represent imprisonment. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [even to imprisonment] or [even up to being imprisoned]
+  note: #figs-metonymy #translation-note
+    Quote: ὁ λόγος
+    Here, **word** represents the gospel, which people communicate using words. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [the gospel]
+  note: #figs-possession #translation-note
+    Quote: ὁ λόγος τοῦ Θεοῦ
+    Here Paul is using the possessive form to describe a **word** that comes from God. Alternate translation: [the word that comes from God]
+  note: #figs-metaphor #translation-note
+    Quote: ὁ λόγος τοῦ Θεοῦ οὐ δέδεται
+    Here Paul speaks as if **the word of God** could have been **bound**, as Paul has been. However, even when Paul is in jail and cannot preach the gospel in many places, **the word of God** cannot be restrained or contained in one place. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [the word of God cannot be restrained as a prisoner can be restrained by chains] or [nothing is holding back the message from God]
+  note: #figs-activepassive #translation-note
+    Quote: ὁ λόγος τοῦ Θεοῦ οὐ δέδεται
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, you could use an indefinite subject. Alternate translation: [nothing has bound the word of God] or [nobody has bound the word of God]
+  note: #figs-simile #translation-note
+    Quote: ὡς κακοῦργος
+    Paul is saying that he is being treated **like a criminal** because he has been put in jail with those who break laws. If it would be helpful in your language, you could state that explicitly. Alternate translation: [like someone who has committed crimes] or [like someone who has disobeyed the government]
+
+@2TI.2.10
+  note: #translation-note #writing-pronouns
+    Quote: διὰ τοῦτο, πάντα ὑπομένω
+    The pronoun **this** could refer to: (1) what Paul said in the previous verse about how God’s word is not bound. Alternate translation: [Because God’s word has not been bound, I endure all things]; or (2) what Paul is about to say about **the elect** and their **salvation**. Alternate translation: [Here is why I endure all things:]
+  note: #figs-abstractnouns #translation-note
+    Quote: καὶ αὐτοὶ σωτηρίας τύχωσιν τῆς ἐν Χριστῷ Ἰησοῦ
+    If your language does not use an abstract noun for the idea of **salvation**, you could express the same idea in another way. Alternate translation: [they also may be saved, which happens in Christ Jesus]
+  note: #figs-explicit #translation-note
+    Quote: μετὰ δόξης αἰωνίου
+    Here the phrase **with eternal glory** could refer to **glory**: (1) that goes along with salvation. Alternate translation: [along with eternal glory]; or (2) that characterizes salvation. Alternate translation: [salvation that has eternal glory]
+  note: #figs-abstractnouns #translation-note
+    Quote: μετὰ δόξης αἰωνίου
+    If your language does not use an abstract noun for the idea of **glory**, you could express the same idea in another way. Be sure that your translation fits with the option you chose in the previous note. Alternate translation: [and they will live gloriously forever] or [along with being eternally great]
+  note: #figs-hyperbole #translation-note
+    Quote: πάντα ὑπομένω
+    Paul says **all** here as an overstatement to emphasize that he endures every bad thing that happens to him. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [I endure all of these sufferings] or [I endure many things]
+  note: #figs-nominaladj #translation-note
+    Quote: τοὺς ἐκλεκτούς
+    Paul is using the adjective **elect** as a noun to mean people whom God has chosen. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [the elect people] or [those who have been chosen]
+  note: #figs-metaphor #translation-note
+    Quote: τῆς ἐν Χριστῷ Ἰησοῦ
+    Here Paul uses the spatial metaphor **in Christ Jesus** to describe the union of believers with **Christ Jesus**. In this case, being **in Christ Jesus**, or united to **Christ Jesus**, is the only way in which believers **obtain salvation**. If it would be helpful in your language, you could use a phrase that indicates that believers **obtain salvation** as part of their union with **Christ Jesus**. Alternate translation: [that is received in union with Christ Jesus] or [that they have because they are united to Christ Jesus]
+
+@2TI.2.11
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: γὰρ
+    Here the word **For** could: (1) be part of the **word** that Paul quotes here. In this case, **For** does not connect directly with anything that Paul has previously said. Alternate translation: [In fact,]; or (2) introduce the **word** as the reason for what Paul has said in the previous verses about remembering Jesus and enduring in suffering. Alternate translation: [We should endure because] or [Remember Christ Jesus because]
+  note: #grammar-connect-condition-fact #translation-note
+    Quote: εἰ & συναπεθάνομεν
+    Paul speaks as if this were a hypothetical situation, but he means that this does certainly happen. If your language does not state something as a condition if it does happen, and if your readers might think that what Paul is saying is uncertain, then you could translate his words as an affirmative statement. Alternate translation: [when we died with him]
+  note: #figs-explicit #translation-note
+    Quote: καὶ συνζήσομεν
+    Here Paul refers to the new life that believers receive in their union with Christ. This new life can be experienced now, but Paul seems especially to be speaking about the eternal life that believers will have after Jesus comes back. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [we will also experience new life with him] or [we will also have eternal life with him]
+  note: #figs-metonymy #translation-note
+    Quote: πιστὸς ὁ λόγος
+    Here, **word** represents what Paul is about to write using words. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [What I am about to write is trustworthy] or [The following words are trustworthy]
+  note: #figs-metaphor #translation-note
+    Quote: συναπεθάνομεν
+    Here Paul refers to how believers, in their union with Christ, share in Christ’s death. In this way, they too have died. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [we died, as it were, with him] or [we participated in the Messiah’s death]
+
+@2TI.2.11-13
+  note: #figs-quotemarks #translation-note
+    Quote: εἰ γὰρ συναπεθάνομεν, καὶ συνζήσομεν; εἰ ὑπομένομεν, καὶ συνβασιλεύσομεν; εἰ ἀρνησόμεθα, κἀκεῖνος ἀρνήσεται ἡμᾶς; εἰ ἀπιστοῦμεν, ἐκεῖνος πιστὸς μένει; ἀρνήσασθαι γὰρ ἑαυτὸν οὐ δύναται
+    These words are the **word** that Paul shares with Timothy. To indicate this, the ULT and UST put quotation marks around these words. If it would be helpful in your language, you could use quotation marks or another form to indicate which words are the ones that Paul introduces as the word.
+
+@2TI.2.12
+  note: #figs-explicit #translation-note
+    Quote: κἀκεῖνος ἀρνήσεται ἡμᾶς
+    Here Paul implies that at the final judgment Jesus **will deny** that these people know him and believe in him. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [he also will deny that we believe in him] or [he also will deny at the final judgment that we are his followers]
+  note: #figs-explicit #translation-note
+    Quote: ἀρνησόμεθα
+    Here Paul refers to people denying that they know and believe in Jesus. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [we deny that we believe in him]
+  note: #figs-explicit #translation-note
+    Quote: ὑπομένομεν
+    Here Paul implies that believers must **endure** suffering and persecution. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [we endure suffering] or [we endure persecution]
+
+@2TI.2.13
+  note: #figs-explicit #translation-note
+    Quote: ἀπιστοῦμεν
+    Here the word **unfaithful** could refer to: (1) failing to be loyal to Jesus and disobeying him. Alternate translation: [we disobey Jesus] or [we are disloyal to Jesus]; or (2) failing to believe in Jesus. Alternate translation: [we stop believing in Jesus] or [if we no longer trust Jesus]
+  note: #figs-explicit #translation-note
+    Quote: ἀρνήσασθαι & ἑαυτὸν οὐ δύναται
+    Here the phrase **deny himself** refers to a person choosing not to do what they would naturally do. Here, then, Paul means that Jesus is able to do only what he would naturally do. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [he is not able to stop doing what he does] or [he will always do what fits with who he is]
+  note: #figs-explicit #translation-note
+    Quote: ἐκεῖνος πιστὸς μένει
+    Here the word **faithful** could indicate that: (1) Jesus remains loyal to these people. In other words, he still does what he said he would, even if they do not. Alternate translation: [he continues to do what he said he would] or [he remains true to them]; or (2) Jesus consistently acts based on who he is. In this case, Jesus will be **faithful** to his promise to deny those who deny him. Alternate translation: [he remains consistent and will deny them] or [he is true to himself and will judge them]
+
+@2TI.2.14
+  note: #translation-note #writing-oathformula
+    Quote: διαμαρτυρόμενος ἐνώπιον τοῦ Θεοῦ
+    Here Paul could be: (1) indicating that **God** knows and approves what Timothy should command the believers. Alternate translation: [declaring with God hearing and approving] or [declaring by God’s authority]; or (2) asking Timothy to put the believers under oath, making them swear by **God**, that they will do what Timothy tells them to do. Alternate translation: [making them swear before God] or [requiring that they solemnly promise God]
+  note: #figs-metaphor #translation-note
+    Quote: μὴ λογομαχεῖν
+    Here Paul refers to arguments about what **words** mean as if they were battles. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [not to dispute about words]
+  note: #figs-explicit #translation-note
+    Quote: ταῦτα
+    Here the phrase **these things** refer to what Paul has previously written. This includes the trustworthy word in [[2TI.2.11-13]] and perhaps also [[2TI.2.1-10]]. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [what I have written] or [the things I have just said]
+  note: #translate-textvariants #translation-note
+    Quote: τοῦ Θεοῦ
+    Many ancient manuscripts read **God**. The ULT follows that reading. Other ancient manuscripts read “the Lord.” If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+  note: #figs-explicit #translation-note
+    Quote: ἐπὶ καταστροφῇ τῶν ἀκουόντων
+    Here Paul implies that battling about words damages the faith **of the ones hearing** and stops their spiritual growth. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [to the destruction of the faith of the ones hearing] or [to the ruin of the spiritual growth of the ones hearing]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐπὶ καταστροφῇ τῶν ἀκουόντων
+    If your language does not use an abstract noun for the idea of **destruction**, you could express the same idea in another way. Alternate translation: [and it destroys the ones hearing]
+  note: #figs-explicit #translation-note
+    Quote: ὑπομίμνῃσκε
+    Here Paul implies that Timothy should **Remind** the believers who are with him and over whom he has responsibility. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [Remind the believers there of]
+
+@2TI.2.15
+  note: #figs-idiom #translation-note
+    Quote: σπούδασον σεαυτὸν, δόκιμον παραστῆσαι τῷ Θεῷ
+    Here Paul means that Timothy should **Strive** to be the kind of person who is **approved** by **God**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [Work hard so that God approves of you] or [Do your best to please God]
+  note: #figs-metonymy #translation-note
+    Quote: τὸν λόγον
+    Here, **word** represents the gospel, which people communicate with words. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [the gospel]
+  note: #figs-possession #translation-note
+    Quote: τὸν λόγον τῆς ἀληθείας
+    Here Paul is using the possessive form to describe a **word** that could be: (1) true. Alternate translation: [the word that is true]; or (2) that is about something that is true. Alternate translation: [the word about what is true]
+  note: #figs-abstractnouns #translation-note
+    Quote: τὸν λόγον τῆς ἀληθείας
+    If your language does not use an abstract noun for the idea of **truth**, you could express the same idea in another way. Be sure that your translation fits with the option you chose in the previous note. Alternate translation: [the true word]
+  note: #figs-activepassive #translation-note
+    Quote: ἀνεπαίσχυντον
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say what would do the action, it is clear from the context that it would be his work. Alternate translation: [without shame] or [whose work does not shame him]
+  note: #figs-metaphor #translation-note
+    Quote: ἐργάτην
+    Here Paul speaks as if Timothy were a skilled **worker**. He means that Timothy works for God as a teacher and leader. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [like a craftsman] or [someone who works for God and is]
+  note: #figs-metaphor #translation-note
+    Quote: ὀρθοτομοῦντα τὸν λόγον τῆς ἀληθείας
+    Paul refers to **the word of truth** as if it were wood or cloth that Timothy should cut **straight**. He means that Timothy should understand and teach **the word of truth** carefully and properly. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [teaching the word of truth rightly as if it were a piece of cloth that you were cutting straight] or [instructing others properly in the word of truth]
+
+@2TI.2.16
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    Here the word **But** introduces how Timothy should treat **profane empty sayings** in contrast with how he should treat “the word of truth” ([[2TI.2.15]]). If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast, or you could leave **But** untranslated. Alternate translation: [In contrast,]
+  note: #translation-note #writing-pronouns
+    Quote: προκόψουσιν
+    The pronoun **they** could refer to: (1) the people who speak and listen to the **profane empty sayings**. When Paul refers to “their word” in [[2TI.2.17]], he seems to be speaking about these people. Alternate translation: [the people who indulge in them will advance] or [those who speak and listen to them will advance]; or (2) the **profane empty sayings** themselves. In this case, Paul means that the **sayings** become more and more ungodly as people use them. Alternate translation: [these sayings will advance]
+  note: #figs-explicit #translation-note
+    Quote: τὰς & βεβήλους κενοφωνίας
+    Here Paul implies that the **sayings** are **empty** of useful or true information. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [the profane sayings that have no meaning]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἀσεβείας
+    If your language does not use an abstract noun for the idea of **ungodliness**, you could express the same idea in another way. Alternate translation: [in being ungodly]
+  note: #figs-metaphor #translation-note
+    Quote: ἐπὶ πλεῖον & προκόψουσιν ἀσεβείας
+    Here Paul speaks of people who speak the **profane empty sayings** as if they could physically **advance further** or progress in a certain direction, and he speaks of **ungodliness** as that direction. He means that these people become more and more ungodly as they speak these **sayings**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [they have even more ungodliness] or [they will be characterized by even more ungodliness]
+
+@2TI.2.17
+  note: #translate-unknown #translation-note
+    Quote: γάγγραινα
+    The word **gangrene** refers to a type of tissue death caused by infection or lack of blood circulation. The type of **gangrene** that Paul is referring to can spread quickly through a person’s body and can lead to death. If your readers would not be familiar with this type of infection, you could use the name of something similar in your area or you could use a more general term. Alternate translation: [a contagious infection] or [a deadly disease]
+  note: #figs-metonymy #translation-note
+    Quote: ὁ λόγος αὐτῶν
+    Here, **word** represents what people communicate using words. In this case, Paul is referring specifically to the “profane empty sayings” to which he referred in [[2TI.2.16]]. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [their sayings] or [their message]
+  note: #translate-names #translation-note
+    Quote: Ὑμέναιος, καὶ Φίλητος
+    The words **Hymenaeus** and **Philetus** are names of men.
+  note: #figs-simile #translation-note
+    Quote: ὡς γάγγραινα νομὴν ἕξει
+    Paul is saying that profane empty sayings will spread **like gangrene** because both these sayings and **gangrene** spread quickly and are dangerous. If it would be helpful in your language, you could state that explicitly. Alternate translation: [will spread quickly and destroy things, just as gangrene does]
+
+@2TI.2.18
+  note: #figs-abstractnouns #translation-note
+    Quote: περὶ τὴν ἀλήθειαν
+    If your language does not use an abstract noun for the idea of **truth**, you could express the same idea in another way. Alternate translation: [concerning what is true]
+  note: #figs-metaphor #translation-note
+    Quote: περὶ τὴν ἀλήθειαν ἠστόχησαν
+    Paul speaks as if **the truth** were a mark or target that these two men have **missed**. Paul means that these men have failed to maintain **the truth**. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [have not remained in the truth] or [have ceased to have the truth]
+  note: #figs-abstractnouns #translation-note
+    Quote: τήν τινων πίστιν
+    If your language does not use an abstract noun for the idea of **faith**, you could express the same idea in another way. Alternate translation: [how some believed] or [some who used to believe]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἀνάστασιν ἤδη γεγονέναι
+    If your language does not use an abstract noun for the idea of **resurrection**, you could express the same idea in another way. Alternate translation: [that people have already resurrected]
+  note: #figs-metaphor #translation-note
+    Quote: ἀνατρέπουσιν τήν τινων πίστιν
+    Here Paul speaks of **faith** as if it were an object that these two men could **overturn**. He means that they are disrupting or destroying people’s faith in Jesus. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [who tear down the faith of some] or [who cause some to lose their faith]
+
+@2TI.2.19
+  note: #figs-explicit #translation-note
+    Quote: Κύριος & Κυρίου
+    Here the word **Lord** could refer to: (1) Jesus specifically. Alternate translation: [Jesus the Lord … of Jesus the Lord]; or (2) God generally. Alternate translation: [The Lord God … of the Lord God]
+  note: #figs-imperative3p #translation-note
+    Quote: ἀποστήτω & πᾶς ὁ ὀνομάζων τὸ ὄνομα Κυρίου
+    If your language does not use the third-person imperative in this way, you could state this in another way that is natural in your language. Alternate translation: [Everyone naming the name of the Lord should depart]
+  note: #figs-metaphor #translation-note
+    Quote: ἀποστήτω ἀπὸ & πᾶς ὁ ὀνομάζων τὸ ὄνομα Κυρίου
+    Here Paul speaks of **unrighteousness** if it were a location from which people should **depart**. He means that these people should stop doing what is unrighteous. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [Let everyone naming the name of the Lord avoid] or [Let everyone naming the name of the Lord reject]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἀπὸ ἀδικίας
+    If your language does not use an abstract noun for the idea of **unrighteousness**, you could express the same idea in another way. Alternate translation: [from acting unrighteously]
+  note: #translate-tense #translation-note
+    Quote: ἔγνω
+    Here the author of the quotation uses the past tense to refer to something that is always true. If it would be helpful in your language, you could use whatever tense is natural for stating a general truth. Alternate translation: [has known]
+  note: #translation-note #writing-quotations
+    Quote: ἔγνω Κύριος τοὺς ὄντας αὐτοῦ, καί, ἀποστήτω ἀπὸ ἀδικίας πᾶς ὁ ὀνομάζων τὸ ὄνομα Κυρίου
+    Here Paul introduces a quotation and a summary, both of which come from the Old Testament Scriptures. The first quotation is from [[NUM.16.5]]. Paul quotes these words from an ancient translation into Timothy’s language. The second quotation is a summary of many verses in the Old Testament. If it would be helpful to your readers, you could format these words as quotations, as the ULT and UST do, and you could include information about the quotations in a footnote.
+  note: #figs-metaphor #translation-note
+    Quote: ἔχων τὴν σφραγῖδα ταύτην
+    Here Paul speaks as if the **foundation** had a **seal** on it. He means that God has made official statements about the **foundation**. These official statements guarantee that the **foundation** is valid and belongs to God. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [having these official statements from God which are like a seal] or [about which God has officially said]
+  note: #figs-metaphor #translation-note
+    Quote: ὁ & στερεὸς θεμέλιος τοῦ Θεοῦ ἕστηκεν
+    Here Paul speaks of a **firm foundation** that **stands** to indicate that something that **God** has established is secure and will remain. Paul could be referring to: (1) God’s people, the church. In this case, God has established his people as a **firm foundation**, and no false teaching can make them stop believing. Alternate translation: [the church of God stands like a firm foundation]; or (2) the gospel. In this case, God has established the gospel as a **firm foundation**, and no false teaching can corrupt it. Alternate translation: [the gospel of God stands like a firm foundation]
+  note: #figs-idiom #translation-note
+    Quote: ὁ ὀνομάζων τὸ ὄνομα Κυρίου
+    Here the phrase **naming the name of the Lord** refers to claiming that one serves and believes in **the Lord**. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [who claims to follow the Lord] or [who claims to believe in the Lord]
+
+@2TI.2.20
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: δὲ
+    Here the word **Now** introduces the next thing that Paul wants to write about. If it would be helpful in your language, you could use a word or phrase that introduces the next topic, or you could leave **Now** untranslated. Alternate translation: [Further,]
+  note: #figs-explicit #translation-note
+    Quote: σκεύη
+    The word translated as **container** is a general term for items that people use when they are performing household duties. These items include bowls and pots but also tools such as knives and shovels. If it would be helpful in your language, you could use a general word that refers to this kind of item, or you could list several examples. Alternate translation: [bowls, knives, and similar items]
+  note: #figs-ellipsis #translation-note
+    Quote: ἀλλὰ καὶ ξύλινα καὶ ὀστράκινα
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [but there are also wood and clay containers]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἃ & εἰς τιμὴν, ἃ δὲ εἰς ἀτιμίαν
+    If your language does not use abstract nouns for the ideas of **honor** and **dishonor**, you could express the same ideas in another way. Alternate translation: [some for being used in honorable ways and some for being used in dishonorable ways]
+  note: #figs-ellipsis #translation-note
+    Quote: ἃ & εἰς τιμὴν, ἃ δὲ εἰς ἀτιμίαν
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from the context if it would be clearer in your language. Alternate translation: [some are made for honor and some are made for dishonor]
+  note: #figs-exmetaphor #translation-note
+    Quote: ἐν μεγάλῃ & οἰκίᾳ, οὐκ ἔστιν μόνον σκεύη χρυσᾶ καὶ ἀργυρᾶ, ἀλλὰ καὶ ξύλινα καὶ ὀστράκινα; καὶ ἃ & εἰς τιμὴν, ἃ δὲ εἰς ἀτιμίαν
+    To teach Timothy, Paul speaks of the church as if it were **a great house** that contained **containers**, which represent people who are part of the church. This is an important figure of speech that Paul continues in the next verse, so you should preserve it. If it would be helpful to your readers, you could use a form that introduces an illustration or example. Alternate translation: [here is an illustration: in a great house, there are not only gold and silver containers, but also wood and clay, and some for honor and some for dishonor]
+
+@2TI.2.21
+  note: #figs-abstractnouns #translation-note
+    Quote: εἰς τιμήν
+    If your language does not use an abstract noun for the idea of **honor**, you could express the same idea in another way. Alternate translation: [that is used in honorable ways]
+  note: #figs-explicit #translation-note
+    Quote: τούτων
+    Here the word **these** could refer to: (1) what Paul has said in [[2TI.2.16-18]] about what the false teachers do and say. The particular focus, then, is on ungodliness and false teaching. Alternate translation: [from ungodliness and false teaching] or [these ungodly things]; or (2) the containers for dishonor that Paul mentioned in [[2TI.2.20]]. In this case, the focus could be on the containers or the dishonor. Alternate translation: [these containers for dishonor] or [that dishonor]
+  note: #figs-exmetaphor #translation-note
+    Quote: ἐὰν & τις ἐκκαθάρῃ ἑαυτὸν ἀπὸ τούτων, ἔσται σκεῦος εἰς τιμήν, ἡγιασμένον εὔχρηστον τῷ Δεσπότῃ, εἰς πᾶν ἔργον ἀγαθὸν ἡτοιμασμένον
+    Here Paul continues to speak of believers as if they were each a **container**. In this verse, Paul gives some explanation of this figure of speech. When people cleanse themselves, they become like clean containers that can be used in honorable ways and that are useful to the **master** of the house, who represents God. If it would be helpful in your language, you could express the idea in simile form to explain the figure of speech. Alternate translation: [if someone has cleansed himself from these, he will be like a container for honor. Like such a container, he will be sanctified and useful to God, who is like the master of the house. He will be prepared for every good work]
+  note: #figs-gendernotations #translation-note
+    Quote: ἑαυτὸν & ἔσται
+    Although the terms **himself** and **he** are masculine, Paul is using the words in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [himself or herself … he or she will be]
+  note: #figs-activepassive #translation-note
+    Quote: ἡγιασμένον
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [having become holy] or [one that God has sanctified]
+  note: #figs-activepassive #translation-note
+    Quote: ἡτοιμασμένον
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [being ready] or [one that God has prepared]
+
+@2TI.2.22
+  note: #figs-metaphor #translation-note
+    Quote: δίωκε
+    Paul speaks of **righteousness** and other good qualities as if they were things that a person could **pursue** and catch. He means that Timothy should try very hard to be characterized by these good things. Alternate translation: [seek to acquire] or [work hard to be characterized by]
+  note: #figs-explicit #translation-note
+    Quote: δίωκε & δικαιοσύνην, πίστιν, ἀγάπην, εἰρήνην, μετὰ τῶν ἐπικαλουμένων τὸν Κύριον ἐκ καθαρᾶς καρδίας
+    Here the phrase **with the ones calling on the Lord from a pure heart** could modify: (1) **pursue**. In this case, Timothy is supposed to **pursue** these good qualities along with the people who are **calling on the Lord from a pure heart**. Alternate translation: [pursue, with the ones calling on the Lord from a pure heart, righteousness, faith, love, peace]; or (2) **peace**. In this case, the people with whom Timothy should have peace are those **calling on the Lord from a pure heart**. Alternate translation: [pursue righteousness, faith, and love, and pursue peace with the ones calling on the Lord from a pure heart]
+  note: #figs-abstractnouns #translation-note
+    Quote: δικαιοσύνην, πίστιν, ἀγάπην, εἰρήνην
+    If your language does not use abstract nouns for some or all of the ideas in this list, you could express the same ideas in another way. Alternate translation: [becoming more righteous, believing, loving, peaceful]
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: δὲ
+    Here the word **But** introduces the next thing that Paul wants to write about. If it would be helpful in your language, you could use a word or phrase that introduces the next idea, or you could leave **But** untranslated. Alternate translation: [Now]
+  note: #figs-explicit #translation-note
+    Quote: πίστιν
+    Here the word **faith** could refer to: (1) belief in Jesus. Alternate translation: [faith in Jesus]; or (2) faithfulness in doing what God requires. Alternate translation: [faithfulness]
+  note: #figs-explicit #translation-note
+    Quote: τὰς & νεωτερικὰς ἐπιθυμίας
+    Here Paul is referring to **lusts** that generally characterize **youthful** people. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [the lusts that youthful people often have]
+  note: #figs-explicit #translation-note
+    Quote: τὸν Κύριον ἐκ καθαρᾶς καρδίας
+    Here the phrase **from a clean heart** could be: (1) another description of these people. Alternate translation: [the Lord who have a pure heart]; or (2) a description of how they are **calling on the Lord**. Alternate translation: [the Lord, which they do with a pure heart]
+  note: #figs-idiom #translation-note
+    Quote: τῶν ἐπικαλουμένων τὸν Κύριον
+    The phrase **calling on the Lord** refers to worshiping and praying to **the Lord**. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [the ones praying to the Lord]
+  note: #figs-metaphor #translation-note
+    Quote: φεῦγε
+    Paul speaks of **youthful lusts** as if they were things a person could physically run away from. He means that Timothy should always avoid these **lusts**. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [make sure that you do not have]
+  note: #figs-metonymy #translation-note
+    Quote: ἐκ καθαρᾶς καρδίας
+    In Paul’s culture, the **heart** is the place where humans think and feel. If it would be helpful in your language, you could translate **heart** by referring to the place where humans think and feel in your culture or by expressing the idea plainly. Alternate translation: [from a pure mind] or [from pure thoughts]
+
+@2TI.2.23
+  note: #figs-metaphor #translation-note
+    Quote: γεννῶσι
+    Here Paul speaks of the **controversies** as if they were mothers giving birth to children, the **battles**. He means that these **controversies** cause the **battles**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [they cause]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    Here the word **But** introduces how Timothy should treat **foolish and uneducated controversies** in contrast to how he should “pursue” the good qualities that Paul listed in the previous verse. If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast, or you could leave **But** untranslated. Alternate translation: [In contrast,]
+  note: #figs-metaphor #translation-note
+    Quote: μάχας
+    Here Paul speaks of strife and quarrels within a community as if they were **battles**. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [quarrels that are like battles] or [strife]
+  note: #figs-doublet #translation-note
+    Quote: μωρὰς καὶ ἀπαιδεύτους
+    The terms **foolish** and **ignorant** mean similar things. Paul is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [very foolish] or [completely ignorant]
+  note: #figs-abstractnouns #translation-note
+    Quote: τὰς & μωρὰς καὶ ἀπαιδεύτους ζητήσεις
+    If your language does not use an abstract noun for the idea of controversies, you could express the same idea in another way. Alternate translation: [debating about foolish and ignorant things]
+
+@2TI.2.24
+  note: #figs-metaphor #translation-note
+    Quote: δοῦλον & Κυρίου
+    Here Paul speaks of people who worship and obey **the Lord**, and especially leaders in the church, as if they were each **a slave of the Lord**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [those who worship and obey the Lord] or [people who do what the Lord commands]
+  note: #figs-genericnoun #translation-note
+    Quote: δοῦλον & Κυρίου
+    The word **slave** represents any person who is a **slave of the Lord**, not one particular person. If it would be helpful in your language, you could express the idea in another way. Alternate translation: [each slave of the Lord]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    Here the word **But** introduces how **a slave of the Lord** acts in contrast to how the “controversies” that Paul mentioned in the previous verse cause people to act. If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast, or you could leave **But** untranslated. Alternate translation: [In contrast,]
+  note: #figs-metaphor #translation-note
+    Quote: οὐ & μάχεσθαι
+    Here Paul speaks of arguing and quarreling in a community as if it were battling. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. See how you expressed the similar figure of speech in [[2TI.2.23]]. Alternate translation: [not to quarrel, which is like fighting in a battle] or [not to cause strife]
+  note: #figs-nominaladj #translation-note
+    Quote: πάντας
+    Paul is using the adjective **all** as a noun to mean all people. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [everyone]
+
+@2TI.2.25
+  note: #figs-abstractnouns #translation-note
+    Quote: μήποτε δώῃ αὐτοῖς & μετάνοιαν εἰς ἐπίγνωσιν ἀληθείας
+    If your language does not use abstract nouns for the ideas of **repentance**, **knowledge**, and **truth**, you could express the same ideas in another way. Alternate translation: [may perhaps cause them to repent so that they can know the true teaching]
+  note: #figs-metaphor #translation-note
+    Quote: μήποτε δώῃ αὐτοῖς ὁ Θεὸς μετάνοιαν
+    Here Paul speaks of **repentance** as if it were an object that God could give people. He means that God may enable these people to have **repentance**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [God may perhaps cause them to have repentance]
+  note: #figs-explicit #translation-note
+    Quote: τοὺς ἀντιδιατιθεμένους
+    Here Paul could be implying that these people are **opposing**: (1) the “slave of the Lord” ([[2TI.2.24]]). Alternate translation: [the ones opposing him]; or (2) the gospel. Alternate translation: [the ones opposing the gospel]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐν πραΰτητι
+    If your language does not use an abstract noun for the idea of **meekness**, you could express the same idea in another way. Alternate translation: [meekly] or [in a meek way]
+
+@2TI.2.26
+  note: #figs-abstractnouns #translation-note
+    Quote: εἰς τὸ ἐκείνου θέλημα
+    If your language does not use an abstract noun for the idea of **will**, you could express the same idea in another way. Alternate translation: [for what that one desires]
+  note: #figs-metaphor #translation-note
+    Quote: ἀνανήψωσιν
+    Here Paul speaks of being able to think clearly about what is true as if it were becoming **sober again**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [they may be able to reason properly again]
+  note: #figs-explicit #translation-note
+    Quote: ἀνανήψωσιν ἐκ τῆς τοῦ διαβόλου παγίδος
+    Here Paul implies that being **sober again** also means escaping **from the trap of the devil**. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [they may become sober again and escape from the trap of the devil]
+  note: #figs-events #translation-note
+    Quote: ἀνανήψωσιν ἐκ τῆς τοῦ διαβόλου παγίδος, ἐζωγρημένοι ὑπ’ αὐτοῦ, εἰς τὸ ἐκείνου θέλημα
+    These people must have been **captured** by the devil before they could **become sober again from the trap of the devil**. If it would be helpful in your language, you could reverse the order of these clauses to express the ideas in sequential order. Alternate translation: [having in the past been captured by the devil for the will of that one, they may become sober again from the trap of the devil]
+  note: #figs-activepassive #translation-note
+    Quote: ἐζωγρημένοι ὑπ’ αὐτοῦ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [he having captured them]
+  note: #figs-metaphor #translation-note
+    Quote: ἐκ τῆς τοῦ διαβόλου παγίδος, ἐζωγρημένοι ὑπ’ αὐτοῦ
+    Here Paul speaks of how the devil has gained power or control over these people as if he had **captured** them in a **trap**. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [from what is like a trap of the devil, in which they have been captured like animals by him] or [from the power of the devil, having been dominated by him]
+  note: #translation-note #writing-pronouns
+    Quote: ὑπ’ αὐτοῦ, εἰς τὸ ἐκείνου θέλημα
+    Here Paul uses the pronoun **him** and the phrase **that one**. He could be: (1) using both terms to refer to the devil. Alternate translation: [the devil for the devil’s own will]; or (2) be using the word **him** to refer to the devil and the phrase **that one** to refer to God. In this case, the phrase **for the will of that one** gives the result of these people becoming sober again. Alternate translation: [the devil, but now they can do the will of God]
+
+@2TI.3
+  note: #chapter-intro #translation-note
+    2 Timothy 3 Chapter Introduction
+
+    Structure and Formatting
+
+    5. Instructions for opposing false teaching ([[2TI.2.14-4.8]])
+    * False teachers in the last days ([[2TI.3.1-9]])
+    * Instructions to Timothy to remain faithful ([[2TI.3.10-15]])
+    * The nature of Scripture ([[2TI.3.16-17]])
+
+    Religious and Cultural Concepts in This Chapter
+
+    The last days
+
+    Many Christians understand the phrase “last days” ([[2TI.3.1]]) to refer to the entire time from when Jesus first came to when he will return, which includes Paul’s time. If so, then what Paul says about false teachers and evil people applies to his time, the present time, and the future. In contrast, some Christians understand the phrase “last days” to refer to a time in the future just before Jesus returns. If that is the meaning, then what Paul says about false teachers and evil people applies primarily to the future. Since Christians disagree about what time period the phrase “last days” refers to, if possible use a phrase that is general enough to allow for several interpretations. See the notes on [[2TI.3.1]] for translation options.
+
+    Jannes and Jambres
+
+    In [[2TI.3.8-9]], Paul refers to two men named Jannes and Jambres. These were the traditional names in Paul’s culture for two of the sorcerers or magicians who served Pharaoh, the king of Egypt. When God told Moses to tell Pharaoh to release the Israelites from slavery in Egypt, Jannes and Jambres opposed Moses by doing the same kind of miracle that he did (see [[EXO.7.8-13]]). However, later on they were not able to imitate the miracles that Moses did (see [[EXO.8.18-19]]), and they were even affected directly by one of the miracles that Moses did (see [[EXO.9.11]]). Paul compares the false teachers he is speaking about to these two men. Just like Jannes and Jambres, they oppose what is true but will eventually be proven foolish. If it would be helpful to your readers, you could include some of this information in a footnote.
+
+    Translation Issues in This Chapter
+
+    “God-breathed”
+
+    In [[2TI.3.16]], Paul states that all Scripture is “God-breathed.” This is an important metaphor that indicates that God is the origin of Scripture as surely as if it were a breath that he had exhaled. This means that Scripture contains God’s words and is as true and reliable as God himself is. Paul does not mean that Scripture was not written by humans. Rather, Paul means that God enabled and guided humans as they wrote Scripture so that it truly is God’s words. If possible, preserve this important metaphor or express the idea in simile form. See the notes on this verse for translation options. (See: figs-metaphor)
+
+@2TI.3.1
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: δὲ
+    Here the word **But** introduces the next thing that Paul wants to write about. If it would be helpful in your language, you could use a word or phrase that introduces the next idea, or you could leave **But** untranslated. Alternate translation: [Now]
+  note: #figs-explicitinfo #translation-note
+    Quote: τοῦτο & γίνωσκε, ὅτι
+    The expression **know this, that** contains extra information that would be unnatural to express in some languages. If this is true of your language, you could shorten the expression. Alternate translation: [know that]
+  note: #figs-idiom #translation-note
+    Quote: ἐν ἐσχάταις ἡμέραις
+    Here the phrase **last days** refers to the period of time before Jesus comes back. Christians have different understandings about whether Paul believed that this time period had already begun or would begin sometime in the future. If possible, your translation should refer to this time period without indicating whether it had already begun. Alternate translation: [during the time before Jesus’ second coming] or [in the final time period]
+  note: #figs-explicit #translation-note
+    Quote: ἐνστήσονται καιροὶ χαλεποί
+    Here Paul implies that the **times** will be **difficult** for believers because of what other people do and say that may harm or injure them (see [[2TI.3.2-5]]). If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [believers will face difficult situations] or [believers will be in danger]
+
+@2TI.3.2
+  note: #grammar-connect-logic-result #translation-note
+    Quote: γὰρ
+    Here the word **For** introduces a reason why the times will be difficult. If it would be helpful in your language, you could use a word or phrase that introduces a reason or basis for a claim, or you could leave **For** untranslated. Alternate translation: [That is because] or [Here is why:]
+  note: #figs-gendernotations #translation-note
+    Quote: οἱ ἄνθρωποι
+    Although the term **men** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [the men and women]
+  note: #figs-genericnoun #translation-note
+    Quote: οἱ ἄνθρωποι
+    The phrase **the men** represents people in general, not one particular set of **men**. If it would be helpful in your language, you could express the idea in another way. Alternate translation: [men]
+  note: #figs-explicit #translation-note
+    Quote: φίλαυτοι
+    Here the phrase **lovers of self** refers people who love themselves more than they love other people. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [lovers of themselves more than others] or [lovers of themselves most of all]
+
+@2TI.3.3
+  note: #figs-nominaladj #translation-note
+    Quote: ἀφιλάγαθοι
+    Paul is using the adjective **good** as a noun to mean good things and actions. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [not lovers of good things]
+
+@2TI.3.4
+  note: #figs-metaphor #translation-note
+    Quote: τετυφωμένοι
+    Here Paul speaks of proud people as if it they were **puffed up** by air. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [conceited]
+  note: #figs-activepassive #translation-note
+    Quote: τετυφωμένοι
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [puffing themselves up] or [haughty]
+
+@2TI.3.5
+  note: #grammar-connect-logic-result #translation-note
+    Quote: καὶ
+    Here the word **And** introduces an inference based on what Paul has said about these people. If it would be helpful in your language, you could use a word or phrase that introduces an inference, or you could leave **And** untranslated. Alternate translation: [So]
+  note: #figs-nominaladj #translation-note
+    Quote: τούτους
+    Paul is using the adjective **these** as a noun to mean the people he has been describing. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [these people] or [the kind of people I have described]
+  note: #figs-metaphor #translation-note
+    Quote: τούτους ἀποτρέπου
+    Here Paul speaks of avoiding people as if it were done by turning **away from** them. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [turn your back on these] or [avoid these]
+  note: #figs-explicit #translation-note
+    Quote: τὴν & δύναμιν αὐτῆς ἠρνημένοι
+    Here Paul implies that these people refuse to experience and act upon the **power** that comes with real godliness. In other words, they do not actually do what is godly, and they do not allow God to change them so that they become more godly. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [refusing to experience its power] or [ignoring the work that it requires]
+  note: #figs-explicit #translation-note
+    Quote: ἔχοντες μόρφωσιν εὐσεβείας
+    Here the phrase **a form of godliness** refers to the appearance of **godliness**. In other words, these people appear to be acting in godly ways. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [seeming to have godliness] or [looking like people characterized by godliness]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἔχοντες μόρφωσιν εὐσεβείας, τὴν δὲ δύναμιν αὐτῆς ἠρνημένοι
+    If your language does not use abstract nouns for the ideas of **godliness** and **power**, you could express the same ideas in another way. Alternate translation: [seeming to be godly, but denying how powerful being godly really is]
+
+@2TI.3.6
+  note: #figs-metaphor #translation-note
+    Quote: αἰχμαλωτίζοντες
+    Here Paul speaks about how these people influence **little women** as if they were **taking** these women **captive**. He means that they gain control and power over these women. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [gaining influence over] or [manipulating]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: γάρ
+    Here the word **For** introduces a reason why Timothy should “turn away from these” people (see [[2TI.3.5]]). If it would be helpful in your language, you could use a word or phrase that introduces a reason or basis for a command, or you could leave **For** untranslated. Alternate translation: [Turn away from them because] or [I say that because]
+  note: #figs-metaphor #translation-note
+    Quote: γυναικάρια
+    Here Paul refers to the **women** who are deceived by the false teachers as if they were physically **little**. He could mean that: (1) these women are spiritually weak and immature. Alternate translation: [women who are spiritually weak]; or (2) gullible or easily deceived. Alternate translation: [gullible women] or [silly women]
+  note: #figs-explicit #translation-note
+    Quote: οἱ ἐνδύνοντες εἰς τὰς οἰκίας
+    Here Paul is referring to how these people visit other people’s homes. The word translated **entering** implies that these people used false pretenses and deception to visit these homes. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [the ones using deceit to enter into households] or [the ones sneaking into other people’s households]
+  note: #figs-activepassive #translation-note
+    Quote: σεσωρευμένα ἁμαρτίαις
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, you could indicate that they themselves did. Alternate translation: [who carry many sins] or [having heaped themselves with sins]
+  note: #figs-metaphor #translation-note
+    Quote: σεσωρευμένα ἁμαρτίαις
+    Paul speaks of these women’s **sins** as if they were **heaped** on their backs. He could mean that: (1) these women sin often or even continually. Alternate translation: [who sin frequently]; or (2) these women feel terrible guilt because of their sins. Alternate translation: [who feel very guilty for their sins]
+  note: #figs-activepassive #translation-note
+    Quote: ἀγόμενα ἐπιθυμίαις ποικίλαις
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [various desires leading them away]
+  note: #figs-personification #translation-note
+    Quote: ἀγόμενα ἐπιθυμίαις ποικίλαις
+    Paul speaks about these **various desires** as if they could physically lead the women away. He means that these women do whatever they desire without trying to control themselves. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [following various desires] or [always doing the various things that they desire]
+  note: #figs-nominaladj #translation-note
+    Quote: ἐκ τούτων
+    Paul is using the adjective **these** as a noun to mean the people he has described in the previous verses. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. See how you translated the word “these” in [[2TI.3.5]]. Alternate translation: [from these people] or [from the kind of people I have described]
+
+@2TI.3.7
+  note: #figs-abstractnouns #translation-note
+    Quote: εἰς ἐπίγνωσιν ἀληθείας
+    If your language does not use abstract nouns for the ideas of **knowledge** and **truth**, you could express the same ideas in another way. Alternate translation: [to know the true teaching]
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: καὶ
+    Here the word **and** introduces something that contrasts with how these women are **always learning**. If it would be helpful in your language, you could use a word or phrase that introduces a contrast. Alternate translation: [yet]
+  note: #figs-metaphor #translation-note
+    Quote: μηδέποτε εἰς ἐπίγνωσιν ἀληθείας ἐλθεῖν δυνάμενα
+    Here Paul speaks of the **knowledge of the truth** as if it were a destination at which people could arrive. He is indicating that these women cannot gain the **knowledge of the truth**. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [never able to grasp knowledge of the truth] or [never able to gain knowledge of the truth]
+
+@2TI.3.8
+  note: #figs-activepassive #translation-note
+    Quote: κατεφθαρμένοι τὸν νοῦν
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was they themselves. Alternate translation: [whose mind is corrupt] or [who have corrupted their mind]
+  note: #figs-nominaladj #translation-note
+    Quote: οὗτοι
+    Here, as in [[2TI.3.5]], Paul is using the adjective **these** as a noun to refer to the false teachers that he has described. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [these people] or [the kind of people I have described]
+  note: #figs-explicit #translation-note
+    Quote: περὶ τὴν πίστιν
+    Here the word **faith** could refer to: (1) the act of having **faith** in Jesus. Alternate translation: [concerning the faith that they claim to have]; or (2) what people believe about Jesus when they have **faith** in him. Alternate translation: [concerning what Christians believe]
+  note: #figs-abstractnouns #translation-note
+    Quote: περὶ τὴν πίστιν
+    If your language does not use an abstract noun for the idea of **faith**, you could express the same idea in another way. Make sure that your translation fits with the option you chose in the previous note. Alternate translation: [in how they claim to believe in Jesus]
+  note: #grammar-collectivenouns #translation-note
+    Quote: τὸν νοῦν
+    If it would not be natural in your language to speak as if a group of people had only one **mind**, you could use the plural form of that word in your translation. Alternate translation: [in their minds]
+  note: #figs-abstractnouns #translation-note
+    Quote: τῇ ἀληθείᾳ
+    If your language does not use an abstract noun for the idea of **truth**, you could express the same idea in another way. Alternate translation: [the true teaching]
+  note: #figs-explicit #translation-note
+    Quote: ἀδόκιμοι περὶ τὴν πίστιν
+    Here Paul implies that, when God tests the **faith** of these people, he will not approve of it. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [whose faith is not approved by God]
+  note: #figs-gendernotations #translation-note
+    Quote: ἄνθρωποι
+    Although the term **men** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [men and women]
+  note: #translate-names #translation-note
+    Quote: Ἰάννης καὶ Ἰαμβρῆς
+    The words **Jannes** and **Jambres** are names of men.
+  note: #figs-explicit #translation-note
+    Quote: Ἰάννης καὶ Ἰαμβρῆς ἀντέστησαν Μωϋσεῖ
+    Here Paul refers to something that happened when God sent **Moses** to tell Pharaoh, the king of Egypt, to set the Israelites free. When Moses performed a miracle, some of the magicians and sorcerers who served Pharaoh also performed that miracle. In this way, they tried to prevent **Moses** from doing what God had told him to do. You can read this story in [[EXO.7.8-13]]. While the names of these magicians are not mentioned in the story in Exodus, their traditional names are **Jannes** and **Jambres**. If it would be helpful in your language, you could make some of this information more explicit, or you could include a footnote that gives this information. Alternate translation: [Jannes and Jambres, who were two of Pharaoh’s sorcerers, opposed Moses when he spoke to Pharaoh]
+
+@2TI.3.9
+  note: #figs-metaphor #translation-note
+    Quote: οὐ προκόψουσιν ἐπὶ πλεῖον
+    Here Paul speaks of people having success in teaching as if they were advancing **further** in a direction. He means that these people will cease to have success in teaching. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [they will not be able to teach even more people] or [they will not succeed in continuing to teach]
+  note: #figs-nominaladj #translation-note
+    Quote: πᾶσιν
+    Paul is using the adjective **all** as a noun to mean all people. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [to all people]
+  note: #figs-hyperbole #translation-note
+    Quote: πᾶσιν
+    Paul says **all** here as an overstatement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [to most]
+  note: #figs-explicit #translation-note
+    Quote: ἀλλ’
+    Here the word **But** introduces what will happen to these false teachers in contrast to what they are trying to do, which is to oppose the truth. (See [[2TI.3.8]].) If it would be helpful in your language, you could use a different word or phrase that introduces this kind of contrast. Alternate translation: [Despite that,] or [Although they try to oppose the truth,]
+  note: #figs-explicit #translation-note
+    Quote: ἐγένετο
+    Here Paul is referring to how Pharaoh’s magicians failed to oppose Moses. They could not copy some of the miracles that Moses did (see [[EXO.8.18-19]]), and they were affected by other miracles that Moses did (see [[EXO.9.11]]). In that way, everyone realized that they were foolish. If it would be helpful in your language, you could make some of that information more explicit or include the information in a footnote. Alternate translation: [became when they failed to stop Moses]
+  note: #figs-ellipsis #translation-note
+    Quote: ἐγένετο
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [became obvious]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἡ & ἄνοια αὐτῶν
+    If your language does not use an abstract noun for the idea of **foolishness**, you could express the same idea in another way. Alternate translation: [how foolish they are]
+  note: #figs-nominaladj #translation-note
+    Quote: ἡ ἐκείνων
+    Paul is using the adjective **that** as a noun to mean foolishness. He is using the adjective **those** to refer to Jannes and Jambres, Pharaoh’s magicians. Your language may use adjectives in these same ways. If not, you could translate these words with equivalent phrases. Alternate translation: [the foolishness of Jannes and Jambres]
+
+@2TI.3.10
+  note: #figs-metaphor #translation-note
+    Quote: σὺ & παρηκολούθησάς
+    Here Paul speaks as if Timothy **followed** the things that Paul has done and experienced. He means that Timothy has paid attention to these things and imitates how Paul does and experiences them. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [you have observed and emulated] or [you have modeled your behavior on]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: σὺ δὲ
+    Here the word **But** introduces how Timothy behaves in contrast to how the false teachers behave. If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast, or you could leave **But** untranslated. Alternate translation: [You, however,] or [As for you, though, you]
+
+@2TI.3.10-11
+  note: #figs-abstractnouns #translation-note
+    Quote: μου τῇ διδασκαλίᾳ, τῇ ἀγωγῇ, τῇ προθέσει, τῇ πίστει, τῇ μακροθυμίᾳ, τῇ ἀγάπῃ, τῇ ὑπομονῇ, τοῖς διωγμοῖς, τοῖς παθήμασιν, οἷά
+    If your language does not use abstract nouns for some or all of the ideas in this list, you could express the same ideas in another way. Alternate translation: [what I teach, how I conduct myself, what I have chosen to do, how I have believed, how patient I am, how I love others, how I endure everything, how I am persecuted, and how I suffer. You know what]
+
+@2TI.3.11
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: καὶ
+    Here the word **And** introduces what **the Lord** did in contrast to what Paul was experiencing. If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast. Alternate translation: [And yet,] or [But]
+  note: #figs-explicit #translation-note
+    Quote: οἵους διωγμοὺς ὑπήνεγκα
+    Here the phrase **what kind of persecutions I endured** could be: (1) a further definition of what Paul experienced in the three cities to which he has referred. Alternate translation: [how I endured various persecutions]; or (2) an explanation that indicates how much Paul experienced. Alternate translation: [what persecutions I endured!] or [I endured so many persecutions!]
+  note: #figs-abstractnouns #translation-note
+    Quote: οἵους διωγμοὺς ὑπήνεγκα
+    If your language does not use an abstract noun for the idea of **persecutions**, you could express the same idea in another way. Alternate translation: [how I was persecuted and had to endure it]
+  note: #figs-explicit #translation-note
+    Quote: οἷά
+    Here the phrase **such as** could refer back to: (1) just the **sufferings**. Alternate translation: [sufferings such as those that]; or (2) both the **sufferings** and the **persecutions**. Alternate translation: [sufferings and persecutions such as those that]
+
+@2TI.3.12
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: καὶ & δὲ
+    Here the phrase **But also** introduces the idea that what has been true for Paul will be true for all true believers. If it would be helpful in your language, you could use a word or phrase that introduces an expansion or further application of an idea. Alternate translation: [In fact] or [Beyond that]
+  note: #figs-activepassive #translation-note
+    Quote: πάντες & οἱ θέλοντες ζῆν εὐσεβῶς ἐν Χριστῷ Ἰησοῦ διωχθήσονται
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, you could use an indefinite subject. Alternate translation: [people will persecute all the ones wanting to live godly in Christ Jesus]
+  note: #figs-metaphor #translation-note
+    Quote: ἐν Χριστῷ Ἰησοῦ
+    Here Paul uses the spatial metaphor **in Christ Jesus** to describe the union of believers with **Christ Jesus**. In this case, being **in Christ Jesus**, or united to **Christ Jesus**, is how believers **live godly**. If it would be helpful in your language, you could use a phrase that indicates that believers can **live** in this way because of their union with **Christ Jesus**. Alternate translation: [in union with Christ Jesus] or [as those who are united to Christ Jesus]
+
+@2TI.3.13
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    Here the word **But** introduces what happens to **evil men and impostors** in contrast with what happens to people who want to live in godly ways. If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast, or you could leave **But** untranslated. Alternate translation: [However,] or [In contrast,]
+  note: #figs-activepassive #translation-note
+    Quote: πλανώμενοι
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, you could use an indefinite subject. Alternate translation: [others leading them astray]
+  note: #figs-metaphor #translation-note
+    Quote: πλανῶντες καὶ πλανώμενοι
+    Here Paul speaks as if the **evil men and impostors** could literally lead people **astray** and be **led astray**. He means that they will deceive others and be deceived themselves. If it would be helpful for your readers, you could state the meaning plainly. Alternate translation: [causing people to believe what is wrong and themselves believing what is wrong]
+  note: #figs-hendiadys #translation-note
+    Quote: πονηροὶ & ἄνθρωποι καὶ γόητες
+    Here the phrase **evil men and impostors** could: (1) refer to two different groups of people. Alternate translation: [men who are evil and men who are impostors]; or (2) describe one group of people using two terms connected with **and**. Alternate translation: [evil people who are impostors] or [evil impostors]
+  note: #figs-metaphor #translation-note
+    Quote: προκόψουσιν ἐπὶ τὸ χεῖρον
+    Here Paul speaks of these people as if they could physically **advance** or progress in a certain direction, and he speaks of **the worse** as that direction. He means that these people become **worse** and **worse**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [will grow worse and worse] or [will be characterized by being increasingly worse]
+  note: #figs-gendernotations #translation-note
+    Quote: ἄνθρωποι
+    Although the term **men** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [men and women]
+  note: #figs-nominaladj #translation-note
+    Quote: ἐπὶ τὸ χεῖρον
+    Paul is using the adjective **worse** as a noun to mean behavior and character that is worse. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [to worse behavior] or [to worse character]
+
+@2TI.3.14
+  note: #figs-explicit #translation-note
+    Quote: εἰδὼς παρὰ τίνων ἔμαθες
+    Here Paul implies that Timothy knows that these people are trustworthy. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [knowing that the people from whom you learned are trustworthy]
+  note: #figs-metaphor #translation-note
+    Quote: μένε ἐν
+    Here Paul speaks as if what Timothy **learned** and was **convinced of** were places in which Timothy could **remain**. He means that Timothy should continue to believe and trust those things. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [continue to trust] or [maintain]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: μένε ἐν οἷς ἔμαθες καὶ ἐπιστώθης, εἰδὼς παρὰ τίνων ἔμαθες
+    If it would be more natural in your language, you could reverse the order of these clauses, since the second clause gives the reason for the result that the first clause describes. Alternate translation: [you know from whom you learned what you learned and were convinced of. So, remain in those things, knowing that truth]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: σὺ δὲ
+    Here the word **But** introduces how Timothy should behave in contrast to how the false teachers behave. If it would be helpful in your language, you could use a word or phrase that introduces that kind of contrast. Alternate translation: [You, however] or [As for you, though]
+  note: #figs-activepassive #translation-note
+    Quote: ἐπιστώθης
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [trusted in]
+
+@2TI.3.15
+  note: #figs-abstractnouns #translation-note
+    Quote: εἰς σωτηρίαν διὰ πίστεως τῆς ἐν Χριστῷ Ἰησοῦ
+    If your language does not use abstract nouns for the ideas of **salvation** and **faith**, you could express the same ideas in another way. Alternate translation: [so that you are saved through believing in Christ Jesus]
+  note: #figs-metaphor #translation-note
+    Quote: τῆς ἐν Χριστῷ Ἰησοῦ
+    Here Paul uses the spatial metaphor **in Christ Jesus** to describe the union of believers with Christ. In this case, being **in Christ Jesus**, or united to **Christ Jesus**, explains how Timothy can have **faith**. If it would be helpful in your language, you could use a phrase that indicates that Timothy can have **faith** as one who has been united to **Christ Jesus**. Alternate translation: [that you have in your union with Christ Jesus] or [that comes from being united to Christ Jesus]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἀπὸ βρέφους
+    If your language does not use an abstract noun for the idea of **childhood**, you could express the same idea in another way. Alternate translation: [since you were an infant]
+
+@2TI.3.16
+  note: #figs-abstractnouns #translation-note
+    Quote: πρὸς διδασκαλίαν, πρὸς ἐλεγμόν, πρὸς ἐπανόρθωσιν, πρὸς παιδείαν τὴν ἐν δικαιοσύνῃ
+    If your language does not use abstract nouns for some or all of the ideas in this list, you could express the same ideas in another way. Alternate translation: [for instructing, for reproving, for correcting, for training to be righteous]
+  note: #figs-explicit #translation-note
+    Quote: πᾶσα Γραφὴ
+    Here the phrase translated as **All Scripture** refers to what we call the Old Testament. Paul could be referring to: (1) the entirety of **Scripture**. Alternate translation: [The whole of Scripture]; or (2) each of the individual scriptures. Alternate translation: [Every scripture]
+  note: #figs-metaphor #translation-note
+    Quote: πᾶσα Γραφὴ θεόπνευστος καὶ
+    Here Paul speaks as if God had **breathed** all **Scripture**. He means that God is the one who spoke or gave **Scripture** through his Spirit. In other words, **All Scripture** has its origin in God. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [All Scripture comes from God, as if he had breathed it out, and it] or [All Scripture is produced by God and] or [All Scripture originates in God and]
+  note: #figs-activepassive #translation-note
+    Quote: πᾶσα Γραφὴ θεόπνευστος καὶ ὠφέλιμος
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [God has breathed out all Scripture, and it is profitable]
+  note: #figs-explicit #translation-note
+    Quote: ὠφέλιμος
+    Here Paul could be implying that Scripture is **profitable**: (1) for someone to use in the following ways. Alternate translation: [is profitable for people to use for teaching, for reproof, for correction, for training in righteousness]; or (2) as it functions in the following ways for those who read or hear it. Alternate translation: [is profitable for our teaching, for our reproof, for our correction, for our training in righteousness]
+
+@2TI.3.17
+  note: #figs-doublet #translation-note
+    Quote: ἄρτιος & πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος
+    The terms **complete** and **equipped for every good work** mean similar things. Paul is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [fully equipped for every good work] or [fully capable for every good work]
+  note: #figs-activepassive #translation-note
+    Quote: ἐξηρτισμένος
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [having everything he needs] or [one whom God has equipped]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: ἵνα
+    Here the phrase **so that** could introduce: (1) a result that comes from how Scripture is God-breathed and profitable in the ways that Paul has described. Alternate translation: [and so]; or (2) a purpose for which Scripture is God-breathed and profitable in the ways that Paul has described. Alternate translation: [in order that]
+  note: #figs-gendernotations #translation-note
+    Quote: ὁ τοῦ Θεοῦ ἄνθρωπος
+    Although the term **man** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [the person of God]
+  note: #figs-possession #translation-note
+    Quote: ὁ τοῦ Θεοῦ ἄνθρωπος
+    Here Paul is using the possessive form to describe a **man** who serves and obeys **God**. If this is not clear in your language, you could express the idea in another way. Alternate translation: [the man who obeys God] or [the man who worships God]
+  note: #figs-genericnoun #translation-note
+    Quote: ὁ τοῦ Θεοῦ ἄνθρωπος
+    The word **man** represents men in general, not one particular man. If it would be helpful in your language, you could express the idea in another way. Alternate translation: [men of God]
+
+@2TI.4
+  note: #chapter-intro #translation-note
+    2 Timothy 4 Chapter Introduction
+
+    Structure and Formatting
+
+    5. Instructions for opposing false teaching ([[2TI.2.14-4.8]])
+    * Paul gives a solemn charge to Timothy ([[2TI.4.1-8]])
+    6. Travel plans and news ([[2TI.4.9-18]])
+    7. Greetings ([[2TI.4.19-21]])
+    8. Letter closing ([[2TI.4.22]])
+
+    Religious and Cultural Concepts in This Chapter
+
+    Paul’s situation and his defense
+
+    In this chapter, Paul writes about how many people abandoned him and failed to support him at his “first defense.” These people behaved in that way because Paul had been accused of acting against the Roman Empire. While he was waiting to defend himself at his trial, he was held as a prisoner, almost certainly in the capital of the empire, Rome. By the time he wrote this letter, he had already had his “first defense,” which was the first time he appeared in court to defend himself against the accusations. Paul implies that the judge did not decide what to do with him, so Paul would have to appear in court at least one more time. So, people abandoned Paul because they might also be arrested and accused if they stayed with him. If it would be helpful to your readers, you could include some of this information in a footnote.
+
+    Greetings
+
+    In this culture, it was common for those who sent letters to include greetings to and from others in their letters. In this way, many people could greet each other but only send one letter. In [[2TI.4.19]] and [[2TI.4.21]], Paul includes greetings to and from people whom he and the Timothy knew. Express these greetings in a natural form in your language.
+
+    Translation Issues in This Chapter
+
+    Sports and military metaphors
+
+    In [[2TI.4.7-8]], Paul speaks as if he were a soldier who has fought well and an athlete who has competed well. Just as athletes in his culture received crowns when they won, so Paul is sure that he will receive a “crown” from Jesus. Paul means that he has persisted in believing in and serving Jesus, even when it was difficult, and he is sure that Jesus will reward him for that. If possible, preserve these metaphors or express the ideas in simile form. See the notes on these verses for translation options. (See: figs-metaphor)
+
+@2TI.4.1
+  note: #translation-note #writing-oathformula
+    Quote: διαμαρτύρομαι ἐνώπιον τοῦ Θεοῦ καὶ Χριστοῦ Ἰησοῦ, τοῦ μέλλοντος κρίνειν ζῶντας καὶ νεκρούς, καὶ τὴν ἐπιφάνειαν αὐτοῦ, καὶ τὴν βασιλείαν αὐτοῦ
+    Here Paul could be: (1) indicating that **God and Christ Jesus** know and approve what Paul is about to write. Also, he means that he is as sure about what he is about to write as he is sure about Jesus’ **appearing** and **kingdom**. Alternate translation: [God and Christ Jesus, the one being about to judge living and dead, hear and approve when I declare by his appearing and kingdom] or [What I declare is approved by God and Christ Jesus, the one being about to judge living and dead, and I am as sure about it as I am sure about his appearing and his kingdom]; or (2) putting Timothy under oath, making him swear by **God** and **Christ Jesus**, that he will do what Paul is about to write. Also, he wants Timothy to be as sure about doing what Paul is about to write as Timothy is sure about Jesus’ **appearing** and **kingdom**. Alternate translation: [I make you swear before God and Christ Jesus, the one being about to judge living and dead, and as you think about his appearing and his kingdom] or [I require that you solemnly promise God and Christ Jesus, the one being about to judge living and dead, that you will do what I am about to write, and I want you to guarantee it as much as Jesus’ appearing and kingdom are guaranteed]
+  note: #figs-nominaladj #translation-note
+    Quote: ζῶντας καὶ νεκρούς
+    Paul is using the adjectives **living** and **dead** as nouns to mean people who are living and people who are dead. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [those who are still alive and those who are dead]
+  note: #translate-textvariants #translation-note
+    Quote: καὶ τὴν ἐπιφάνειαν αὐτοῦ
+    Many ancient manuscripts read **and by his appearing**. The ULT follows that reading. Other ancient manuscripts read “according to his appearing.” If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+  note: #figs-explicit #translation-note
+    Quote: τὴν ἐπιφάνειαν αὐτοῦ
+    Here the phrase **his appearing** refers to when Jesus will come back to this world, which is when he will **judge** everyone. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [by his second coming]
+
+@2TI.4.2
+  note: #figs-explicit #translation-note
+    Quote: εὐκαίρως, ἀκαίρως
+    Here Paul could be implying that it will be opportune sometimes and inopportune sometimes for: (1) Timothy’s audience. Alternate translation: [when people are ready to hear and when people are not ready to hear] or [when people are receptive and when they are not]; or (2) Timothy. Alternate translation: [when it is convenient for you and when it is not]
+  note: #figs-metonymy #translation-note
+    Quote: τὸν λόγον
+    Here, **word** represents the gospel, which people communicate using words. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [the gospel] or [God’s message]
+  note: #figs-hendiadys #translation-note
+    Quote: ἐν πάσῃ μακροθυμίᾳ καὶ διδαχῇ
+    Here the words **patience** and **teaching** could: (1) describe two separate things. Alternate translation: [with all patience and with all teaching]; or (2) refer to one thing described with two words connected by **and**. Alternate translation: [with all patient teaching] or [with teaching that is very patient]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐν πάσῃ μακροθυμίᾳ καὶ διδαχῇ
+    If your language does not use abstract nouns for the ideas of **patience** and **teaching**, you could express the same ideas in another way. Alternate translation: [and act very patiently, and teach as you do so]
+  note: #figs-metaphor #translation-note
+    Quote: ἐπίστηθι
+    Here Paul speaks as if Timothy should **stand by** something. He could mean that Timothy: (1) should be ready or prepared to preach the gospel. Alternate translation: [be prepared]; or (2) should be persistent in preaching the gospel. Alternate translation: [be persistent]
+
+@2TI.4.3
+  note: #grammar-connect-logic-result #translation-note
+    Quote: γὰρ
+    Here the word **For** introduces a basis for the commands that Paul gave in the previous verse. If it would be helpful in your language, you could use a word or phrase that introduces a basis for a command, or you could leave **For** untranslated. Alternate translation: [Here is why I command those things:] or [I urge you to do those things because]
+  note: #figs-infostructure #translation-note
+    Quote: κατὰ τὰς ἰδίας ἐπιθυμίας, ἑαυτοῖς ἐπισωρεύσουσιν διδασκάλους
+    Here the phrase **according to their own desires** could modify: (1) the phrase **heap up for themselves**. Alternate translation: [according to their own desires they will heap up for themselves teachers]; or (2) the word **teachers**. Alternate translation: [they will heap up for themselves teachers who teach according to these people’s own desires]
+  note: #figs-metaphor #translation-note
+    Quote: κνηθόμενοι τὴν ἀκοήν
+    Here Paul speaks as if these people had an **ear** that was **itching**, and the only way to scratch the itch was to hear what they wanted to hear. He means that these people want to hear things that make them feel good about themselves. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [wanting to hear what they like] or [desiring to be told things that make them feel good about themselves]
+  note: #figs-idiom #translation-note
+    Quote: οὐκ ἀνέξονται
+    Here the phrase **bear with** refers to listening to something charitably. Paul means that these people no longer be willing to listen to **the healthy teaching**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [they will not listen patiently to] or [they will not accept]
+  note: #translation-note #writing-pronouns
+    Quote: οὐκ ἀνέξονται
+    The pronoun **they** refers to people in general, with a special focus on people who claim to be believers. If this is not clear for your readers, you could refer to those people more directly. Alternate translation: [those who claim to be believers will not endure] or [some people will not endure]
+  note: #grammar-collectivenouns #translation-note
+    Quote: τὴν ἀκοήν
+    If it would not be natural in your language to speak as if a group of people had only one **ear**, you could use the plural form of that word in your translation. Alternate translation: [in their ears]
+  note: #figs-metaphor #translation-note
+    Quote: τῆς ὑγιαινούσης διδασκαλίας
+    Here Paul speaks as if **teaching** could be **healthy**. He means that this **teaching** is good and reliable in every way and has no defect or corruption. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [the teaching that is like healthy food] or [the correct teaching]
+  note: #figs-metaphor #translation-note
+    Quote: ἑαυτοῖς ἐπισωρεύσουσιν διδασκάλους
+    Paul speaks of how these people gather many **teachers** as if they were heaping these teachers up in a pile. Paul implies that these **teachers** teach many different things that are wrong. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [they will gather many different teachers] or [they will listen to many different false teachers]
+  note: #translation-note
+    Quote: ἔσται & καιρὸς ὅτε
+    Alternate translation: [the time will come when] or [here is what will eventually happen:]
+
+@2TI.4.4
+  note: #translate-unknown #translation-note
+    Quote: τοὺς μύθους
+    The word **myths** refers to a certain kind of story that is generally considered to be untrustworthy. This kind of story is often about what important people did a long time ago. Often, many people in a culture know these stories but do not consider them to be reliable historical narratives. If your readers would not be familiar with this type of story, you could use the name of something similar in your area or you could use a more general term. Alternate translation: [fictional narratives] or [traditional tales]
+  note: #grammar-collectivenouns #translation-note
+    Quote: τὴν ἀκοὴν
+    If it would not be natural in your language to speak as if a group of people had only one **ear**, you could use the plural form of that word in your translation. Alternate translation: [their ears]
+  note: #figs-abstractnouns #translation-note
+    Quote: τῆς ἀληθείας
+    If your language does not use an abstract noun for the idea of **truth**, you could express the same idea in another way. Alternate translation: [the true teaching]
+  note: #figs-metaphor #translation-note
+    Quote: ἀπὸ & τῆς ἀληθείας τὴν ἀκοὴν ἀποστρέψουσιν
+    Paul speaks about people no longer paying attention as if they were physically turning their ears away so that they could not hear. If it would be helpful in your language, you could use a comparable metaphor or state the meaning plainly. Alternate translation: [they will no longer pay attention to the truth]
+  note: #figs-metaphor #translation-note
+    Quote: ἐπὶ & ἐκτραπήσονται
+    Here Paul speaks about people paying attention to **myths** as if someone were getting them to turn away in the wrong direction. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [be distracted by] or [start paying attention to]
+  note: #figs-activepassive #translation-note
+    Quote: ἐπὶ & ἐκτραπήσονται
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was the teachers they gathered. Alternate translation: [their teachers will turn them away to]
+
+@2TI.4.5
+  note: #figs-abstractnouns #translation-note
+    Quote: κακοπάθησον
+    If your language does not use an abstract noun for the idea of **hardship**, you could express the same idea in another way. Alternate translation: [When bad things are going to happen to you, be willing to experience them] or [Be willing to be hurt]
+  note: #figs-metaphor #translation-note
+    Quote: νῆφε
+    Here Paul speaks as if he wants Timothy to avoid getting drunk so that he is **sober**. While Paul did write that Christians should not get drunk (see [[EPH.5.18]]), here he primarily means that Timothy should control himself and be alert. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [stay alert] or [be self-controlled]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: σὺ δὲ
+    Here the word **But** introduces how Timothy should behave in contrast to how the people Paul describes behave. If it would be helpful in your language, you could use a word or phrase that introduces that kind of contrast. Alternate translation: [You, however] or [As for you, though]
+  note: #figs-abstractnouns #translation-note
+    Quote: τὴν διακονίαν σου πληροφόρησον
+    If your language does not use an abstract noun for the idea of **service**, you could express the same idea in another way. Alternate translation: [Serve in all the ways that you should] or [Serve in every way that is required of you]
+  note: #translation-note
+    Quote: ἐν πᾶσιν
+    Alternate translation: [in every situation] or [in everything]
+  note: #figs-possession #translation-note
+    Quote: ἔργον & εὐαγγελιστοῦ
+    Here Paul is using the possessive form to describe **work** that **an evangelist** does. If this is not clear in your language, you could express the idea in another way. Alternate translation: [the work that an evangelist does]
+
+@2TI.4.6
+  note: #grammar-connect-logic-result #translation-note
+    Quote: γὰρ
+    Here the word **For** introduces a reason why Timothy should do the things that Paul has commanded him to do in the previous verse. If it would be helpful in your language, you could use a word or phrase that introduces a reason or basis for a command, or you could leave **For** untranslated. Alternate translation: [I command those things because] or [Here is why I say those things:]
+  note: #figs-euphemism #translation-note
+    Quote: τῆς ἀναλύσεώς μου
+    Paul is referring to his death in a polite way by using the phrase **my departure**. If it would be helpful in your language, you could use a polite way of referring to this in your language, or you could state this plainly. Alternate translation: [when I will pass away] or [of my death]
+  note: #figs-metaphor #translation-note
+    Quote: ἐγὼ & ἤδη σπένδομαι
+    Here Paul describes himself as if he were the wine that people in his culture would pour on a sacrifice before they offered it to God. He means that he is experiencing the final days of his life, and both these days and his death will honor God. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [I am nearing the end of my life, which is like being poured out as an offering] or [I honor God as I experience the last days of my life]
+  note: #figs-activepassive #translation-note
+    Quote: ἐγὼ & ἤδη σπένδομαι
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God is already pouring me out as an offering]
+
+@2TI.4.7
+  note: #figs-abstractnouns #translation-note
+    Quote: τὴν πίστιν
+    If your language does not use an abstract noun for the idea of **faith**, you could express the same idea in another way. Make sure that your translation fits with the option you chose in the previous note. Alternate translation: [the way that I believe in Jesus]
+  note: #figs-metaphor #translation-note
+    Quote: τὴν πίστιν τετήρηκα
+    Here Paul speaks of **the faith** as if it were a valuable object that he has **kept** safe. He means that he has preserved and protected **the faith**. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [I have guarded the faith] or [I have preserved the faith]
+  note: #figs-explicit #translation-note
+    Quote: τὴν πίστιν τετήρηκα
+    Here the word **faith** could refer to: (1) the act of having **faith** in Jesus. Alternate translation: [I have kept the faith that I have]; or (2) what Christians believe about Jesus when they have **faith** in him. Alternate translation: [I have kept what Christians believe]; or (3) the act of being faithful. Alternate translation: [I have remained faithful]
+  note: #figs-metaphor #translation-note
+    Quote: τὸν δρόμον τετέλεκα
+    Here Paul speaks of how he has served God as if it were a **race** that he has now **finished**. He means that he has served God well, and now his time of service is about to end, since he will soon die. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [I have completed what God wanted me to do, just as a runner has finished the race] or [I have completed what I needed to do]
+  note: #figs-explicit #translation-note
+    Quote: τὸν καλὸν ἀγῶνα
+    Here the phrase **the good fight** could indicate: (1) that the **fight** is right or just. Alternate translation: [the just fight] or [the correct fight]; or (2) that someone is fighting well. Alternate translation: [the fight well]
+  note: #figs-metaphor #translation-note
+    Quote: τὸν καλὸν ἀγῶνα ἠγώνισμαι
+    Here Paul speaks about how he has persevered in believing in and obeying Jesus as if he had been a warrior fighting in a **good fight** or an athlete doing his best to win an event. He means that he has encountered opposition, pain, and problems, but he has persisted and persevered in believing in and obeying Jesus. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [I have lived as if I were fighting a good fight] or [I have persevered, no matter how hard it was]
+
+@2TI.4.8
+  note: #figs-explicit #translation-note
+    Quote: λοιπὸν
+    Here the word translated as **From now on** could introduce: (1) something that is true from that moment and into the future. Alternate translation: [Now and in the future] or [Henceforth]; or (2) the last thing that Paul wants to say about how he has lived his life. Alternate translation: [Finally]
+  note: #figs-ellipsis #translation-note
+    Quote: οὐ μόνον δὲ ἐμοὶ, ἀλλὰ καὶ πᾶσιν τοῖς
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [and he will not give it to me only, but he will also give it to all the ones]
+  note: #figs-explicit #translation-note
+    Quote: πᾶσιν τοῖς ἠγαπηκόσι τὴν ἐπιφάνειαν αὐτοῦ
+    Here the phrase **having loved his appearing** indicates that these people care about, long for, and rejoice at **his appearing**. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [to all the ones looking forward to his appearing] or [to all the ones who care about his appearing]
+  note: #figs-metonymy #translation-note
+    Quote: τὴν ἐπιφάνειαν αὐτοῦ
+    Here the phrase **his appearing** refers to when Jesus will come back to this world, which is when he will act as a **judge**. If it would be helpful in your language, you could make that idea more explicit. See how you expressed this phrase in [[2TI.4.1]]. Alternate translation: [his second coming] or [his return]
+  note: #figs-activepassive #translation-note
+    Quote: ἀπόκειταί & ὁ τῆς δικαιοσύνης στέφανος
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God is reserving the crown of righteousness]
+  note: #figs-explicit #translation-note
+    Quote: ἐν, ἐκείνῃ τῇ ἡμέρᾳ
+    Here Paul is referring to the exact moment when Jesus will return to this world, which will also be the end of the current time period. This will be the time when Jesus judges everyone. If it would be helpful in your language, you could make that idea more explicit. See how you expressed the similar phrase in [[2TI.1.12]]. Alternate translation: [on that day when Jesus will return] or [at his second coming]
+  note: #figs-metaphor #translation-note
+    Quote: ὁ τῆς δικαιοσύνης στέφανος
+    Here Paul describes the reward that he expects to receive as if it were **the crown** that athletes in his culture received when they won an event. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [what God will give me to honor me, which is like a crown of righteousness,] or [what God will give me to honor me]
+  note: #figs-possession #translation-note
+    Quote: ὁ τῆς δικαιοσύνης στέφανος
+    Here Paul is using the possessive form to describe a **crown** that could be: (1) the reward for his **righteousness**. Alternate translation: [the crown given to the righteous] or [the crown that is received because of righteousness]; or (2) **righteousness** itself. In this case, God rewards people by declaring them righteous. Alternate translation: [the crown that is righteousness]
+
+@2TI.4.9
+  note: #translation-note
+    Quote: σπούδασον ἐλθεῖν & ταχέως
+    Alternate translation: [Come to me as soon as you can]
+  note: #figs-go #translation-note
+    Quote: ἐλθεῖν
+    In a context such as this, your language might say “go” instead of **come**. Alternate translation: [to go]
+
+@2TI.4.10
+  note: #translate-names #translation-note
+    Quote: Δαλματίαν
+    The word **Dalmatia** is the name of a Roman province on the eastern coast of the Adriatic Sea. This area is now part of the countries Croatia and Bosnia and Herzegovina.
+  note: #translate-names #translation-note
+    Quote: Δημᾶς & Κρήσκης
+    The words **Demas** and **Crescens** are names of men.
+  note: #figs-ellipsis #translation-note
+    Quote: Κρήσκης εἰς Γαλατίαν, Τίτος εἰς Δαλματίαν
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [and Crescens has gone to Galatia, and Titus has gone to Dalmatia]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: γάρ
+    Here the word **for** introduces a reason why Paul wants Timothy to come to him. If it would be helpful in your language, you could use a word or phrase that introduces a reason or basis for a command, or you could leave **for** untranslated. Alternate translation: [which I request because] or [since]
+  note: #figs-explicit #translation-note
+    Quote: τὸν νῦν αἰῶνα
+    Here the phrase **the present age** refers to the time period in which Paul and Timothy lived, the time period before Jesus comes back and God transforms everything. Here Paul implies that **Demas** loves what he can have and experience during this time period. If it would be helpful in your language, you could use a comparable phrase or state the meaning plainly. Alternate translation: [what he has in the current time period] or [things that exist during this time before Jesus returns]
+  note: #figs-go #translation-note
+    Quote: ἐπορεύθη
+    In a context such as this, your language might say “come” instead of **gone**. Alternate translation: [has come]
+
+@2TI.4.11
+  note: #figs-abstractnouns #translation-note
+    Quote: εἰς διακονίαν
+    If your language does not use an abstract noun for the idea of **service**, you could express the same idea in another way. Be sure that your translation fits with the option you chose in the previous verse. Alternate translation: [for ministering to others] or [in serving people]
+  note: #figs-explicit #translation-note
+    Quote: μοι εὔχρηστος εἰς διακονίαν
+    Here Paul could be implying that Mark is **useful**: (1) in helping Paul minister to others, especially by preaching and teaching. Alternate translation: [useful to me in my ministry]; or (2) in helping Paul to take care of his personal needs. Alternate translation: [he is useful in taking care of my needs]
+
+@2TI.4.12
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: δὲ
+    Here the word **But** introduces the next thing that Paul wants to write about. If it would be helpful in your language, you could use a word or phrase that introduces the next idea, or you could leave **But** untranslated. Alternate translation: [Now]
+  note: #translate-tense #translation-note
+    Quote: ἀπέστειλα
+    Here Paul could be using the past tense to indicate: (1) that he **sent Tychicus** when he sent this letter to Timothy in **Ephesus**. It may be that Tychicus is the one who carried this letter to Timothy at Ephesus. In this case, Paul had not yet **sent Tychicus** when he wrote this sentence. Consider what tense would be natural in your language for this situation. Alternate translation: [I am about to send] or [I am sending]; or (2) that he **sent Tychicus to Ephesus** before he wrote this letter. Alternate translation: [I have sent]
+
+@2TI.4.13
+  note: #translate-names #translation-note
+    Quote: Κάρπῳ
+    The word **Carpus** is the name of a man.
+  note: #figs-explicit #translation-note
+    Quote: μάλιστα τὰς μεμβράνας
+    Here the phrase **especially the parchments** could indicate: (1) that some of **the scrolls** are especially important to Paul. Alternate translation: [of which I especially want the parchments]; or (2) that **the scrolls** that Paul wants are **the parchments**. Alternate translation: [that is, the parchments]
+  note: #translate-unknown #translation-note
+    Quote: τὰς μεμβράνας
+    The word **parchments** refers to documents written on specially treated animal skins. If your readers would not be familiar with this type of writing material, you could use the name of something similar in your area or you could use a more general term. Alternate translation: [those made from animal skins] or [the ones written on leather]
+  note: #translate-unknown #translation-note
+    Quote: φελόνην
+    The term **cloak** refers to a heavy garment that was worn over other clothes. If your readers would not be familiar with this type of garment, you could use the name of something similar in your area or you could use a more general term. Alternate translation: [coat]
+  note: #figs-go #translation-note
+    Quote: ἐρχόμενος
+    In a context such as this, your language might say “going” instead of **coming**. Alternate translation: [going]
+
+@2TI.4.14
+  note: #figs-idiom #translation-note
+    Quote: πολλά μοι κακὰ ἐνεδείξατο
+    Here Paul means that Alexander did many evil things to him. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [acted in many evil ways toward me] or [did many evil things to me]
+  note: #figs-metaphor #translation-note
+    Quote: ἀποδώσει αὐτῷ ὁ Κύριος
+    Here Paul speaks of how the **Lord** will punish Alexander as if the **Lord** were repaying Alexander for his **works**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The Lord will judge him] or [The Lord will treat him]
+  note: #translate-names #translation-note
+    Quote: Ἀλέξανδρος
+    The word **Alexander** is the name of a man.
+  note: #translate-unknown #translation-note
+    Quote: Ἀλέξανδρος ὁ χαλκεὺς
+    A **coppersmith** is a person who makes things out of copper and other metals. If your readers would not be familiar with this type of worker, you could use the name of something similar in your area or you could use a more general term. Alternate translation: [Alexander the metalworker] or [Alexander, who works with metals,]
+
+@2TI.4.15
+  note: #figs-metonymy #translation-note
+    Quote: τοῖς ἡμετέροις λόγοις
+    Here, **words** represents the message that Paul and the people with him proclaimed using **words**. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [our message] or [what we teach]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: ὃν καὶ σὺ φυλάσσου, λίαν γὰρ ἀντέστη τοῖς ἡμετέροις λόγοις
+    If it would be more natural in your language, you could reverse the order of these clauses, since the second clause gives the reason for the result that the first clause describes. Alternate translation: [whom, because he opposed our words very much, you also must guard yourself against]
+
+@2TI.4.16
+  note: #figs-explicit #translation-note
+    Quote: μὴ αὐτοῖς λογισθείη
+    Here Paul means that he does not want his fellow believers to be punished for not appearing with him in court. He uses this form as a way to ask God to forgive them for forsaking him. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [May they not be punished for that] or [May they not be held responsible for that]
+  note: #figs-activepassive #translation-note
+    Quote: μὴ αὐτοῖς λογισθείη
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who would do the action, it is clear from the context that it would be God. Alternate translation: [May God not count it against them]
+  note: #figs-explicit #translation-note
+    Quote: οὐδείς μοι παρεγένετο
+    Here Paul means that **no one** went with Paul to the court to help him defend himself. They might have been able to help Paul by testifying that he had not done anything wrong, or they might have just sat in the court to show that they approved of Paul. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [no one went with me to testify on my behalf] or [no one was there to help me]
+  note: #figs-nominaladj #translation-note
+    Quote: πάντες
+    Paul is using the adjective **all** as a noun to mean all the believers who were there with Paul. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [all the believers here]
+  note: #translate-unknown #translation-note
+    Quote: ἐν τῇ πρώτῃ μου ἀπολογίᾳ
+    Here the phrase **first defense** refers to the first time that Paul was in court and had to defend himself against accusations. Paul implies that he already had appeared in court again or that he would have to do so again in the future. If your readers would not be familiar with this type of legal proceeding, you could use the name of something similar in your area or you could use a more general term. Alternate translation: [At the opening session of my trial] or [When I first appeared in court to answer the accusations against me]
+
+@2TI.4.17
+  note: #figs-explicit #translation-note
+    Quote: δι’ ἐμοῦ τὸ κήρυγμα πληροφορηθῇ
+    Here Paul may mean that **the proclamation** was **fulfilled**: (1) because he was able to proclaim the good news in every place and way that God required of him. Alternate translation: [I might accomplish my task of proclamation] or [I might complete the proclamation that I was called to perform]; or (2) because he proclaimed the entire gospel message. Alternate translation: [I could proclaim the full message] or [through me the complete proclamation might be made]
+  note: #figs-activepassive #translation-note
+    Quote: δι’ ἐμοῦ τὸ κήρυγμα πληροφορηθῇ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [I might fulfill the proclamation]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    Here the word **But** introduces what **the Lord** did in contrast to what the rest of the believers did (see [[2TI.4.16]]). If it would be helpful in your language, you could use a word or phrase that introduces this kind of contrast, or you could leave **But** untranslated. Alternate translation: [In contrast,]
+  note: #figs-hyperbole #translation-note
+    Quote: πάντα τὰ ἔθνη
+    Paul says **all** here as an overstatement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [very many Gentiles]
+  note: #figs-abstractnouns #translation-note
+    Quote: τὸ κήρυγμα πληροφορηθῇ
+    If your language does not use an abstract noun for the idea of **proclamation**, you could express the same idea in another way. Alternate translation: [the gospel might be fully proclaimed]
+  note: #figs-activepassive #translation-note
+    Quote: ἐρύσθην
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God rescued me]
+  note: #figs-metaphor #translation-note
+    Quote: ἐρύσθην ἐκ στόματος λέοντος
+    Here Paul speaks as if he was about to be eaten by a **lion** when he was **rescued out of the mouth** of that lion. He means that he was protected from terrible danger, which was most likely the danger of being executed. If it would be helpful in your language, you could express the idea in simile form or state the meaning plainly. Alternate translation: [I was rescued from danger, as if I had been in the mouth of a lion] or [I was rescued from being executed]
+  note: #figs-metaphor #translation-note
+    Quote: ὁ & Κύριός μοι παρέστη
+    Here Paul speaks as if **the Lord** had physically **stood** with him. He means that **the Lord** supported and helped him. If it would be helpful in your language, you could use a comparable figure of speech or state the meaning plainly. Alternate translation: [the Lord was with me] or [the Lord helped me]
+
+@2TI.4.18
+  note: #figs-idiom #translation-note
+    Quote: εἰς τοὺς αἰῶνας τῶν αἰώνων
+    Here the phrase **forever {and} ever** identifies an action that will never end, and it strongly emphasizes that it will never end. If it would be helpful in your language, you could use a comparable phrase that emphasizes that an action will never end. Alternate translation: [without ever ceasing] or [from now on and always]
+  note: #figs-abstractnouns #translation-note
+    Quote: ᾧ ἡ δόξα
+    If your language does not use an abstract noun for the idea of **glory**, you could express the same idea in another way. Alternate translation: [May people glorify him]
+
+@2TI.4.19
+  note: #translation-note
+    Quote: ἄσπασαι
+    Here Paul asks Timothy to extend greetings for him to other people that both he and the Timothy know. See the chapter introduction for more information.
+  note: #translate-names #translation-note
+    Quote: Ὀνησιφόρου
+    **Onesiphorus** is the name of a man. See how you translated this name in [[2TI.1.16]].
+
+@2TI.4.20
+  note: #translate-names #translation-note
+    Quote: Μιλήτῳ
+    The name **Miletus** is the name of a city on the western coast of what is now Turkey, south of Ephesus.
+  note: #translate-names #translation-note
+    Quote: Ἔραστος & Τρόφιμον
+    The words **Erastus** and **Trophimus** are the names of men.
+
+@2TI.4.21
+  note: #translate-names #translation-note
+    Quote: Εὔβουλος & Πούδης & Λίνος
+    The words **Eubulus**, **Pudens**, and **Linus** are the names of three men.
+  note: #translate-names #translation-note
+    Quote: Κλαυδία
+    The word **Claudia** is the name of a woman.
+  note: #figs-gendernotations #translation-note
+    Quote: οἱ ἀδελφοὶ
+    Although the term **brothers** is masculine, Paul is using the word in a generic sense that includes both men and women. If you retain the metaphor in your translation, and if it would be helpful in your language, you could say “brothers and sisters” to indicate this.
+  note: #figs-explicit #translation-note
+    Quote: οἱ ἀδελφοὶ
+    Here Paul refers to **the brothers** to include all the other believers who wanted to greet Timothy. Paul does not mean that **Eubulus**, **Pudens**, **Linus**, and **Claudia** are not **brothers**. If it would be helpful in your language, you could make that idea more explicit. Alternate translation: [the other brothers]
+  note: #figs-metaphor #translation-note
+    Quote: οἱ ἀδελφοὶ
+    Paul is using the term **brothers** to mean people who share the same faith. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the believers]
+  note: #translate-unknown #translation-note
+    Quote: πρὸ χειμῶνος
+    Where Paul and Timothy lived, **winter** is the time of year when it is cold and travel is difficult. If it would be helpful in your language, you could use a term for a season in which it would be difficult to travel, or you could translate winter with a general expression. Alternate translation: [before the rainy season] or [before the cold season]
+  note: #translation-note
+    Quote: σπούδασον & ἐλθεῖν
+    Alternate translation: [Do your best to come]
+  note: #translation-note
+    Quote: ἀσπάζεταί σε Εὔβουλος, καὶ Πούδης, καὶ Λίνος, καὶ Κλαυδία, καὶ οἱ ἀδελφοὶ
+    Here Paul extends greetings from people who are with him and who know the person to whom he is writing, Timothy. See the chapter introduction for more information.
+  note: #figs-ellipsis #translation-note
+    Quote: ἀσπάζεταί σε Εὔβουλος, καὶ Πούδης, καὶ Λίνος, καὶ Κλαυδία, καὶ οἱ ἀδελφοὶ
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [Eubulus greets you, and so do Pudens and Linus and Claudia and the brothers]
+
+@2TI.4.22
+  note: #figs-synecdoche #translation-note
+    Quote: μετὰ τοῦ πνεύματός σου
+    Paul is using **spirit** to represent Timothy as a whole person. He may use this figure of speech to indicate that the **Lord** will be with Timothy in a spiritual way, not a physical way. If it would be helpful in your language, you could use an equivalent expression from your culture or state the meaning plainly. Alternate translation: [be with you spiritually]
+  note: #translate-blessing #translation-note
+    Quote: ἡ χάρις μεθ’ ὑμῶν
+    As was customary in his culture, Paul closes his letter with a blessing for Timothy and the believers with him. He implies that the **Grace** is from God. Use a form that people would recognize as a blessing in your language. Alternate translation: [May you experience kindness from God within you] or [I pray that you will have grace from God]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἡ χάρις μεθ’ ὑμῶν
+    If your language does not use an abstract noun for the idea of **grace**, you could express the same idea in another way. Alternate translation: [May God act graciously toward you]
+  note: #translate-textvariants #translation-note
+    Quote: ὁ Κύριος
+    Many ancient manuscripts read **The Lord**. The ULT follows that reading. Other ancient manuscripts read “The Lord Jesus Christ.” If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+  note: #translate-blessing #translation-note
+    Quote: ὁ Κύριος μετὰ τοῦ πνεύματός σου
+    As was customary in his culture, Paul closes his letter with a blessing for Timothy. Use a form that people would recognize as a blessing in your language. Alternate translation: [May the Lord be with your spirit] or [I pray that the Lord will be with your spirit]
+  note: #figs-you #translation-note
+    Quote: ὑμῶν
+    Because Paul gives this blessing to Timothy and all the believers who are with him, this is the only place in the letter where **you** is plural.
+  note: #translate-textvariants #translation-note
+    Quote: ὑμῶν
+    Many ancient manuscripts read **you**. The ULT follows that reading. Other ancient manuscripts read “you. Amen.” If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.

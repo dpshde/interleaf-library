@@ -1,0 +1,554 @@
+# Source: Tyndale Open Study Notes (Ecclesiastes)
+# Upstream: https://bible.helloao.org/api/c/tyndale/complete.simple.json
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Tyndale Open Study Notes — Ecclesiastes"
+v11n eng
+by source:tyndale
+
+@ECC
+  note: #introduction
+    Ecclesiastes challenges us to think deeply about basic questions. Life and all it contains appears to be a meaningless vapor, here today and gone tomorrow. Even so, life need not be without purpose. Ecclesiastes recommends wisdom, righteous living, finding purpose in remembering our Creator, and keeping God’s commands. Then we can experience joy in the life God has given us.
+
+    Setting
+
+    When Israel was in its golden years of peace after David had established his empire, Solomon devoted time and energy to enhancing culture. He developed international commerce, diplomacy, and agriculture, and he built cities, fortresses, and the Temple. He advanced his nation culturally with material prosperity and profound literature. Rather than war against other nations, Solomon engaged them and their literature and incorporated their modes of cultural expression into Israel’s relationship with the Lord. Solomon’s failures are well known, but he accomplished much good with his wisdom, and he left his instructions on managing life wisely.
+
+    Summary
+
+    The book of Ecclesiastes is a discourse or set of discourses exploring the value of life and all it contains and what people should do. The collection is bound by the editor’s very brief prologue (1:1) and his epilogue and conclusion (12:9-14). Within this framework are the words of “the Teacher” (Hebrew Qoheleth, which is how most commentators refer to him).
+
+    The Teacher explores a wide range of topics, such as time, work, wisdom, pleasure, and injustice. He repeatedly returns to one major theme: Life and all it contains is hebel (“vapor,” often translated “meaningless”). He discusses how humans should deal with life circumstances in a world that is under God’s sovereign rule. This discussion is summed up by the editor at the close of the book: “Here now is my final conclusion: Fear God and obey his commands, for this is everyone’s duty. God will judge us for everything we do, including every secret thing, whether good or bad” (12:13-14).
+
+    Author and Recipients
+
+    The main speaker is identified as a king, as “the Teacher,” and as David’s son (see 1:1, 12, 16; 2:7, 9); these labels strongly point to Solomon. His speech is framed within the opening and closing comments of an editor (1:1; 12:9-14), who reveres the wise Teacher and adds a bit of his own helpful advice.
+
+    The term translated “the Teacher” (Hebrew Qoheleth) is literally “[the one who] gathers an assembly or congregation.” This idea is expressed in the Greek title of the book, Ecclesiastes (from Greek ekklēsia, “assembly, congregation”). On at least one occasion, Solomon addressed an assembly of leaders and representatives of Israel’s tribes (see [[2CH.5.2-7.7]]). We are also told that many kings and ambassadors came to hear Solomon speak because of his wisdom ([[1KI.4.34]]; [[1KI.10.23-24]]). Perhaps the content of Ecclesiastes was delivered publicly on one or more such occasions.
+
+    Ecclesiastes as Wisdom Literature
+
+    Ecclesiastes is one of the wisdom books, along with Job and Proverbs. Wisdom literature emphasizes pleasing God beyond the requirements of the law. These books identify ways for God’s people to be successful as individuals and to enhance the general success of society. The Teacher in Ecclesiastes speaks of wisdom as a general understanding of how God and the world work, learned through lifelong investigation. His conclusions are the subject of his lecture.
+
+    Meaning and Message
+
+    In this discourse, the Teacher addresses the most significant question of life: Is anything ultimately meaningful? If we are a momentary shadow or a fleeting breath, how can our lives have meaning?
+
+    The Teacher contextualizes this philosophical question within the real world of government and everyday life through which administrators and ordinary citizens must navigate. His message is unified, and the editor summarizes its implications (12:13-14): Life and all it contains is fleeting and apparently fraught with futility. Everything in this world is temporary, and life’s frustrations could lead to the conclusion that it is meaningless. What we do doesn’t last, and we can’t find meaning in the world itself. We will soon die and be forgotten, so we should remember how short our lives are and enjoy them while we can. But these realities of a fallen world need not engender despair because we also live in a world that is ruled by God, and it has meaning and purpose in reference to him. We should focus on keeping his commands and living to please him because we will soon stand before him for judgment.
+
+    The wisdom of Ecclesiastes is in coping with and even thriving in this life despite its brevity and apparent futility. Although we cannot comprehend all of God’s actions or the purpose of our lives, Ecclesiastes assures us that our sovereign God has a strong hand in all that happens, both positive and tragic. Those who trust God will take the apparent futility of life as an incentive to diligently and wisely achieve what they can while they are alive and to enjoy God’s good gifts in the process.
+
+@ECC.1.1
+  note:
+    1:1 Ecclesiastes never uses the Teacher’s (Hebrew Qoheleth) name, but King David’s son probably refers to Solomon (see also 1:12, 16; 2:4-9).
+
+@ECC.1.2-11
+  note:
+    1:2-11 The Teacher begins by observing that each natural and historical activity is accentuated by its circular repetitive rhythm of coming and going, being and not being. This can lead to the despairing cry that everything is meaningless. The Teacher moves rapidly from subject to subject and finishes this section with the topic he started with, using a literary pattern that mirrors the circularity he describes in nature and in human history.1:2 Everything is meaningless . . . completely meaningless (literally vapor of vapors, everything is vapor): Wherever “meaningless” occurs in this book, the Hebrew word hebel (“breath, vapor”) is behind it. The Teacher’s conclusion is that everything is a transitory and meaningless vapor.
+
+@ECC.1.3
+  note:
+    1:3 The Hebrew idiom under the sun is used twenty-nine times in Ecclesiastes. The NLT sometimes renders it with expressions such as “here on earth” (2:18) or “in this world” (2:20). It suggests a view of life that is earthbound rather than reflecting God’s perspective.
+
+@ECC.1.4
+  note:
+    1:4 Generations come and go, and individual lives seem to pass away without significance.
+
+@ECC.1.7-8
+  note:
+    1:7-8 the sea is never full . . . we are never satisfied: This image introduces the unfulfilling nature of life.
+
+@ECC.1.11
+  note:
+    1:11 no one will remember: We cannot count on anyone remembering anything that we think we have achieved.
+
+@ECC.1.12
+  note:
+    1:12–2:26 The Teacher explores the relationships among wisdom, work, and pleasure.
+
+@ECC.1.13
+  note:
+    1:13 God has dealt a tragic existence: The grim realities of human experience remind us of the Fall in Eden (Gen 3). Ecclesiastes does not dodge depressing descriptions of death, oppression, and loneliness; it meets them head-on and incorporates them into realistic conclusions.
+
+@ECC.1.14
+  note:
+    1:14 like chasing the wind: Just as the wind quickly comes and goes, so does life.
+
+@ECC.2.1-11
+  note:
+    2:1-11 The Teacher dismisses the pursuit of pleasure for its own sake as hollow. Even great achievements are a vapor.
+
+@ECC.2.3
+  note:
+    2:3 The Teacher understood that trying to cheer himself with wine was foolishness, but he did it while still seeking wisdom—i.e., during his attempt to understand how to experience . . . happiness. This proved to be empty (2:11). • brief life in this world: The totality of human experience is “a breath.”
+
+@ECC.2.4-8
+  note:
+    2:4-8 Solomon’s building achievements were as small as porches and gates and as large as entire cities (see [[1KI.9.15-19]]). These projects, meant primarily for his own pleasure, included the palace and its accompanying buildings (see [[1KI.7.1-12]]).2:4 Solomon’s vineyards are mentioned in [[SNG.8.11-12]].
+
+@ECC.2.7
+  note:
+    2:7 Solomon’s slaves, . . . large herds, and flocks were numerous, and caring for them consumed vast resources ([[1KI.4.22-23]]; [[1KI.9.20-21]]).
+
+@ECC.2.8
+  note:
+    2:8 silver and gold . . . kings and provinces: Solomon ruled from the Fertile Crescent (north and east of Israel) to the border of Egypt in the south. His wealth in precious metals came from trade, gifts from admiring rulers of other nations, and taxes from lands he held within his empire ([[1KI.4.21]]; [[1KI.9.28]]; [[1KI.10.14]], 22-25; [[1CH.29.4]]; [[2CH.9.26-27]]). • many beautiful concubines: Solomon had 700 wives and 300 concubines by the end of his reign ([[1KI.11.3]]).
+
+@ECC.2.9
+  note:
+    2:9 I became greater: Cp. [[1KI.10.23]]. • Solomon’s wisdom enabled his successful rise in power and prosperity (see [[1KI.3.2-14]]; [[1KI.4.20-34]]).
+
+@ECC.2.10
+  note:
+    2:10 I even found great pleasure in hard work: The Teacher introduces a significant, repetitive theme: Joy comes from wise and rigorous work (5:12, 18-20).
+
+@ECC.2.11
+  note:
+    2:11 meaningless . . . nothing really worthwhile: Accomplishment only brings hopelessness and discouragement because the accomplishment itself has no lasting meaning (2:18-23).
+
+@ECC.2.12-23
+  note:
+    2:12-23 The Teacher now looks at the value of wisdom (2:12-17) and hard work (2:18-23). These, too, are “meaningless” (2:17).2:12 who can do this better than I, the king? No one after the Teacher will have any better perspective for comparing wisdom and folly because nothing new will be done under the sun (1:9-10).
+
+@ECC.2.13-14
+  note:
+    2:13-14 Wisdom is better than foolishness: Wisdom has value in navigating life successfully. It cannot, however, save one from the fate of death or provide meaning (2:15-16).
+
+@ECC.2.15-16
+  note:
+    2:15-16 If both the wise and the foolish will die, what advantage is there in being wise? Since the lives of both wise and foolish people are fleeting, the conclusion is that all is meaningless. • both will be forgotten: Those who follow us will not remember us or our accomplishments, so our efforts will come to nothing (cp. 1:11; 9:13-16).
+
+@ECC.2.17-20
+  note:
+    2:17-20 The Teacher came to hate life because of its griefs (1:18), toils (2:18), and apparent futility (2:19-20).
+
+@ECC.2.19
+  note:
+    2:19 Foolish, destructive successors are more of a threat to wise accomplishments than wise successors, but since the Teacher couldn’t tell what kind of successors he would have, his accomplishments were meaningless to him. Solomon’s immediate successor—his son Rehoboam—turned out to be foolish (see [[1KI.12.1-20]]).
+
+@ECC.2.21
+  note:
+    2:21 work wisely with knowledge and skill: Skill in work is an expression of wisdom (e.g., see [[EXO.31.1-5]]). • leave the fruit . . . to someone who hasn’t worked for it: A person who has little personal investment tends to waste it or take foolish risks.
+
+@ECC.2.24-26
+  note:
+    2:24-26 Though life “under the sun” (1:3) is like a vapor (2:23, “meaningless”), we should enjoy God’s good gifts of food, work, and wisdom.2:24 pleasures are from . . . God: No one should discount God’s gifts, including the basic enjoyment of food and work. If God did not give them, they would not be available. We can be thankful and satisfied.
+
+@ECC.2.26
+  note:
+    2:26 If a sinner becomes wealthy, it is meaningless to him because God takes the wealth away.
+
+@ECC.3.1-8
+  note:
+    3:1-8 For everything there is a season, a time for every activity under heaven: Wisdom recognizes that everything has its own season—in human activities as in the realm of nature (see 1:3-7). A wise person will determine the appropriate time to pursue any activity (8:5). The opportunity is fleeting ([[EPH.5.16]]; [[COL.4.5]]).
+
+@ECC.3.2-8
+  note:
+    3:2-8 We have no control over when we are born or when we die (8:8), but it is our responsibility to live wisely between those events. • plant and . . . harvest: Wise agricultural decisions must be made in the natural seasons. • In ancient Israel, the times to kill included capital punishment and war. • In times of mourning, people in the Near East would often tear their clothes. • There is a time to hate, even for God ([[PSA.5.5]]; [[PSA.11.5]]).
+
+@ECC.3.9-14
+  note:
+    3:9-14 Even though every activity has an appropriate occasion (3:1-8), only God can truly know what that occasion is (3:9-11). Mortals must be content with uncertainty and trust the sovereign God who gives enjoyment to those who work wisely and righteously.3:9 get for . . . hard work? See 3:12-13.
+
+@ECC.3.10
+  note:
+    3:10 the burden God has placed on us all: God intensified the severity of our labor following humankind’s rebellion against him ([[GEN.3.17-19]]). This burden is not so great that we cannot enjoy our work and its fruits ([[ECC.3.11-13]]).
+
+@ECC.3.11
+  note:
+    3:11 God has made everything beautiful for its own time: We can sometimes see this beauty in our work and in the world, but many times people cannot see: God reserves for himself the understanding of how everything fits together (cp. [[ROM.8.22-28]]). • God has planted eternity, an awareness of the infinite, within each of us—enough for us to be in awe of him who is infinite and eternal, and enough to hope for eternal life after death.
+
+@ECC.3.12-13
+  note:
+    3:12-13 be happy and enjoy: Though life and work can be burdensome, the Teacher’s conclusion (repeated from 2:24) can still hold true.
+
+@ECC.3.14
+  note:
+    3:14 Knowing that whatever God does is final is a reason to fear him—to trust and revere God and respect all that he does.
+
+@ECC.3.15
+  note:
+    3:15 The same things happen over and over again: The repetitiveness of history (1:9-10) is part of God’s sovereign plan.
+
+@ECC.3.16
+  note:
+    3:16–5:7 This section comments on a variety of topics, including justice, humans and animals, oppression, moderation, companionship, politics, and worship.3:16 courtroom (literally the place of justice): In Israel, local court proceedings were held at the city gates, where the city’s elders sat to hear and adjudicate legal matters (e.g., see [[RUT.4.1-12]]).
+
+@ECC.3.17
+  note:
+    3:17 In due season God will judge: Human injustices (3:16) are temporary and will be righted by God’s justice. The narrator repeats this point to close the entire book (12:14).
+
+@ECC.3.19
+  note:
+    3:19 With respect to breathing and dying, people have no real advantage over the animals, but we have other advantages (e.g., see [[GEN.1.26-28]]).
+
+@ECC.3.20
+  note:
+    3:20 from dust . . . to dust: The Teacher refers to God’s judgment against human rebellion in Eden (see [[GEN.3.19]]).
+
+@ECC.3.21
+  note:
+    3:21 the human spirit goes up: Cp. 12:7.
+
+@ECC.3.22
+  note:
+    3:22 happy in their work: Work now stands alone as a source of enjoyment, apart from food and drink (cp. 2:24-25; 3:12-13).
+
+@ECC.4.1
+  note:
+    4:1 all the oppression: Abuse is rampant at many levels in society—in family, religion, the workplace, government, and foreign powers.
+
+@ECC.4.2
+  note:
+    4:2 Where oppression reigns, the dead are better off than the living. Those who have died are no longer mistreated.
+
+@ECC.4.4
+  note:
+    4:4 Most people are motivated to success by a competitive drive. Since the fruits of these efforts have no intrinsic value, the Teacher recommends that moderation (4:5-6) replace envy.
+
+@ECC.4.5-6
+  note:
+    4:5-6 Fools do not even try to succeed and end up impoverished. Others frantically devote two handfuls—all their time and effort—to hard work in pursuit of fleeting wealth that they will have no time to enjoy (cp. [[PRO.23.4-5]]). Wise people practice moderation and contentment (quietness).
+
+@ECC.4.7-8
+  note:
+    4:7-8 This solitary man is a case study of the principle expressed in 4:6.
+
+@ECC.4.9-12
+  note:
+    4:9-12 Two people are better off than one: The solitary man (4:8) brings to mind the advantages of partnerships for business and for personal well-being.
+
+@ECC.4.13-14
+  note:
+    4:13-14 It is better to be . . . wise: Wisdom is valuable for its practical benefits.
+
+@ECC.4.15-16
+  note:
+    4:15-16 As with everything else, a ruler’s popularity is only temporary and fleeting, like the wind.
+
+@ECC.5.1
+  note:
+    5:1 Though the house of God provides opportunity for reverent words and measured promises, it is primarily a place for listening.
+
+@ECC.5.3
+  note:
+    5:3 Too much activity . . . too many words: Moderation should characterize our efforts and words (cp. [[PRO.10.19]]).
+
+@ECC.5.4-5
+  note:
+    5:4-5 Keep all the promises you make to him: This is virtually a direct quote from the law ([[DEU.23.21-23]]; see also [[PRO.12.22]]; [[PRO.20.25]]). Vows to God were voluntary, but once they were made, it was obligatory to keep them.
+
+@ECC.5.7
+  note:
+    5:7 Fear God: Reverence for God is the foundation for worthwhile words and useful activities (see 12:1; [[PRO.1.7]]).
+
+@ECC.5.8-9
+  note:
+    5:8-9 For every official is under orders from higher up, and matters of justice get lost in red tape and bureaucracy. Even the king milks the land for his own profit! Or For one official watches over another, and higher officials are over them. The land benefits from a king who cultivates the field. The NLT understands these verses to mean that bureaucracy brings oppression rather than justice, all the way up to the king (see also [[1SA.8.11-18]]). This should not be surprising because that is how bureaucracies tend to function. Others interpret the verses along the lines of the alternate translation above: The king and his officials provide oversight to restrain injustice and oppression. The former view is more in keeping with the realistic perspective of the Teacher.
+
+@ECC.5.10
+  note:
+    5:10 Because we are created as spiritual and not just physical beings, possessions and wealth can never completely satisfy us.
+
+@ECC.5.12
+  note:
+    5:12 People who work hard sleep well: Hard work and moderation yield the formula for a peaceful, productive life. Pursuing wealth leads to unnecessary anxieties (5:3).
+
+@ECC.5.13-14
+  note:
+    5:13-14 Hoarding riches . . . everything is lost: Possessions are transitory and can be lost for any number of reasons.
+
+@ECC.5.16-17
+  note:
+    5:16-17 Working simply to gain possessions is like working for the wind; it leads to being frustrated, discouraged, and angry.
+
+@ECC.5.18-20
+  note:
+    5:18-20 The prescription for enjoying life is repeated: We should enjoy our food, drink, and work and appreciate them as gifts from God.
+
+@ECC.6.1-2
+  note:
+    6:1-2 This “unfortunate man” parable resembles 4:7-8 and 5:13-17. It is a sickening tragedy when someone succeeds but then cannot enjoy these things. Such a person has missed out on the only available benefit of success.
+
+@ECC.6.3-6
+  note:
+    6:3-6 a hundred children and . . . be very old: Such honors as virility and old age amount to nothing if life is not enjoyable or does not end well (a decent burial). The darkness of being born dead is preferable to a discontented life.
+
+@ECC.6.7
+  note:
+    6:7 People never seem to be satisfied with what they have, no matter how much it is (cp. 5:10).
+
+@ECC.6.8-9
+  note:
+    6:8-9 are wise people really better off . . . being wise? Yes, as long as they enjoy and are content with what the Lord has provided.
+
+@ECC.6.10
+  note:
+    6:10–7:22 God’s sovereign rule over everything is sobering, but it is ultimately a source of hope.6:10 Everything has already been decided: Cp. [[ROM.8.29]]; [[EPH.1.5]], 11. • It was known long ago what each person would be: Cp. [[PSA.139.15-16]]. • no use arguing with God about your destiny: Cp. [[ROM.9.20-24]].
+
+@ECC.6.11
+  note:
+    6:11 more words . . . the less they mean: Cp. [[PRO.10.19]]; [[PRO.17.28]].
+
+@ECC.6.12
+  note:
+    6:12 who knows? Who can tell? These questions have already been answered. Our days can best be spent in wise living and in enjoying our work and God’s gifts (2:13-14, 24; 3:22; 5:18). What will happen on this earth is what has already happened (1:9, 10; 3:15). • like a shadow: Cp. [[PSA.39.4-6]]; [[PSA.90.3-6]], 10-12; 109:23; 144:4.
+
+@ECC.7.1-4
+  note:
+    7:1-4 These proverbs are similar to the sayings in the book of Proverbs.7:1 The effort to pursue luxuries such as costly perfume is better spent seeking a good reputation for wisdom and righteousness ([[PRO.22.1]]; [[PRO.28.6]]). • the day you die is better than the day you are born: There is a sense of relief when the troubles of life are over. The difficulties of life can make one look forward to the peace of death ([[ECC.1.18]]; [[ECC.2.22]]; [[ECC.4.2-3]]; [[ECC.12.1]]).
+
+@ECC.7.2-6
+  note:
+    7:2-6 Frivolous merry-making is foolish when wisdom demands sobriety about death (see also 2:12-13).
+
+@ECC.7.3-4
+  note:
+    7:3-4 refining influence: Thinking soberly about death leads us to see the severity of God’s curse on sin and convinces us of the need to enjoy life wisely (9:10).
+
+@ECC.7.5-6
+  note:
+    7:5-6 Being praised by a fool and enjoying a fool’s laughter are short-lived and worthless. Being criticized by a wise person can lead to real gain ([[PRO.17.10]]).
+
+@ECC.7.8
+  note:
+    7:8 Finishing a project by exercising patience is better than starting a project with the pride of boastful words.
+
+@ECC.7.9
+  note:
+    7:9 anger labels you a fool: Cp. [[PRO.14.29]]; [[PRO.29.11]]; see “Anger” Theme Note.
+
+@ECC.7.11-12
+  note:
+    7:11-12 Wisdom and money are powerful means to bring us benefit. • but only wisdom can save your life: See 7:17; [[PRO.10.2]]; [[PRO.11.4]].
+
+@ECC.7.13
+  note:
+    7:13 God’s sovereign acts are irresistible; it is useless to counter or avoid his purposes.
+
+@ECC.7.14
+  note:
+    7:14 Enjoying prosperity is beneficial, but such gifts are fleeting. The wise person accepts God’s sovereign hand in everything (cp. [[PHP.4.11-13]]).
+
+@ECC.7.16
+  note:
+    7:16 However hard we work, we could always do more, and we can destroy ourselves in the process.
+
+@ECC.7.17
+  note:
+    7:17 don’t be too wicked either: Wicked foolishness can lead to an early death (e.g., 1 Sam 25).
+
+@ECC.7.19
+  note:
+    7:19 One wise person: E.g., see 9:14-15; [[2SA.20.15-22]].
+
+@ECC.7.20
+  note:
+    7:20 Not a single person . . . always good and never sins: Cp. [[1KI.8.46]]; [[PRO.20.9]]; [[ROM.3.23]].
+
+@ECC.7.22
+  note:
+    7:22 It is right to forgive and be gracious toward others’ indiscretions or slips of the tongue.
+
+@ECC.7.23-25
+  note:
+    7:23-25 it didn’t work: The Teacher was not able to find the wisdom that he sought or the reason for things. Such reasons are hidden in the mind of God (3:11; 8:17).
+
+@ECC.7.26
+  note:
+    7:26 a seductive woman: Cp. Prov 5; 6:20–7:27.
+
+@ECC.7.28
+  note:
+    7:28 The NLT adds the phrase is virtuous (based on 7:29) to give the sense of the verse. Virtue is extremely rare: In his own experience, the Teacher found only a few men, and no women, with that quality.
+
+@ECC.7.29
+  note:
+    7:29 After much searching, the Teacher did find that humanity’s downward path from God’s created order ([[GEN.1.27-28]]; [[GEN.2.23-25]]; [[GEN.3.1-19]]) was repeated by Adam and Eve’s descendants (cp. [[ROM.3.10-18]], 23).
+
+@ECC.8.1
+  note:
+    8:1 softening its harshness: Anxiety, anger, sorrow, and frustration can harden one’s face, but the enjoyment of life and wisdom will lighten it.
+
+@ECC.8.2
+  note:
+    8:2 since you vowed to God that you would: Cp. 5:2-6; [[1KI.2.41-43]].
+
+@ECC.8.3-4
+  note:
+    8:3-4 Plotting against the king is futile because he has great power and can do whatever he wants.
+
+@ECC.8.6
+  note:
+    8:6 there is a time . . . for everything: Those who are wise will be ready when an opportune time appears (see 3:1-8; [[EPH.5.16]]).
+
+@ECC.8.7-8
+  note:
+    8:7-8 Since our strength, goodness, and wisdom cannot forestall calamity, turning to wickedness would certainly be futile.
+
+@ECC.8.9-11
+  note:
+    8:9-11 In this world, injustice often prevails. The apparent success of the wicked can be frustrating.
+
+@ECC.8.12-13
+  note:
+    8:12-13 Injustice is momentary and does not upset God’s plans for justice (3:16-17; 12:14). In reality, wickedness does not pay.
+
+@ECC.8.15
+  note:
+    8:15 The Teacher’s conclusion is familiar (2:24-25; 3:12-13, 22; 5:18-20; 6:9). In spite of tragedies and hard labor, we can enjoy life and be happy. • In Hebrew, the word translated having fun means finding enjoyment in our daily activities, not pursuing pleasure or entertainment for its own sake.
+
+@ECC.8.16
+  note:
+    8:16–9:12 Another generalization from lifelong observation is that death appears to be meaningless. Why do some die and others live longer? God’s sovereign decision in this matter is unpredictable (7:13-14).8:16-17 A person could spend night and day looking for the answers to every question, but the reasons for everything will not be apparent. God’s justice, for example, is sometimes mysterious.
+
+@ECC.9.1
+  note:
+    9:1 No one knows whether God will show them favor: There is no guarantee that righteousness will be rewarded in this life (cp. 3:17-22; 8:10-15; 12:14).
+
+@ECC.9.2
+  note:
+    9:2 The destiny all people share is death.
+
+@ECC.9.3
+  note:
+    9:3 When punishments, including death, are delayed, people continue their own mad course, perhaps intensifying their sin and foolishness.
+
+@ECC.9.4-6
+  note:
+    9:4-6 The hope for enjoyment is only as alive as the one who is hoping. In this sense, it is better to be alive (cp. 6:3; 7:1).
+
+@ECC.9.7-10
+  note:
+    9:7-10 Though death is inevitable, enjoying life is beneficial.
+
+@ECC.9.10
+  note:
+    9:10 to the grave: Hebrew to Sheol. In the Old Testament, Sheol is the abode of the dead. It is not necessarily associated with punishment.
+
+@ECC.9.11
+  note:
+    9:11 decided by chance: We cannot control the outcome (cp. 7:13).
+
+@ECC.9.13-18
+  note:
+    9:13-18 This poor man’s particular wise action was effective. Wisdom is better than power, strength, or weapons (see 4:13; 7:9, 19; 10:4), yet the worthy are not always honored, and even the wise are forgotten (see 2:16; 4:16).
+
+@ECC.9.18
+  note:
+    9:18–10:1 one sinner can destroy . . . a little foolishness spoils: Sin and foolishness can undo a lot of good in a very short time.
+
+@ECC.10.2-3
+  note:
+    10:2-3 These two proverbs show the stupidity of fools. They choose wrongly, and everything they do shows that they are foolish.
+
+@ECC.10.4
+  note:
+    10:4 A boss can be anyone in authority.
+
+@ECC.10.5-7
+  note:
+    10:5-7 The unjust and destructive delegation of authority to those incapable of using it wisely is a grave mistake. Favoritism, nepotism, extortion, and bribery can place the most reckless fools in the most powerful positions.
+
+@ECC.10.7
+  note:
+    10:7 servants riding . . . princes walking: Cp. [[PRO.19.10]].
+
+@ECC.10.8-9
+  note:
+    10:8-9 Every activity requires wisdom. Wisdom is evident in the safety precautions taken by those engaged in every profession, yet there is always a degree of risk.
+
+@ECC.10.10
+  note:
+    10:10 wisdom . . . helps you succeed: In all occupations, there are tools that must be kept in good order to be most efficient. Simply sharpening the blade of a dull ax can be a significant act of wisdom for those whose livelihood depends on it.
+
+@ECC.10.11
+  note:
+    10:11 One purpose of charming a snake is to keep it from biting, but a snake charmer risks being bitten before it is charmed. Some occupations are so hazardous that the wise do not engage in them at all.
+
+@ECC.10.12
+  note:
+    10:12 Fools are destroyed by such things as foolish promises, getting caught in false testimony, and making the wrong people angry (see 5:6; [[PRO.17.20]]; [[PRO.18.6-7]]; [[PRO.19.5]], 9).
+
+@ECC.10.14
+  note:
+    10:14 they chatter on and on: Fools are always talking about nothing (see 5:3; 6:11; [[PRO.10.19]]; [[PRO.17.28]]). • no one can predict the future: The wise will not waste time in foolish talking nor suffer its consequences (see [[JAS.4.13-16]]).
+
+@ECC.10.15-20
+  note:
+    10:15-20 The audience for this speech might have been an assembly of government workers. How should one rule when power and wealth invite a lack of accountability?10:15 Fools are so unaccustomed to work that when they actually try to work, they become exhausted.
+
+@ECC.10.16-17
+  note:
+    10:16-17 A servant lacks leadership skills. • feast at the proper time: Wise leaders take their leisure only after the work is finished, not in the morning before work has even started. Lazy leaders weaken a society or organization.
+
+@ECC.10.18
+  note:
+    10:18 Delay in repairing a roof leads to drooping rafters and eventually to the ruin of the home (see [[PRO.12.27]]; [[PRO.20.4]]). Corruption in government has a similar effect ([[ECC.10.15-16]]).
+
+@ECC.10.19
+  note:
+    10:19 money gives everything: It is the way to get what you want or need in this world (cp. 7:11-12).
+
+@ECC.10.20
+  note:
+    10:20 It is often a mystery how someone knows what we have said. The best way to control our reputation is to control our thoughts.
+
+@ECC.11.1-6
+  note:
+    11:1-6 All profitable activity involves risk. We must act as wisely as we can and trust God for the result.11:1-2 We should invest rather than hoard our resources, even if we cannot control the results.
+
+@ECC.11.3
+  note:
+    11:3 clouds . . . rains: Sometimes we can be reasonably certain of what will happen. • a tree . . . stays where it falls: Our actions sometimes yield irrevocable consequences.
+
+@ECC.11.5
+  note:
+    11:5 The activity of God is often unpredictable and mysterious. Our job is to work when we have the opportunity to do so (see [[PRO.12.11]]; [[PRO.24.27]]).
+
+@ECC.11.9
+  note:
+    11:9 Young people are encouraged to enjoy their youth to the fullest. They should also remember that they will give an account to God and should therefore avoid foolish behavior.
+
+@ECC.11.10
+  note:
+    11:10 Youth, like life itself, is beneficial and enjoyable but ultimately meaningless, a fleeting vapor that passes away without apparent significance or lasting purpose.
+
+@ECC.12.1-7
+  note:
+    12:1-7 This beautiful prose poem, which uses many metaphors in Hebrew, describes the torturous deterioration of aging (in continuation of 11:7-10).12:1-2 Don’t . . . forget your Creator: Reverence for God can give wisdom ([[PRO.1.7]]) and guidance as to what will be beneficial in this life and pleasing to God at the judgment ([[ECC.12.13-14]]). It is better to remember God when young, when wisdom can make a real difference in life’s results.
+
+@ECC.12.3
+  note:
+    12:3 The NLT translates the Hebrew metaphors (guards . . . strong men . . . servants . . . women) and also provides an interpretation of these poetic elements (legs . . . shoulders . . . teeth . . . eyes).
+
+@ECC.12.5
+  note:
+    12:5 The caperberry was well known in the ancient Near East as an aphrodisiac.
+
+@ECC.12.6
+  note:
+    12:6 The silver cord and the golden bowl, like human life, are very valuable. • The body is like a common earthen jar that is fragile and soon broken (cp. [[ISA.29.16]]; [[JER.19.1]], 10-11; 22:28; [[2CO.4.7]]).
+
+@ECC.12.7
+  note:
+    12:7 the dust will return to the earth: See [[GEN.2.7]]; [[GEN.3.19]]. • That the spirit will return to God who gave it hints at belief in an afterlife (cp. [[ECC.3.21]]; see “The Afterlife” Theme Note).
+
+@ECC.12.8
+  note:
+    12:8 This nearly verbatim repetition of 1:2 sums up the Teacher’s conclusion.
+
+@ECC.12.9-14
+  note:
+    12:9-14 This coda by the editor (see “Author and Recipients” in the Book Introduction) expresses the editor’s respect for the Teacher, exhorts readers to apply his teaching, and gives the editor’s own conclusion from studying the Teacher (12:13-14).12:9 Even as king (1:1), the Teacher found time to study wisdom. He collected and arranged proverbs (see also [[1KI.4.29-34]]; [[PRO.1.1]]; [[PRO.10.1]]; [[PRO.25.1]]).
+
+@ECC.12.11
+  note:
+    12:11 cattle prods . . . nail-studded stick: Painful lessons are sometimes required to direct us into paths that we would rather not take. • a shepherd: This word is possibly an allusion to God as the shepherd of his people ([[PSA.23.1]]; [[ISA.40.11]]). The sentence might also just be comparing the words of the wise to the work that any shepherd does in taking care of his flock.
+
+@ECC.12.12
+  note:
+    12:12 A moderate approach to writing and studying wisdom leaves enough time to apply it and enjoy its fruits.
+
+@ECC.12.13-14
+  note:
+    12:13-14 The editor’s conclusion from studying the Teacher’s work is to fear God (see 3:14; 5:7; 7:18; 8:12-13), which includes the need to obey his commands, because everything we do will be judged (see 11:9; [[2CO.5.10]]; [[HEB.9.27]]).

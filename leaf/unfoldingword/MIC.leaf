@@ -1,0 +1,1877 @@
+# Source: unfoldingWord Translation Notes (MIC)
+# Upstream: https://git.door43.org/unfoldingWord/en_tn/raw/branch/master/tn_MIC.tsv
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "unfoldingWord Translation Notes — Micah"
+v11n eng
+by source:unfoldingword-tn
+
+@MIC
+  note: #introduction #translation-note
+    Introduction to Micah
+
+    Part 1: General Introduction
+
+    Outline of Micah
+
+    1. Yahweh announces judgment on his people and their leaders (1–3)
+    2. Yahweh promises future restoration and righteous rule (4–5)
+    3. Yahweh calls his people to repentance and offers hope (6–7)
+
+    What is the Book of Micah about?
+
+    This book contains many of Micah’s prophecies. Micah repeated many similar prophecies as found in Isaiah. Micah warned the kingdoms of Israel and Judah that the Assyrians would soon attack them. Micah condemned those who acted unjustly and immorally. He spoke against those who did not work for a living. He also spoke against the false prophets in Israel and Judah. These false prophets were telling the people that Yahweh would never let a foreign kingdom harm or conquer them.
+
+    Micah called the people to please Yahweh by living righteous and holy lives. However, the sinful way they lived and the unjust way they treated their fellow countrymen proved that they no longer wanted to obey and honor Yahweh.
+
+    How should the title of this book be translated?
+
+    Translators may decide to translate the traditional title “The Book of Micah” or just “Micah” in a way that is clearer to the readers. They may decide to call it “The Sayings of Micah.”
+
+    Who wrote Micah?
+
+    The prophet Micah wrote this book. Micah lived at the same time as Isaiah and Hosea. This was sometime between 750 and 700 B.C., during the reigns of Jotham, Ahaz, and Hezekiah, kings of Judah. He began prophesying when he lived in the northern kingdom of Israel. Then he moved to the kingdom of Judah.
+
+    Part 2: Important Religious and Cultural Concepts
+
+    Who is the deliverer Micah mentions?
+
+    Micah frequently mentioned a king who would deliver the people. It is clear that Micah meant the Messiah, the descendant of David who would rule forever, though he never referred to him as the Messiah.
+
+    Were the Israelites required to offer sacrifices or live holy lives to please Yahweh?
+
+    Many of the Old Testament writers were concerned with offering sacrifices according to the law of Moses. However, Micah explained to the people that Yahweh was pleased only when they offered these sacrifices in faith. Without faith, the sacrifices had no meaning.
+
+    Part 3: Important Translation Issues
+
+    What does a translator need to know before translating Micah?
+
+    Micah did not often explain how his prophecies were historically situated. This may result in the translator failing to understand implicit information unless they understand Micah’s time. It is therefore suggested that translators understand well the history of the kingdoms of Israel and Judah.
+
+    How do I translate passages where the speaker or addressee is not mentioned explicitly?
+
+    Micah did not usually say who was speaking or who was being addressed. Reading the verses before and after the quote will often help the reader to understand who is speaking or being addressed. It is acceptable to make this information explicit so the reader can more easily understand it.
+
+    “let” and “may”
+
+    The ULT uses the English helping verbs “let” and “may” to show that a speaker is expressing a desire that something happen or that someone do something. It uses the verb “let” for more assertive expressions, and it uses the verb “may” for more deferential expressions. For example, when David says in [[PSA.69.34]] “Let the heavens and the earth praise him,” he means “I want the heavens and the earth to praise him.” Languages that do not have a volitional form might say “The heavens and earth ought to praise him,” or they might use an imperative, “Praise him, heavens and earth!” When Micah says in 5:9 “May your hand rise over your adversaries,” he is being more deferential, even though his wish is urgent, because he is addressing Yahweh, a superior. Languages that do not have a volitional form might say “Yahweh, I desire that your hand rise over your adversaries,” or they might use an imperative with an indication that it is a polite request, “Yahweh, please defeat your adversaries.” Translate this volitional form in the most natural way in your language to indicate that the speaker is expressing what he wants someone to do or what he wishes someone would do.
+
+    How should the text of Micah be formatted?
+
+    The ULT uses a poetic language style like the Hebrew text. Many languages can do this but some languages will not be able to do this. The ULT also sets apart the poetic portions of the text by setting the poetic lines farther to the right on the page than the rest of the text. With the exception of the first verse, the entire book is indented because the prophecies were written as a series of poems.
+
+@MIC.1
+  note: #chapter-intro #translation-note
+    Micah 1 Chapter Introduction
+
+    Structure and Formatting
+
+    Micah is written mainly in a poetic form. Most of the prophets wrote to either the Northern Kingdom or the Southern Kingdom. Micah wrote to both of them at times without clear distinction, as he did in this chapter.
+
+    1. Yahweh comes to judge the nations (1–5)
+    2. Samaria is destroyed because of its sin (6–7)
+    3. Micah mourns the coming judgment on Judah (8–16)
+
+    Religious and Cultural Concepts in This Chapter
+
+    Idolatry as prostitution
+
+    Samaria’s idols are called a prostitute’s wages, portraying idolatry as unfaithfulness to Yahweh.
+
+    Translation Issues in This Chapter
+
+    City names
+
+    Several times in this chapter, the names of the cities are used to describe their destruction. This sounds unusual in English because of its construction in Hebrew. It contains several “plays on words.” “Lachish will be lashed” is an example of this type of construction. This kind of poetic element rarely carries into other languages but including the information in a footnote may be helpful.
+
+@MIC.1.1
+  note: #translation-note #writing-pronouns
+    Quote: אֲשֶׁר־חָזָ֥ה
+    The pronoun **he** refers to Micah. It may be helpful to clarify this for your readers. Alternate translation: [which Micah saw]
+  note: #figs-possession #translation-note
+    Quote: דְּבַר־יְהוָ֣ה
+    Micah is using the possessive form to describe a **word** that comes from **Yahweh**. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [The word from Yahweh]
+  note: #figs-123person #translation-note
+    Quote: דְּבַר־יְהוָ֣ה ׀ אֲשֶׁ֣ר הָיָ֗ה אֶל־מִיכָה֙ הַ⁠מֹּ֣רַשְׁתִּ֔י בִּ⁠ימֵ֥י יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה אֲשֶׁר־חָזָ֥ה עַל־שֹׁמְר֖וֹן וִ⁠ירֽוּשָׁלִָֽם
+    Micah is speaking of himself in the third person as **Micah** and **he** to introduce this book.
+
+@MIC.1.2
+  note: #figs-metonymy #translation-note
+    Quote: אֶ֣רֶץ וּ⁠מְלֹאָ֑⁠הּ
+    Here, **its fullness** represents everything and everyone that fills the earth. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [earth, and everything and everyone in it]
+  note: #figs-apostrophe #translation-note
+    Quote: הַקְשִׁ֖יבִי אֶ֣רֶץ
+    Micah is speaking to the **earth**, which he knows cannot hear him. He is doing this to communicate to the people listening to him that he feels very strongly about the judgment that Yahweh is about to bring. If it would be helpful in your language, you could translate these words as if he were speaking directly to the people about the earth. Alternate translation: [everyone on earth should pay attention]
+  note: #figs-abstractnouns #translation-note
+    Quote: מֵ⁠הֵיכַ֥ל קָדְשֽׁ⁠וֹ
+    If your language does not use an abstract noun for the idea of **holiness**, you could express the same idea in another way. Alternate translation: [from his holy palace]
+
+@MIC.1.3
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠דָרַ֖ךְ עַל־במותי אָֽרֶץ
+    Micah is speaking of Yahweh acting with power over the earth as if he would **tread on the high places of the earth**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [act with power over even the highest places of the earth]
+  note: #translation-note #writing-foreground
+    Quote: כִּֽי־הִנֵּ֥ה
+    Micah is using the term **behold** to focus his listeners’ attention on what he is about to say. Your language may have a comparable expression that you can use in your translation. Alternate translation: [Pay attention for]
+
+@MIC.1.4
+  note: #figs-infostructure #translation-note
+    Quote: וְ⁠הָ⁠עֲמָקִ֖ים יִתְבַּקָּ֑עוּ כַּ⁠דּוֹנַג֙ מִ⁠פְּנֵ֣י הָ⁠אֵ֔שׁ כְּ⁠מַ֖יִם מֻגָּרִ֥ים בְּ⁠מוֹרָֽד
+    If it would be more natural in your language, you may want to put the comparisons of the wax and the water with the information about the mountains melting as modeled in the UST.
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠נָמַ֤סּוּ הֶֽ⁠הָרִים֙ תַּחְתָּ֔י⁠ו
+    Micah is speaking of the effect of Yahweh’s powerful presence as if the solid **mountains will melt under him**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [And it will be like the mountains will soften and flow out from beneath him]
+  note: #figs-activepassive #translation-note
+    Quote: כְּ⁠מַ֖יִם מֻגָּרִ֥ים בְּ⁠מוֹרָֽד
+    The expression **poured** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [like waters that pour down from a steep place]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠מַ֖יִם מֻגָּרִ֥ים בְּ⁠מוֹרָֽד
+    The point of this comparison is that just as **waters** rush swiftly and unstoppably down a **steep place**, so the will the mountains quickly melt before the powerful presence of Yahweh. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [as swiftly and unstoppably as waters rushing down a steep place]
+  note: #figs-simile #translation-note
+    Quote: כַּ⁠דּוֹנַג֙ מִ⁠פְּנֵ֣י הָ⁠אֵ֔שׁ
+    The point of this comparison is that just as **wax** melts when it is near a **fire**, so it will be as if the mountains will melt away because of the power of Yahweh’s presence. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [just as wax melts when it is near a fire]
+  note: #figs-idiom #translation-note
+    Quote: מִ⁠פְּנֵ֣י הָ⁠אֵ֔שׁ
+    Micah is using **from the face of** as a common expression of the culture to mean “because of” or “on account of.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [melts because of the heat of the fire]
+
+@MIC.1.5
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠פֶ֤שַׁע יַֽעֲקֹב֙
+    If your language does not use an abstract noun for the idea of **transgression**, you could express the same idea in another way. Alternate translation: [because of how Jacob has rebelled]
+  note: #figs-metaphor #translation-note
+    Quote: בֵּ֣ית יִשְׂרָאֵ֑ל
+    Here, **house** means all the people descended from a particular person. It envisions them as if they were one household living together. So **the house of Israel** figuratively means all the people descended from the patriarch Jacob, who was also known as Israel. Alternate translation: [the Israelites]
+  note: #figs-rquestion #translation-note
+    Quote: וּ⁠מִי֙ בָּמ֣וֹת יְהוּדָ֔ה הֲ⁠ל֖וֹא יְרוּשָׁלִָֽם
+    Micah is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [And Jerusalem lead Judah to worship idols on the high places!]
+  note: #figs-metonymy #translation-note
+    Quote: יַֽעֲקֹב֙
+    Here Micah is using the name **Jacob** to refer to the people of Israel who were all descendants of the patriarch Jacob, who was also known as Israel. If it would be helpful in your language, you could use an equivalent expression or state the meaning plainly. Alternate translation: [the people of Israel]
+  note: #figs-rquestion #translation-note
+    Quote: מִֽי־פֶ֣שַׁע יַעֲקֹ֗ב הֲ⁠לוֹא֙ שֹֽׁמְר֔וֹן
+    Micah is using the question form for emphasis. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Samaria is the cause of Jacob’s transgression!]
+
+@MIC.1.6
+  note: #figs-quotations #translation-note
+    Quote: וְ⁠שַׂמְתִּ֥י
+    This is the beginning of what Yahweh said. If it would be more natural in your language, you could express this as a direct quotation. Alternate translation: [Yahweh said, “So I will make”]
+  note: #translation-note #writing-pronouns
+    Quote: לַ⁠גַּי֙ אֲבָנֶ֔י⁠הָ וִ⁠יסֹדֶ֖י⁠הָ
+    The pronoun **her** refers to the city of Samaria, which Yahweh speaks of as if it were a woman. It may be helpful to clarify this for your readers. Alternate translation: [Samaria’s stones into the gorge, and Samaria’s foundations]
+
+@MIC.1.7
+  note: #figs-abstractnouns #translation-note
+    Quote: אָשִׂ֣ים שְׁמָמָ֑ה
+    If your language does not use an abstract noun for the idea of **desolation**, you could express the same idea in another way. Alternate translation: [I will completely destroy]
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠כָל־אֶתְנַנֶּ֨י⁠הָ֙ יִשָּׂרְפ֣וּ בָ⁠אֵ֔שׁ
+    The expression **burned** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [and fire will burn up all her wages]
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠כָל־פְּסִילֶ֣י⁠הָ יֻכַּ֗תּוּ
+    The expression **crushed** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [And enemies will crush all Samaria’s carved images]
+  note: #translation-note #writing-pronouns
+    Quote: יָשֽׁוּבוּ
+    The pronoun **they** refers to the idols and treasures that Samaria gathered. It may be helpful to clarify this for your readers. Alternate translation: [these treasures will be used again]
+
+@MIC.1.8
+  note: #translate-symaction #translation-note
+    Quote: אֵילְכָ֥ה שילל וְ⁠עָר֑וֹם
+    Going about without sandals or clothing was a symbolic action by which Micah showed his deep grief and mourning over the coming disaster. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [I shall go barefoot and naked to show my grief]
+  note: #figs-doublet #translation-note
+    Quote: אֶסְפְּדָ֣ה וְ⁠אֵילִ֔ילָה
+    The terms **lament** and **wail** mean similar things. Micah is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [I shall greatly mourn]
+  note: #figs-simile #translation-note
+    Quote: אֶעֱשֶׂ֤ה מִסְפֵּד֙ כַּ⁠תַּנִּ֔ים
+    The point of this comparison is that just as **the jackals** make loud, wailing cries, so Micah’s **lamentation** will be loud and mournful. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [I shall make a lamentation as loud and mournful as the cries of the jackals]
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠אֵ֖בֶל
+    If your language does not use an abstract noun for the idea of **mourning**, you could express the same idea in another way. Alternate translation: [and I shall mourn]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠אֵ֖בֶל כִּ⁠בְנ֥וֹת יַעֲנָֽה
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and I shall make mourning like the daughters of an owl]
+  note: #figs-simile #translation-note
+    Quote: וְ⁠אֵ֖בֶל כִּ⁠בְנ֥וֹת יַעֲנָֽה
+    The point of this comparison is that just as **the daughters of an owl** make mournful, crying sounds, so Micah’s **mourning** will sound. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [and mourning that sounds like the crying of young owls]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִסְפֵּד֙
+    If your language does not use an abstract noun for the idea of **lamentation**, you could express the same idea in another way. Alternate translation: [mournful wailing]
+
+@MIC.1.9
+  note: #figs-metaphor #translation-note
+    Quote: אֲנוּשָׁ֖ה מַכּוֹתֶ֑י⁠הָ
+    Micah is speaking of the destruction that has struck the city as if it were **wounds** that cannot be healed. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the destruction that struck her cannot be undone]
+  note: #translation-note #writing-pronouns
+    Quote: כִּי־בָ֨אָה֙ עַד־יְהוּדָ֔ה נָגַ֛ע
+    The pronoun **it** refers to the disaster and judgment that Yahweh is bringing. It may be helpful to clarify this for your readers. Alternate translation: [for this disaster has also come to Judah. This disaster has reached]
+  note: #figs-abstractnouns #translation-note
+    Quote: מַכּוֹתֶ֑י⁠הָ
+    If your language does not use an abstract noun for the idea of **wounds**, you could express the same idea in another way. Alternate translation: [the places where she is wounded]
+  note: #figs-metonymy #translation-note
+    Quote: שַׁ֥עַר עַמִּ֖⁠י
+    Here, **gate** represents the city of Jerusalem itself, since the gate was the main entrance to the city and the place where it was defended. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [the city of my people]
+
+@MIC.1.10
+  note: #translation-note #writing-pronouns
+    Quote: אַל־תַּגִּ֔ידוּ
+    The pronoun **it** refers to the news of the coming disaster. It may be helpful to clarify this for your readers. Alternate translation: [do not declare the news of the disaster]
+  note: #translate-names #translation-note
+    Quote: בְּ⁠בֵ֣ית לְעַפְרָ֔ה עָפָ֖ר התפלשתי
+    The name of the town **Beth Leaphrah** means “house of dust.” If it would be helpful to your readers, you could put this information in a footnote.
+  note: #translate-names #translation-note
+    Quote: בְּ⁠גַת֙ אַל־תַּגִּ֔ידוּ
+    The word translated as **declare** sounds like the name of the city, **Gath**. If it would be helpful to your readers, you could put this information in a footnote.
+  note: #figs-reduplication #translation-note
+    Quote: בָּכ֖וֹ אַל־תִּבְכּ֑וּ
+    Micah is repeating forms of the verb **weep** in order to intensify his expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [certainly you should not weep]
+  note: #translate-symaction #translation-note
+    Quote: עָפָ֖ר התפלשתי
+    Rolling oneself **in the dust** was a symbolic action by which a person showed deep grief and mourning. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [roll yourself in the dust to show your grief]
+
+@MIC.1.11
+  note: #translation-note #writing-pronouns
+    Quote: יִקַּ֥ח מִ⁠כֶּ֖ם עֶמְדָּתֽ⁠וֹ
+    The pronoun **its** refers to the town of Beth Ezel. It may be helpful to clarify this for your readers. Alternate translation: [will take from you the standing place of Beth Ezel]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִסְפַּד֙ בֵּ֣ית הָאֵ֔צֶל
+    If your language does not use an abstract noun for the idea of **mourning**, you could express the same idea in another way. Alternate translation: [when the people of Beth Ezel mourn, it]
+  note: #figs-abstractnouns #translation-note
+    Quote: עֶרְיָה־בֹ֑שֶׁת
+    If your language does not use an abstract noun for the idea of **shame**, you could express the same idea in another way. Alternate translation: [shamefully naked]
+  note: #translation-note
+    Quote: שָׁפִ֖יר עֶרְיָה־בֹ֑שֶׁת לֹ֤א יָֽצְאָה֙ יוֹשֶׁ֣בֶת צַֽאֲנָ֔ן מִסְפַּד֙ בֵּ֣ית הָאֵ֔צֶל יִקַּ֥ח מִ⁠כֶּ֖ם
+    The name of the town **Shaphir** means “pleasant” or “beautiful,” the opposite of **nakedness** and **shame**. The name of the town **Zaanan** sounds like the verb “go out.” The name of the town **Beth Ezel** may mean “house of taking away.” If it would be helpful to your readers, you could put this information in a footnote.
+
+@MIC.1.12
+  note: #translate-names #translation-note
+    Quote: חָ֥לָֽה לְ⁠ט֖וֹב יוֹשֶׁ֣בֶת מָר֑וֹת
+    The name of the town **Maroth** sounds like the word for “bitterness,” an opposite of **good.** If it would be helpful to your readers, you could put this information in a footnote.
+  note: #figs-nominaladj #translation-note
+    Quote: יָ֤רַד רָע֙ מֵ⁠אֵ֣ת יְהוָ֔ה
+    Micah is using the adjective **evil** as a noun to mean a certain kind of thing. Your language may use adjectives in the same way. If not, you can translate this adjective with an equivalent phrase. Alternate translation: [terrible things have come down from Yahweh]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠שַׁ֖עַר יְרוּשָׁלִָֽם
+    Here, **the gate** represents the city of Jerusalem itself, since the gate was its main entrance. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [to Jerusalem itself]
+
+@MIC.1.13
+  note: #figs-activepassive #translation-note
+    Quote: בָ֥⁠ךְ נִמְצְא֖וּ
+    The expression **were found** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [for people found in you]
+  note: #figs-metaphor #translation-note
+    Quote: לְ⁠בַת־צִיּ֔וֹן
+    Micah is speaking of the city of Zion, that is, Jerusalem, and its people as if they were his **daughter**. This form of expression conveys affection. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [to my beloved people of Zion]
+  note: #figs-abstractnouns #translation-note
+    Quote: פִּשְׁעֵ֥י יִשְׂרָאֵֽל
+    If your language does not use an abstract noun for the idea of **transgressions**, you could express the same idea in another way. Alternate translation: [the sinful things that Israel did]
+  note: #translate-names #translation-note
+    Quote: רְתֹ֧ם הַ⁠מֶּרְכָּבָ֛ה לָ⁠רֶ֖כֶשׁ יוֹשֶׁ֣בֶת לָכִ֑ישׁ
+    The name of the town **Lachish** sounds like the word for “steed.” If it would be helpful to your readers, you could put this information in a footnote.
+  note: #figs-123person #translation-note
+    Quote: רֵאשִׁ֨ית חַטָּ֥את הִיא֙
+    Even though Micah has addressed the people of Lachish directly as **dweller of Lachish**, here he speaks of them in the third person as **She** and then switches back to addressing them as **you**. If it would be helpful in your language, you could translate this consistently in the second person. Alternate translation: [You were the beginning of sin]
+
+@MIC.1.14
+  note: #translate-names #translation-note
+    Quote: בָּתֵּ֤י אַכְזִיב֙ לְ⁠אַכְזָ֔ב
+    The name of the town **Achzib** sounds like the word for “deception.” If it would be helpful to your readers, you could put this information in a footnote.
+  note: #figs-abstractnouns #translation-note
+    Quote: לְ⁠אַכְזָ֔ב
+    If your language does not use an abstract noun for the idea of **deception**, you could express the same idea in another way. Alternate translation: [will turn out to be deceptive]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: לָ⁠כֵן֙
+    The word translated as **Therefore** indicates that what follows is a result of what came before. Use a connector in your language that makes it clear that what follows is a result of what came before. Alternate translation: [As a result,]
+  note: #figs-explicit #translation-note
+    Quote: תִּתְּנִ֣י שִׁלּוּחִ֔ים עַ֖ל מוֹרֶ֣שֶׁת גַּ֑ת
+    The town **Moresheth Gath** is Micah’s hometown. The part of the name **Moresheth** sounds like the word for “betrothed.” The idea is that, just as a father gave a gift of money (a dowry) along with his daughter to the man she married, the leaders of Jerusalem will have to give tribute to Assyria as they also give them their towns, such as Moresheth Gath.
+
+@MIC.1.15
+  note: #figs-metonymy #translation-note
+    Quote: כְּב֥וֹד יִשְׂרָאֵֽל
+    Here, **glory** represents the honored, important leaders of Israel. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [honored ones of Israel]
+  note: #figs-abstractnouns #translation-note
+    Quote: כְּב֥וֹד יִשְׂרָאֵֽל
+    If your language does not use an abstract noun for the idea of **glory**, you could express the same idea in another way. Alternate translation: [The glorious ones of Israel]
+  note: #figs-explicit #translation-note
+    Quote: עַד־עֲדֻּלָּ֥ם יָב֖וֹא כְּב֥וֹד יִשְׂרָאֵֽל
+    By **The glory of Israel will come to Adullam**, Micah means that the honored leaders of Israel will go into hiding there, just as David once hid in the caves near Adullam to escape his enemies (described in [[1SA.22.1]]). You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [Israel’s honored leaders will flee to hide in the caves near Adullam, as David once did]
+  note: #translate-names #translation-note
+    Quote: עֹ֗ד הַ⁠יֹּרֵשׁ֙ אָ֣בִי לָ֔⁠ךְ יוֹשֶׁ֖בֶת מָֽרֵשָׁ֑ה
+    The name of the town **Mareshah** sounds like the word for **possessor.** If it would be helpful to your readers, you could put this information in a footnote.
+
+@MIC.1.16
+  note: #figs-gendernotations #translation-note
+    Quote: בְּנֵ֖י
+    Here the masculine term **sons** has a generic sense that includes all children whether male or female. If it would be helpful to your readers, you could use language in your translation that is clearly inclusive of both men and women as modeled in the UST.
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּנֵ֖י תַּעֲנוּגָ֑יִ⁠ךְ
+    If your language does not use an abstract noun for the idea of **delight**, you could express the same idea in another way. Alternate translation: [the sons who delight you]
+  note: #figs-simile #translation-note
+    Quote: הַרְחִ֤בִי קָרְחָתֵ⁠ךְ֙ כַּ⁠נֶּ֔שֶׁר
+    The point of this comparison is that just as **the eagle** has a bare, featherless head, so the people are to make their **baldness** in mourning complete. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Make your baldness complete, so that your head is as bare as an eagle’s head]
+  note: #translation-note #writing-pronouns
+    Quote: כִּ֥י גָל֖וּ מִמֵּֽ⁠ךְ
+    The pronoun **they** refers to the children whom Micah told the people to mourn for. It may be helpful to clarify this for your readers. Alternate translation: [for your children have gone into exile from you]
+  note: #translation-note
+    Quote: כַּ⁠נֶּ֔שֶׁר
+    This word could mean: (1) an eagle, or (2) a vulture. Alternate translation: [like the vulture]
+  note: #translate-symaction #translation-note
+    Quote: קָרְחִ֣י וָ⁠גֹ֔זִּי
+    Shaving the head completely bald was a symbolic action by which the people would show their deep grief and mourning. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [Make yourself bald and shave to show your grief]
+  note: #figs-doublet #translation-note
+    Quote: קָרְחִ֣י וָ⁠גֹ֔זִּי
+    The terms translated as **Make yourself bald** and **shave** mean similar things. Micah is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [Shave your head completely bald]
+  note: #figs-abstractnouns #translation-note
+    Quote: קָרְחָתֵ⁠ךְ֙
+    If your language does not use an abstract noun for the idea of **baldness**, you could express the same idea in another way. Alternate translation: [the bald area on your head]
+
+@MIC.2
+  note: #chapter-intro #translation-note
+    Micah 2 Chapter Introduction
+
+    Structure and Formatting
+
+    This chapter continues using poetic forms in communicating that people who take advantage of others are guilty of sin and injustice.
+
+    1. Yahweh condemns those who oppress others (1–5)
+    2. Yahweh rebukes those who reject his word (6–11)
+    3. Yahweh promises to gather and restore his people (12–13)
+
+    Religious and Cultural Concepts in This Chapter
+
+    Land as inheritance
+
+    A family’s fields were an inheritance from Yahweh meant to stay in the family, so seizing them (verses 2, 4) violated covenant order and invited his judgment.
+
+@MIC.2.1
+  note: #figs-abstractnouns #translation-note
+    Quote: אָ֛וֶן
+    If your language does not use an abstract noun for the idea of **iniquity**, you could express the same idea in another way. Alternate translation: [what is sinful]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: בְּ⁠א֤וֹר הַ⁠בֹּ֨קֶר֙ יַעֲשׂ֔וּ⁠הָ כִּ֥י יֶשׁ־לְ⁠אֵ֖ל יָדָֽ⁠ם
+    If it would be more natural in your language, you could reverse the order of these phrases, since the second phrase gives the reason for the result that the first phrase describes. Alternate translation: [Because it is in the power of their hand, in the light of the morning they do it]
+  note: #figs-exclamations #translation-note
+    Quote: ה֧וֹי חֹֽשְׁבֵי
+    Micah is using the word **Woe** to express a strong feeling of warning about the coming judgment on the people he is describing. There may be an equivalent word or phrase in your language that you can use in your translation to convey this feeling. Alternate translation: [Great disaster will come upon the devisers of]
+  note: #figs-abstractnouns #translation-note
+    Quote: וּ⁠פֹ֥עֲלֵי רָ֖ע
+    If your language does not use an abstract noun for the idea of **evil**, you could express the same idea in another way. Alternate translation: [and those who plan to do evil deeds]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠אֵ֖ל יָדָֽ⁠ם
+    Here, **their hand** represents their ability to do what they want. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [within their power to do so]
+
+@MIC.2.2
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠חָמְד֤וּ שָׂדוֹת֙ וְ⁠גָזָ֔לוּ וּ⁠בָתִּ֖ים וְ⁠נָשָׂ֑אוּ
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [Woe to those who covet fields and seize them and covet houses and take them away]
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠נַחֲלָתֽ⁠וֹ
+    If your language does not use an abstract noun for the idea of **inheritance**, you could express the same idea in another way. Alternate translation: [his inherited property]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠עָֽשְׁקוּ֙ גֶּ֣בֶר וּ⁠בֵית֔⁠וֹ וְ⁠אִ֖ישׁ וְ⁠נַחֲלָתֽ⁠וֹ
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [And they oppress a man and take away his house, and they oppress a man and take away his inheritance]
+
+@MIC.2.3
+  note: #figs-metaphor #translation-note
+    Quote: אֲ֠שֶׁר לֹֽא־תָמִ֨ישׁוּ מִ⁠שָּׁ֜ם צַוְּארֹֽתֵי⁠כֶ֗ם
+    Yahweh is speaking of the coming disaster as if it were a heavy yoke on the people, from which **you will not remove your necks**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [from which you will not be able to free yourselves]
+  note: #figs-idiom #translation-note
+    Quote: הִנְ⁠נִ֥י חֹשֵׁ֛ב
+    Yahweh is using **Behold me** as a common expression to mean that he is about to act. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [I am about to devise]
+  note: #figs-synecdoche #translation-note
+    Quote: הַ⁠מִּשְׁפָּחָ֥ה הַ⁠זֹּ֖את
+    Yahweh is using one part of the nation, **this clan** to represent all the people. If it would be helpful in your language, you could use an equivalent expression from your culture or state the meaning plainly. Alternate translation: [all of you]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠לֹ֤א תֵֽלְכוּ֙ רוֹמָ֔ה
+    Yahweh is speaking of behaving or conducting oneself as if it were walking down a path. To **walk haughtily** means to behave arrogantly or proudly. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and you will not conduct yourselves proudly]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: לָ⁠כֵ֗ן
+    The term translated as **Therefore** indicates that what follows is a result of what came before. This marks the shift from the previous accusations to the sentence or judgement about to be pronounced. Use a connector in your language that makes this clear. Alternate translation: [Because you do these things]
+
+@MIC.2.4
+  note: #figs-exclamations #translation-note
+    Quote: אֵ֚יךְ יָמִ֣ישׁ
+    The people are using a phrase that expresses a strong feeling of dismay and grief at their loss. There may be an equivalent word or phrase in your language that you can use in your translation to convey this feeling. Alternate translation: [Alas, he removes my portion]
+  note: #translation-note #writing-newevent
+    Quote: בַּ⁠יּ֨וֹם הַ⁠ה֜וּא
+    Micah is using the phrase translated as **In that day** to introduce a new event. Use a word, phrase, or other method in your language that is natural for introducing a new event.
+  note: #figs-reduplication #translation-note
+    Quote: וְ⁠נָהָ֨ה נְהִ֤י נִֽהְיָה֙
+    Micah is repeating forms of the word **lament** in order to intensify his expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [and mock you with a mournful dirge]
+  note: #figs-explicit #translation-note
+    Quote: חֵ֥לֶק עַמִּ֖⁠י
+    Micah assumes that readers will know that the phrase **portion of my people** means the fields and property that Yahweh gave to his people as their inheritance. You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [The land that my people inherited]
+  note: #translation-note #writing-pronouns
+    Quote: יִשָּׂ֧א עֲלֵי⁠כֶ֣ם מָשָׁ֗ל
+    Here the word **someone** refers to the enemies of the people in general, not to any specific person. It may be helpful to clarify this for your readers. Alternate translation: [your enemy will lift up against you a proverb]
+  note: #figs-activepassive #translation-note
+    Quote: נְשַׁדֻּ֔נוּ
+    The expression **we are destroyed** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Yahweh has destroyed us]
+  note: #figs-reduplication #translation-note
+    Quote: שָׁד֣וֹד נְשַׁדֻּ֔נוּ
+    The people are repeating forms of the same verb, **Destroying** and **we are destroyed**, in order to intensify their expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [We are utterly destroyed]
+
+@MIC.2.5
+  note: #figs-possession #translation-note
+    Quote: בִּ⁠קְהַ֖ל יְהוָֽה
+    Micah is using the possessive form to mean the **assembly** that belongs to **Yahweh,** that is, when his people gather once again to divide up the land after returning from exile. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [among Yahweh’s people]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: לָ⁠כֵן֙
+    The term translated as **Therefore** indicates that what follows is a future result of the redistribution of their land. Use a connector in your language that makes this clear. Alternate translation: [As a result,]
+  note: #figs-explicit #translation-note
+    Quote: מַשְׁלִ֥יךְ חֶ֖בֶל בְּ⁠גוֹרָ֑ל
+    Micah assumes that readers will know that **casting a measuring line by lot** refers to the way the tribes received the land in [[NUM.26.55]]. Since Yahweh had promised Abraham the land as an eternal inheritance, Micah knew they would some day return from exile and the land would once again be divided up, but those who Yahweh is judging here will not be a part of that. You could say that explicitly as in the UST if that would be helpful to your readers.
+
+@MIC.2.6
+  note: #translation-note #writing-pronouns
+    Quote: אַל־תַּטִּ֖פוּ יַטִּיפ֑וּ⁠ן
+    The pronoun **they** refers to the false prophets who oppose Micah. It may be helpful to clarify this for your readers. Alternate translation: [“Do not drip,” the false prophets drip]
+  note: #figs-metaphor #translation-note
+    Quote: אַל־תַּטִּ֖פוּ יַטִּיפ֑וּ⁠ן לֹֽא־יַטִּ֣פוּ
+    Micah is speaking of prophesying as if it were words that **drip** from the prophet’s mouth, letting words fall like rain. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [“Do not pour out words of prophecy,” the false prophets prophesy. They do not prophesy]
+  note: #figs-personification #translation-note
+    Quote: לֹ֥א יִסַּ֖ג כְּלִמּֽוֹת
+    Here Micah is speaking of **disgraces** as if they were living things that could **depart**, or leave on their own. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [they will always be disgraced]
+
+@MIC.2.7
+  note: #figs-rquestion #translation-note
+    Quote: אֵ֖לֶּה מַעֲלָלָ֑י⁠ו
+    Micah is using the question form to affirm that such calamities are not the kind of thing Yahweh normally does. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [These are not his deeds!]
+  note: #translation-note #writing-pronouns
+    Quote: אֵ֖לֶּה מַעֲלָלָ֑י⁠ו
+    The pronoun **his** refers to Yahweh. It may be helpful to clarify this for your readers. Alternate translation: [Are these Yahweh’s deeds]
+  note: #figs-metaphor #translation-note
+    Quote: בֵּֽית־יַעֲקֹ֗ב
+    Here, **house** means all the people descended from a particular person. It envisions them as if they were one household living together. So **the house of Jacob** figuratively means all the people descended from the patriarch Jacob, who was also known as Israel. Alternate translation: [you Israelites]
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠ל֤וֹא דְבָרַ֨⁠י יֵיטִ֔יבוּ עִ֖ם הַ⁠יָּשָׁ֥ר הוֹלֵֽךְ
+    Micah is using the question form to affirm that his words which are reflecting Yahweh’s words do good to those who live uprightly. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Surely my words do good with the one walking uprightly.]
+  note: #figs-metaphor #translation-note
+    Quote: הֲ⁠קָצַר֙ ר֣וּחַ יְהוָ֔ה
+    Here Micah is speaking of Yahweh being impatient as if his Spirit could be **short**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Is Yahweh impatient]
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠קָצַר֙ ר֣וּחַ יְהוָ֔ה
+    Micah is using the question form to affirm that the Spirit of Yahweh is not impatient. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [The Spirit of Yahweh is not impatient!]
+  note: #figs-activepassive #translation-note
+    Quote: הֶ⁠אָמ֣וּר
+    The expression **Should it be said** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Should anyone say]
+  note: #figs-rquestion #translation-note
+    Quote: הֶ⁠אָמ֣וּר בֵּֽית־יַעֲקֹ֗ב
+    Micah is using the question form to rebuke the people for the complacent things they say. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [It should not be said, house of Jacob]
+  note: #figs-metaphor #translation-note
+    Quote: הַ⁠יָּשָׁ֥ר הוֹלֵֽךְ
+    Micah is speaking of living or conducting one’s life as if it were **walking**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the one who lives righteously]
+
+@MIC.2.8
+  note: #figs-abstractnouns #translation-note
+    Quote: אֶ֖דֶר
+    If your language does not use an abstract noun for the idea of **splendor**, you could express the same idea in another way. Alternate translation: [the most splendid part]
+  note: #translation-note #writing-quotations
+    Quote: וְ⁠אֶתְמ֗וּל עַמִּ⁠י֙
+    This is likely the beginning of what Yahweh said. If it would be helpful to your readers, you could mark that this is a direct quote of Yahweh as modeled in the UST.
+  note: #figs-simile #translation-note
+    Quote: עַמִּ⁠י֙ לְ⁠אוֹיֵ֣ב יְקוֹמֵ֔ם
+    The point of this comparison is that just as **an enemy** rises up to attack, so the leaders of Israel who Yahweh calls **my people**, have turned against Yahweh and have attacked their own defenseless people. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [my people attack the way an enemy would attack]
+  note: #translation-note #writing-pronouns
+    Quote: עַמִּ⁠י֙ לְ⁠אוֹיֵ֣ב יְקוֹמֵ֔ם
+    The pronoun **my** refers to Yahweh, who begins speaking here about his own people. It may be helpful to clarify this for your readers. Alternate translation: [Yahweh’s people rise up as an enemy]
+  note: #translation-note #writing-pronouns
+    Quote: תַּפְשִׁט֑וּ⁠ן
+    The pronoun **You** here and in the next verse, refers to the leaders of the Israelite people whom Yahweh has just described as rising up as an enemy against their own people. It may be helpful to clarify this for your readers. Alternate translation: [You leaders of my people strip]
+
+@MIC.2.9
+  note: #figs-abstractnouns #translation-note
+    Quote: הֲדָרִ֖⁠י
+    If your language does not use an abstract noun for the idea of **splendor**, you could express the same idea in another way. Alternate translation: [the splendid things I gave them]
+  note: #translation-note #writing-pronouns
+    Quote: מִ⁠בֵּ֖ית תַּֽעֲנֻגֶ֑י⁠הָ מֵ⁠עַל֙ עֹֽלָלֶ֔י⁠הָ
+    The pronoun **her** refers to each of the women among Yahweh’s people whom the leaders are oppressing. He is not speaking about one particular woman but all of the women. It may be helpful to clarify this for your readers. Alternate translation: [from the houses of their delights; from upon their infants]
+  note: #figs-abstractnouns #translation-note
+    Quote: תַּֽעֲנֻגֶ֑י⁠הָ
+    If your language does not use an abstract noun for the idea of **delights**, you could express the same idea in another way. Alternate translation: [that she delights in]
+
+@MIC.2.10
+  note: #figs-metaphor #translation-note
+    Quote: הַ⁠מְּנוּחָ֑ה
+    Here Micah is speaking of the land where the people can safely live as if it were a **resting place**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the place where you can safely live]
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠חֶ֥בֶל נִמְרָֽץ
+    If your language does not use an abstract noun for the idea of **destruction**, you could express the same idea in another way. Alternate translation: [and I will destroy it very severely]
+  note: #figs-abstractnouns #translation-note
+    Quote: טָמְאָ֛ה
+    If your language does not use an abstract noun for the idea of **uncleanness**, you could express the same idea in another way. Alternate translation: [being unclean]
+  note: #translate-alternativereadings #translation-note
+    Quote: תְּחַבֵּ֖ל
+    The phrase **it will destroy** is a translation of the standard written Hebrew text. This reading, however, does not seem to make sense. You may want to follow an alternative reading that scholars have proposed was original, pronouncing the consonants with different vowels. Alternate translation: [it will be destroyed]
+  note: #translation-note #writing-pronouns
+    Quote: תְּחַבֵּ֖ל
+    The pronoun **it** refers to the uncleanness of the land, which brings about its destruction. It may be helpful to clarify this for your readers. Alternate translation: [the land will be destroyed]
+
+@MIC.2.11
+  note: #figs-genericnoun #translation-note
+    Quote: אִ֞ישׁ
+    Micah is not referring to a specific **man**. He means anyone in general. If it would be helpful to your readers, you could use an expression that would be more natural in your language. Alternate translation: [anyone]
+  note: #figs-metaphor #translation-note
+    Quote: אִ֞ישׁ הֹלֵ֥ךְ
+    Micah is speaking of a person conducting his life as if it were **walking** down a path. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [a man who lives]
+  note: #figs-metaphor #translation-note
+    Quote: אַטִּ֣ף לְ⁠ךָ֔ לַ⁠יַּ֖יִן וְ⁠לַ⁠שֵּׁכָ֑ר
+    Here the false prophet is speaking of someone who prophesies or preaches as if his words would **drip** out of his mouth as if they would fall like rain, as in verse 6. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [I will prophesy to you about wine and beer]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠הָיָ֥ה מַטִּ֖יף הָ⁠עָ֥ם הַ⁠זֶּֽה
+    Micah is speaking of the false prophet speaking these prophesies that the people want to hear as if he were the **dripper** whose words would fall like rain. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [he would be exactly the sort of prophet this people would welcome]
+  note: #figs-abstractnouns #translation-note
+    Quote: וָ⁠שֶׁ֣קֶר
+    If your language does not use an abstract noun for the idea of **falsehood**, you could express the same idea in another way. Alternate translation: [and speaking false things]
+  note: #grammar-connect-condition-hypothetical #translation-note
+    Quote: לוּ־אִ֞ישׁ הֹלֵ֥ךְ ר֨וּחַ֙ וָ⁠שֶׁ֣קֶר כִּזֵּ֔ב
+    Micah is presenting a possible condition, that a person might come speaking lies and promising indulgence. Use a natural form in your language for introducing a condition that could happen. Alternate translation: [Suppose a man walking in wind and falsehood lied]
+  note: #figs-metaphor #translation-note
+    Quote: ר֨וּחַ֙ וָ⁠שֶׁ֣קֶר
+    Micah is speaking of empty, deceptive speech as **wind** with no substance. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [by empty, deceptive talk]
+  note: #figs-hendiadys #translation-note
+    Quote: ר֨וּחַ֙ וָ⁠שֶׁ֣קֶר
+    The phrase **wind and falsehood** expresses a single idea. The word **wind** tells more about **falsehood**, describing it as empty and worthless. If it would be more natural in your language, you could express this meaning in a different way. Alternate translation: [in worthless lies]
+
+@MIC.2.12
+  note: #figs-123person #translation-note
+    Quote: אֲשִׂימֶ֖⁠נּוּ
+    Even though Yahweh is addressing the people directly earlier in this verse, here he speaks about them in the third person as **them**. If it would be helpful in your language, you could continue to use the second person here. Alternate translation: [I will set you all]
+  note: #figs-reduplication #translation-note
+    Quote: אָסֹ֨ף אֶאֱסֹ֜ף
+    Yahweh is repeating forms of the verb **gather**, in order to intensify his expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [I will certainly gather]
+  note: #figs-synecdoche #translation-note
+    Quote: יַעֲקֹ֣ב
+    Yahweh is using Jacob, the patriarch, who was also known as Israel, to represent all of his descendants. Alternate translation: [the people of Israel]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠צֹ֣אן בָּצְרָ֑ה כְּ⁠עֵ֨דֶר֙ בְּ⁠ת֣וֹךְ הַ⁠דָּֽבְר֔⁠וֹ
+    The point of this comparison is that just as **sheep** are gathered together safely into **a flock** within their **pasture**, so Yahweh will gather his people together. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [like sheep of Bozrah gathered safely together, like a flock kept secure within its pasture]
+  note: #figs-reduplication #translation-note
+    Quote: קַבֵּ֤ץ אֲקַבֵּץ֙
+    Yahweh is repeating forms of the verb **assemble**, in order to intensify his expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [I will surely assemble]
+  note: #figs-possession #translation-note
+    Quote: שְׁאֵרִ֣ית יִשְׂרָאֵ֔ל
+    Yahweh is using the possessive form to describe the **remnant** that consists of the people of **Israel** who survive. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [the remaining people of Israel]
+
+@MIC.2.13
+  note: #figs-metaphor #translation-note
+    Quote: הַ⁠פֹּרֵץ֙
+    Here Yahweh is speaking of the leader who goes ahead of the people as if he were **The breaker**, one who breaks open a way through a barrier. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [The one who breaks through]
+  note: #figs-metonymy #translation-note
+    Quote: וַ⁠יַּעֲבֹ֤ר מַלְכָּ⁠ם֙ לִ⁠פְנֵי⁠הֶ֔ם
+    Here again, **to the face of them** represents being in front of them, leading them. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [And their king has gone ahead of them]
+  note: #figs-metonymy #translation-note
+    Quote: וַ⁠יהוָ֖ה בְּ⁠רֹאשָֽׁ⁠ם
+    Here, **their head** represents the leading or foremost position. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [and Yahweh leads the way]
+  note: #figs-metonymy #translation-note
+    Quote: עָלָ֤ה & לִ⁠פְנֵי⁠הֶ֔ם
+    Here, **to the face of them** represents being in front of them or ahead of them. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [has gone up in front of them]
+
+@MIC.3
+  note: #chapter-intro #translation-note
+    Micah 3 Chapter Introduction
+
+    Structure and Formatting
+
+    Yahweh judges corrupt leaders and false prophets.
+
+    1. Yahweh condemns the injustice of Israel’s leaders (1–4)
+    2. Yahweh exposes the deception of false prophets (5–8)
+    3. Yahweh announces judgment on Jerusalem’s rulers (9–12)
+
+    Religious and Cultural Concepts in This Chapter
+
+    Justice
+
+    An unjust society was considered to be against the law of Moses. If these kingdoms did not have justice, they were not obedient to Yahweh.
+
+    Translation Issues in This Chapter
+
+    Metaphors
+
+    There are vivid pictures used in this chapter which show how the leaders of the people were treating the Israelites. These situations are absurd unless taken as a metaphor.
+
+@MIC.3.1
+  note: #figs-abstractnouns #translation-note
+    Quote: אֶת־הַ⁠מִּשְׁפָּֽט
+    If your language does not use an abstract noun for the idea of **justice**, you could express the same idea in another way. Alternate translation: [how to act justly]
+  note: #figs-metaphor #translation-note
+    Quote: בֵּ֣ית יִשְׂרָאֵ֑ל
+    Here, **house** means all the people descended from a particular person. It envisions them as if they were one household living together. So **the house of Israel** figuratively means all the people descended from the patriarch Jacob, who was also known as Israel. Alternate translation: [the people of Israel]
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠ל֣וֹא לָ⁠כֶ֔ם לָ⁠דַ֖עַת אֶת־הַ⁠מִּשְׁפָּֽט
+    Micah is using the question form to rebuke the leaders and to assert that they are obligated to know justice. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [It is certainly your responsibility to know justice!]
+  note: #translation-note #writing-quotations
+    Quote: וָ⁠אֹמַ֗ר
+    Micah is using the words **And I said** to introduce a direct quotation of what he said to the leaders. In your translation, use a natural way of introducing direct quotations in your language.
+  note: #figs-metonymy #translation-note
+    Quote: רָאשֵׁ֣י יַעֲקֹ֔ב
+    Here, **heads** represents the leaders of the people and the name **Jacob** the people of Israel who were all descendants of the patriarch Jacob, who was also known as Israel.. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [leaders of the people of Israel]
+
+@MIC.3.2
+  note: #figs-metaphor #translation-note
+    Quote: גֹּזְלֵ֤י עוֹרָ⁠ם֙ מֵֽ⁠עֲלֵי⁠הֶ֔ם וּ⁠שְׁאֵרָ֖⁠ם מֵ⁠עַ֥ל עַצְמוֹתָֽ⁠ם
+    Here Micah is speaking of the way the leaders oppress the people as if the leaders were butchers **tearing their skin from upon them and their flesh from upon their bones**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [brutally oppressing the people, taking everything they have]
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠שְׁאֵרָ֖⁠ם מֵ⁠עַ֥ל עַצְמוֹתָֽ⁠ם
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and tearing their flesh from upon their bones]
+  note: #figs-nominaladj #translation-note
+    Quote: ט֖וֹב וְ⁠אֹ֣הֲבֵי רעה
+    Micah is using the adjectives **good** and **evil** as nouns to mean certain kinds of actions. Your language may use adjectives in the same way. If not, you can translate this adjective with an equivalent phrase. Alternate translation: [doing good things and love doing evil things]
+  note: #translation-note #writing-pronouns
+    Quote: עוֹרָ⁠ם֙ מֵֽ⁠עֲלֵי⁠הֶ֔ם וּ⁠שְׁאֵרָ֖⁠ם מֵ⁠עַ֥ל עַצְמוֹתָֽ⁠ם
+    The pronouns **their** and **them** refer to the victims of the leaders’ oppression. It may be helpful to clarify this for your readers. Alternate translation: [the people’s skin from upon them and the people’s flesh from upon their bones]
+
+@MIC.3.3
+  note: #figs-123person #translation-note
+    Quote: הִפְשִׁ֔יטוּ וְ⁠אֶת־עַצְמֹֽתֵי⁠הֶ֖ם פִּצֵּ֑חוּ וּ⁠פָרְשׂוּ֙
+    Even though Micah is addressing the leaders of Israel directly (see 3:1), here he is speaking of them in the third person as **they**. If it would be helpful in your language, you could translate this in the second person for consistency. Alternate translation: [you have stripped, and their bones you have broken, and you have chopped them up]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠עוֹרָ⁠ם֙ מֵ⁠עֲלֵי⁠הֶ֣ם הִפְשִׁ֔יטוּ וְ⁠אֶת־עַצְמֹֽתֵי⁠הֶ֖ם פִּצֵּ֑חוּ
+    Here Micah is speaking of how the leaders oppress the people as if the leaders had stripped **their skin from upon them** and had broken **their bones**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and they have cruelly oppressed and crushed them]
+  note: #figs-metaphor #translation-note
+    Quote: וַ⁠אֲשֶׁ֣ר אָכְלוּ֮ שְׁאֵ֣ר עַמִּ⁠י֒
+    Here Micah is speaking of the way the leaders exploit the people as if the leaders had **eaten the flesh of my people**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and who have exploited my people]
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠כְ⁠בָשָׂ֖ר בְּ⁠ת֥וֹךְ קַלָּֽחַת
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and as they chopped up the flesh to cook inside a cauldron]
+  note: #figs-simile #translation-note
+    Quote: וּ⁠פָרְשׂוּ֙ כַּ⁠אֲשֶׁ֣ר בַּ⁠סִּ֔יר וּ⁠כְ⁠בָשָׂ֖ר בְּ⁠ת֥וֹךְ קַלָּֽחַת
+    The point of this comparison is that the leaders treat the people as cruelly as a cook treats the meat that he chops up to cook **as what is in the pot** and **as flesh inside a cauldron**. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [and they have chopped them up as cruelly as a cook chops up the meat that goes in the pot and the flesh inside a cauldron]
+
+@MIC.3.4
+  note: #grammar-connect-time-sequential #translation-note
+    Quote: אָ֚ז
+    The word **Then** indicates that these events will take place at a later time, after the wrongdoing described in the previous verses. Your language may have a connecting phrase that you can use to show this. Alternate translation: [At a later time]
+  note: #figs-metonymy #translation-note
+    Quote: וְ⁠יַסְתֵּ֨ר פָּנָ֤י⁠ו מֵ⁠הֶם֙
+    Here, **his face** represents Yahweh’s favorable attention, so that to **hide his face** means to refuse to help. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [And he will refuse to help them]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠יַסְתֵּ֨ר פָּנָ֤י⁠ו מֵ⁠הֶם֙
+    The pronouns **he** and **his** refer to Yahweh, and the pronoun **them** refers to the leaders. It may be helpful to clarify this for your readers. Alternate translation: [And Yahweh will hide his face from those leaders]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: וְ⁠יַסְתֵּ֨ר פָּנָ֤י⁠ו מֵ⁠הֶם֙ בָּ⁠עֵ֣ת הַ⁠הִ֔יא כַּ⁠אֲשֶׁ֥ר הֵרֵ֖עוּ מַעַלְלֵי⁠הֶֽם
+    If it would be more natural in your language, you could reverse the order of these phrases, since the second phrase gives the reason for the result that the first phrase describes. Alternate translation: [Since they have made their deeds evil, he will hide his face from them at that time.]
+  note: #translation-note #writing-pronouns
+    Quote: יִזְעֲק֣וּ
+    The pronoun **they** refers to the leaders whom Micah has just finished addressing. It may be helpful to clarify this for your readers. Alternate translation: [the leaders will cry out]
+
+@MIC.3.5
+  note: #figs-metaphor #translation-note
+    Quote: הַ⁠מַּתְעִ֣ים אֶת־עַמִּ֑⁠י
+    Yahweh is speaking of the prophets leading the people into wrong belief and behavior as if the prophets were **causing** the people **to wander astray** from the right path. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [causing my people to believe and act wrongly]
+  note: #figs-metaphor #translation-note
+    Quote: הַ⁠נֹּשְׁכִ֤ים בְּ⁠שִׁנֵּי⁠הֶם֙ וְ⁠קָרְא֣וּ שָׁל֔וֹם
+    Yahweh is speaking of the practice the prophets had of giving a favorable prophecy to someone in exchange for food or payment as if they were **biting with their teeth**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [when they have been given food to eat, then they call out, ‘Peace!’]
+  note: #figs-explicit #translation-note
+    Quote: וְ⁠קִדְּשׁ֥וּ עָלָ֖י⁠ו מִלְחָמָֽה
+    The implication is that the prophets perform religious ceremonies to declare a holy war against anyone who does not feed them. You could include this information if that would be helpful to your readers. Alternate translation: [they perform ceremonies to declare a holy war against him]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠קִדְּשׁ֥וּ עָלָ֖י⁠ו מִלְחָמָֽה
+    The pronoun **they** refers to the prophets, and the pronoun **him** refers to anyone who does not give the prophets food. It may be helpful to clarify this for your readers. Alternate translation: [the prophets consecrate war against that person]
+  note: #translation-note #writing-quotations
+    Quote: כֹּ֚ה אָמַ֣ר יְהוָ֔ה
+    Micah is using the words **Thus says Yahweh** to indicate that what follows is a direct quotation from Yahweh and comes with Yahweh’s authority. In your translation, use a natural way of indicating direct quotations in your language.
+  note: #figs-abstractnouns #translation-note
+    Quote: שָׁל֔וֹם
+    If your language does not use an abstract noun for the idea of **Peace**, you could express the same idea in another way. Alternate translation: [You will live peacefully and be safe]
+
+@MIC.3.6
+  note: #figs-explicit #translation-note
+    Quote: וְ⁠חָשְׁכָ֥ה לָ⁠כֶ֖ם מִ⁠קְּסֹ֑ם
+    Yahweh assumes that readers will know **divining** refers to the pagan practice these prophets used to predict the future. You could include this information if that would be helpful to your readers. Alternate translation: [and you will lose the ability you claim you have to predict the future]
+  note: #figs-metaphor #translation-note
+    Quote: וּ⁠בָ֤אָה הַ⁠שֶּׁ֨מֶשׁ֙ עַל־הַ⁠נְּבִיאִ֔ים וְ⁠קָדַ֥ר עֲלֵי⁠הֶ֖ם הַ⁠יּֽוֹם
+    Yahweh is speaking of the prophets losing his favor and guidance and the gift of true prophesy as if the **sun will go down on the prophets**, and **the day will become dark over them**, leaving them in darkness. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [And the prophets will lose my guidance and the ability to see my revelation]
+  note: #figs-metaphor #translation-note
+    Quote: לַ֤יְלָה לָ⁠כֶם֙ מֵֽ⁠חָז֔וֹן
+    Here Yahweh is speaking of the prophets losing their ability to receive revelation as if they would become blind, saying it would become **night for you**, a time **without vision**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [you prophets will receive no more visions]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: לָ⁠כֵ֞ן
+    The word **Therefore** indicates that what follows is the sentence for the crime the prophets are being accused of in the previous verse. Use a connector in your language that makes it clear that what follows is a result. Alternate translation: [Because you have done these things]
+  note: #figs-abstractnouns #translation-note
+    Quote: מֵֽ⁠חָז֔וֹן
+    If your language does not use an abstract noun for the idea of **vision**, you could express the same idea in another way. Alternate translation: [without the ability to see visions]
+  note: #figs-123person #translation-note
+    Quote: עַל־הַ⁠נְּבִיאִ֔ים וְ⁠קָדַ֥ר עֲלֵי⁠הֶ֖ם הַ⁠יּֽוֹם
+    Even though Yahweh is addressing the prophets directly, here he is speaking of them in the third person as **the prophets** and **them**. If it would be helpful in your language, you could translate this in a respectful form in the second person. Alternate translation: [on you prophets, and the day will become dark over you]
+
+@MIC.3.7
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠חָֽפְרוּ֙ הַ⁠קֹּ֣סְמִ֔ים
+    The expression **will be disgraced** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [and the diviners will no longer have honor from the people because they are unable to predict the future]
+  note: #translate-symaction #translation-note
+    Quote: וְ⁠עָט֥וּ עַל־שָׂפָ֖ם כֻּלָּ֑⁠ם
+    Covering the upper lip, represented here by **cover over the mustache**, was a symbolic action by which people showed that they were unclean or in mourning. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [And all of them will cover their upper lip to express their sorrow and shame]
+  note: #figs-possession #translation-note
+    Quote: מַעֲנֵ֖ה אֱלֹהִֽים
+    Here Micah is using the possessive form to describe an **answer** that comes from **God**. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [answer from God]
+
+@MIC.3.8
+  note: #figs-possession #translation-note
+    Quote: אֶת־ר֣וּחַ יְהוָ֔ה
+    Here Micah is using the possessive form to describe the **Spirit** that comes from and belongs to **Yahweh**. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [the Spirit that comes from Yahweh]
+  note: #figs-ellipsis #translation-note
+    Quote: אֶת־ר֣וּחַ יְהוָ֔ה
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if that would be clearer in your language. Alternate translation: [I am full of the Spirit of Yahweh]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠אוּלָ֗ם אָנֹכִ֞י מָלֵ֤אתִי
+    Micah is stating the pronoun **I** separately, even though the verb translated as **I am full** already includes this meaning. He is doing that to emphasize how he is different from the other prophets mentioned previously. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [In contrast to them, I am full]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: וְ⁠אוּלָ֗ם אָנֹכִ֞י מָלֵ֤אתִי
+    Micah uses the words **But** and **in contrast** here to indicate a contrast between the false prophets, who will be put to shame, and himself, who is empowered by the Spirit of Yahweh. In your translation, indicate this contrast in a way that is natural in your language. Alternate translation: [I, however, am full of]
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠לְ⁠יִשְׂרָאֵ֖ל חַטָּאתֽ⁠וֹ
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. It may be helpful to repeat some of these words from the previous phrase. Alternate translation: [and to declare to Israel his sin]
+  note: #figs-abstractnouns #translation-note
+    Quote: כֹ֨חַ֙ אֶת־ר֣וּחַ יְהוָ֔ה וּ⁠מִשְׁפָּ֖ט וּ⁠גְבוּרָ֑ה
+    If your language does not use abstract nouns for the ideas of **power**, **justice**, and **might**, you could express the same ideas in other ways. Alternate translation: [what makes me strong, the Spirit of Yahweh, and what makes me just and mighty]
+  note: #figs-parallelism #translation-note
+    Quote: לְ⁠הַגִּ֤יד לְ⁠יַֽעֲקֹב֙ פִּשְׁע֔⁠וֹ וּ⁠לְ⁠יִשְׂרָאֵ֖ל חַטָּאתֽ⁠וֹ
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [to declare to the people of Israel how thy have rebelled by sinning again God]
+  note: #figs-abstractnouns #translation-note
+    Quote: פִּשְׁע֔⁠וֹ וּ⁠לְ⁠יִשְׂרָאֵ֖ל חַטָּאתֽ⁠וֹ
+    If your language does not use abstract nouns for the ideas of **transgression** and **sin**, you could express the same ideas in other ways. Alternate translation: [about how he has rebelled and to Israel about how he has sinned]
+
+@MIC.3.9
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠אֵ֥ת כָּל־הַ⁠יְשָׁרָ֖ה יְעַקֵּֽשׁוּ
+    Here Micah is speaking of what is morally right as if it were **straight**, and of corrupting it as if it were making it **crooked**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [corrupting everything that is right]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִשְׁפָּ֔ט
+    If your language does not use an abstract noun for the idea of **justice**, you could express the same idea in another way. Alternate translation: [what is just]
+  note: #figs-metonymy #translation-note
+    Quote: רָאשֵׁי֙ בֵּ֣ית יַעֲקֹ֔ב וּ⁠קְצִינֵ֖י בֵּ֣ית יִשְׂרָאֵ֑ל
+    See how you translated the very similar phrases in verse1.
+
+@MIC.3.10
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠עַוְלָֽה
+    If your language does not use an abstract noun for the idea of **injustice**, you could express the same idea in another way. Alternate translation: [by doing what is unjust]
+  note: #figs-parallelism #translation-note
+    Quote: בֹּנֶ֥ה צִיּ֖וֹן בְּ⁠דָמִ֑ים וִ⁠ירוּשָׁלִַ֖ם בְּ⁠עַוְלָֽה
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Another approach would be to connect the phrases with a word that shows that the second phrase is repeating the first one, not saying something additional. See how you as a team have decided to translate the parallel phrases in poetry, and follow that approach here and throughout this chapter. Alternate translation: [building Zion with bloodshed, indeed, building Jerusalem with injustice]
+  note: #figs-ellipsis #translation-note
+    Quote: וִ⁠ירוּשָׁלִַ֖ם בְּ⁠עַוְלָֽה
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and building Jerusalem with injustice]
+
+@MIC.3.11
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠ל֤וֹא יְהוָה֙ בְּ⁠קִרְבֵּ֔⁠נוּ
+    The leaders are using the question form to express their confidence that Yahweh is present with them and will protect them. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Surely Yahweh is in our midst!]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠עַל־יְהוָה֙ יִשָּׁעֵ֣נוּ
+    Here Micah is speaking of trusting in Yahweh for support as if the people could physically **lean on Yahweh**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Yet they claim to rely on Yahweh]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠עַל־יְהוָה֙ יִשָּׁעֵ֣נוּ
+    The pronoun **they** refers to the leaders, priests, and prophets of the city. It may be helpful to clarify this for your readers. Alternate translation: [Yet these same leaders, priests, and prophets lean on Yahweh]
+  note: #translation-note #writing-pronouns
+    Quote: רָאשֶׁ֣י⁠הָ
+    The pronoun **Her** refers to the city of Jerusalem. It may be helpful to clarify this for your readers. Alternate translation: [Jerusalem’s heads]
+  note: #figs-metonymy #translation-note
+    Quote: רָאשֶׁ֣י⁠הָ ׀ בְּ⁠שֹׁ֣חַד יִשְׁפֹּ֗טוּ
+    Here, **heads** represents the leaders of the city. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [Her leaders judge for a bribe]
+  note: #figs-123person #translation-note
+    Quote: רָאשֶׁ֣י⁠הָ ׀ בְּ⁠שֹׁ֣חַד יִשְׁפֹּ֗טוּ וְ⁠כֹהֲנֶ֨י⁠הָ֙ בִּ⁠מְחִ֣יר יוֹר֔וּ וּ⁠נְבִיאֶ֖י⁠הָ בְּ⁠כֶ֣סֶף יִקְסֹ֑מוּ וְ⁠עַל־יְהוָה֙ יִשָּׁעֵ֣נוּ
+    Even though Micah has been addressing the various leaders of Jerusalem directly, here he is speaking of them in the third person. If it would be helpful in your language, you could translate this in the second person for consistency. Alternate translation: [You leaders judge for a bribe, and you priests teach for a price, and you prophets divine for silver. Yet you lean on Yahweh]
+
+@MIC.3.12
+  note: #translation-note #writing-pronouns
+    Quote: בִּ⁠גְלַלְ⁠כֶ֔ם
+    The pronoun **you** refers to the leaders, priests, and prophets of the city. It may be helpful to clarify this for your readers. Alternate translation: [because of you leaders, priests, and prophets]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠הַ֥ר הַ⁠בַּ֖יִת
+    Here Micah is speaking of the temple as if it were a **house**, since it was the place where Yahweh was present among his people. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and the temple mountain]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠הַ֥ר הַ⁠בַּ֖יִת לְ⁠בָמ֥וֹת יָֽעַר
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and the mountain of the house will become as high places of a forest]
+  note: #figs-possession #translation-note
+    Quote: לְ⁠בָמ֥וֹת יָֽעַר
+    Here Micah is using the possessive form to describe **high places** that are characterized by being overgrown like a **forest**. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [as high places overgrown with forest]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: לָ⁠כֵן֙ בִּ⁠גְלַלְ⁠כֶ֔ם
+    The word **Therefore** indicates that what follows is the sentence for the crime the leaders are being accused of in the previous verses. Use a connector in your language that makes it clear that what follows is a result. Alternate translation: [Because you have done these things]
+  note: #figs-activepassive #translation-note
+    Quote: צִיּ֖וֹן שָׂדֶ֣ה תֵֽחָרֵ֑שׁ
+    The expression **will be plowed** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. If you must state who does the action, it is the enemies of Zion who will plow it. Alternate translation: [your enemies will plow Zion like a field]
+  note: #figs-simile #translation-note
+    Quote: צִיּ֖וֹן שָׂדֶ֣ה תֵֽחָרֵ֑שׁ
+    The point of this comparison is that Zion, or Jerusalem will be so completely destroyed that the ground where the city stood will be **plowed** like an open **field**. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Zion will be so completely leveled that it will be like a plowed field]
+  note: #translation-note
+    Quote: צִיּ֖וֹן שָׂדֶ֣ה תֵֽחָרֵ֑שׁ וִ⁠ירוּשָׁלִַ֨ם֙ עִיִּ֣ין תִּֽהְיֶ֔ה וְ⁠הַ֥ר הַ⁠בַּ֖יִת לְ⁠בָמ֥וֹת יָֽעַר
+    See how you translated these phrases quoted in [[JER.26.18]].
+
+@MIC.4
+  note: #chapter-intro #translation-note
+    Micah 4 Chapter Introduction
+
+    Structure and Formatting
+
+    Yahweh promises the future glory and restoration of his people.
+
+    1. Yahweh establishes his kingdom among the nations (1–5)
+    2. Yahweh gathers and restores his people (6–8)
+    3. Yahweh delivers Zion through present suffering (9–13)
+
+    Religious and Cultural Concepts in This Chapter
+
+    The remnant
+
+    Micah speaks about a future hope and a remnant who will return to their homeland. Verses 1–8 are a vision of the future when God will restore Israel to its former glory. These verses will give hope to those about to be removed from their homeland.
+
+    Translation Issues in This Chapter
+
+    Similar passage
+
+    Notice that [[MIC.4.1-3]] is very similar to [[ISA.2.2-4]]. You may want to translate many of these phrases in a similar way.
+
+    Daughter Zion
+
+    Yahweh is addressing the people of Jerusalem as “daughter Zion” whom he is personifying as a woman—crying out, in labor, then threshing her enemies.
+
+@MIC.4.1
+  note: #figs-metaphor #translation-note
+    Quote: בְּ⁠רֹ֣אשׁ הֶ⁠הָרִ֔ים
+    Micah is speaking of the mountain where his temple stands as if it were **the head of the mountains**. He means that Yahweh will exalt it above all the others so that it becomes the most important one. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [as the most prominent and important of the mountains]
+  note: #figs-metaphor #translation-note
+    Quote: הַ֣ר בֵּית־יְהוָ֤ה
+    Here Micah is speaking of the temple as if it were a **house**, since it was the place where Yahweh was present among his people. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the mountain on which the temple of Yahweh stands]
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠נִשָּׂ֥א ה֖וּא
+    The expression **will be lifted** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. If you need to say who does the action, the context indicates that it is Yahweh. Alternate translation: [And Yahweh will lift it]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠נָהֲר֥וּ עָלָ֖י⁠ו עַמִּֽים
+    Micah is speaking of the peoples as if they were water that could **stream** to the mountain. He means that they will come to it together in great numbers, like a river flowing. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and peoples will come to it together in great numbers]
+  note: #figs-activepassive #translation-note
+    Quote: יִ֠הְיֶה הַ֣ר בֵּית־יְהוָ֤ה נָכוֹן֙
+    The expression **will be established** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. If you need to say who does the action, the context indicates that it is Yahweh. Alternate translation: [Yahweh will establish the mountain of his house]
+  note: #figs-parallelism #translation-note
+    Quote: יִ֠הְיֶה הַ֣ר בֵּית־יְהוָ֤ה נָכוֹן֙ בְּ⁠רֹ֣אשׁ הֶ⁠הָרִ֔ים וְ⁠נִשָּׂ֥א ה֖וּא מִ⁠גְּבָע֑וֹת
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [Yahweh will make the mountain where his temple stands become more important than all the other hills and mountains]
+
+@MIC.4.2
+  note: #figs-possession #translation-note
+    Quote: אֱלֹהֵ֣י יַעֲקֹ֔ב
+    Micah is not using the possessive form **the God of Jacob** to indicate that Jacob possesses or controls God. Rather he is using these words to indicate that God is the one whom Jacob worshiped as modeled in the UST.
+  note: #figs-metaphor #translation-note
+    Quote: בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב
+    Here Micah is speaking of the temple as if it were a **house**, since it was the place where Yahweh was present among his people. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the temple of the God of Jacob]
+  note: #figs-explicit #translation-note
+    Quote: הַר־יְהוָ֗ה
+    By **the mountain of Yahweh**, the speakers are referring to Mount Zion in Jerusalem, where the temple of Yahweh was located. You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [Mount Zion]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠יוֹרֵ֨⁠נוּ֙ מִ⁠דְּרָכָ֔י⁠ו וְ⁠נֵלְכָ֖ה בְּ⁠אֹֽרְחֹתָ֑י⁠ו
+    Micah is speaking of how Yahweh wants people to live as if it were **his ways** and **his paths** that they could walk along. He means that to walk in Yahweh’s paths is to live in the way that he directs. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [so that he will teach us what he requires, and so that we may live as he directs]
+  note: #figs-metonymy #translation-note
+    Quote: וּ⁠דְבַר־יְהוָ֖ה
+    Micah using the term **the word of Yahweh** to represent what Yahweh said by using words. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [and what Yahweh has spoken will go out]
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠דְבַר־יְהוָ֖ה מִ⁠ירוּשָׁלִָֽם
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and the word of Yahweh will go out from Jerusalem]
+  note: #figs-parallelism #translation-note
+    Quote: כִּ֤י מִ⁠צִּיּוֹן֙ תֵּצֵ֣א תוֹרָ֔ה וּ⁠דְבַר־יְהוָ֖ה מִ⁠ירוּשָׁלִָֽם
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [For the word of Yahweh will surely go out from Jerusalem]
+
+@MIC.4.3
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠כִתְּת֨וּ
+    The pronoun **they** refers to the many peoples whom Yahweh will judge. It may be helpful to clarify this for your readers. Alternate translation: [And these many peoples will beat]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠שָׁפַ֗ט
+    The pronoun **he** refers to Yahweh. It may be helpful to clarify this for your readers. Alternate translation: [And Yahweh will judge]
+  note: #figs-metonymy #translation-note
+    Quote: חַרְבֹתֵי⁠הֶ֜ם לְ⁠אִתִּ֗ים וַ⁠חֲנִיתֹֽתֵי⁠הֶם֙ לְ⁠מַזְמֵר֔וֹת לֹֽא־יִשְׂא֞וּ גּ֤וֹי אֶל־גּוֹי֙ חֶ֔רֶב
+    Here, **sword** and **spears** represent warfare and armed conflict. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [their weapons of war into farming tools. Nation will not make war against nation]
+
+@MIC.4.4
+  note: #figs-metonymy #translation-note
+    Quote: וְ⁠יָשְׁב֗וּ אִ֣ישׁ תַּ֧חַת גַּפְנ֛⁠וֹ וְ⁠תַ֥חַת תְּאֵנָת֖⁠וֹ וְ⁠אֵ֣ין מַחֲרִ֑יד
+    Here, **under his vine and under his fig tree** represents living peacefully and safely on their own land. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [And they will dwell, each person safely and prosperously on his own land, undisturbed by anyone]
+  note: #figs-synecdoche #translation-note
+    Quote: פִ֛י יְהוָ֥ה צְבָא֖וֹת דִּבֵּֽר
+    Micah is using **the mouth of Yahweh** to represent Yahweh himself in the act of speaking. If it would be helpful in your language, you could use an equivalent expression from your culture or state the meaning plainly. Alternate translation: [Yahweh of Armies himself has spoken]
+
+@MIC.4.5
+  note: #figs-metonymy #translation-note
+    Quote: בְּ⁠שֵׁ֣ם אֱלֹהָ֑י⁠ו
+    Here, **name** represents the authority and character of a god. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [under the authority of his god]
+  note: #translation-note #writing-pronouns
+    Quote: וַ⁠אֲנַ֗חְנוּ נֵלֵ֛ךְ
+    Micah is stating the pronoun **we** separately, even though the verb translated as **we will walk** already includes this meaning. He is doing that to emphasize the contrast between what the other nations do and what he and his people will do. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [However, my people and I will walk]
+  note: #figs-possession #translation-note
+    Quote: יְהוָ֥ה אֱלֹהֵ֖י⁠נוּ
+    Micah is not using this possessive form **our God** to indicate that the Israelites possess or control Yahweh. Rather, they are using these words to indicate that Yahweh is the God whom the Israelites worship, including himself. Alternate translation: [Yahweh, the God whom we worship]
+  note: #figs-metaphor #translation-note
+    Quote: כִּ֚י כָּל־הָ֣⁠עַמִּ֔ים יֵלְכ֕וּ אִ֖ישׁ בְּ⁠שֵׁ֣ם אֱלֹהָ֑י⁠ו
+    Here, the word **walk** is used to describe a habitual lifestyle. In this context, to **walk … in the name of his god** describes the people worshiping and obeying their own false gods. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [For all the peoples follow after their own gods] or [For all the peoples serve their own gods]
+  note: #figs-metaphor #translation-note
+    Quote: נֵלֵ֛ךְ בְּ⁠שֵׁם־יְהוָ֥ה אֱלֹהֵ֖י⁠נוּ
+    Again, the word **walk** is used to describe a habitual lifestyle. In contrast to the first phrase in this verse, to **we will walk in the name of Yahweh** describes the Israelites worshiping and obeying the true God, Yahweh. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [we will live in the manner that Yahweh our God wants]
+
+@MIC.4.6
+  note: #figs-metaphor #translation-note
+    Quote: אֹֽסְפָה֙ הַ⁠צֹּ֣לֵעָ֔ה וְ⁠הַ⁠נִּדָּחָ֖ה אֲקַבֵּ֑צָה
+    Yahweh is speaking of the people of Israel as if they were a flock of sheep, some of them **lame** and some of them **outcast**, whom he gathers together. He is portraying himself as a shepherd who cares for his scattered and suffering people. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [I shall bring together my people who are weak and bring back those who were driven away]
+  note: #figs-nominaladj #translation-note
+    Quote: אֹֽסְפָה֙ הַ⁠צֹּ֣לֵעָ֔ה וְ⁠הַ⁠נִּדָּחָ֖ה אֲקַבֵּ֑צָה
+    Yahweh is using the adjectives **the lame** and **the outcast** as nouns to mean certain kinds of people. Your language may use adjectives in the same way. If not, you can translate these adjectives with an equivalent phrase. Alternate translation: [I shall assemble those who are lame, and gather those who were outcast]
+  note: #figs-nominaladj #translation-note
+    Quote: הַ⁠צֹּ֣לֵעָ֔ה וְ⁠הַ⁠נִּדָּחָ֖ה אֲקַבֵּ֑צָה
+    Yahweh is using the adjectives **the lame** and **the outcast** as nouns to mean certain kinds of people. Your language may use adjectives in the same way. If not, you can translate these adjectives with an equivalent phrase. Alternate translation: [the people who are lame and gather the people who have been cast out]
+  note: #figs-explicit #translation-note
+    Quote: וַ⁠אֲשֶׁ֖ר הֲרֵעֹֽתִי
+    Micah assumes that readers will know that **those whom I have afflicted** would refer to those who survived the previous judgment he predicted Yahweh would bring in the earlier portions. You could say that explicitly if that would be helpful to your readers. Alternate translation: [in fact, I will gather all those who survive my discipline]
+  note: #figs-ellipsis #translation-note
+    Quote: וַ⁠אֲשֶׁ֖ר הֲרֵעֹֽתִי
+    Yahweh is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and I will gather those whom I have afflicted]
+
+@MIC.4.7
+  note: #figs-123person #translation-note
+    Quote: יְהוָ֤ה
+    Yahweh is speaking of himself in the third person as **Yahweh**. If it would be helpful in your language, you could translate this in the first person as modeled in the UST.
+  note: #figs-explicit #translation-note
+    Quote: לִ⁠שְׁאֵרִ֔ית
+    By **remnant**, Yahweh means those few people who he will allow to survive his discipline when he judges the sins of his people. You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [into a people who will survive]
+
+@MIC.4.8
+  note: #figs-idiom #translation-note
+    Quote: בַּת־צִיּ֖וֹן
+    Yahweh is using **daughter Zion** as a common expression of the culture to mean “the people of Jerusalem.” He refers to Jerusalem in the same way at the end of this verse. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [the people of Jerusalem]
+  note: #figs-abstractnouns #translation-note
+    Quote: הַ⁠מֶּמְשָׁלָה֙ הָ⁠רִ֣אשֹׁנָ֔ה
+    If your language does not use an abstract noun for the idea of **dominion**, you could express the same idea in another way. Alternate translation: [the right to rule as before]
+  note: #figs-metaphor #translation-note
+    Quote: מִגְדַּל־עֵ֗דֶר
+    Yahweh is speaking of Jerusalem as if it were a **watchtower** from which a shepherd watches over his flock. He means that the city has the role of protecting and overseeing the people of God. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [protector of my people]
+  note: #figs-parallelism #translation-note
+    Quote: עָדֶ֣י⁠ךָ תֵּאתֶ֑ה וּ⁠בָאָ֗ה הַ⁠מֶּמְשָׁלָה֙ הָ⁠רִ֣אשֹׁנָ֔ה
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way as in the UST. Another approach would be to connect the phrases with a word other than **and** in order to show that the second phrase is repeating the first one, not saying something additional. Alternate translation: [your former dominion will come, indeed to you it will arrive]
+
+@MIC.4.9
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠מֶ֣לֶךְ אֵֽין־בָּ֗⁠ךְ אִֽם־יוֹעֲצֵ⁠ךְ֙ אָבָ֔ד כִּֽי־הֶחֱזִיקֵ֥⁠ךְ חִ֖יל כַּ⁠יּוֹלֵדָֽה
+    Micah is using the question form to prompt the people to recognize that they still have a king and a counselor to guide them and thus should not be crying out. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Since you have a king among you, and your counselor has not perished, you do not need to cry out like you are in as much pain as a woman giving birth.]
+  note: #figs-simile #translation-note
+    Quote: הֶחֱזִיקֵ֥⁠ךְ חִ֖יל כַּ⁠יּוֹלֵדָֽה
+    The point of this comparison is that just as **a woman giving birth** suffers severe pain, so the people of Jerusalem will experience the same intense anguish. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [pain grips you as severely as the pain of a woman in labor]
+  note: #figs-abstractnouns #translation-note
+    Quote: חִ֖יל
+    If your language does not use an abstract noun for the idea of **pain**, you could express the same idea in another way. Alternate translation: [painful spasms]
+  note: #figs-rquestion #translation-note
+    Quote: לָ֥⁠מָּה תָרִ֖יעִי רֵ֑עַ
+    Micah is using the question form to challenge the people of Jerusalem about their loud crying. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [you are shouting loudly!]
+  note: #figs-reduplication #translation-note
+    Quote: תָרִ֖יעִי רֵ֑עַ
+    Micah is repeating forms of the verb **shout** in order to intensify his expression of the idea that it conveys. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the intensification. Alternate translation: [are you crying out so loudly]
+
+@MIC.4.10
+  note: #figs-simile #translation-note
+    Quote: ח֧וּלִי וָ⁠גֹ֛חִי בַּת־צִיּ֖וֹן כַּ⁠יּֽוֹלֵדָ֑ה
+    The point of this comparison is that just as **a woman giving birth** cries out and writhes in labor, so the people of Jerusalem will agonize in their distress. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Writhe in pain and cry out, people of Jerusalem, with the same intense anguish that a woman experiences when she is giving birth]
+  note: #figs-123person #translation-note
+    Quote: יְהוָ֔ה
+    Yahweh is speaking of himself in the third person as **Yahweh**. If it would be helpful in your language, you could translate this in the first person. Alternate translation: [I, Yahweh]
+  note: #figs-metonymy #translation-note
+    Quote: מִ⁠כַּ֖ף אֹיְבָֽיִ⁠ךְ
+    Here, **the hand** of their enemies represents their power and control. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [from the power of your enemies]
+  note: #figs-activepassive #translation-note
+    Quote: תִּנָּצֵ֔לִי
+    The expression **you will be rescued** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. If you need to say who does the action, the context indicates that it is Yahweh. Alternate translation: [Yahweh will be the one who rescues you]
+
+@MIC.4.11
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠תַ֥חַז בְּ⁠צִיּ֖וֹן עֵינֵֽי⁠נוּ
+    The nations are using the expression **our eyes gaze** as a common expression of the culture to mean “we will gloat over.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [and we want to look with satisfaction on Zion’s downfall]
+  note: #figs-activepassive #translation-note
+    Quote: נֶאֶסְפ֥וּ עָלַ֖יִ⁠ךְ גּוֹיִ֣ם רַבִּ֑ים
+    The expression **are assembled** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [many nations have gathered together against you]
+  note: #figs-imperative3p #translation-note
+    Quote: תֶּחֱנָ֔ף וְ⁠תַ֥חַז & עֵינֵֽי⁠נוּ
+    The people of the other nations are saying what they want to happen to Jerusalem. See the discussion in the introduction to this book about “let” and “may” and follow the decision of your team of how a speakers will express in this context what they want to happen. Alternate translation: [We want her to be defiled and we want our eyes to gaze]
+
+@MIC.4.12
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠הֵ֗מָּה לֹ֤א יָֽדְעוּ֙
+    Yahweh is stating the pronoun **they** separately, even though the verb translated as **they do not know** already includes this meaning. He is doing that to emphasize how ignorant the people of the other nations are of his thoughts. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [But of course, they do not know]
+  note: #figs-abstractnouns #translation-note
+    Quote: מַחְשְׁב֣וֹת יְהוָ֔ה
+    If your language does not use an abstract noun for the idea of **thoughts**, you could express the same idea in another way. Alternate translation: [what Yahweh intends]
+  note: #figs-123person #translation-note
+    Quote: מַחְשְׁב֣וֹת יְהוָ֔ה וְ⁠לֹ֥א הֵבִ֖ינוּ עֲצָת֑⁠וֹ כִּ֥י קִבְּצָ֖⁠ם
+    Yahweh is speaking of himself in the third person as **Yahweh**, **his**, and **he**. If it would be helpful in your language, you could translate this in the first person here and throughout this verse. Alternate translation: [my thoughts and they do not understand my plan, for I have gather them]
+  note: #figs-simile #translation-note
+    Quote: קִבְּצָ֖⁠ם כֶּ⁠עָמִ֥יר גֹּֽרְנָ⁠ה
+    The point of this comparison is that just as **bundles of grain** are gathered to the threshing floor to be crushed, so Yahweh has gathered the nations together for judgment. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [he has gathered them together so that he can destroy them, just as a farmer gathers bundles of grain to the threshing floor to be crushed]
+
+@MIC.4.13
+  note: #figs-abstractnouns #translation-note
+    Quote: בִּצְעָ֔⁠ם וְ⁠חֵילָ֖⁠ם
+    If your language does not use abstract nouns for the ideas of **plunder** and **wealth**, you could express the same ideas in another way. Alternate translation: [what they have seized and what they own]
+  note: #figs-explicit #translation-note
+    Quote: וְ⁠הַחֲרַמְתִּ֤י לַֽ⁠יהוָה֙ בִּצְעָ֔⁠ם וְ⁠חֵילָ֖⁠ם
+    By **devote**, Yahweh means something that is irrevocably dedicated to him so that it cannot be taken back or used for any other purpose. You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [and permanently dedicate to Yahweh their plunder and their wealth]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠חֵילָ֖⁠ם לַ⁠אֲד֥וֹן כָּל־הָ⁠אָֽרֶץ
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and devote their wealth to the Lord of all of the earth]
+  note: #figs-metaphor #translation-note
+    Quote: וּ⁠פַרְסֹתַ֨יִ⁠ךְ֙ אָשִׂ֣ים נְחוּשָׁ֔ה
+    Yahweh continues to speak of Zion as if it were a powerful threshing ox whose **hooves** he would make of **bronze**. He means that he will make Zion strong enough to trample and crush her enemies. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and I will make you strong enough to trample your enemies]
+  note: #figs-123person #translation-note
+    Quote: לַֽ⁠יהוָה֙
+    Yahweh is speaking of himself in the third person as **to Yahweh**. If it would be helpful in your language, you could translate this in the first person as in the UST.
+  note: #figs-metaphor #translation-note
+    Quote: ק֧וּמִי וָ⁠ד֣וֹשִׁי בַת־צִיּ֗וֹן
+    Yahweh is speaking of the people of Jerusalem, or **daughter Zion,** defeating her enemies as if she were an ox that could **thresh** grain. He means that Jerusalem will crush the nations as an ox crushes grain on the threshing floor. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Arise and crush your enemies, people of Jerusalem]
+  note: #figs-metaphor #translation-note
+    Quote: קַרְנֵ֞⁠ךְ אָשִׂ֤ים בַּרְזֶל֙
+    Yahweh is speaking of the strength he will give Zion as if it were a **horn** made of **iron**. An animal’s horn represents power, and iron represents strength that cannot be broken. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [I will make you unbreakably strong]
+  note: #figs-parallelism #translation-note
+    Quote: קַרְנֵ֞⁠ךְ אָשִׂ֤ים בַּרְזֶל֙ וּ⁠פַרְסֹתַ֨יִ⁠ךְ֙ אָשִׂ֣ים נְחוּשָׁ֔ה
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way as in the UST. Another approach would be to connect the phrases with a word other than **and** in order to show that the second phrase is repeating the first one, not saying something additional. Alternate translation: [I will make your horn iron, indeed I will make your hooves bronze]
+
+@MIC.5
+  note: #chapter-intro #translation-note
+    Micah 5 Chapter Introduction
+
+    Structure and Formatting
+
+    Yahweh promises a ruler who will shepherd and deliver his people.
+
+    1. Yahweh raises up a ruler from Bethlehem (1–6)
+    2. Yahweh preserves his people among the nations (7–9)
+    3. Yahweh removes all sources of false security and idolatry (10–15)
+
+    Religious and Cultural Concepts in This Chapter
+
+    Messiah
+
+    This chapter contains a prophecy explaining that the Messiah was to be born in Bethlehem. This prophecy is fulfilled by Jesus’s birth and referenced in the New Testament in each of the gospel accounts of that event.
+
+    Translation Issues in This Chapter
+
+    Change in Personal Pronouns
+
+    Extra care must be taken in translating pronouns in this chapter. Sometimes “I” is a reference to the author and other times it is a reference to Yahweh. There is also a noticeable shift where the author stops speaking about the people as “you” and begins speaking about them as “we” or “us.”
+
+@MIC.5.1
+  note: #translation-note
+    Quote: בַת־גְּד֔וּד
+    Micah is speaking of the surviving remnant of the people of Jerusalem (whom he previously called “daughter Zion”) as if they were a **daughter troop**. Your language may have a comparable expression that you can use in your translation, or you could state the meaning plainly as modeled in the UST.
+  note: #figs-idiom #translation-note
+    Quote: בַּ⁠שֵּׁ֨בֶט֙ יַכּ֣וּ עַֽל־הַ⁠לְּחִ֔י
+    Micah is using **with the rod they strike on the cheek** as a common expression of the culture to mean “they insult and humiliate him.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [they utterly humiliate]
+  note: #translation-note #writing-pronouns
+    Quote: מָצ֖וֹר שָׂ֣ם עָלֵ֑י⁠נוּ
+    The pronoun **He** refers to the enemy who is attacking Jerusalem. It may be helpful to clarify this for your readers. Alternate translation: [Our enemy has laid siege against us]
+  note: #figs-exclusive #translation-note
+    Quote: עָלֵ֑י⁠נוּ
+    By **us**, Micah means himself and the people of Jerusalem to whom he is speaking, so use the inclusive form of that word in your translation if your language marks that distinction.
+
+@MIC.5.2
+  note: #translate-names #translation-note
+    Quote: בֵּֽית־לֶ֣חֶם אֶפְרָ֗תָה
+    **Bethlehem Ephrathah** is the name of a town located in a region of Judah (see it referenced in [[MAT.2.6]]). **Ephrathah** distinguished it from another town called “Bethlehem” in the region of Zebulun. It is also called “the city of David” in [[LUK.2.4]], since it was where David, king of Israel, was born.
+  note: #figs-idiom #translation-note
+    Quote: וּ⁠מוֹצָאֹתָ֥י⁠ו מִ⁠קֶּ֖דֶם
+    Micah is using **his goings out** as a common expression of the culture to mean “his origin.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [and his origin is from ancient times]
+  note: #translation-note #writing-pronouns
+    Quote: מִמְּ⁠ךָ֙ לִ֣⁠י יֵצֵ֔א
+    The pronoun **me** refers to Yahweh, who is speaking these words through Micah. It may be helpful to clarify this for your readers. Alternate translation: [from you will come out for Yahweh]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִ⁠ימֵ֥י עוֹלָֽם
+    If your language does not use an abstract noun for the idea of **eternity**, you could express the same idea in another way. Alternate translation: [from the days before time began]
+
+@MIC.5.3
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠יֶ֣תֶר אֶחָ֔י⁠ו
+    Micah is speaking of the fellow Israelites of this ruler as if they were his **brothers**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and the remainder of his fellow Israelites]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠יֶ֣תֶר אֶחָ֔י⁠ו
+    The pronoun **his** refers to the ruler whom Yahweh has promised. It may be helpful to clarify this for your readers. Alternate translation: [and the remainder of that ruler’s brothers]
+  note: #translation-note #writing-pronouns
+    Quote: יִתְּנֵ֔⁠ם
+    The pronoun **he** refers to Yahweh, and the pronoun **them** refers to the people of Israel. It may be helpful to clarify this for your readers. Alternate translation: [Yahweh will give the people of Israel up]
+  note: #translation-note
+    Quote: עַד־עֵ֥ת יוֹלֵדָ֖ה יָלָ֑דָה
+    This prophecy appears to have two fulfillments. The first fulfillment would be when God brings the people of Israel back to their land. In this case, **the bearing one** would refer to “daughter Zion” [[MIC.4.10]], who stands for the faithful remnant of Israel. She **gives birth** to the restored nation of Israel. The second and greater fulfillment is when the mother of the Messiah gives birth to him who is able to create the new, fully restored people of God, bringing together the remnant of Israel and all of **his brothers** redeemed from the rest of mankind. If possible, translate this in a way that can apply to both fulfillments.
+
+@MIC.5.4
+  note: #figs-metonymy #translation-note
+    Quote: בִּ⁠גְא֕וֹן שֵׁ֖ם יְהוָ֣ה אֱלֹהָ֑י⁠ו
+    Here, **the name of Yahweh** represents Yahweh himself and his authority. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [in the majestic authority of Yahweh his God]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠יָשָׁ֕בוּ
+    The pronoun **they** refers to the people of Israel, whom this ruler will shepherd. It may be helpful to clarify this for your readers. Alternate translation: [And the people of Israel will live securely]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠עָמַ֗ד
+    The pronoun **he** refers to the ruler that Yahweh promised to raise up from Bethlehem, whom Micah described in the previous verses. It may be helpful to clarify this for your readers. Alternate translation: [And the ruler will stand]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠עָמַ֗ד וְ⁠רָעָה֙
+    Micah is speaking of this ruler as if he would **shepherd** as one who cares for a flock of sheep. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [And he will take his stand and lead and provide for his people]
+
+@MIC.5.5
+  note: #figs-exclusive #translation-note
+    Quote: בְ⁠אַרְצֵ֗⁠נוּ וְ⁠כִ֤י יִדְרֹךְ֙ בְּ⁠אַרְמְנֹתֵ֔י⁠נוּ
+    By **our** and **we**, Micah means himself and the people of Israel to whom he is speaking, so use the inclusive form of that word in your translation if your language marks that distinction.
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠הָיָ֥ה זֶ֖ה שָׁל֑וֹם
+    Micah is speaking of this ruler bringing peace as if he were **peace** itself. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [And this one will bring peace to his people]
+  note: #figs-metaphor #translation-note
+    Quote: וַ⁠הֲקֵמֹ֤נוּ עָלָי⁠ו֙
+    Micah is speaking of the people choosing leaders as if they would **raise up** these leaders to a high place. If it would be clearer in your language, you could state the meaning plainly. Alternate translation: [then we will choose to fight against them]
+  note: #translation-note #writing-pronouns
+    Quote: יָב֣וֹא
+    The personal pronouns **he** and **him** throughout this verse refer to Assyria, which stands for the Assyrian army. It may be helpful to clarify this for your readers. Alternate translation: [Assyria—when the Assyrian army comes into our land]
+  note: #figs-idiom #translation-note
+    Quote: שִׁבְעָ֣ה רֹעִ֔ים וּ⁠שְׁמֹנָ֖ה נְסִיכֵ֥י אָדָֽם
+    Micah is using **seven shepherds** and **eight princes of man** as a common expression of the culture to mean “as many leaders as will be needed.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [as many leaders as will be needed]
+
+@MIC.5.6
+  note: #translate-alternativereadings #translation-note
+    Quote: בִּ⁠פְתָחֶ֑י⁠הָ
+    The phrase **in its entrances** is a translation of the standard written Hebrew text. This reading, however, does not seem to make sense. Scholars have proposed that the original reading was a very similar word meaning “drawn sword,” which is represented in some ancient translations. You may want to follow this reading, or you may want to follow the major translation in your area. Alternate translation: [with a drawn sword]
+  note: #translate-names #translation-note
+    Quote: וְ⁠אֶת־אֶ֥רֶץ נִמְרֹ֖ד
+    Here, **the land of Nimrod** represents the territory that the ancient ruler Nimrod founded, that is, Assyria. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [which is the land that Nimrod founded,]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠אֶת־אֶ֥רֶץ נִמְרֹ֖ד בִּ⁠פְתָחֶ֑י⁠הָ
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and they will shepherd the land of Nimrod in its entrances]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠הִצִּיל֙ מֵֽ⁠אַשּׁ֔וּר
+    The pronoun **he** refers to the ruler whom Yahweh has promised. It may be helpful to clarify this for your readers. Alternate translation: [And the promised ruler will rescue us from Assyria]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠רָע֞וּ
+    The pronoun **they** refers to the leaders mentioned in the previous verse who will fight against Assyria. It may be helpful to clarify this for your readers. Alternate translation: [And these leaders will shepherd]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠רָע֞וּ אֶת־אֶ֤רֶץ אַשּׁוּר֙ בַּ⁠חֶ֔רֶב
+    Micah is speaking of these leaders ruling with military power as if they would **shepherd** them like a herd of sheep but in this context of the Assyrians, it would be **with a sword**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [And they will rule the land of Assyria with military power]
+
+@MIC.5.7
+  note: #translation-note #writing-pronouns
+    Quote: אֲשֶׁ֤ר לֹֽא־יְקַוֶּה֙ לְ⁠אִ֔ישׁ
+    The pronoun **that** refers to the **dew** and the **showers**, which come from Yahweh rather than from any human effort. It may be helpful to clarify this for your readers. Alternate translation: [moisture that does not wait for a man]
+  note: #figs-parallelism #translation-note
+    Quote: אֲשֶׁ֤ר לֹֽא־יְקַוֶּה֙ לְ⁠אִ֔ישׁ וְ⁠לֹ֥א יְיַחֵ֖ל לִ⁠בְנֵ֥י אָדָֽם
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [that does depend completely on Yahweh and not on people at all]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠טַל֙ מֵ⁠אֵ֣ת יְהוָ֔ה כִּ⁠רְבִיבִ֖ים עֲלֵי־עֵ֑שֶׂב
+    The point of this comparison is that just as **dew** and **showers** come from Yahweh and refresh the grass, so the survivors of Israel will be a blessing to the many peoples among whom they live. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [a blessing to them, like refreshing dew that comes from Yahweh, like showers on the grass]
+  note: #figs-genericnoun #translation-note
+    Quote: לֹֽא־יְקַוֶּה֙ לְ⁠אִ֔ישׁ וְ⁠לֹ֥א יְיַחֵ֖ל לִ⁠בְנֵ֥י אָדָֽם
+    Here, **a man** and **the sons of man** represent people in general, not specific individuals. If it would be helpful to your readers, you could use expressions that would be more natural in your language. Alternate translation: [does not wait for anyone and does not hope for any human being]
+  note: #figs-metonymy #translation-note
+    Quote: שְׁאֵרִ֣ית יַעֲקֹ֗ב
+    Here, **Jacob** represents the descendants of Jacob, that is, the people of Israel. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [the remnant of the people of Israel]
+  note: #figs-abstractnouns #translation-note
+    Quote: שְׁאֵרִ֣ית יַעֲקֹ֗ב
+    If your language does not use an abstract noun for the idea of **remnant**, you could express the same idea in another way. Alternate translation: [those of Jacob who remain]
+
+@MIC.5.8
+  note: #figs-doublet #translation-note
+    Quote: וְ⁠רָמַ֥ס וְ⁠טָרַ֖ף
+    The terms **tramples** and **tears** mean similar things. Micah is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [tears to pieces]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠אַרְיֵה֙ בְּ⁠בַהֲמ֣וֹת יַ֔עַר כִּ⁠כְפִ֖יר בְּ⁠עֶדְרֵי צֹ֑אן
+    The point of this comparison is that just as **a lion** is stronger than the other animals and **a young lion** can attack a flock of sheep without being stopped, so the survivors of Israel will be stronger than the peoples among whom they live. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [as strong as a lion among the animals of the forest, as unstoppable as a young lion among the flocks of sheep]
+  note: #figs-metonymy #translation-note
+    Quote: שְׁאֵרִ֨ית יַעֲקֹ֜ב
+    See how you translated **Jacob** in [[MIC.5.7]].
+  note: #figs-abstractnouns #translation-note
+    Quote: שְׁאֵרִ֨ית יַעֲקֹ֜ב
+    See how you translated the abstract noun **remnant** in [[MIC.5.7]].
+
+@MIC.5.9
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠כָל־אֹיְבֶ֖י⁠ךָ יִכָּרֵֽתוּ
+    Micah is using **be cut off** as a common expression of the culture to mean “be destroyed.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [and may all of your enemies be destroyed]
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠כָל־אֹיְבֶ֖י⁠ךָ יִכָּרֵֽתוּ
+    The expression **be cut off** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [and may you cut off all of your enemies]
+  note: #figs-metonymy #translation-note
+    Quote: תָּרֹ֥ם יָדְ⁠ךָ֖ עַל־צָרֶ֑י⁠ךָ
+    Here, **your hand** represents Yahweh’s power. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [May you triumph by your power over your adversaries]
+  note: #figs-imperative3p #translation-note
+    Quote: תָּרֹ֥ם יָדְ⁠ךָ֖ עַל־צָרֶ֑י⁠ךָ וְ⁠כָל־אֹיְבֶ֖י⁠ךָ יִכָּרֵֽתוּ
+    Micah is saying what he wants Yahweh to do. See the discussion in the introduction to this book about “let” and “may” and follow the decision of your team of how a speaker will express in this context what he wants someone to do. Alternate translation: [Yahweh, I desire that your hand rise over your adversaries and that all your enemies be destroyed]
+  note: #translate-textvariants #translation-note
+    Quote: תָּרֹ֥ם יָדְ⁠ךָ֖ עַל־צָרֶ֑י⁠ךָ וְ⁠כָל־אֹיְבֶ֖י⁠ךָ יִכָּרֵֽתוּ
+    Some ancient manuscripts read according to the ULT. Other ancient manuscripts read “Your hand will rise over your adversaries, and all of your enemies will be cut off.” In that case, “your” could refer either to Yahweh or to Jacob, who represents his descendants. If a translation of the Bible exists in your region, you may wish to use the reading that it uses. If a translation of the Bible does not exist in your region, you may wish to use the reading of the ULT.
+
+@MIC.5.10
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: וְ⁠הָיָ֤ה בַ⁠יּוֹם־הַ⁠הוּא֙
+    Micah is using **on that day** as a common expression of the culture to mean “at that time.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [And it will be when that happens]
+  note: #translation-note #writing-quotations
+    Quote: נְאֻם־יְהוָ֔ה
+    Micah is using **the declaration of Yahweh** to indicate that what follows is a direct quotation from Yahweh. In your translation, use a natural way of indicating direct quotations in your language.
+  note: #translation-note #writing-pronouns
+    Quote: סוּסֶ֖י⁠ךָ מִ⁠קִּרְבֶּ֑⁠ךָ
+    The pronoun **your** refers to the people of Israel, whom Yahweh is addressing here. It may be helpful to clarify this for your readers. Alternate translation: [your horses from your midst, people of Israel]
+  note: #figs-metonymy #translation-note
+    Quote: סוּסֶ֖י⁠ךָ מִ⁠קִּרְבֶּ֑⁠ךָ וְ⁠הַאֲבַדְתִּ֖י מַרְכְּבֹתֶֽי⁠ךָ
+    Here, **horses** and **chariots** represent “military power.” If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [your military power and I will destroy your means of waging war]
+
+@MIC.5.11
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠הִכְרַתִּ֖י
+    Yahweh is using **cut off** as a common expression of the culture to mean “destroy.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [And I will destroy]
+
+@MIC.5.12
+  note: #figs-metonymy #translation-note
+    Quote: וְ⁠הִכְרַתִּ֥י כְשָׁפִ֖ים מִ⁠יָּדֶ֑⁠ךָ
+    Yahweh is using **cut off** to mean “destroy” and **sorceries from your hand** to represent their power to practice witchcraft. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [I will destroy your power to practice sorcery]
+  note: #figs-abstractnouns #translation-note
+    Quote: כְשָׁפִ֖ים
+    If your language does not use an abstract noun for the idea of **sorceries**, you could express the same idea in another way. Alternate translation: [the practice of magic]
+  note: #figs-metonymy #translation-note
+    Quote: כְשָׁפִ֖ים מִ⁠יָּדֶ֑⁠ךָ
+    Here, **your hand** represents “what you do.” If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [sorceries from what you do]
+  note: #figs-idiom #translation-note
+    Quote: לֹ֥א יִֽהְיוּ־לָֽ⁠ךְ
+    Yahweh is using **be to you** as a common expression of the culture to mean “you will no longer have.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [you will no longer have]
+
+@MIC.5.13
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠הִכְרַתִּ֧י
+    Yahweh is using **cut off** as a common expression of the culture to mean “destroy completely” or “get rid of.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [And I will wipe out] or [And I will get rid of]
+  note: #translate-symaction #translation-note
+    Quote: וְ⁠לֹֽא־תִשְׁתַּחֲוֶ֥ה ע֖וֹד
+    To **bow down** was a symbolic action by which people showed reverence and submission. In this context, it was an action by which a person showed worship or submission to an idol. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [and you will not submit yourselves]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠מַעֲשֵׂ֥ה יָדֶֽי⁠ךָ
+    Yahweh is using **the work of your hands** to represent the things that the people make and do, particularly idols and acts of worship directed toward them. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [to the idols you make and worship]
+
+@MIC.5.14
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠נָתַשְׁתִּ֥י אֲשֵׁירֶ֖י⁠ךָ
+    Yahweh is speaking of the poles that the people use to worship the goddess Asherah as if they were plants that he would **uproot**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [And I will tear out your Asherah poles]
+
+@MIC.5.15
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠אַ֧ף
+    Yahweh is using **in nose** as a common expression of the culture to mean “in anger.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [in anger]
+  note: #figs-doublet #translation-note
+    Quote: בְּ⁠אַ֧ף וּ⁠בְ⁠חֵמָ֛ה
+    The terms **nose** and **wrath** mean similar things. Yahweh is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [in furious anger]
+  note: #figs-abstractnouns #translation-note
+    Quote: וּ⁠בְ⁠חֵמָ֛ה נָקָ֖ם
+    If your language does not use an abstract noun for the idea of **vengeance**, you could express the same idea in another way. Alternate translation: [and in wrath I will avenge myself]
+  note: #figs-explicit #translation-note
+    Quote: לֹ֥א שָׁמֵֽעוּ
+    Yahweh assumes that readers will know that **listened** as it is used here, includes the meaning of “obeyed.” You could say that explicitly if that would be helpful to your readers as modeled in the UST.
+
+@MIC.6
+  note: #chapter-intro #translation-note
+    Micah 6 Chapter Introduction
+
+    Structure and Formatting
+
+    This chapter is written as a court case or lawsuit by Yahweh against His people. Yahweh calls his people to repentance and faithful living.
+
+    1. Yahweh brings his case against Israel (1–5)
+    2. Yahweh desires justice, mercy, and humble obedience (6–8)
+    3. Yahweh announces judgment for Israel’s sin (9–16)
+
+    Translation Issues in This Chapter
+
+    Names in lawsuit
+
+    Moses, Aaron and Miriam are mentioned as witnesses for Yahweh and against Israel.
+
+@MIC.6.1
+  note: #figs-imperative3p #translation-note
+    Quote: וְ⁠תִשְׁמַ֥עְנָה הַ⁠גְּבָע֖וֹת
+    Yahweh is saying what he wants the hills to do. See the discussion in the introduction to this book about “let” and “may” and follow the decision of your team of how a speaker will express in this context what he wants to happen. Alternate translation: [the hills should be able to hear]
+  note: #figs-quotesinquotes #translation-note
+    Quote: ק֚וּם רִ֣יב אֶת־הֶ⁠הָרִ֔ים וְ⁠תִשְׁמַ֥עְנָה הַ⁠גְּבָע֖וֹת קוֹלֶֽ⁠ךָ
+    If it would be clearer in your language, you could translate this so that there is not a quotation within a quotation. Alternate translation: [Yahweh commands me to arise and contend before the mountains, and to let the hills hear my voice]
+  note: #translation-note #writing-pronouns
+    Quote: קוֹלֶֽ⁠ךָ
+    The pronoun **your** refers to Micah, the prophet whom Yahweh is commanding to speak. It may be helpful to clarify this for your readers. Alternate translation: [your voice, Micah]
+
+@MIC.6.2
+  note: #figs-abstractnouns #translation-note
+    Quote: אֶת־רִ֣יב יְהוָ֔ה
+    If your language does not use an abstract noun for the idea of **dispute**, you could express the same idea in another way. Alternate translation: [Yahweh as he disputes]
+  note: #figs-parallelism #translation-note
+    Quote: כִּ֣י רִ֤יב לַֽ⁠יהוָה֙ עִם־עַמּ֔⁠וֹ וְ⁠עִם־יִשְׂרָאֵ֖ל יִתְוַכָּֽח
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine them and express the emphasis in another way. Alternate translation: [for Yahweh has a dispute that he is bringing against his people, Israel]
+  note: #translation-note #writing-pronouns
+    Quote: עִם־עַמּ֔⁠וֹ
+    The pronoun **his** refers to Yahweh, and the phrase **his people** refers to the Israelites. It may be helpful to clarify this for your readers. Alternate translation: [with the Israelites, his people]
+  note: #figs-idiom #translation-note
+    Quote: רִ֤יב לַֽ⁠יהוָה֙ עִם־עַמּ֔⁠וֹ
+    Micah is using **a dispute is to Yahweh** as a common expression of the culture to mean “Yahweh has a dispute.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [Yahweh has a dispute with his people]
+  note: #figs-apostrophe #translation-note
+    Quote: שִׁמְע֤וּ הָרִים֙ אֶת־רִ֣יב יְהוָ֔ה וְ⁠הָ⁠אֵתָנִ֖ים מֹ֣סְדֵי אָ֑רֶץ
+    Micah is speaking to the **mountains** and the **foundations of the earth**, which he knows cannot hear him. He is doing this to communicate to the people listening to him that he feels very strongly about everything in all creation hearing the case that Yahweh is bringing against them. If it would be helpful in your language, you could translate these words as if he were speaking directly to the people about the mountains and the foundations of the earth. Alternate translation: [Let all creation hear the dispute of Yahweh]
+
+@MIC.6.3
+  note: #figs-rquestion #translation-note
+    Quote: מֶה־עָשִׂ֥יתִי לְ⁠ךָ֖ וּ⁠מָ֣ה הֶלְאֵתִ֑י⁠ךָ
+    Yahweh is using the question form to assert that he has done nothing to harm his people. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [I have done nothing to harm you or to burden you!]
+  note: #figs-explicit #translation-note
+    Quote: עֲנֵ֥ה בִּֽ⁠י
+    By **Testify against me**, Yahweh is using the language of a court and saying that if they actually have anything to accuse him of, they should testify. The implication from the previous questions is that they have nothing to accuse him of. You could indicate this explicitly in your translation if that would be helpful to your readers. Alternate translation: [Only if I have done anything wrong can you testify against me]
+  note: #translation-note #writing-quotations
+    Quote: עַמִּ֛⁠י מֶה־עָשִׂ֥יתִי לְ⁠ךָ֖
+    This verse begins a direct quotation from Yahweh that continues through verse 5. If it would be helpful to your readers, you could mark that this is a direct quote of Yahweh as modeled in the UST.
+
+@MIC.6.4
+  note: #figs-metaphor #translation-note
+    Quote: וּ⁠מִ⁠בֵּ֥ית עֲבָדִ֖ים
+    Yahweh is speaking of Egypt as if it had been a **house** where people kept **slaves.** If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and from where you were held as slaves]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠פָנֶ֔י⁠ךָ
+    Here, **to your face** represents “before you” or “ahead of you.” If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [ahead of you]
+
+@MIC.6.5
+  note: #figs-explicit #translation-note
+    Quote: זְכָר & מַה־יָּעַ֗ץ בָּלָק֙ מֶ֣לֶךְ מוֹאָ֔ב וּ⁠מֶה־עָנָ֥ה אֹת֖⁠וֹ בִּלְעָ֣ם בֶּן־בְּע֑וֹר
+    Yahweh assumes that readers will know that he is referring to the events describe in [[NUM.22-24]]. The phrase **what Balak, king of Moab, counseled** refers to his plot to destroy Israel by hiring Balaam to curse them and **what Balaam, son of Beor, answered him** refers to the fact that Balaam told the king he could only bless the people rather than curse them. You could include this information in a footnote if that would be helpful to your readers.
+  note: #figs-explicit #translation-note
+    Quote: מִן־הַ⁠שִּׁטִּים֙ עַד־הַ⁠גִּלְגָּ֔ל
+    The implication is that Yahweh wants his people to remember what happened to their ancestors when they were able to miraculously cross the Jordan River (see [[JOS.3]], [[JOS.4]]). **Shittim** was the location of their last camp east of the Jordan River, and **Gilgal**, was where first camped in the land that he had promised them. You could include this information if that would be helpful to your readers. Alternate translation: [and remember what I did for your ancestors when they crossed the Jordan River]
+  note: #figs-abstractnouns #translation-note
+    Quote: צִדְק֥וֹת יְהוָֽה
+    If your language does not use an abstract noun for the idea of **righteousnesses**, you could express the same idea in another way. Alternate translation: [how Yahweh acted righteously toward you]
+
+@MIC.6.6
+  note: #figs-ellipsis #translation-note
+    Quote: אִכַּ֖ף
+    The speaker is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [With what shall I bow down]
+  note: #translate-symaction #translation-note
+    Quote: אִכַּ֖ף לֵ⁠אלֹהֵ֣י
+    To **bow down** was a symbolic action by which people showed reverence and worship. If it would be helpful to your readers, you could explain the significance of this action in the text of your translation or in a footnote. Alternate translation: [worship the God of]
+  note: #translation-note #writing-quotations
+    Quote: בַּ⁠מָּה֙ אֲקַדֵּ֣ם יְהוָ֔ה
+    This verse begins a shift from Yahweh’s words to the direct quotation spoken by a worshiper who represents the people. In your translation, use a natural way of indicating this shift in speaker.
+  note: #figs-idiom #translation-note
+    Quote: בַּ⁠עֲגָלִ֖ים בְּנֵ֥י שָׁנָֽה
+    The speaker is using **calves, sons of a year** as a common expression of the culture to mean “calves that are one year old.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [with calves that are one year old]
+  note: #figs-possession #translation-note
+    Quote: לֵ⁠אלֹהֵ֣י מָר֑וֹם
+    The speaker is using the possessive form to describe a **God** that is characterized by **the height**, that is, by his exalted position. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [to the exalted God]
+
+@MIC.6.7
+  note: #figs-hyperbole #translation-note
+    Quote: בְּ⁠אַלְפֵ֣י אֵילִ֔ים בְּ⁠רִֽבְב֖וֹת נַֽחֲלֵי־שָׁ֑מֶן
+    The speaker says **thousands of rams, with ten thousands of rivers of oil** as an extreme statement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [an enormous number of rams, with an unimaginable amount of oil]
+  note: #figs-metaphor #translation-note
+    Quote: פְּרִ֥י בִטְנִ֖⁠י
+    Here the speaker is speaking of a child who came from his own body as if it were **the fruit of my belly**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [my own child that I fathered]
+  note: #figs-abstractnouns #translation-note
+    Quote: פִּשְׁעִ֔⁠י
+    If your language does not use an abstract noun for the idea of **transgression**, you could express the same idea in another way. Alternate translation: [for the ways I have rebelled]
+
+@MIC.6.8
+  note: #figs-possession #translation-note
+    Quote: אֱלֹהֶֽי⁠ךָ
+    Micah is using the possessive form **your God** to mean that Yahweh is the God whom the people worship, not that they possess or control him. It may be helpful to clarify this for your readers. Alternate translation: [Yahweh, the God whom you worship]
+  note: #figs-genericnoun #translation-note
+    Quote: אָדָ֖ם
+    Micah is not referring to a specific **man**. He means people in general. If it would be helpful to your readers, you could use an expression that would be more natural in your language. Alternate translation: [human being]
+  note: #translation-note #writing-pronouns
+    Quote: הִגִּ֥יד
+    The pronoun **He** refers to Yahweh. It may be helpful to clarify this for your readers. Alternate translation: [Yahweh has told]
+  note: #translation-note #writing-quotations
+    Quote: הִגִּ֥יד לְ⁠ךָ֛ אָדָ֖ם
+    In this verse the speaker changes, as Micah answers the questions that the previous speaker has asked. In your translation, use a natural way of indicating a change of speaker in your language.
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠אַ֣הֲבַת חֶ֔סֶד
+    If your language does not use an abstract noun for the idea of **covenant faithfulness**, you could express the same idea in another way. Alternate translation: [and faithfully loving others]
+  note: #figs-possession #translation-note
+    Quote: וְ⁠אַ֣הֲבַת חֶ֔סֶד
+    Micah is using the possessive form to describe a **love** that is characterized as **covenant faithfulness**. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [and love faithfully]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠הַצְנֵ֥עַ לֶ֖כֶת עִם־אֱלֹהֶֽי⁠ךָ
+    Here Micah is speaking of how one lives as if it were **to walk** down a path and by **with your God**, he means that one should live one’s whole life in fellowship with God. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and to be humble as you live your whole life in fellowship with your God]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִשְׁפָּט֙
+    If your language does not use an abstract noun for the idea of **justice**, you could express the same idea in another way. Alternate translation: [what is right and fair]
+
+@MIC.6.9
+  note: #figs-abstractnouns #translation-note
+    Quote: וְ⁠תוּשִׁיָּ֖ה
+    If your language does not use an abstract noun for the idea of **sound wisdom**, you could express the same idea in another way. Alternate translation: [and whoever is truly wise]
+  note: #figs-aside #translation-note
+    Quote: וְ⁠תוּשִׁיָּ֖ה יִרְאֶ֣ה שְׁמֶ֑⁠ךָ
+    Micah has been speaking to the people about Yahweh, but here he briefly turns aside and addresses Yahweh directly. He does this in order to express more powerfully his own reverence for Yahweh. If it would be helpful in your language, you could introduce this more clearly and put the rest of this address in quote marks. Alternate translation: [and I say to Yahweh, “Sound wisdom fears your name”]
+  note: #translate-alternativereadings #translation-note
+    Quote: וּ⁠מִ֥י יְעָדָֽ⁠הּ
+    The phrase **and whoever he appointed** is a translation of the standard written Hebrew text as we have it today. Scholars have proposed, however, that the first word of the next verse should actually belong to this verse, and that the letters of the words have been divided incorrectly in the present text. By adding the first word of verse 10 to this phrase, changing two letters in it, and dividing the words differently, the meaning would be as in this alternate translation. You may want to follow the ULT or you may want to follow the major translation in your area. Alternate translation: [and the assembly of the city]
+  note: #translation-note #writing-pronouns
+    Quote: וּ⁠מִ֥י יְעָדָֽ⁠הּ
+    The pronoun **he** refers to Yahweh. It may be helpful to clarify this for your readers. Alternate translation: [and whoever Yahweh appointed]
+  note: #figs-metonymy #translation-note
+    Quote: לָ⁠עִ֣יר
+    Here, **the city** represents the people who live in the city of Jerusalem. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [to the people of the city]
+  note: #figs-metonymy #translation-note
+    Quote: ק֤וֹל יְהוָה֙ & יִקְרָ֔א
+    The phrase **The voice of Yahweh** represents the message that Yahweh speaks. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [The message that Yahweh speaks]
+  note: #figs-metonymy #translation-note
+    Quote: שְׁמֶ֑⁠ךָ
+    Here, **your name** represents Yahweh himself. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [you yourself]
+
+@MIC.6.10
+  note: #translate-bvolume #translation-note
+    Quote: וְ⁠אֵיפַ֥ת רָז֖וֹן
+    This **ephah** was equivalent to 22 liters or nearly two thirds of a bushel. If it would be helpful to your readers, you could express this in terms of modern measurements, either in the text or in a footnote.
+  note: #figs-possession #translation-note
+    Quote: וְ⁠אֵיפַ֥ת רָז֖וֹן
+    Yahweh is using the possessive form to describe an **ephah** that is characterized by **leanness**, that is, a measure that holds less than it should. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [and the undersized ephah]
+  note: #figs-activepassive #translation-note
+    Quote: זְעוּמָֽה
+    The expression **is cursed** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [that I, Yahweh, have cursed]
+  note: #translate-alternativereadings #translation-note
+    Quote: ע֗וֹד הַ⁠אִשׁ֙
+    The phrase **Are there still** is a translation of the standard written Hebrew text as we have it today. The wording in the text, however, is very unusual, and scholars have proposed that the first word should be read with the previous verse and that a letter has dropped off of the second word. Reading the text in this way results in the following alternate translation. You may want to follow the ULT or you may want to follow the major translation in your area. Alternate translation: [Can I forget]
+  note: #figs-rquestion #translation-note
+    Quote: ע֗וֹד הַ⁠אִשׁ֙ בֵּ֣ית רָשָׁ֔ע אֹצְר֖וֹת רֶ֑שַׁע וְ⁠אֵיפַ֥ת רָז֖וֹן זְעוּמָֽה
+    Yahweh is using the question form to accuse the people of the city of cheating others in their business dealings. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [There are still in the house of the wicked treasuries of wickedness, and the ephah of leanness that is cursed!]
+  note: #figs-abstractnouns #translation-note
+    Quote: רֶ֑שַׁע
+    If your language does not use an abstract noun for the idea of **wickedness**, you could express the same idea in another way. Alternate translation: [things gained wickedly]
+  note: #figs-nominaladj #translation-note
+    Quote: רָשָׁ֔ע
+    Yahweh is using the adjective **wicked** as a noun to mean a certain kind of person. Your language may use adjectives in the same way. If not, you can translate this adjective with an equivalent phrase. Alternate translation: [the person who is wicked]
+
+@MIC.6.11
+  note: #figs-possession #translation-note
+    Quote: אַבְנֵ֥י מִרְמָֽה
+    Yahweh is using the possessive form to describe **stones**, which were used to weigh things they were selling, that are characterized by **deceit** because they were the wrong weight. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [deceitful stones]
+  note: #figs-possession #translation-note
+    Quote: בְּ⁠מֹ֣אזְנֵי רֶ֑שַׁע
+    Yahweh is using the possessive form to describe **scales** that are used for **wickedness** or cheating people. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [with unjust scales]
+  note: #translate-alternativereadings #translation-note
+    Quote: הַ⁠אֶזְכֶּ֖ה
+    The phrase **Would I be innocent** is a translation of the standard written Hebrew text as we have it today. It would also be possible to read the word as “Would I acquit.” You may want to follow the ULT or you may want to follow the major translation in your area. Alternate translation: [Would I acquit someone]
+  note: #figs-rquestion #translation-note
+    Quote: הַ⁠אֶזְכֶּ֖ה בְּ⁠מֹ֣אזְנֵי רֶ֑שַׁע וּ⁠בְ⁠כִ֖יס אַבְנֵ֥י מִרְמָֽה
+    Yahweh is using the question form to declare that no one who uses dishonest weights and measures can be innocent. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [I certainly would not be innocent if I used scales of wickedness and a bag of stones of deceit!]
+
+@MIC.6.12
+  note: #translation-note #writing-pronouns
+    Quote: אֲשֶׁ֤ר עֲשִׁירֶ֨י⁠הָ֙
+    The words **which** and **her** refer to the city that Yahweh mentioned in verse 9. It may be helpful to clarify this for your readers. Alternate translation: [—the city whose rich]
+  note: #figs-parallelism #translation-note
+    Quote: וְ⁠יֹשְׁבֶ֖י⁠הָ דִּבְּרוּ־שָׁ֑קֶר וּ⁠לְשׁוֹנָ֖⁠ם רְמִיָּ֥ה בְּ⁠פִי⁠הֶֽם
+    These two clauses mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. You could use the approach which is modeled in the UST of connecting the phrases with a word other than “and” that shows that the second phrase is repeating the first one, not saying something additional. Another approach would be to combine them and express the emphasis in another way. Alternate translation: [and all her inhabitants speak deceitfully]
+  note: #figs-metonymy #translation-note
+    Quote: וּ⁠לְשׁוֹנָ֖⁠ם רְמִיָּ֥ה בְּ⁠פִי⁠הֶֽם
+    Here, **tongue** represents speech. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [and what they say is deceitful]
+  note: #figs-abstractnouns #translation-note
+    Quote: חָמָ֔ס
+    If your language does not use an abstract noun for the idea of **violence**, you could express the same idea in another way. Alternate translation: [violent acts]
+  note: #figs-nominaladj #translation-note
+    Quote: עֲשִׁירֶ֨י⁠הָ֙
+    Yahweh is using the adjective **rich** as a noun to mean a certain kind of person. Your language may use adjectives in the same way. If not, you can translate this adjective with an equivalent phrase. Alternate translation: [her rich people]
+  note: #figs-abstractnouns #translation-note
+    Quote: שָׁ֑קֶר
+    If your language does not use an abstract noun for the idea of **falsehood**, you could express the same idea in another way. Alternate translation: [her inhabitants speak falsely]
+
+@MIC.6.13
+  note: #figs-idiom #translation-note
+    Quote: הֶחֱלֵ֣יתִי הַכּוֹתֶ֑⁠ךָ
+    Yahweh is using **make sick the striking of you** as a common expression of the culture to mean that he will administer an incurable injury on them. If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [I will strike you with an incurable wound]
+  note: #translation-note #writing-pronouns
+    Quote: הַכּוֹתֶ֑⁠ךָ
+    The pronouns **you** and **your** from here to the end of the chapter refer to the people of the city of Jerusalem whom Yahweh is now addressing directly after speaking about them in the previous verses. It may be helpful to clarify this for your readers. Alternate translation: [the striking of you, inhabitants of Jerusalem]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠גַם־אֲנִ֖י הֶחֱלֵ֣יתִי
+    Yahweh is stating the pronoun **I** separately, even though the verb translated as **I will make** already includes this meaning. He is doing that to emphasize that Yahweh himself is the one who will act. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [And even I, myself will make sick]
+
+@MIC.6.14
+  note: #translation-note #writing-pronouns
+    Quote: אַתָּ֤ה תֹאכַל֙
+    Yahweh is stating the pronoun **you** separately, even though the verb translated as **you will eat** already includes this meaning. He is doing that to emphasize the contrast between the heavenly Judge and the sentence they will suffer. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [For your part, you will eat]
+  note: #translate-unknown #translation-note
+    Quote: וְ⁠יֶשְׁחֲ⁠ךָ֖ בְּ⁠קִרְבֶּ֑⁠ךָ
+    The word **dysentery** refers to a kind of disease of the bowels that empties the body of the food it takes in. If your readers would not be familiar with what dysentery is, you could use the name of a similar sickness that your readers would recognize, or you could use a more general term. Alternate translation: [because your stomach will be empty]
+  note: #translate-alternativereadings #translation-note
+    Quote: וְ⁠תַסֵּג֙ וְ⁠לֹ֣א תַפְלִ֔יט וַ⁠אֲשֶׁ֥ר תְּפַלֵּ֖ט
+    The word translated as **bring to safety** could also be the word for “reach.” This leads some scholars to interpret these sentences in the context of birthing rather than warfare. You may want to follow the major translation in your area. Alternate translation: [And you will reach birth, but not deliver the baby]
+  note: #figs-metonymy #translation-note
+    Quote: לַ⁠חֶ֥רֶב אֶתֵּֽן
+    Here, **the sword** represents warfare and being killed in battle. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [I will hand over to be killed in war]
+
+@MIC.6.15
+  note: #translation-note #writing-pronouns
+    Quote: אַתָּ֥ה תִזְרַ֖ע וְ⁠לֹ֣א תִקְצ֑וֹר אַתָּ֤ה תִדְרֹֽךְ
+    Yahweh is stating the pronoun **you** separately, even though the verbs translated as **you will sow** and **you will tread** already include this meaning. He is doing that to emphasize how the people will suffer. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [You people of the city will certainly sow, but not reap, and you will certainly tread]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠תִיר֖וֹשׁ וְ⁠לֹ֥א תִשְׁתֶּה־יָּֽיִן
+    Yahweh is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and you will tread new wine grapes but not drink wine]
+
+@MIC.6.16
+  note: #figs-metaphor #translation-note
+    Quote: בֵית־אַחְאָ֔ב
+    Here Yahweh is speaking as if the descendants of Ahab were a **house**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [the descendants of Ahab]
+  note: #figs-metaphor #translation-note
+    Quote: בֵית־אַחְאָ֔ב
+    Here, **house** means all the people descended from a particular person. It envisions them as if they were one household living together. So **the house of Ahab** figuratively means all the people descended from that evil king as modeled in the UST.
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠יִשְׁתַּמֵּ֞ר חֻקּ֣וֹת עָמְרִ֗י
+    The expression **are kept** is a passive verbal form. If it would be unnatural to use that form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [For the people keep the statutes of Omri]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠יֹשְׁבֶ֨י⁠הָ֙
+    The pronoun **her** refers to the city that Yahweh mentioned in verse 9. It may be helpful to clarify this for your readers. Alternate translation: [and the inhabitants of that city]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠כֹל֙ מַעֲשֵׂ֣ה בֵית־אַחְאָ֔ב
+    Yahweh is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and all of the deeds of the house of Ahab are kept]
+  note: #figs-metaphor #translation-note
+    Quote: וַ⁠תֵּלְכ֖וּ בְּ⁠מֹֽעֲצוֹתָ֑⁠ם
+    Here Yahweh is speaking as if living according to the advice of Omri and Ahab were to have **walked in their counsels**. He is referring to the corrupt policies, economic injustice, and foreign idol worship (like Baal worship) institutionalized by Omri and his son, Ahab (see [[1KI.16]]). If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and you have followed their advice]
+  note: #figs-possession #translation-note
+    Quote: חֻקּ֣וֹת עָמְרִ֗י
+    Yahweh is using this possessive form to mean the statutes that Omri established. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [the statutes that Omri established]
+  note: #figs-abstractnouns #translation-note
+    Quote: לְ⁠שַׁמָּ֗ה
+    If your language does not use an abstract noun for the idea of **a desolation**, you could express the same idea in another way. Alternate translation: [desolate]
+  note: #figs-metonymy #translation-note
+    Quote: לִ⁠שְׁרֵקָ֔ה
+    Here, **a hissing** represents the scorn that people will express toward those who live in the city. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [and her inhabitants an object of scorn]
+
+@MIC.7
+  note: #chapter-intro #translation-note
+    Micah 7 Chapter Introduction
+
+    Structure and Formatting
+
+    Yahweh hears the repentant and faithfully restores his people
+
+    1. Micah laments Israel’s corruption (1–6)
+    2. Micah waits in hope for Yahweh’s salvation (7–13)
+    3. Yahweh shows mercy and remains faithful to his covenant (14–20)
+
+    Religious and Cultural Concepts in This Chapter
+
+    Last days
+
+    This chapter looks forward to the hope of the coming savior for the faithful remnant. This is the future restoration of Israel when true peace will come.
+
+    Prophet
+
+    The prophet was able to speak to God on behalf of the people. Often in this chapter, the prophet speaks in Israel’s place and offers repentance to Yahweh.
+
+@MIC.7.1
+  note: #figs-exclamations #translation-note
+    Quote: אַ֣לְלַי לִ֗⁠י
+    Micah is using a phrase that expresses a strong feeling of distress. There may be an equivalent word or phrase in your language that you can use in your translation to convey this feeling. Alternate translation: [How sorrowful I feel]
+  note: #figs-abstractnouns #translation-note
+    Quote: כְּ⁠אָסְפֵּי־קַ֔יִץ
+    If your language does not use an abstract noun for the idea of **gatherings**, you could express the same idea in another way. Alternate translation: [trying to gather summer fruit after others have already picked all of it]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠אָסְפֵּי־קַ֔יִץ כְּ⁠עֹלְלֹ֖ת בָּצִ֑יר
+    The point of this comparison is that just as **the gatherings of summer fruit** and **the gleanings of the grape harvest** are what remains after everything worth having has already been taken, so is the land in which Micah is searching for a faithful person. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [like one searching where the summer fruit has already been gathered, like one searching where the grapes have already been harvested]
+  note: #figs-abstractnouns #translation-note
+    Quote: כְּ⁠עֹלְלֹ֖ת בָּצִ֑יר
+    If your language does not use an abstract noun for the idea of **gleanings**, you could express the same idea in another way. Alternate translation: [like what is left over after others have harvested the grapes]
+  note: #figs-metonymy #translation-note
+    Quote: נַפְשִֽׁ⁠י
+    Here, **my soul** represents Micah himself. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [I desire]
+
+@MIC.7.2
+  note: #figs-metaphor #translation-note
+    Quote: אִ֥ישׁ אֶת־אָחִ֖י⁠הוּ יָצ֥וּדוּ חֵֽרֶם
+    Here Micah is speaking the people of the land exploiting each other as if they were trappers that are trying to catch an animal **with a net**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [each man seeks to trap his brother]
+  note: #figs-metaphor #translation-note
+    Quote: אֶת־אָחִ֖י⁠הוּ
+    Micah is speaking as if a man’s **brother**, or fellow Israelite, were his prey, whom he hunts to harm rather than someone he should love and protect. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [each man tries to harm his fellow Israelite]
+  note: #figs-genericnoun #translation-note
+    Quote: אָבַ֤ד חָסִיד֙
+    Micah is not referring to a specific **faithful one**. He means faithful people in general. If it would be helpful to your readers, you could use an expression that would be more natural in your language. Alternate translation: [All the faithful people have perished]
+  note: #figs-genericnoun #translation-note
+    Quote: וְ⁠יָשָׁ֥ר בָּ⁠אָדָ֖ם אָ֑יִן
+    Micah is not referring to a specific **upright one**. He means upright people in general. If it would be helpful to your readers, you could use an expression that would be more natural in your language. Alternate translation: [and there are no upright people among mankind]
+  note: #translation-note #writing-pronouns
+    Quote: כֻּלָּ⁠ם֙
+    The pronoun **them** refers to the people who live in the land. It may be helpful to clarify this for your readers. Alternate translation: [All of the people that are left in the land]
+  note: #figs-hyperbole #translation-note
+    Quote: כֻּלָּ⁠ם֙ לְ⁠דָמִ֣ים יֶאֱרֹ֔בוּ
+    Micah says **All of them lie in wait for bloodshed** as an extreme statement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [Nearly everyone lies in wait for bloodshed]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠דָמִ֣ים יֶאֱרֹ֔בוּ
+    Here, **bloodshed** represents violent death. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [are just waiting to murder each other]
+
+@MIC.7.3
+  note: #figs-abstractnouns #translation-note
+    Quote: בַּ⁠שִׁלּ֑וּם
+    If your language does not use an abstract noun for the idea of **recompense**, you could express the same idea in another way. Alternate translation: [to be paid]
+  note: #figs-metonymy #translation-note
+    Quote: הַוַּ֥ת נַפְשׁ֛⁠וֹ ה֖וּא
+    Here, **his very soul** represents the great one himself. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [of what he himself strongly desires]
+  note: #figs-abstractnouns #translation-note
+    Quote: הַוַּ֥ת נַפְשׁ֛⁠וֹ ה֖וּא
+    If your language does not use an abstract noun for the idea of **desire**, you could express the same idea in another way. Alternate translation: [what he himself desires]
+  note: #figs-abstractnouns #translation-note
+    Quote: הָ⁠רַ֤ע
+    If your language does not use an abstract noun for the idea of **evil**, you could express the same idea in another way. Alternate translation: [doing evil things]
+  note: #figs-genericnoun #translation-note
+    Quote: וְ⁠הַ⁠גָּד֗וֹל דֹּבֵ֨ר הַוַּ֥ת נַפְשׁ֛⁠וֹ ה֖וּא
+    Micah is not referring to a specific **great one**. He means people in positions of power in general. If it would be helpful to your readers, you could use an expression that would be more natural in your language. Alternate translation: [and important people are speaking the desire of their very souls]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠הַ⁠שֹּׁפֵ֖ט בַּ⁠שִׁלּ֑וּם
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [and the judge is also asking for the recompense]
+  note: #figs-metaphor #translation-note
+    Quote: וַֽ⁠יְעַבְּתֽוּ⁠הָ
+    Here Micah is speaking of the plot that these leaders are scheming together as if it were a net that they **weave** together. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and they plot it out together]
+  note: #translation-note #writing-pronouns
+    Quote: וַֽ⁠יְעַבְּתֽוּ⁠הָ
+    The pronoun **they** refers to all of the powerful leaders. It may be helpful to clarify this for your readers. Alternate translation: [and these leaders weave it together]
+  note: #figs-metonymy #translation-note
+    Quote: כַּפַּ֨יִם֙
+    Here, **the two hands** represent the leaders who use them to do evil. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [these leaders]
+
+@MIC.7.4
+  note: #figs-metonymy #translation-note
+    Quote: י֤וֹם מְצַפֶּ֨י⁠ךָ֙
+    Micah is using the term **day** to refer to a specific time and **your watchers** represents the prophets, who warned the people. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The time that your prophets warned you about]
+  note: #figs-nominaladj #translation-note
+    Quote: יָשָׁ֖ר
+    Micah is using the adjective **the upright** as a noun to mean a certain kind of person. Your language may use adjectives in the same way. If not, you can translate this adjective with an equivalent phrase. Alternate translation: [the most honest person]
+  note: #figs-simile #translation-note
+    Quote: יָשָׁ֖ר מִ⁠מְּסוּכָ֑ה
+    The point of this comparison is that just as **a thorn hedge** injures those who come near it, so is the one who seems to be one of **the upright** people. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [the upright person injures people even more than a thorn hedge injures those who come near it]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠חֵ֔דֶק
+    The point of this comparison is that just as **a brier** wounds anyone who touches it, so is even the best person among these people. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [injures anyone who comes near, just as a brier does]
+  note: #translation-note #writing-pronouns
+    Quote: מְצַפֶּ֨י⁠ךָ֙ פְּקֻדָּתְ⁠ךָ֣
+    The pronoun **your** refers to the people of Israel, whom Micah addresses directly here. It may be helpful to clarify this for your readers. Alternate translation: [your watchers, people of Israel, your visitation]
+  note: #figs-abstractnouns #translation-note
+    Quote: עַתָּ֥ה תִהְיֶ֖ה מְבוּכָתָֽ⁠ם
+    If your language does not use an abstract noun for the idea of **confusion**, you could express the same idea in another way. Alternate translation: [When that happens, they will be confused and panic]
+  note: #figs-abstractnouns #translation-note
+    Quote: פְּקֻדָּתְ⁠ךָ֣
+    If your language does not use an abstract noun for the idea of **visitation**, you could express the same idea in another way. Alternate translation: [when God comes to punish you]
+
+@MIC.7.5
+  note: #figs-idiom #translation-note
+    Quote: שְׁמֹ֖ר פִּתְחֵי־פִֽי⁠ךָ
+    Micah is using **guard the doors of your mouth** as a common expression of the culture to mean “be very careful about what you say.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [you should guard what you say]
+
+@MIC.7.6
+  note: #figs-possession #translation-note
+    Quote: אַנְשֵׁ֥י בֵיתֽ⁠וֹ
+    Micah is using the possessive form to describe **the men** who are characterized by living in **his house**. If a speaker of your language would not use the possessive form for this, you could express this idea in another way as modeled in the UST.
+  note: #figs-possession #translation-note
+    Quote: אֹיְבֵ֥י אִ֖ישׁ
+    Micah is using the possessive form to describe **enemies** who are characterized by their relationship to **a man**. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [The ones who oppose a man]
+  note: #figs-ellipsis #translation-note
+    Quote: כַּלָּ֖ה בַּ⁠חֲמֹתָ֑⁠הּ
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [a daughter-in-law is rising up against her mother-in-law]
+
+@MIC.7.7
+  note: #figs-possession #translation-note
+    Quote: אֱלֹהָֽ⁠י
+    Moses is not using this possessive form **My God** to indicate that he possesses or controls Yahweh. Rather Moses is using these words to indicate that Yahweh is the God whom he worships. Alternate translation: [Yahweh, the God whom I worship,]
+  note: #translation-note #writing-pronouns
+    Quote: וַ⁠אֲנִי֙ בַּ⁠יהוָ֣ה אֲצַפֶּ֔ה
+    Micah is stating the pronoun **I** separately, even though the verb translated as **I will watch** already includes this meaning. He is doing that to emphasize the contrast between himself and the people he has been describing. If a speaker of your language would use an explicit pronoun for the same purpose, you may want to use that construction in your translation. If not, your language may have other ways of showing the meaning here. Alternate translation: [But unlike these people, I will watch for Yahweh]
+  note: #figs-abstractnouns #translation-note
+    Quote: לֵ⁠אלֹהֵ֣י יִשְׁעִ֑⁠י
+    If your language does not use an abstract noun for the idea of **salvation**, you could express the same idea in another way. Alternate translation: [the God who saves me]
+
+@MIC.7.8
+  note: #figs-metaphor #translation-note
+    Quote: אֵשֵׁ֣ב בַּ⁠חֹ֔שֶׁךְ יְהוָ֖ה א֥וֹר לִֽ⁠י
+    Here Micah is speaking of the trouble his people are experiencing as if it were **the darkness** and of Yahweh’s help as if it were **a light**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [we are in trouble; Yahweh helps us]
+  note: #figs-synecdoche #translation-note
+    Quote: אַֽל־תִּשְׂמְחִ֤י אֹיַ֨בְתִּ⁠י֙ לִ֔⁠י כִּ֥י נָפַ֖לְתִּי קָ֑מְתִּי כִּֽי־אֵשֵׁ֣ב בַּ⁠חֹ֔שֶׁךְ יְהוָ֖ה א֥וֹר לִֽ⁠י
+    In verses 8 through 10 Micah speaks on behalf of his people. If it would be helpful, you could translate the singular pronouns as plurals, as in the UST.
+  note: #translation-note #writing-pronouns
+    Quote: אֹיַ֨בְתִּ⁠י֙
+    By **my enemy**, Micah refers to the nation that Micah foresees will conquer Israel. It may be helpful to clarify this for your readers. Alternate translation: [you enemy nation of my people]
+  note: #figs-metaphor #translation-note
+    Quote: נָפַ֖לְתִּי קָ֑מְתִּי
+    Here Micah is speaking on behalf of the people about suffering defeat as if it were to have **fallen** down and of recovering as if it were to **arise** again. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [we have suffered disaster; we will be restored]
+
+@MIC.7.9
+  note: #figs-metaphor #translation-note
+    Quote: אֶרְאֶ֖ה בְּ⁠צִדְקָתֽ⁠וֹ
+    Here Micah is speaking as if experiencing what Yahweh does were to **look on** it. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [I will experience his righteous acts]
+  note: #figs-abstractnouns #translation-note
+    Quote: בְּ⁠צִדְקָתֽ⁠וֹ
+    If your language does not use an abstract noun for the idea of **righteousness**, you could express the same idea in another way. Alternate translation: [on how righteous he is]
+  note: #figs-abstractnouns #translation-note
+    Quote: זַ֤עַף יְהוָה֙
+    If your language does not use an abstract noun for the idea of **rage**, you could express the same idea in another way. Alternate translation: [how Yahweh rages against me]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: זַ֤עַף יְהוָה֙ אֶשָּׂ֔א כִּ֥י חָטָ֖אתִי ל֑⁠וֹ
+    If it would be more natural in your language, you could reverse the order of these phrases, since the second phrase gives the reason for the result that the first phrase describes. Alternate translation: [Because I have sinned against Yahweh, I will bear his rage]
+  note: #translation-note #writing-poetry
+    Quote: יָרִ֤יב רִיבִ⁠י֙
+    Micah is using a construction in which a verb and its object come from the same root. You may be able to use the same construction in your language to express the meaning here. Alternatively, your language may have another way of saying this. Alternate translation: [pleads my plea]
+  note: #figs-metaphor #translation-note
+    Quote: יוֹצִיאֵ֣⁠נִי לָ⁠א֔וֹר
+    Here Micah is speaking as if Yahweh’s rescue of him were bringing him out into **the light**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He will rescue me]
+  note: #figs-abstractnouns #translation-note
+    Quote: מִשְׁפָּטִ֔⁠י
+    If your language does not use an abstract noun for the idea of **justice**, you could express the same idea in another way. Alternate translation: [what is just for me]
+
+@MIC.7.10
+  note: #figs-rquestion #translation-note
+    Quote: אַיּ֖⁠וֹ יְהוָ֣ה אֱלֹהָ֑יִ⁠ךְ
+    The enemy is using the question form to mock Micah by suggesting that Yahweh is unwilling or unable to help him. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [Yahweh your God is nowhere to be found!]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠תֵרֶ֤א אֹיַ֨בְתִּ⁠י֙
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context of the end of the last verse if that would be clearer in your language. Alternate translation: [Then may my enemy also see what Yahweh has done]
+  note: #figs-imperative #translation-note
+    Quote: וְ⁠תֵרֶ֤א אֹיַ֨בְתִּ⁠י֙
+    Micah is saying what he wants his enemy to do. See the discussion in the introduction to this book about “let” and “may” and follow the decision of your team of how a speaker will express in this context what he wants someone to do. Alternate translation: [I desire that my enemy see] or [Please allow my enemy to see]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠תֵרֶ֤א אֹיַ֨בְתִּ⁠י֙ וּ⁠תְכַסֶּ֣⁠הָ בוּשָׁ֔ה
+    The pronoun **my** refers to Micah, who speaks here on behalf of his people, and **my enemy** and **her** refer to the nation that Micah foresees will conquer Israel. It may be helpful to clarify this for your readers. Alternate translation: [Then may the enemy nation of my people see, so that shame covers them]
+  note: #figs-metaphor #translation-note
+    Quote: וּ⁠תְכַסֶּ֣⁠הָ בוּשָׁ֔ה
+    Here Micah is speaking as if **shame** were a garment that **covers** a person. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [so that she becomes utterly ashamed]
+  note: #figs-abstractnouns #translation-note
+    Quote: וּ⁠תְכַסֶּ֣⁠הָ בוּשָׁ֔ה
+    If your language does not use an abstract noun for the idea of **shame**, you could express the same idea in another way. Alternate translation: [so that she feels ashamed]
+  note: #figs-possession #translation-note
+    Quote: יְהוָ֣ה אֱלֹהָ֑יִ⁠ךְ
+    The enemy is not using this possessive form **your God** to indicate that Micah possesses or controls Yahweh but rather to emphasize that Yahweh is the God that he worships. Alternate translation: [Yahweh, the God whom you worship]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠טִ֥יט חוּצֽוֹת
+    The point of this comparison is that just as **the mud of the streets** is trampled underfoot and despised, so will Micah’s enemy be. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [as thoroughly despised as the mud that people tread on in the streets]
+  note: #figs-synecdoche #translation-note
+    Quote: עֵינַ⁠י֙ תִּרְאֶ֣ינָּה בָּ֔⁠הּ
+    Micah is using one part of a person, his **eyes**, to mean all of him in the act of watching his enemy’s downfall. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [I will watch what happens to her]
+
+@MIC.7.11
+  note: #translation-note #writing-pronouns
+    Quote: גְּדֵרָ֑יִ⁠ךְ
+    The pronoun **your** refers to the people of Zion. It may be helpful to clarify this for your readers. Alternate translation: [your walls, people of Zion]
+  note: #figs-ellipsis #translation-note
+    Quote: י֖וֹם לִ⁠בְנ֣וֹת גְּדֵרָ֑יִ⁠ךְ
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context if that would be clearer in your language. Alternate translation: [A day will come to build your walls]
+
+@MIC.7.12
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠עָדֶ֣י⁠ךָ יָב֔וֹא
+    The pronoun **you** refers to Zion, or Jerusalem, and the pronoun **he** refers to each person who will come to the city of Jerusalem from the distant places named in this verse. It may be helpful to clarify this for your readers. Alternate translation: [when many people will come to Jerusalem]
+
+@MIC.7.13
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: וְ⁠הָיְתָ֥ה הָ⁠אָ֛רֶץ לִ⁠שְׁמָמָ֖ה
+    Micah uses the word **And** here to indicate a contrast between the restoration that he has just described and the desolation that will come upon the rest of the earth. In your translation, indicate this contrast in a way that is natural in your language. Alternate translation: [But all the rest of the land will become a desolation]
+  note: #translation-note #writing-pronouns
+    Quote: יֹֽשְׁבֶ֑י⁠הָ מִ⁠פְּרִ֖י מַֽעַלְלֵי⁠הֶֽם
+    The pronoun **her** refers to the land, and the pronoun **their** refers to the people who live in the land. It may be helpful to clarify this for your readers. Alternate translation: [the land’s inhabitants, from the fruit of those people’s deeds]
+  note: #figs-abstractnouns #translation-note
+    Quote: לִ⁠שְׁמָמָ֖ה
+    If your language does not use an abstract noun for the idea of **desolation**, you could express the same idea in another way. Alternate translation: [desolate]
+  note: #figs-metaphor #translation-note
+    Quote: מִ⁠פְּרִ֖י מַֽעַלְלֵי⁠הֶֽם
+    Here Micah is speaking of the results of what people do as if they were **the fruit** that a plant produces. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [from the results of their deeds]
+
+@MIC.7.14
+  note: #figs-imperative3p #translation-note
+    Quote: יִרְע֥וּ
+    Micah is saying what he wants Yahweh to do. See the discussion in the introduction to this book about “let” and “may” and follow the decision of your team of how a speaker will express in this context what he wants someone to do. Alternate translation: [I desire that they graze] or [Please allow them to graze]
+  note: #figs-possession #translation-note
+    Quote: צֹ֚אן נַֽחֲלָתֶ֔⁠ךָ
+    Micah is using the possessive form to describe **the flock** that is characterized by being **your inheritance**, that is, the people whom Yahweh has chosen to belong to him. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [the flock that belongs to you]
+  note: #figs-imperative #translation-note
+    Quote: רְעֵ֧ה עַמְּ⁠ךָ֣
+    The word translated as **Shepherd** is an imperative, but it communicates a polite request to a superior rather than a command. If the imperative does not communicate a request for your readers, then use a form in your language that communicates a polite request to a superior. Alternate translation: [Yahweh, please shepherd your people]
+  note: #figs-metaphor #translation-note
+    Quote: רְעֵ֧ה עַמְּ⁠ךָ֣ בְ⁠שִׁבְטֶ֗⁠ךָ צֹ֚אן נַֽחֲלָתֶ֔⁠ךָ
+    Here Micah is speaking as if Yahweh were a shepherd and as if Yahweh’s people were **the flock** that he tends. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [Care for your people as a shepherd cares for his flock, the people who belong to you]
+
+@MIC.7.15
+  note: #translation-note #writing-pronouns
+    Quote: אַרְאֶ֖⁠נּוּ
+    The pronoun **I** refers to Yahweh, who begins to speak here, and the pronoun **him** refers to the people of Israel. It may be helpful to clarify this for your readers. Alternate translation: [I, Yahweh, will make my people Israel see]
+  note: #figs-simile #translation-note
+    Quote: כִּ⁠ימֵ֥י צֵאתְ⁠ךָ֖ מֵ⁠אֶ֣רֶץ מִצְרָ֑יִם
+    The point of this comparison is that just as Yahweh did wonderful things in **the days of your going out from the land of Egypt**, so he will do wonderful things for his people again. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [Just as I did wonderful things when you came out from the land of Egypt]
+  note: #figs-abstractnouns #translation-note
+    Quote: נִפְלָאֽוֹת
+    If your language does not use an abstract noun for the idea of **wonders**, you could express the same idea in another way. Alternate translation: [marvelous things that I do]
+
+@MIC.7.16
+  note: #figs-metonymy #translation-note
+    Quote: אָזְנֵי⁠הֶ֖ם תֶּחֱרַֽשְׁנָה
+    Here, **their ears** represents their ability to hear. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [they will lose their ability to hear]
+  note: #figs-abstractnouns #translation-note
+    Quote: גְּבֽוּרָתָ֑⁠ם
+    If your language does not use an abstract noun for the idea of **might**, you could express the same idea in another way. Alternate translation: [the mighty things they thought they had done]
+  note: #figs-ellipsis #translation-note
+    Quote: יִרְא֤וּ גוֹיִם֙
+    Micah is leaving out some of the words that in many languages a sentence would need in order to be complete. You can supply these words from the context of the previous verse if that would be clearer in your language. Alternate translation: [The nations will see what Yahweh has done]
+  note: #figs-idiom #translation-note
+    Quote: יָשִׂ֤ימוּ יָד֙ עַל־פֶּ֔ה
+    Micah is using **put a hand over mouth** as a common expression of the culture to mean “be too astonished to speak.” If this phrase does not have that meaning for your readers, you could use a comparable expression from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [They will be too astonished to speak]
+
+@MIC.7.17
+  note: #figs-possession #translation-note
+    Quote: אֱלֹהֵ֨י⁠נוּ֙
+    Micah is using this possessive form **our God** to mean that Yahweh is the God whom he and his people worship, not that they possess or control him. If it would be helpful in your language, you could state this explicitly as modeled in the UST.
+  note: #translation-note #writing-pronouns
+    Quote: יְלַחֲכ֤וּ
+    The pronoun **They**, here and throughout this verse, refers to the nations mentioned in the previous verse. It may be helpful to clarify this for your readers. Alternate translation: [The nations will lick]
+  note: #figs-simile #translation-note
+    Quote: יְלַחֲכ֤וּ עָפָר֙ כַּ⁠נָּחָ֔שׁ
+    The point of this comparison is that just as **the serpent** crawls low along the ground in the dust, so will the nations be brought low before Yahweh. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [They will be brought low, licking the dust like the serpent that crawls along the ground]
+  note: #figs-simile #translation-note
+    Quote: כְּ⁠זֹחֲלֵ֣י אֶ֔רֶץ
+    The point of this comparison is that just as **crawling things of the earth** creep along the ground, so will the nations come out of their strongholds in fear and humiliation. If it would be helpful in your language, you could make this point explicitly. Alternate translation: [like creatures that creep along the ground in fear]
+  note: #translation-note #writing-pronouns
+    Quote: מִמֶּֽ⁠ךָּ
+    The pronoun **you** could refer to: (1) Yahweh, since his judgment makes sinners afraid, and the next verse addresses Yahweh directly, or (2) Israel, since Israel is addressed directly in verse 15, with no indication that that has changed. Alternate translation: [because of you, Israel]
+
+@MIC.7.18
+  note: #figs-abstractnouns #translation-note
+    Quote: חֶ֖סֶד
+    If your language does not use an abstract noun for the idea of **covenant faithfulness**, you could express the same idea in another way. Alternate translation: [being faithful to his covenant]
+  note: #figs-possession #translation-note
+    Quote: לִ⁠שְׁאֵרִ֖ית נַחֲלָת֑⁠וֹ
+    Micah is using the possessive form to describe **the remnant** that is characterized by being **his inheritance**, that is, the people who belong to Yahweh who have remained faithful to him. If a speaker of your language would not use the possessive form for this, you could express this idea in another way. Alternate translation: [for those people who belong to him because they are still faithful to him]
+  note: #figs-metonymy #translation-note
+    Quote: לֹא־הֶחֱזִ֤יק לָ⁠עַד֙ אַפּ֔⁠וֹ
+    Here, **his nose** represents Yahweh’s anger. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [He does not hold on to his anger forever]
+  note: #figs-rquestion #translation-note
+    Quote: מִי־אֵ֣ל כָּמ֗וֹ⁠ךָ נֹשֵׂ֤א עָוֺן֙ וְ⁠עֹבֵ֣ר עַל־פֶּ֔שַׁע לִ⁠שְׁאֵרִ֖ית נַחֲלָת֑⁠וֹ
+    Micah is using the question form to declare that no other god is like Yahweh. If a speaker of your language would not use the question form for that purpose, you could translate this as a statement or as an exclamation. Alternate translation: [No other God is like you, Yahweh, bearing iniquity and passing over transgression for the remnant of his inheritance!]
+  note: #figs-123person #translation-note
+    Quote: נַחֲלָת֑⁠וֹ
+    Even though Micah is addressing Yahweh directly, he is speaking of him in the third person using **his** and “he”. If it would be helpful in your language, you could translate these pronouns throughout this section in the second person for consistency as modeled in the UST.
+  note: #figs-doublet #translation-note
+    Quote: נֹשֵׂ֤א עָוֺן֙ וְ⁠עֹבֵ֣ר עַל־פֶּ֔שַׁע
+    The expressions **bearing iniquity** and **passing over transgression** mean similar things. Micah is using the two terms together for emphasis. If it would be clearer for your readers, you could express the emphasis with a single phrase. Alternate translation: [fully forgiving all the sinful actions]
+  note: #figs-abstractnouns #translation-note
+    Quote: עָוֺן֙
+    If your language does not use an abstract noun for the idea of **iniquity**, you could express the same idea in another way. Alternate translation: [the bad things people do]
+  note: #figs-abstractnouns #translation-note
+    Quote: פֶּ֔שַׁע
+    If your language does not use an abstract noun for the idea of **transgression**, you could express the same idea in another way. Alternate translation: [what people have done wrong]
+
+@MIC.7.19
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠תַשְׁלִ֛יךְ
+    The pronoun **you** refers to Yahweh, whom Micah addresses directly here after speaking about him in the previous sentence. It may be helpful to clarify this for your readers. Alternate translation: [and you, Yahweh, will throw]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠תַשְׁלִ֛יךְ בִּ⁠מְצֻל֥וֹת יָ֖ם כָּל־חַטֹּאותָֽ⁠ם
+    Here Micah is speaking as if the sins of his people were objects that Yahweh could **throw into the depths of the sea**, where no one could ever recover them. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [and you will completely remove all of their sins forever]
+  note: #figs-metaphor #translation-note
+    Quote: יִכְבֹּ֖שׁ עֲוֺֽנֹתֵ֑י⁠נוּ
+    Here Micah is speaking as if the sins of his people were enemies that Yahweh will **subdue**. If this meaning would not be clear in your language, you could use a comparable expression or you could state the meaning plainly. Alternate translation: [He will overcome the power of our iniquities]
+  note: #figs-abstractnouns #translation-note
+    Quote: עֲוֺֽנֹתֵ֑י⁠נוּ
+    If your language does not use an abstract noun for the idea of **iniquities**, you could express the same idea in another way. Alternate translation: [the wicked things we have done]
+  note: #translation-note #writing-pronouns
+    Quote: עֲוֺֽנֹתֵ֑י⁠נוּ וְ⁠תַשְׁלִ֛יךְ בִּ⁠מְצֻל֥וֹת יָ֖ם כָּל־חַטֹּאותָֽ⁠ם
+    The pronouns **our** and **their** both refer to Micah and his people. It may be helpful to clarify this for your readers. Alternate translation: [all of our people’s iniquities, and you will throw into the depths of the sea all of our sins]
+
+@MIC.7.20
+  note: #figs-abstractnouns #translation-note
+    Quote: אֱמֶת֙
+    If your language does not use an abstract noun for the idea of **trustworthiness**, you could express the same idea in another way. Alternate translation: [proof that you are trustworthy]
+  note: #figs-abstractnouns #translation-note
+    Quote: חֶ֖סֶד לְ⁠אַבְרָהָ֑ם
+    If your language does not use an abstract noun for the idea of **covenant faithfulness**, you could express the same idea in another way. Alternate translation: [you will faithfully keep the covenant promise you made to Abraham]
+  note: #figs-metonymy #translation-note
+    Quote: לְ⁠יַֽעֲקֹ֔ב חֶ֖סֶד לְ⁠אַבְרָהָ֑ם
+    Here, **Jacob** and **Abraham** represent the descendants of these two men. If it would be helpful in your language, you could use an equivalent expression or plain language. Alternate translation: [to Jacob’s descendants, covenant faithfulness to those who descended from Abraham]
+  note: #figs-metonymy #translation-note
+    Quote: לַ⁠אֲבֹתֵ֖י⁠נוּ
+    Here, **fathers** represents “ancestors.” If it would be helpful in your language, you could use an equivalent expression or plain language as modeled in the UST.

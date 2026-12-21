@@ -1,0 +1,804 @@
+# Source: unfoldingWord Translation Notes (TIT)
+# Upstream: https://git.door43.org/unfoldingWord/en_tn/raw/branch/master/tn_TIT.tsv
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "unfoldingWord Translation Notes — Titus"
+v11n eng
+by source:unfoldingword-tn
+
+@TIT
+  note: #introduction #translation-note
+    Introduction to Titus
+
+    Part 1: General Introduction
+
+    Outline of Titus
+
+    1. Paul instructs Titus to appoint godly leaders. ([[TIT.1.1-16]])
+    2. Paul instructs Titus to train people to live godly lives. ([[TIT.2.1-3.11]])
+    3. Paul ends by sharing some of his plans and sending greetings to various believers. ([[TIT.3.12-15]])
+
+    Who wrote the book of Titus?
+
+    Paul wrote the book of Titus. Paul was from the city of Tarsus. He had been known as Saul in his early life. Before becoming a believer, Paul was a Pharisee. He persecuted believers. After he became a believer, he traveled several times throughout the Roman Empire, telling people about Jesus.
+
+    What is the book of Titus about?
+
+    Paul wrote this letter to Titus, his fellow worker, who was leading the churches on the island of Crete. Paul instructed him about selecting church leaders. Paul also described how believers should behave toward each other. He also encouraged them all to live in a way that pleases God.
+
+    How should the title of this book be translated?
+
+    Translators may choose to call this book by its traditional title, “Titus.” Or they may choose a clearer title, such as “Paul’s Letter to Titus” or “A Letter to Titus.” (See: translate-names)
+
+    Part 2: Important Religious and Cultural Concepts
+
+    In what roles can people serve within the church?
+
+    There are some teachings in the book of Titus about whether a woman or divorced man can serve in positions of leadership within the church. Scholars disagree about the meaning of these teachings. Further study on these issues may be necessary before translating this book.
+
+    Part 3: Important Translation Issues
+
+    Singular and plural **you**
+
+    In this book, the word **I** refers to Paul. Also, the word **you** is almost always singular and refers to Titus. The exception to this is [[TIT.3.15]]. (See figs-yousingular)
+
+    What is the meaning of **God our Savior**?
+
+    This is a common phrase in this letter. Paul meant to make the readers think about how God forgave them in Christ for sinning against him, and by forgiving them he saved them from being punished when he judges all people. A similar phrase in this letter is **our great God and Savior Jesus Christ**.
+
+@TIT.1
+  note: #chapter-intro #translation-note
+    Titus 1 Chapter Introduction
+
+    Structure and Formatting
+
+    Paul formally introduces this letter in verses 1–4. Writers often began letters in this way in the ancient Near East.
+
+    In verses 6–9, Paul lists several qualities that a man must have if he is to be an elder in the church. (See: figs-abstractnouns) Paul gives a similar list in [[1TI.3]].
+
+    Religious and Cultural Concepts in This Chapter
+
+    Elders
+
+    The church has used different titles for church leaders. Some titles include overseer, elder, pastor, and bishop.
+
+    Translation Issues in This Chapter
+
+    Should, may, must
+
+    The ULT uses different words that indicate requirements or obligations. These verbs have different levels of force associated with them. The subtle differences may be difficult to translate. The UST translates these verbs in a more general way.
+
+@TIT.1.1
+  note: #figs-abstractnouns #translation-note
+    Quote: κατὰ πίστιν ἐκλεκτῶν Θεοῦ, καὶ ἐπίγνωσιν ἀληθείας
+    The words **faith**, **knowledge**, and **truth** are abstract nouns. If it would be more clear in your language, you could express those ideas in another way. Alternate translation: [to help God’s chosen people to continue to trust him and to know every true thing]
+  note: #figs-ellipsis #translation-note
+    Quote: καὶ ἐπίγνωσιν ἀληθείας
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [and for their knowledge of the truth] or [and so that the chosen people of God might know the truth]
+  note: #figs-abstractnouns #translation-note
+    Quote: τῆς κατ’ εὐσέβειαν
+    Here, **godliness** is an abstract noun that refers to living in a way that pleases God. Alternate translation: [that is suitable for honoring God]
+  note: #figs-activepassive #translation-note
+    Quote: ἐκλεκτῶν Θεοῦ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [of the people whom God has chosen]
+
+@TIT.1.2
+  note: #translation-note
+    Quote: πρὸ χρόνων αἰωνίων
+    Alternate translation: [before time began]
+  note: #grammar-connect-words-phrases #translation-note
+    Quote: ἐπ’ ἐλπίδι ζωῆς αἰωνίου
+    Here **hope** could be connected to: (1) **godliness**, meaning that if we live to please God, we will have hope of eternal life. Alternate translation: [which gives us the certain hope of everlasting life]; or (2) **knowledge of the truth**, meaning that this hope of eternal life is part of the truth, and that knowing the truth gives hope of eternal life. Alternate translation: [and that teaches us to expect eternal life]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐπ’ ἐλπίδι ζωῆς αἰωνίου
+    If your language does not use an abstract noun for the idea of **hope**, you could express the same idea in another way. Alternate translation: [which leads us to confidently expect eternal life]
+  note: #figs-doublenegatives #translation-note
+    Quote: ὁ ἀψευδὴς Θεὸς
+    If it would be clearer in your language, you could use a positive expression here instead of this double negative. Alternate translation: [the God who is completely trustworthy]
+
+@TIT.1.3
+  note: #translation-note
+    Quote: καιροῖς ἰδίοις
+    Alternate translation: [at the proper time]
+  note: #figs-explicit #translation-note
+    Quote: ἐν κηρύγματι
+    Paul assumes that his readers will understand that **the proclamation** refers to the message of the gospel of Jesus Christ. You could include this information if that would be helpful to your readers. Alternate translation: [by means of the proclamation of the message about Jesus]
+  note: #figs-metaphor #translation-note
+    Quote: ἐφανέρωσεν & τὸν λόγον αὐτοῦ
+    Paul speaks of God’s word as if it were an object that could be visibly shown to people. Alternate translation: [he caused me to understand his message]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    Here, **our** includes Paul, Titus, and all believers.
+  note: #figs-activepassive #translation-note
+    Quote: ὃ ἐπιστεύθην ἐγὼ
+    If your language does not use this passive form, you can state this in active form. Alternate translation: [the one that he entrusted to me] or [the one that he gave me the responsibility to preach]
+
+@TIT.1.4
+  note: #translation-note
+    Quote: Χριστοῦ Ἰησοῦ τοῦ Σωτῆρος ἡμῶν
+    Alternate translation: [Christ Jesus who is our Savior]
+  note: #figs-metaphor #translation-note
+    Quote: γνησίῳ τέκνῳ
+    Though Titus was not Paul’s biological **son**, they share a common faith in Christ. Paul considers relationship to Christ through faith to be more important than biological relationship. Thus, because of their relative ages and shared faith in Christ, Paul considers Titus as his own son. It may also be that Paul led Titus to faith in Christ, and so Titus is like a son in this spiritual sense. Alternate translation: [like a son to me]
+  note: #figs-abstractnouns #translation-note
+    Quote: κατὰ κοινὴν πίστιν
+    Paul and Titus both share the same **faith** in Christ. If your language does not use an abstract noun for the idea of **faith**, you could express the same idea in another way. Alternate translation: [because we both trust in Jesus Christ]
+  note: #figs-ellipsis #translation-note
+    Quote: χάρις καὶ εἰρήνη
+    This was a common greeting Paul used. He is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [May you experience grace and peace]
+  note: #figs-abstractnouns #translation-note
+    Quote: χάρις καὶ εἰρήνη ἀπὸ Θεοῦ Πατρὸς καὶ Χριστοῦ Ἰησοῦ τοῦ Σωτῆρος ἡμῶν
+    If your language does not use abstract nouns for the ideas of **Grace** and **peace**, you could express the same ideas in another way. Alternate translation: [May God the Father and Christ Jesus our Savior be gracious to you and give you a peaceful spirit]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    Here, **our** includes Paul, Titus, and all believers.
+
+@TIT.1.5
+  note: #translation-note
+    Quote: καταστήσῃς & πρεσβυτέρους
+    Alternate translation: [appoint elders] or [designate elders]
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: τούτου χάριν
+    The phrase **For this purpose** introduces the goal that Paul wanted to accomplish when he left Titus in Crete (to ordain elders in the church). Use a phrase in your language that makes it clear that this is the purpose. Alternate translation: [This is why]
+  note: #translation-note
+    Quote: ἀπέλιπόν σε ἐν Κρήτῃ
+    Alternate translation: [I told you to stay in Crete]
+  note: #translation-note
+    Quote: ἵνα τὰ λείποντα ἐπιδιορθώσῃ
+    Alternate translation: [so that you would finish arranging things that needed to be done]
+
+@TIT.1.6
+  note: #figs-explicit #translation-note
+    Quote: εἴ τίς ἐστιν ἀνέγκλητος
+    This is the beginning of the description of the character of an elder. Paul assumes that Titus understands that he is to choose men who fit the following description. You could include this information if that would be helpful to your readers. Alternate translation: [an elder must be blameless] or [any man you choose to be an elder must be without blame]
+  note: #figs-explicit #translation-note
+    Quote: μιᾶς γυναικὸς ἀνήρ
+    This means that he has only **one wife**; that is, he does not have any other wives or concubines. This also means that he does not commit adultery and may also mean that he has not divorced a previous wife. Alternate translation: [a man who has only one woman] or [a man who is faithful to his wife]
+  note: #figs-explicit #translation-note
+    Quote: τέκνα & πιστά
+    This could refer to: (1) children who believe in Jesus. Alternate translation: [children who are faithful to God]; or (2) children who are trustworthy. Alternate translation: [children who are honest]
+  note: #figs-doublenegatives #translation-note
+    Quote: ἀνέγκλητος
+    To be **blameless** is to be known as a person who does not do bad things. If it would be clearer in your language, you could state this positively. Alternate translation: [a person who has a good reputation]
+
+@TIT.1.7
+  note: #figs-metaphor #translation-note
+    Quote: Θεοῦ οἰκονόμον
+    Paul speaks of the church as if it were God’s **household**, and the overseer as if he were a servant in charge of managing that household. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [a person in charge of taking care of God’s church]
+  note: #translation-note
+    Quote: μὴ πάροινον
+    Alternate translation: [not an alcoholic] or [not one who drinks much wine]
+  note: #translation-note
+    Quote: μὴ πλήκτην
+    Alternate translation: [not one who is violent] or [not one who likes to fight]
+  note: #translate-unknown #translation-note
+    Quote: τὸν ἐπίσκοπον
+    The word **overseer** is another name for the same position of spiritual leadership that Paul referred to as “elder” in [[TIT.1.5]]. This term focuses on the function of the elder: he oversees the activities and people of the church. Alternate translation: [an elder in charge of God’s people]
+
+@TIT.1.8
+  note: #figs-doublet #translation-note
+    Quote: δίκαιον, ὅσιον
+    The terms **righteous** and **holy** are very similar in meaning and may be translated by one term if the target language does not have two similar terms.
+  note: #figs-doublet #translation-note
+    Quote: σώφρονα & ἐγκρατῆ
+    The terms **sensible** and **self-controlled** are very similar in meaning and may be translated by one term if the target language does not have two similar terms.
+  note: #figs-metaphor #translation-note
+    Quote: φιλάγαθον
+    Here Paul is speaking of **what is good** as if it were a person who could be someone’s **friend**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [a person who loves to do good things]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: ἀλλὰ
+    The connecting word **Instead** introduces a contrast between the things that an elder is not to be (that Paul already stated), and the things that an elder is to be (that Paul is about to state). Indicate this contrast in a way that is natural in your language. Alternate translation: [In contrast]
+
+@TIT.1.9
+  note: #translation-note
+    Quote: κατὰ τὴν διδαχὴν
+    Alternate translation: [that agrees with the things that we taught him]
+  note: #figs-metaphor #translation-note
+    Quote: τῇ διδασκαλίᾳ τῇ ὑγιαινούσῃ
+    The word translated here as **sound** normally refers to being physically healthy. Paul is speaking of this **teaching** as if it were a living thing that could be healthy or sick. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [correct teaching]
+  note: #figs-metaphor #translation-note
+    Quote: ἀντεχόμενον
+    Paul speaks of devotion to the Christian faith as if it were grasping the faith with one’s hands. If it would be helpful in your language, you could use a different metaphor or state the meaning plainly. Alternate translation: [He must carefully follow] or [He must be devoted to]
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα
+    The connecting words **so that** introduce a goal or purpose relationship. The purpose for the elder to hold tightly to the trustworthy message is for him to be able to encourage others and rebuke those who oppose him. Use a connector in your language that makes it clear that this is a purpose. Alternate translation: [because in this way]
+
+@TIT.1.10
+  note: #figs-metaphor #translation-note
+    Quote: ματαιολόγοι
+    Here, **empty** is a metaphor for useless, and **empty talkers** are people who say useless or foolish things. Alternate translation: [people who say useless things]
+  note: #figs-hendiadys #translation-note
+    Quote: ματαιολόγοι, καὶ φρεναπάται
+    Both **empty talkers** and **deceivers** refer to the same people, those who are also **rebellious**. Those people taught false, worthless things and wanted other people to believe them. Alternate translation: [people who say wrong things so that others will believe things that are not true]
+  note: #figs-metonymy #translation-note
+    Quote: οἱ ἐκ τῆς περιτομῆς
+    Here, **circumcision** represents the Jewish believers who taught that men must be circumcised in order to please God. This teaching is false. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [the ones who teach that men must be circumcised in order to please God]
+  note: #translate-unknown #translation-note
+    Quote: φρεναπάται
+    The word **deceivers** describes people who are actively trying to convince people to believe in something other than the true gospel that Paul preaches. Alternate translation: [people who convince others to believe things that are not true]
+
+@TIT.1.11
+  note: #figs-explicit #translation-note
+    Quote: αἰσχροῦ κέρδους χάριν
+    Here Paul refers to **profit** as **shameful**, meaning that the activity of accepting money for teaching wrong things brings shame on the teacher. Consider how to express this in your language. Alternate translation: [and increasing their shame by taking money for it]
+  note: #figs-explicit #translation-note
+    Quote: οὓς δεῖ ἐπιστομίζειν
+    The implication is that these people must be stopped from teaching. You could include this information if that would be helpful to your readers. Alternate translation: [You must prevent them from spreading their false teachings] or [Someone must stop them from deceiving others by their words]
+  note: #figs-explicit #translation-note
+    Quote: ὅλους οἴκους ἀνατρέπουσιν
+    The issue was that they were leading families away from the truth and destroying their faith. You could include this information if that would be helpful to your readers. Alternate translation: [are ruining the faith of entire families]
+
+@TIT.1.12
+  note: #figs-hyperbole #translation-note
+    Quote: Κρῆτες ἀεὶ ψεῦσται
+    The word **always** here is an overstatement for emphasis. If it would be helpful in your language, you could use a different way to express the emphasis. Alternate translation: [Cretans have a reputation to be liars] or [Cretans tend to be liars]
+  note: #figs-synecdoche #translation-note
+    Quote: γαστέρες ἀργαί
+    Here the part of the body that stores food is used to represent the person who eats all the time. If it would be helpful in your language, you could use an equivalent expression from your culture or state the meaning plainly. Alternate translation: [lazy gluttons] or [lazy people who just want to eat]
+  note: #figs-metaphor #translation-note
+    Quote: κακὰ θηρία
+    This metaphor is speaking of **Cretans** as if they were **evil beasts**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [as dangerous as wild animals]
+  note: #translation-note
+    Quote: τις ἐξ αὐτῶν, ἴδιος αὐτῶν προφήτης
+    Alternate translation: [A Cretan, one that they themselves consider to be a prophet]
+
+@TIT.1.13
+  note: #translation-note #writing-pronouns
+    Quote: αὐτοὺς
+    Here the pronoun **them** could refer to: (1) the Cretan believers in general. This seems likely since the **testimony** is about all Cretans, and verse 14 says that they should not pay attention to “commands of people turning away from the truth.” In other words, they should not pay attention to the false teachers. Alternate translation: [the Cretan believers]; or (2) the Cretan false teachers. In this case, verse 14 would be telling the false teachers not to pay attention to other false teachers. Alternate translation: [the false teachers]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: δι’ ἣν αἰτίαν
+    The connecting words **For this reason** introduce a reason-result relationship. The reason is that what the Cretan prophet said about his people is true (they are liars, evil, and lazy), and the result is that Titus should rebuke them severely for behaving that way. Use a connector in your language that makes it clear that what follows is a reason for what came before. Alternate translation: [Therefore]
+  note: #translation-note
+    Quote: δι’ ἣν αἰτίαν ἔλεγχε αὐτοὺς ἀποτόμως
+    Alternate translation: [For that reason, you must use strong language that the Cretans will understand when you correct them]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐν τῇ πίστει
+    Here the abstract noun **faith** represents the things that the people believe about God. Alternate translation: [in what they believe about God]
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα
+    Here, **so that** marks being **sound in the faith**, as well as what follows in verse 14, as the goal or purpose of rebuking the Cretans. Use a connector in your language that makes it clear that this is the purpose.
+  note: #figs-metaphor #translation-note
+    Quote: ἵνα ὑγιαίνωσιν ἐν τῇ πίστει
+    See note on **sound** in [[TIT.1.9]]. Alternate translation: [so they will have a healthy faith] or [so their faith may be true] or [so that they believe only what is true about God]
+
+@TIT.1.14
+  note: #figs-metaphor #translation-note
+    Quote: ἀποστρεφομένων τὴν ἀλήθειαν
+    Paul speaks of the truth as if it were an object that one could turn away from or avoid. Alternate translation: [who reject the truth]
+  note: #translation-note
+    Quote: Ἰουδαϊκοῖς μύθοις
+    Alternate translation: [false teaching of the Jews]
+
+@TIT.1.15
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    The connecting word **But** introduces a contrast between people who are pure and people who are corrupt and unbelieving. Indicate this contrast in a way that is natural in your language. Alternate translation: [However,]
+  note: #translation-note #writing-proverbs
+    Quote: πάντα καθαρὰ τοῖς καθαροῖς
+    Here, Paul uses or invents a proverb in order to teach that being pure or pleasing to God is a matter of a person’s inward thoughts, not a matter of outward actions or rituals. Translate this proverb in a way that will be recognized as a proverb and be meaningful in your language and culture. Alternate translation: [If people are pure on the inside, everything that they do will be pure] or [When people have only good thoughts, nothing that they do will offend God]
+  note: #figs-metaphor #translation-note
+    Quote: τοῖς δὲ μεμιαμμένοις καὶ ἀπίστοις, οὐδὲν καθαρόν
+    Paul speaks of sinners as if they were physically corrupted or dirty. Alternate translation: [But if people are morally defiled and do not believe, they cannot do anything pure] or [But when people are full of sin and unbelief, nothing that they do is acceptable to God]
+  note: #translation-note
+    Quote: τοῖς καθαροῖς
+    Alternate translation: [to those who are acceptable to God]
+
+@TIT.1.16
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    The connecting word **but** introduces a contrast between what these corrupt people say (that they know God) and what their actions show (that they do not know God). Indicate this contrast in a way that is natural in your language. Alternate translation: [nevertheless,]
+  note: #translation-note
+    Quote: τοῖς & ἔργοις ἀρνοῦνται
+    Alternate translation: [how they live proves that they do not know him]
+
+@TIT.2
+  note: #chapter-intro #translation-note
+    Titus 2 Chapter Introduction
+
+    Paul continues giving Titus reasons to preach God’s word, and explains how the older men, older women, young men, and slaves or servants should live as believers.
+
+    Religious and Cultural Concepts in This Chapter
+
+    Gender roles
+
+    Scholars are divided over how to understand this passage in its historical and cultural context. Some scholars believe men and women are completely equal in all things. Other scholars believe God created men and women to serve in distinctly different roles in marriage and the church. Translators should be careful not to let their understanding of this issue affect how they translate this passage.
+
+    Slavery
+
+    Paul does not write in this chapter about whether slavery is good or bad; Paul teaches slaves to faithfully serve their masters. He teaches all believers to be godly and live rightly in every situation.
+
+@TIT.2.1
+  note: #figs-explicit #translation-note
+    Quote: σὺ δὲ
+    Here, **you** is singular and refers to Titus. If it is helpful, you could include the name “Titus” here, as in the UST.
+  note: #figs-metaphor #translation-note
+    Quote: τῇ ὑγιαινούσῃ διδασκαλίᾳ
+    See the note about **sound teaching** on [[TIT.1.9]]. Alternate translation: [with right doctrine] or [with correct teachings]
+
+@TIT.2.2
+  note: #translation-note
+    Quote: νηφαλίους
+    Alternate translation: [sober-minded] or [self-controlled]
+  note: #figs-doublet #translation-note
+    Quote: νηφαλίους & σεμνούς, σώφρονας
+    These three words are very close in meaning and may be combined into one or two terms if the target language does not have three separate terms.
+  note: #figs-ellipsis #translation-note
+    Quote: πρεσβύτας & εἶναι
+    A verb is lacking here that in many languages a sentence would need in order to be complete. If it would be clearer in your language, you could supply a verb here, drawing from the idea of “speak” in the previous verse, such as “teach” or “exhort.” Alternate translation: [Teach older men to be]
+  note: #translation-note
+    Quote: σώφρονας
+    Alternate translation: [in control of their desires]
+  note: #figs-abstractnouns #translation-note
+    Quote: τῇ ἀγάπῃ
+    You can state the abstract noun **love** as a verb if that is more clear in your language. Alternate translation: [in loving others well]
+  note: #figs-abstractnouns #translation-note
+    Quote: τῇ ὑπομονῇ
+    You can state the abstract noun **perseverance** as a verb if that is more clear in your language. Alternate translation: [and to continually serve God in all circumstances]
+  note: #figs-abstractnouns #translation-note
+    Quote: ὑγιαίνοντας τῇ πίστει
+    You can state the abstract noun **faith** as a verb if that is clearer in your language. Alternate translation: [to firmly believe the true teachings about God]
+  note: #figs-metaphor #translation-note
+    Quote: ὑγιαίνοντας τῇ πίστει, τῇ ἀγάπῃ, τῇ ὑπομονῇ
+    Here the word **sound** means to be firm and unwavering. It applies to **faith**, **love**, and **perseverance**. See the note about **sound** on [[TIT.1.9]] and the note about **sound in faith** on [[TIT.1.13]]. Alternate translation: [unwavering in faith, in loving others, and in continuing to persevere]
+
+@TIT.2.3
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: καλοδιδασκάλους
+    If it is helpful in your language, you can indicate the contrast between this good quality and the two preceding bad qualities. Alternate translation: [but rather, teachers of what is good]
+  note: #figs-activepassive #translation-note
+    Quote: οἴνῳ πολλῷ δεδουλωμένας
+    If your language does not use this passive form, you can state this in active form. Alternate translation: [drinking too much wine]
+  note: #figs-metaphor #translation-note
+    Quote: οἴνῳ πολλῷ δεδουλωμένας
+    People who cannot control themselves and drink too much wine are spoken of here as if they were a slave to the wine. Alternate translation: [controlled by their desire for wine]
+  note: #figs-ellipsis #translation-note
+    Quote: πρεσβύτιδας ὡσαύτως
+    Some verbs are lacking here that in many languages a sentence would need in order to be complete. If it would be clearer in your language, you could continue the verbal ideas from the previous two verses and apply them here, as well, such as “Teach older women to be” or “Exhort older women to be.” Alternate translation, removing the comma: [In the same way, teach older women to be] or [Also teach older women to be]
+
+@TIT.2.4
+  note: #translation-note
+    Quote: φιλάνδρους
+    Alternate translation: [lovers of their own husbands]
+  note: #translation-note
+    Quote: φιλοτέκνους
+    Alternate translation: [and lovers of their own children]
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα
+    Here, **so that** marks training **the younger women** as the goal or purpose of being “teachers of what is good” in verse 3. Of course, living in a good way, as verse 3 describes, helps the older women to be teachers of what is good. Use a connector in your language that makes it clear that what follows is the purpose.
+
+@TIT.2.5
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα
+    Here, **so that** marks not insulting **the word of God** as a goal or purpose of the good behavior described in verses 4 and 5. This is not the only purpose of living well, but if the young women of the church do not do these things, people will consider God’s message to be worthless. Use a connector in your language that makes it clear that what follows is a purpose of what came before.
+  note: #figs-activepassive #translation-note
+    Quote: ἵνα μὴ ὁ λόγος τοῦ Θεοῦ βλασφημῆται
+    If your language does not use this passive form, you can state this in active form. Alternate translation: [so that no one insults the word of God] or [so that no one insults God by saying bad things about his message]
+  note: #figs-metonymy #translation-note
+    Quote: ὁ λόγος τοῦ Θεοῦ
+    Here, **word** stands for “message.” If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [the message from God]
+  note: #translation-note
+    Quote: ὑποτασσομένας τοῖς ἰδίοις ἀνδράσιν
+    Alternate translation: [and to obey their own husbands]
+
+@TIT.2.6
+  note: #translation-note
+    Quote: ὡσαύτως
+    Paul’s instructions for the different groups of believers are similar. See how you translated this phrase in verse 3.
+
+@TIT.2.7
+  note: #translation-note
+    Quote: περὶ πάντα
+    It is possible that this phrase is part of the previous sentence instead of this one. If the Bible used in your area uses this phrase to end the previous sentence, you may choose to do the same.
+  note: #translation-note
+    Quote: σεαυτὸν παρεχόμενος
+    Alternate translation: [show yourself to be] or [you yourself must serve as]
+  note: #translation-note
+    Quote: τύπον καλῶν ἔργων
+    Alternate translation: [as an example of one who does right and proper things]
+  note: #figs-doublenegatives #translation-note
+    Quote: ἀφθορίαν
+    If it would be clearer in your language, you could use a positive expression to translate this double negative word that consists of the negative prefix **in-** and the negative word **corruption**. Alternate translation: [honesty] or [integrity]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐν τῇ διδασκαλίᾳ ἀφθορίαν, σεμνότητα
+    If your language does not use abstract nouns for the ideas of **incorruption** and **dignity**, you could express the same ideas in another way. Alternate translation: [In the teaching, be uncorrupted, dignified] or [In the teaching, be honest, serious]
+  note: #figs-ellipsis #translation-note
+    Quote: ἐν τῇ διδασκαλίᾳ ἀφθορίαν, σεμνότητα
+    Paul is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [In the teaching, present yourself with incorruption and dignity]
+
+@TIT.2.8
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    Here the pronoun **us** includes Paul, Titus, and all believers.
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα
+    Here, **so that** indicates that what follows is a purpose of what came before. Having a sound message will make any opponent ashamed of opposing such a message. Use a connector in your language that makes it clear that what follows is a purpose of what came before. Alternate translation: [for in that way] or [in such a way that]
+  note: #figs-hypo #translation-note
+    Quote: ἵνα ὁ ἐξ ἐναντίας ἐντραπῇ
+    This presents a hypothetical situation in which someone opposes Titus and then becomes ashamed for having done so. Alternate translation: [so that if anyone opposes you, he may be ashamed] or [so that when people oppose you, they may be ashamed]
+  note: #figs-metaphor #translation-note
+    Quote: ὑγιῆ
+    Here the word **sound** applies to Titus’s **message** and means “accurate” or “correct,” as it does in [[TIT.1.9]] and [[TIT.2.1]] where it also applies to teaching. Alternate translation: [correct] or [true]
+
+@TIT.2.9
+  note: #figs-ellipsis #translation-note
+    Quote: δούλους ἰδίοις δεσπόταις ὑποτάσσεσθαι
+    As in [[TIT.2.2]] and [[TIT.2.3]], Paul is leaving out a word that in many languages a sentence would need in order to be complete. If it would be clearer in your language, you could apply the verbal idea from verse 6 to here, which is “urge” or “exhort.” Alternate translation: [Exhort slaves to be subject to their own masters] or [Exhort slaves to obey their own masters]
+  note: #figs-explicit #translation-note
+    Quote: εὐαρέστους εἶναι
+    The implication is that the slaves are to be pleasing to their masters. You could include this information if that would be helpful to your readers. Alternate translation: [to please their masters] or [to satisfy their masters]
+  note: #translation-note
+    Quote: ἐν πᾶσιν
+    Alternate translation: [in every situation] or [always]
+
+@TIT.2.10
+  note: #figs-explicit #translation-note
+    Quote: μὴ νοσφιζομένους
+    The implication is that they would be tempted to steal from their masters. You could include this information if that would be helpful to your readers. Alternate translation: [not to steal from their masters]
+  note: #translation-note
+    Quote: πᾶσαν πίστιν ἐνδεικνυμένους ἀγαθήν
+    Alternate translation: [to show that they are worthy of their masters’ trust]
+  note: #translation-note
+    Quote: τὴν διδασκαλίαν τὴν τοῦ Σωτῆρος ἡμῶν, Θεοῦ, κοσμῶσιν
+    Alternate translation: [they may make the teaching about God our Savior attractive] or [they may cause people to understand that the teaching about God our Savior is good]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: ἀλλὰ
+    Here the word **but** indicates a strong contrast between stealing and demonstrating good faith. In your translation, indicate this strong contrast in a way that is natural in your language. Alternate translation: [but rather]
+  note: #translation-note
+    Quote: ἐν πᾶσιν
+    Alternate translation: [in everything that they do]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    Here the pronoun **our** includes Paul, Titus, and all believers.
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα
+    Here, **so that** marks bringing **credit to the teaching that is about God** as a goal or purpose of slaves demonstrating **all good faith** with their masters. Use a connector in your language that makes it clear that this is a purpose.
+
+@TIT.2.11
+  note: #grammar-connect-logic-result #translation-note
+    Quote: γὰρ
+    The word translated as **For** indicates that what follows is a reason for what came before. Use a connector in your language that makes it clear that what follows is a reason for what came before. Alternate translation: [They should do this because]
+  note: #figs-gendernotations #translation-note
+    Quote: πᾶσιν ἀνθρώποις
+    Although the term **men** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [for all people]
+  note: #figs-personification #translation-note
+    Quote: σωτήριος πᾶσιν ἀνθρώποις
+    Here the word **salvific** describes God’s **grace**, meaning that it is like a person who has the characteristic of saving people. Alternate translation: [able to save all men] or [working to save all men] or [bringing salvation for all men]
+  note: #figs-personification #translation-note
+    Quote: ἐπεφάνη & ἡ χάρις τοῦ Θεοῦ
+    Paul speaks of **the grace of God** as if it were a person who has arrived. See the UST for other ways to express this. Alternate translation: [God is now offering his grace]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐπεφάνη γὰρ ἡ χάρις τοῦ Θεοῦ, σωτήριος πᾶσιν ἀνθρώποις
+    If your language does not use an abstract noun for the idea of **grace**, you could express the same idea in another way. Alternate translation: [For God has been extremely kind by making a way to save all men]
+
+@TIT.2.12
+  note: #figs-personification #translation-note
+    Quote: παιδεύουσα ἡμᾶς
+    Paul speaks of the grace of God ([[TIT.2.11]]) as if it were a person who trains other people how to live holy lives. Alternate translation: [by which God trains us]
+  note: #figs-abstractnouns #translation-note
+    Quote: τὰς κοσμικὰς ἐπιθυμίας
+    If your language does not use an abstract noun for the idea of **passions**, you could express the same idea in another way. Alternate translation: [living for the things of this world] or [pursuing sinful pleasures]
+  note: #figs-abstractnouns #translation-note
+    Quote: τὴν ἀσέβειαν
+    If your language does not use an abstract noun for the idea of **godlessness**, you could express the same idea in another way. Alternate translation: [things that dishonor God]
+  note: #translation-note
+    Quote: τὴν ἀσέβειαν & εὐσεβῶς
+    Alternate translation: [God-dishonoring behavior … God-honoring way]
+  note: #translation-note
+    Quote: ἐν τῷ νῦν αἰῶνι
+    Alternate translation: [while we live in this world] or [during this time]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμᾶς
+    Here the pronoun **us** includes Paul, Titus, and all believers.
+
+@TIT.2.13
+  note: #translation-note
+    Quote: προσδεχόμενοι
+    Alternate translation: [while we wait to welcome]
+  note: #figs-hendiadys #translation-note
+    Quote: τοῦ μεγάλου Θεοῦ καὶ Σωτῆρος ἡμῶν, Ἰησοῦ Χριστοῦ
+    Both **our great God** and **Savior** refer to the one person, **Jesus Christ**. Alternate translation: [of Jesus Christ, our great God and Savior]
+  note: #figs-abstractnouns #translation-note
+    Quote: τὴν μακαρίαν ἐλπίδα, καὶ ἐπιφάνειαν τῆς δόξης
+    If your language does not use abstract nouns for the ideas of **hope** and **glory**, you could express the same ideas in other ways. Alternate translation: [what we are longing for, the blessed and glorious appearing]
+  note: #figs-hendiadys #translation-note
+    Quote: τὴν μακαρίαν ἐλπίδα, καὶ ἐπιφάνειαν τῆς δόξης
+    These two phrases connected with **and** express a single event. The words **blessed hope** describe how Paul feels about the **appearing** of Jesus. If it would be helpful in your language, you could express this meaning with an equivalent phrase that does not use **and**. Alternate translation: [the blessing for which we hope, which is the appearing of the glory] or [what we are longing for, the blessed and glorious appearing]
+  note: #figs-possession #translation-note
+    Quote: τὴν μακαρίαν ἐλπίδα, καὶ ἐπιφάνειαν τῆς δόξης τοῦ μεγάλου Θεοῦ καὶ Σωτῆρος ἡμῶν, Ἰησοῦ Χριστοῦ
+    Here, Paul is using the possessive form to describe an event that is characterized by **glory**, which is when **Jesus Christ** will be **appearing**. If your language would not use the possessive form to express this, you could say it differently. Alternate translation: [the blessed event that we have been hoping for when our great God and Savior Jesus Christ gloriously appears]
+
+@TIT.2.14
+  note: #translation-note
+    Quote: ζηλωτὴν καλῶν ἔργων
+    Alternate translation: [who are eager to do good deeds]
+  note: #figs-activepassive #translation-note
+    Quote: λαὸν περιούσιον
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [a group of people that he has chosen] or [a group of people that he treasures]
+  note: #figs-metaphor #translation-note
+    Quote: λυτρώσηται ἡμᾶς ἀπὸ πάσης ἀνομίας
+    Here, Paul speaks of **lawlessness** as though it were an evil master from whom Jesus sets us free. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [to rescue us from our lawless way of living]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμᾶς
+    Here the pronoun **us** includes Paul, Titus, and all believers.
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    Here the pronoun **us** includes Paul, Titus, and all believers.
+  note: #figs-explicit #translation-note
+    Quote: ὃς ἔδωκεν ἑαυτὸν ὑπὲρ ἡμῶν
+    This refers to Jesus dying willingly. You could include this information if that would be helpful to your readers. Alternate translation: [He gave himself to die for us]
+
+@TIT.2.15
+  note: #figs-abstractnouns #translation-note
+    Quote: μετὰ πάσης ἐπιταγῆς
+    If your language does not use an abstract noun for the idea of **authority**, you could express the same idea in another way. Alternate translation: [from your rightful position as their overseer]
+  note: #translation-note
+    Quote: μηδείς σου περιφρονείτω
+    Alternate translation: [Do not allow anyone to ignore you]
+  note: #figs-explicit #translation-note
+    Quote: μηδείς σου περιφρονείτω
+    The way that people would disregard Titus could be made explicit. Alternate translation: [Let no one refuse to listen to your words] or [Let no one refuse to respect you]
+  note: #figs-doublenegatives #translation-note
+    Quote: μηδείς σου περιφρονείτω
+    You can state this positively: “Make sure that everyone listens to you”
+  note: #figs-explicit #translation-note
+    Quote: παρακάλει
+    Paul assumes that Titus understands that he should exhort the believers to obey **these things**. You could include this information if that would be helpful to your readers. Alternate translation: [encourage the believers to do these things]
+  note: #figs-pronouns #translation-note
+    Quote: ταῦτα
+    Here, **these things** refers back to all of the things that Paul has said in chapter two. Use a natural way in your language to refer back to these things. Alternate translation: [about all of this]
+  note: #figs-explicit #translation-note
+    Quote: ἔλεγχε, μετὰ πάσης ἐπιταγῆς
+    If it is helpful, the people whom Titus should **rebuke** can be made explicit. Alternate translation: [correct with all authority those people who do not do these things]
+
+@TIT.3
+  note: #chapter-intro #translation-note
+    Titus 3 Chapter Introduction
+
+    Structure and Formatting
+
+    In this chapter, Paul continues giving Titus instructions on how to teach the elders and people under his care in Crete.
+
+    In verses 1–7 Paul explains how, by God’s mercy, the Holy Spirit makes our lives new and motivates us to live in a new way.
+
+    In verses 8–11 Paul explains what Titus should avoid and how to treat those who cause contention among the believers.
+
+    In verses 12–15, Paul closes the letter by telling Titus what to do after he appoints elders in Crete and by delivering greetings from those with him.
+
+    Verse 15 formally concludes this letter. This is a common way of ending a letter in the ancient Near East.
+
+    Religious and Cultural Concepts in This Chapter
+
+    Genealogies
+
+    Genealogies (verse 9) are lists that record a person’s ancestors or descendants and show from what tribe and family a person came. For example, priests came from the tribe of Levi and the family of Aaron. Some of these lists included stories of ancestors and even of spiritual beings. These lists and stories were used to argue about where things came from and about how important various people were.
+
+@TIT.3.1
+  note: #translation-note
+    Quote: πρὸς πᾶν ἔργον ἀγαθὸν ἑτοίμους εἶναι
+    Alternate translation: [to be ready to do good whenever there is opportunity]
+  note: #figs-doublet #translation-note
+    Quote: ἀρχαῖς, ἐξουσίαις
+    The words **rulers** and **authorities** have similar meanings and both refer to anyone who holds authority in the government. If the target language has only one term for this, then just use that term. Alternate translation: [to government officials]
+  note: #figs-doublet #translation-note
+    Quote: ἀρχαῖς, ἐξουσίαις, ὑποτάσσεσθαι, πειθαρχεῖν
+    The words **submit** and **obey** have very similar meanings and both refer to doing what someone tells you to do. If the target language has only one term for this, then just use that term. Alternate translation: [to do as the political rulers and government authorities say by obeying them] or [to obey government officials]
+  note: #translation-note
+    Quote: ὑπομίμνῃσκε αὐτοὺς & ὑποτάσσεσθαι
+    Alternate translation: [Tell our people again what they already know, to submit] or [Keep reminding them to submit]
+
+@TIT.3.2
+  note: #translation-note
+    Quote: βλασφημεῖν
+    Alternate translation: [to speak evil of]
+  note: #figs-gendernotations #translation-note
+    Quote: πρὸς πάντας ἀνθρώπους
+    Although the term **men** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [toward everyone]
+  note: #figs-abstractnouns #translation-note
+    Quote: πᾶσαν ἐνδεικνυμένους πραΰτητα
+    If your language does not use an abstract noun for the idea of **humility**, you could express the same idea in another way. Alternate translation: [always being humble] or [always being considerate]
+  note: #figs-doublenegatives #translation-note
+    Quote: ἀμάχους εἶναι
+    If it would be clearer in your language, you could use a positive expression to translate this double negative that consists of the negative particle “un” and the negative word “contentious.” Alternate translation: [to be peaceful]
+
+@TIT.3.3
+  note: #figs-personification #translation-note
+    Quote: πλανώμενοι, δουλεύοντες ἐπιθυμίαις καὶ ἡδοναῖς ποικίλαις
+    Here, **passions** and **pleasures** are spoken of as if they were masters over people and had made those people into slaves by lying to them. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [We had allowed ourselves to believe the lie that pursuing various passions and pleasures would make us happy, and then we were unable to control our desires or stop doing things that we thought would give us pleasure]
+  note: #figs-activepassive #translation-note
+    Quote: πλανώμενοι, δουλεύοντες ἐπιθυμίαις καὶ ἡδοναῖς ποικίλαις
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Various passions and pleasures led us astray and enslaved us]
+  note: #translation-note
+    Quote: ποτε
+    Alternate translation: [formerly] or [at some time] or [previously]
+  note: #translation-note
+    Quote: στυγητοί
+    Alternate translation: [doing things that made others hate us]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐν κακίᾳ καὶ φθόνῳ διάγοντες
+    If your language does not use abstract nouns for the ideas of **evil** and **envy**, you could express the same ideas in another way. The words **evil** and **envy** describe sin. The word **evil** is general and **envy** is a specific kind of sin. Alternate translation: [We were always doing evil things and wanting what others have]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἐπιθυμίαις καὶ ἡδοναῖς ποικίλαις
+    If your language does not use abstract nouns for the ideas of **passions** and **pleasures**, you could express the same ideas in another way. Alternate translation: [by doing whatever we strongly desired to do and by doing whatever made us feel good]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμεῖς
+    Here the pronoun, **we** includes Paul, Titus, and all believers, referring to the time before they trusted in Christ. Alternate translation: [even we] or [we ourselves]
+  note: #translation-note
+    Quote: ἦμεν & ἀνόητοι
+    Alternate translation: [were thoughtless] or [were unwise]
+  note: #grammar-connect-logic-result #translation-note
+    Quote: ἦμεν γάρ ποτε καὶ ἡμεῖς
+    The word translated as **For** indicates that what follows is a reason for what came before. A reason for being gentle and humble with **foolish and disobedient** people is that we also used to be that way. Use a connector in your language that makes it clear that what follows is a reason for what came before. Alternate translation: [This is because we ourselves were once]
+
+@TIT.3.4
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ
+    **But** is used here to mark the important contrast between the evil way that people are (verses 1–3) and the goodness of God (verses 4–7). In your translation, indicate this strong contrast in a way that is natural in your language. Alternate translation: [However,]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    Here the pronoun **our** includes Paul, Titus, and all believers.
+  note: #figs-abstractnouns #translation-note
+    Quote: ὅτε & ἡ χρηστότης καὶ ἡ φιλανθρωπία ἐπεφάνη τοῦ Σωτῆρος ἡμῶν, Θεοῦ
+    If your language does not use abstract nouns for the ideas of **kindness** and **love**, you could express the same ideas in another way. Alternate translation: [when God, who saves us, showed how kind and loving he would be to mankind]
+  note: #figs-metaphor #translation-note
+    Quote: ὅτε & ἡ χρηστότης καὶ ἡ φιλανθρωπία ἐπεφάνη τοῦ Σωτῆρος ἡμῶν, Θεοῦ
+    Paul speaks of God’s **kindness** and **love** as if they were physical things that came into our sight. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [when God our Savior demonstrated his kindness and love for people]
+
+@TIT.3.5
+  note: #figs-abstractnouns #translation-note
+    Quote: κατὰ τὸ αὐτοῦ ἔλεος
+    If your language does not use an abstract noun for the idea of **mercy**, you could express the same idea in another way. Alternate translation: [because he wanted to be merciful]
+  note: #figs-metaphor #translation-note
+    Quote: λουτροῦ παλινγενεσίας
+    Paul combines two metaphors here. He is speaking of God’s forgiveness for sinners as if he were physically **washing** them clean from their sin. He is also speaking of sinners who become responsive to God as if they experience a **new birth**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [being forgiven from sin, born again spiritually,]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἔργων τῶν ἐν δικαιοσύνῃ
+    If your language does not use an abstract noun for the idea of **righteousness**, you could express the same idea in another way. Alternate translation: [righteous works] or [good deeds]
+
+@TIT.3.6
+  note: #translation-note
+    Quote: διὰ Ἰησοῦ Χριστοῦ, τοῦ Σωτῆρος ἡμῶν
+    Alternate translation: [because of what our Savior Jesus Christ did for us]
+  note: #figs-metaphor #translation-note
+    Quote: οὗ ἐξέχεεν ἐφ’ ἡμᾶς πλουσίως
+    It is common for New Testament writers to speak of the Holy Spirit as a liquid that God can pour out in large amounts. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [whom God gave to us generously]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμᾶς
+    Here the pronoun **us** includes Paul, Titus, and all believers.
+  note: #figs-exclusive #translation-note
+    Quote: ἡμῶν
+    Here the pronoun **our** includes Paul, Titus, and all believers.
+
+@TIT.3.7
+  note: #figs-activepassive #translation-note
+    Quote: δικαιωθέντες
+    If your language does not use this passive form, you can state this in active form. Alternate translation: [since God has declared us to be without sin]
+  note: #figs-metaphor #translation-note
+    Quote: κληρονόμοι γενηθῶμεν, κατ’ ἐλπίδα ζωῆς αἰωνίου
+    The people to whom God has made promises are spoken of as if they were to inherit the things promised, just as a person inherits property or possessions from a family member. Alternate translation: [we might expect to receive the eternal life that God has promised us]
+  note: #figs-abstractnouns #translation-note
+    Quote: τῇ ἐκείνου χάριτι
+    If your language does not use an abstract noun for the idea of **grace**, you could express the same idea in another way. Alternate translation: [by the gracious gift of that one] or [by what that one freely did for us]
+  note: #figs-pronouns #translation-note
+    Quote: ἐκείνου
+    Here, **that one** refers back to “our Savior Jesus Christ” in verse 6. If it would be helpful in your language, you could repeat that name here. Alternate translation: [of Jesus]
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα
+    Here, **so that** marks becoming **heirs** of **eternal life** as the goal or purpose for why God gave us the Holy Spirit (verse 6). Use a connector in your language that makes it clear that this is the purpose.
+
+@TIT.3.8
+  note: #figs-pronouns #translation-note
+    Quote: τούτων
+    Here, **these things** refers to the teachings that Paul has talked about in verses 1–7. Alternate translation: [these teachings that I have just talked about]
+  note: #figs-gendernotations #translation-note
+    Quote: τοῖς ἀνθρώποις
+    Although the term **men** is masculine, Paul is using the word in a generic sense that includes both men and women. If it would be helpful in your language, you could use a phrase that makes this clear. Alternate translation: [for all people]
+  note: #translation-note
+    Quote: φροντίζωσιν καλῶν ἔργων, προΐστασθαι
+    Alternate translation: [may diligently seek to do good works]
+  note: #figs-pronouns #translation-note
+    Quote: ὁ λόγος
+    **This message** is the one just expressed in verses 4–7, that God freely gives the Holy Spirit and eternal life to believers through Jesus. Alternate translation: [this saying]
+
+@TIT.3.9
+  note: #figs-explicit #translation-note
+    Quote: γενεαλογίας
+    The word **genealogies** refers to the study of family kinship relationships. See the Introduction to Titus for more information. Paul assumes that Titus will understand that he means for Titus to avoid arguing about genealogies. You could include this information if that would be helpful to your readers. Alternate translation: [arguing about genealogies]
+  note: #grammar-connect-logic-contrast #translation-note
+    Quote: δὲ & περιΐστασο
+    The word **But** here indicates a contrast between good things to do (verse 8) and bad things to avoid doing (verse 9). In your translation, indicate this contrast in a way that is natural in your language. Alternate translation: [In contrast, avoid]
+  note: #translation-note
+    Quote: μωρὰς & ζητήσεις
+    Alternate translation: [arguments concerning unimportant matters]
+  note: #figs-explicit #translation-note
+    Quote: νομικὰς
+    Paul assumes that Titus will understand that he is referring to the law of Moses, not Roman law. You could include this information if that would be helpful to your readers. Alternate translation: [about the law of Moses]
+  note: #figs-abstractnouns #translation-note
+    Quote: ἔρεις
+    If your language does not use an abstract noun for the idea of **strife**, you could express the same idea in another way. Alternate translation: [arguing with people] or [fighting with people]
+
+@TIT.3.10
+  note: #figs-explicit #translation-note
+    Quote: αἱρετικὸν ἄνθρωπον & παραιτοῦ
+    The implication is that this person is causing division in the church. You could include this information if that would be helpful to your readers. Alternate translation: [Stay away from a person who causes division in the church]
+  note: #figs-explicit #translation-note
+    Quote: μετὰ μίαν καὶ δευτέραν νουθεσίαν
+    The implication is that Titus should warn the person who is causing division. You could include this information if that would be helpful to your readers. Alternate translation: [after you have warned that person once or twice]
+
+@TIT.3.11
+  note: #figs-metaphor #translation-note
+    Quote: ἐξέστραπται
+    Paul speaks of someone who chooses to do wrong things as if he were leaving the **right** path to walk in the wrong direction. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [has stopped doing what is right]
+  note: #translation-note
+    Quote: ὁ τοιοῦτος
+    Alternate translation: [a person like that]
+  note: #translation-note
+    Quote: ὢν αὐτοκατάκριτος
+    Alternate translation: [bringing judgment on himself]
+
+@TIT.3.12
+  note: #figs-yousingular #translation-note
+    Quote: σπούδασον
+    The verb **hurry** is singular and directed at Titus alone. Artemas or Tychicus would stay in Crete, probably to take Titus’ place.
+  note: #translation-note
+    Quote: σπούδασον ἐλθεῖν
+    Alternate translation: [do your best to come]
+  note: #translate-names #translation-note
+    Quote: Ἀρτεμᾶν & Τυχικόν
+    **Artemas** and **Tychicus** are names of men.
+  note: #figs-explicit #translation-note
+    Quote: ὅταν πέμψω Ἀρτεμᾶν πρὸς σὲ ἢ Τυχικόν
+    The implication is that Titus should come to Nicopolis after either Artemas or Tychicus arrives to where Titus is. You could include this information if that would be helpful to your readers. Alternate translation: [After I send Artemas or Tychicus and he arrives to you]
+
+@TIT.3.13
+  note: #translate-names #translation-note
+    Quote: Ζηνᾶν & Ἀπολλῶν
+    **Zenas** and **Apollos** are names of men.
+  note: #translation-note
+    Quote: καὶ Ἀπολλῶν
+    Alternate translation: [and also Apollos]
+  note: #figs-explicit #translation-note
+    Quote: σπουδαίως πρόπεμψον
+    The implication here is that to **Diligently send** these men is to help and equip them. You could include this information if that would be helpful to your readers. Alternate translation: [Give supplies for traveling to]
+  note: #grammar-connect-logic-goal #translation-note
+    Quote: ἵνα μηδὲν αὐτοῖς λείπῃ
+    Here, **so that** indicates the way in which Titus is to send off these men. Alternate translation: [in such a way that they lack nothing]
+  note: #figs-doublenegatives #translation-note
+    Quote: ἵνα μηδὲν αὐτοῖς λείπῃ
+    You can state this positively. Alternate translation: [so that they have everything that they need]
+
+@TIT.3.14
+  note: #figs-explicit #translation-note
+    Quote: εἰς τὰς ἀναγκαίας χρείας
+    Here **essential needs** refers to things that people must have in order to live. You could include this information if that would be helpful to your readers. Alternate translation: [that enable them to help people who lack necessary things]
+  note: #figs-exclusive #translation-note
+    Quote: οἱ ἡμέτεροι
+    Here the pronoun **our** includes Paul and Titus. The form should be either dual or inclusive if your language marks this distinction.
+  note: #figs-ellipsis #translation-note
+    Quote: οἱ ἡμέτεροι
+    Here, **our own** refers to the believers in Crete. Alternate translation: [our own people]
+  note: #figs-metaphor #translation-note
+    Quote: ἵνα μὴ ὦσιν ἄκαρποι
+    Paul speaks of people doing good work as if they were trees bearing good fruit. Alternate translation: [so that they will not lead useless lives]
+  note: #figs-doublenegatives #translation-note
+    Quote: ἵνα μὴ ὦσιν ἄκαρποι
+    You can state this positively. Alternate translation: [so that they will be fruitful] or [that in this way they will be productive]
+
+@TIT.3.15
+  note: #figs-explicit #translation-note
+    Quote: οἱ μετ’ ἐμοῦ πάντες
+    Alternate translation: [All the people who are with me] or [All of the believers who are here with me]
+  note: #figs-idiom #translation-note
+    Quote: τοὺς φιλοῦντας ἡμᾶς ἐν πίστει
+    Here, **in faith** is an idiom that refers to those who share the same faith. If this phrase does not have that meaning in your language, you could use an idiom from your language that does have this meaning or state the meaning plainly. Alternate translation: [the believers who love us because we share the same belief] or [all those who love us and believe as we do]
+  note: #figs-yousingular #translation-note
+    Quote: ἀσπάζονταί σε
+    Here, **you** is singular. This is a personal greeting to Titus.
+  note: #translate-blessing #translation-note
+    Quote: ἡ χάρις μετὰ πάντων ὑμῶν
+    This was a common Christian greeting and is also a blessing. Express this in a form that would be understood as a blessing in your language. Alternate translation: [May God’s grace be with you] or [I ask that God will be gracious to all of you]
+  note: #figs-exclusive #translation-note
+    Quote: ἡμᾶς
+    Here the pronoun **us** is probably exclusive and refers to Paul and the group of believers with him. Paul is sending greetings from this group to the group of believers that is with Titus on Crete.
+  note: #figs-yousingular #translation-note
+    Quote: ὑμῶν
+    Here the pronoun **you** is plural. This blessing is for Titus and for all of the believers there in Crete.

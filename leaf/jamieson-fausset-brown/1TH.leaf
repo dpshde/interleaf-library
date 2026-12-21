@@ -1,0 +1,718 @@
+# Source: Jamieson-Fausset-Brown Bible Commentary (1 Thessalonians)
+# Upstream: https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json
+# License: Public Domain (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Jamieson-Fausset-Brown Bible Commentary — 1 Thessalonians"
+v11n eng
+by source:jamieson-fausset-brown
+
+@1TH
+  note: #introduction
+    The AUTHENTICITY of this Epistle is attested by IRENÃ†US [Against Heresies, 5.6.1], quoting [[1TH.5.23]]; CLEMENT OF ALEXANDRIA [The Instructor, 1.88], quoting [[1TH.2.7]]; TERTULLIAN [On the Resurrection of the Flesh, 24], quoting [[1TH.5.1]]; CAIUS in EUSEBIUS' Ecclesiastical History [6.20]; ORIGEN [Against Celsus, 3].
+
+    The OBJECT OF THE EPISTLE.--Thessalonica was at this time capital of the Roman second district of Macedonia [LIVY, Histories, 45.29]. It lay on the bay of Therme, and has always been, and still is, under its modern name Saloniki, a place of considerable commerce. After his imprisonment and scourging at Philippi, Paul ([[1TH.2.2]]) passed on to Thessalonica; and in company with Silas ([[ACT.17.1-9]]) and Timotheus ([[ACT.16.3]]; [[ACT.17.14]], compare with [[1TH.1.1]]; [[1TH.3.1-6]]; [[2TH.1.1]]) founded the Church there. The Jews, as a body, rejected the Gospel when preached for three successive sabbaths ([[ACT.17.2]]); but some few "believed and consorted with Paul and Silas, and of the devout (that is, proselytes to Judaism) Greeks a great multitude, and of the chief women not a few." The believers received the word joyfully, notwithstanding trials and persecutions ([[1TH.1.6]]; [[1TH.2.13]]) from their own countrymen and from the Jews ([[1TH.2.14-16]]). His stay at Thessalonica was doubtless not limited to the three weeks in which were the three sabbaths specified in [[ACT.17.2]]; for his laboring there with his hands for his support ([[1TH.2.9]]; [[2TH.3.8]]), his receiving supplies there more than once from Philippi ([[PHP.4.16]]), his making many converts from the Gentiles ([[1TH.1.9]]; and as two oldest manuscripts read, [[ACT.17.4]], "of the devout and of the Greeks a great multitude," [[ACT.17.4]]), and his appointing ministers--all imply a longer residence. Probably as at Pisidian Antioch ([[ACT.13.46]]), at Corinth ([[ACT.18.6-7]]), and at Ephesus ([[ACT.19.8-9]]), having preached the Gospel to the Jews, when they rejected it, he turned to the Gentiles. He probably thenceforth held the Christian meetings in the house of Jason ([[ACT.17.5]]), perhaps "the kinsman" of Paul mentioned in [[ROM.16.21]]. His great subject of teaching to them seems to have been the coming and kingdom of Christ, as we may infer from [[1TH.1.10]]; [[1TH.2.12]], [[1TH.2.19]]; [[1TH.3.13]]; [[1TH.4.13-18]]; [[1TH.5.1-11]], [[1TH.5.23-24]]; and that they should walk worthy of it ([[1TH.2.12]]; [[1TH.4.1]]). And it is an undesigned coincidence between the two Epistles and [[ACT.17.5]], [[ACT.17.9]], that the very charge which the assailants of Jason's house brought against him and other brethren was, "These do contrary to the decrees of CÃ&brvbrsar, saying that there is another king, one Jesus." As in the case of the Lord Jesus Himself ([[JHN.18.33-37]]; [[JHN.19.12]]; compare [[MAT.26.64]]), they perverted the doctrine of the coming kingdom of Christ into a ground for the charge of treason against CÃ&brvbrsar. The result was, Paul and Silas were obliged to flee under the cover of night to Berea; Timothy had probably preceded him ([[ACT.17.10]], [[ACT.17.14]]). But the Church had been planted, and ministers appointed; nay, more, they virtually became missionaries themselves for which they possessed facilities in the extensive commerce of their city, and both by word and example were extending the Gospel in Macedonia, Achaia, and elsewhere ([[1TH.1.7-8]]). From Berea, also. Paul, after having planted a Scripture-loving Church, was obliged to flee by the Thessalonian Jews who followed him thither. Timothy (who seems to have come to Berea separately from Paul and Silas, compare [[ACT.17.10]], with [[ACT.17.14]]) and Silas remained there still, when Paul proceeded by sea to Athens. While there he more than once longed to visit the Thessalonians again, and see personally their spiritual state, and "perfect that which was lacking in their faith" ([[1TH.3.10]]); but (probably using the Thessalonian Jews as his instruments, [[JHN.13.27]]) "Satan hindered" him ([[1TH.2.18]]; compare [[ACT.17.13]]). He therefore sent Timotheus, who seems to have followed him to Athens from Berea ([[ACT.17.15]]), immediately on his arrival to Thessalonica ([[1TH.3.1]]); glad as he would have been of Timothy's help in the midst of the cavils of Athenian opponents, he felt he must forego that help for the sake of the Thessalonian Church. Silas does not seem to have come to Paul at Athens at all, though Paul had desired him and Timothy to "come to him with all speed" ([[ACT.17.15]]); but seems with Timothy (who from Thessalonica called for him at Berea) to have joined Paul at Corinth first; compare [[ACT.18.1]], [[ACT.18.5]], "When Silas and Timothy were come from Macedonia." The Epistle makes no mention of Silas at Athens, as it does of Timothy ([[1TH.3.1]]).
+
+    Timothy's account of the Thessalonian Church was highly favorable. They abounded in faith and charity and reciprocated his desire to see them ([[1TH.3.6-10]]). Still, as nothing human on earth is perfect, there were some defects. Some had too exclusively dwelt on the doctrine of Christ's coming kingdom, so as to neglect the sober-minded discharge of present duties ([[1TH.4.11-12]]). Some who had lost relatives by death, needed comfort and instruction in their doubts as to whether they who died before Christ's coming would have a share with those found alive in His kingdom then to be revealed. Moreover, also, there had been committed among them sins against chastity and sobriety ([[1TH.5.5-7]]), as also against charity ([[1TH.4.3-10]]; [[1TH.5.13]], [[1TH.5.15]]). There were, too, symptoms in some of want of respectful love and subordination to their ministers; others treated slightingly the manifestations of the Spirit in those possessing His gifts ([[1TH.5.19]]). To give spiritual admonition on these subjects, and at the same time commend what deserved commendation, and to testify his love to them, was the object of the Epistle.
+
+    The PLACE OF WRITING IT was doubtless Corinth, where Timothy and Silas rejoined him ([[ACT.18.5]]) soon after he arrived there (compare [[1TH.2.17]]) in the autumn of A.D. 52.
+
+    The TIME OF WRITING was evidently immediately after having received from Timothy the tidings of their state ([[1TH.3.6]]) in the winter of A.D. 52, or early in 53. For it was written not long after the conversion of the Thessalonians ([[1TH.1.8-9]]), while Paul could speak of himself as only taken from them for a short season ([[1TH.2.17]]). Thus this Epistle was first in date of all Paul's extant Epistles. The Epistle is written in the joint names of Paul, Silas, and Timothy, the three founders of the Thessalonian Church. The plural first person "we," is used everywhere, except in [[1TH.2.18]]; [[1TH.3.5]]; [[1TH.5.27]]. "We" is the true reading, [[1TH.4.13]]. The English Version "I," in [[1TH.4.9]] [[1TH.5.1]], [[1TH.5.23]], is not supported by the original [EDMUNDS].
+
+    The STYLE is calm and equable, in accordance with the subject matter, which deals only with Christian duties in general, taking for granted the great doctrinal truths which were not as yet disputed. There was no deadly error as yet to call forth his more vehement bursts of feeling and impassioned argument. The earlier Epistles, as we should expect, are moral and practical. It was not until Judaistic and legalizing errors arose at a later period that he wrote those Epistles (for example, Romans and Galatians) which unfold the cardinal doctrines of grace and justification by faith. Still, later the Epistles from his Roman prison confirm the same truths. And last of all, the Pastoral Epistles are suited to the more developed ecclesiastical constitution of the Church, and give directions as to bishops and deacons, and correct abuses and errors of later growth.
+
+    The prevalence of the Gentile element in this Church is shown by the fact that these two Epistles are among the very few of Paul's writings in which no quotation occurs from the Old Testament.
+
+    Next: 1 Thessalonians Chapter 1
+
+@1TH.1.2
+  note:
+    ([[ROM.1.9]]; [[2TI.1.3]].) The structure of the sentences in this and the following verses, each successive sentence repeating with greater fulness the preceding, characteristically marks Paul's abounding love and thankfulness in respect to his converts, as if he were seeking by words heaped on words to convey some idea of his exuberant feelings towards them.
+
+    We--I, Silvanus, and Timotheus. [[ROM.1.9]] supports ALFORD in translating, "making mention of you in our prayers without ceasing" ([[1TH.1.3]]). Thus, "without ceasing," in the second clause, answers in parallelism to "always," in the first.
+
+@1TH.1.3
+  note:
+    work of faith--the working reality of your faith; its alacrity in receiving the truth, and in evincing itself by its fruits. Not an otiose assent; but a realizing, working faith; not "in word only," but in one continuous chain of "work" (singular, not plural, works), [[1TH.1.5-10]]; [[JAS.2.22]]. So "the work of faith" in [[2TH.1.11]] implies its perfect development (compare [[JAS.1.4]]). The other governing substantives similarly mark respectively the characteristic manifestation of the grace which follows each in the genitive. Faith, love, and hope, are the three great Christian graces ([[1TH.5.8]]; [[1CO.13.13]]).
+
+    labour of love--The Greek implies toil, or troublesome labor, which we are stimulated by love to bear ([[1TH.2.9]]; [[REV.2.2]]). For instances of self-denying labors of love, see [[ACT.20.35]]; [[ROM.16.12]]. Not here ministerial labors. Those who shun trouble for others, love little (compare [[HEB.6.10]]).
+
+    patience--Translate, "endurance of hope"; the persevering endurance of trials which flows from "hope." [[ROM.15.4]] shows that "patience" also nourishes "hope."
+
+    hope in our Lord Jesus--literally, "hope of our Lord Jesus," namely, of His coming ([[1TH.1.10]]): a hope that looked forward beyond all present things for the manifestation of Christ.
+
+    in the sight of God and our Father--Your "faith, hope, and love" were not merely such as would pass for genuine before men, but "in the sight of God," the Searcher of hearts [GOMARUS]. Things are really what they are before God. BENGEL takes this clause with "remembering." Whenever we pray, we remember before God your faith, hope, and love. But its separation from "remembering" in the order, and its connection with "your . . . faith," &c., make me to prefer the former view.
+
+    and, &c.--The Greek implies, "in the sight of Him who is [at once] God and our Father."
+
+@1TH.1.4
+  note:
+    Knowing--Forasmuch as we know.
+
+    your election of God--The Greek is rather, "beloved by God"; so [[ROM.1.7]]; [[2TH.2.13]]. "Your election" means that God has elected you as individual believers to eternal life ([[ROM.11.5]], [[ROM.11.7]]; [[COL.3.12]]; [[2TH.2.13]]).
+
+@1TH.1.5
+  note:
+    our gospel--namely, the Gospel which we preached.
+
+    came--Greek, "was made," namely, by God, its Author and Sender. God's having made our preaching among you to be attended with such "power," is the proof that you are "elect of God" ([[1TH.1.4]]).
+
+    in power--in the efficacy of the Holy Spirit clothing us with power (see end of verse; [[ACT.1.8]]; [[ACT.4.33]]; [[ACT.6.5]], [[ACT.6.8]]) in preaching the Gospel, and making it in you the power of God unto salvation ([[ROM.1.16]]). As "power" produces faith; so "the Holy Ghost," love; and "much assurance" ([[COL.2.2]], full persuasion), hope ([[HEB.6.11]]), resting on faith ([[HEB.10.22]]). So faith, love, and hope ([[1TH.1.3]]).
+
+    as ye know--answering to the "knowing," that is, as WE know ([[1TH.1.4]]) your character as the elect of God, so YE know ours as preachers.
+
+    for your sake--The purpose herein indicated is not so much that of the apostles, as that of God. "You know what God enabled us to be . . . how mighty in preaching the word . . . for your sakes . . . thereby proving that He had chosen ([[1TH.1.4]]) you for His own" [ALFORD]. I think, from [[1TH.2.10-12]], that, in "what manner of men we were among you," besides the power in preaching, there is included also Paul's and his fellow missionaries' whole conduct which confirmed their preaching; and in this sense, the "for your sake" will mean "in order to win you." This, though not the sole, yet would be a strong, motive to holy circumspection, namely, so as to win those without ([[COL.4.5]]; compare [[1CO.9.19-23]]).
+
+@1TH.1.6
+  note:
+    And ye--answering to "For our Gospel," [[1TH.1.5]].
+
+    followers--Greek, "imitators." The Thessalonians in their turn became "ensamples" ([[1TH.1.7]]) for others to imitate.
+
+    of the Lord--who was the apostle of the Father, and taught the word, which He brought from heaven, under adversities [BENGEL]. This was the point in which they imitated Him and His apostles, joyful witness for the word in much affliction: the second proof of their election of God ([[1TH.1.4]]); [[1TH.1.5]] is the first (see on [[1TH.1.5]]).
+
+    received the word in much affliction-- ([[1TH.2.14]]; [[1TH.3.2-5]]; [[ACT.17.5-10]]).
+
+    joy of--that is, wrought by "the Holy Ghost." "The oil of gladness" wherewith the Son of God was "anointed above His fellows" ([[PSA.45.7]]), is the same oil with which He, by the Spirit, anoints His fellows too ([[ISA.61.1]], [[ISA.61.3]]; [[ROM.14.17]]; [[1JN.2.20]], [[1JN.2.27]]).
+
+@1TH.1.7
+  note:
+    ensamples--So some of the oldest manuscripts read. Others, "ensample" (singular), the whole Church being regarded as one. The Macedonian Church of Philippi was the only one in Europe converted before the Thessalonians. Therefore he means their past conduct is an ensample to all believers now; of whom he specifies those "in Macedonia" because he had been there since the conversion of the Thessalonians, and had left Silvanus and Timotheus there; and those in "Achaia," because he was now at Corinth in Achaia.
+
+@1TH.1.8
+  note:
+    from you sounded . . . the word of the Lord--not that they actually became missionaries: but they, by the report which spread abroad of their "faith" (compare [[ROM.1.8]]), and by Christian merchants of Thessalonica who travelled in various directions, bearing "the word of the Lord" with them, were virtually missionaries, recommending the Gospel to all within reach of their influence by word and by example ([[1TH.1.7]]). In "sounded," the image is that of a trumpet filling with its clear-sounding echo all the surrounding places.
+
+    to God-ward--no longer directed to idols.
+
+    so that we need not to speak any thing--to them in praise of your faith; "for ([[1TH.1.9]]) they themselves" (the people in Macedonia, Achaia, and in every place) know it already.
+
+@1TH.1.9
+  note:
+    Strictly there should follow, "For they themselves show of you," &c.; but, instead, he substitutes that which was the instrumental cause of the Thessalonians' conversion and faith, "for they themselves show of us what manner of entering in we had unto you"; compare [[1TH.1.5]], which corresponds to this former clause, as [[1TH.1.6]] corresponds to the latter clause. "And how ye turned from idols to serve the living . . . God," &c. Instead of our having "to speak any thing" to them (in Macedonia and Achaia) in your praise ([[1TH.1.8]]), "they themselves (have the start of us in speaking of you, and) announce concerning (so the Greek of 'show of' means) us, what manner of (how effectual an) entrance we had unto you" ([[1TH.1.5]]; [[1TH.2.1]]).
+
+    the living and true God--as opposed to the dead and false gods from which they had "turned." In the English Version reading, [[ACT.17.4]], "of the devout Greeks a great multitude," no mention is made, as here, of the conversion of idolatrous Gentiles at Thessalonica; but the reading of some of the oldest manuscripts and Vulgate singularly coincides with the statement here: "Of the devout AND of Greeks (namely, idolaters) a great multitude"; so in [[ACT.17.17]], "the devout persons," that is, Gentile proselytes to Judaism, form a separate class. PALEY and LACHMANN, by distinct lines of argument, support the "AND."
+
+@1TH.1.10
+  note:
+    This verse distinguishes them from the Jews, as [[1TH.1.9]] from the idolatrous Gentiles. To wait for the Lord's coming is a sure characteristic of a true believer, and was prominent amidst the graces of the Thessalonians ([[1CO.1.7-8]]). His coming is seldom called his return ([[JHN.14.3]]); because the two advents are regarded as different phases of the same coming; and the second coming shall have features altogether new connected with it, so that it will not be a mere repetition of the first, or a mere coming back again.
+
+    his Son . . . raised from the dead--the grand proof of His divine Sonship ([[ROM.1.4]]).
+
+    delivered--rather as Greek, "who delivereth us." Christ has once for all redeemed us; He is our Deliverer ALWAYS.
+
+    wrath to come-- ([[1TH.5.9]]; [[COL.3.6]]).
+
+    Next: 1 Thessalonians Chapter 2
+
+@1TH.2.2
+  note:
+    even after that we had suffered before--at Philippi ([[ACT.16.11-40]]): a circumstance which would have deterred mere natural, unspiritual men from further preaching.
+
+    shamefully entreated--ignominiously scourged ([[ACT.16.22-23]]).
+
+    bold-- ([[ACT.4.29]]; [[EPH.6.20]]).
+
+    in our God--The ground of our boldness in speaking was the realization of God as "OUR God."
+
+    with much contention--that is, literally, as of competitors in a contest: striving earnestness ([[COL.1.29]]; [[COL.2.1]]). But here outward conflict with persecutors, rather than inward and mental, was what the missionaries had to endure ([[ACT.17.5-6]]; [[PHP.1.30]]).
+
+@1TH.2.3
+  note:
+    For--The ground of his "boldness" ([[1TH.2.2]]), his freedom from all "deceit, uncleanness, and guile"; guile, before God, deceit (Greek, "imposture"), towards men (compare [[2CO.1.12]]; [[2CO.2.17]]; [[EPH.4.14]]); uncleanness, in relation to one's self (impure motives of carnal self-gratification in gain, [[1TH.2.5]]), or lust; such as actuated false teachers of the Gentiles ([[PHP.1.16]]; [[2PE.2.10]], [[2PE.2.14]]; [[JUD.1.8]]; [[REV.2.14-15]]). So Simon Magus and Cerinthus taught [ESTIUS].
+
+    exhortation--The Greek means "consolation" as well as "exhortation." The same Gospel which exhorts comforts. Its first lesson to each is that of peace in believing amidst outward and inward sorrows. It comforts them that mourn (compare [[1TH.2.11]]; [[ISA.61.2-3]]; [[2CO.1.3-4]]).
+
+    of--springing from--having its source in--deceit, &c.
+
+@1TH.2.4
+  note:
+    as--according as; even as.
+
+    allowed--Greek, "We have been approved on trial," "deemed fit." This word corresponds to "God which trieth our hearts" below. This approval as to sincerity depends solely on the grace and mercy of God ([[ACT.9.15]]; [[1CO.7.25]]; [[2CO.3.5]]; [[1TI.1.11-12]]).
+
+    not as pleasing--not as persons who seek to please men; characteristic of false teachers ([[GAL.1.10]]).
+
+@1TH.2.5
+  note:
+    used we flattering words--literally, "become (that is, have we been found) in (the use of) language of flattery"; the resource of those who try to "please men."
+
+    as ye know--"Ye know" as to whether I flattered you; as to "covetousness," GOD, the Judge of the heart, alone can be "my witness."
+
+    cloak of--that is, any specious guise under which I might cloak "covetousness."
+
+@1TH.2.6
+  note:
+    Literally, "Nor of men (have we been found, [[1TH.2.5]]) seeking glory." The "of" here represents a different Greek word from "of" in the clause "of you . . . of others." ALFORD makes the former (Greek, "ex") express the abstract ground of the glory; the latter (apo) the concrete object from which it was to come. The former means "originating from"; the latter means "on the part of." Many teach heretical novelties, though not for fain, yet for "glory." Paul and his associates were free even from this motive [GROTIUS], ([[JHN.5.44]]).
+
+    we might have been burdensome--that is, by claiming maintenance ([[1TH.2.9]]; [[2CO.11.9]]; [[2CO.12.16]]; [[2TH.3.8]]). As, however, "glory" precedes, as well as "covetousness," the reference cannot be restricted to the latter, though I think it is not excluded. Translate, "when we might have borne heavily upon you," by pressing you with the weight of self-glorifying authority, and with the burden of our sustenance. Thus the antithesis is appropriate in the words following, "But we were gentle (the opposite of pressing weightily) among you" ([[1TH.2.7]]). On weight being connected with authority, compare Note, see on [[2CO.10.10]], "His letters are weighty" ([[1CO.4.21]]). ALFORD'S translation, which excludes reference to his right of claiming maintenance ("when we might have stood on our dignity"), seems to me disproved by [[1TH.2.9]], which uses the same Greek word unequivocally for "chargeable." Twice he received supplies from Philippi while at Thessalonica ([[PHP.4.16]]).
+
+    as the apostles--that is, as being apostles.
+
+@1TH.2.7
+  note:
+    we were--Greek, "we were made" by God's grace.
+
+    gentle--Greek, "mild in bearing with the faults of others" [TITTMANN]; one, too, who is gentle (though firm) in reproving the erroneous opinions of others ([[2TI.2.24]]). Some of the oldest manuscripts read, "we became little children" (compare [[MAT.18.3-4]]). Others support the English Version reading, which forms a better antithesis to [[1TH.2.6-7]], and harmonizes better with what follows; for he would hardly, in the same sentence, compare himself both to the "infants" or "little children," and to "a nurse," or rather, "suckling mother." Gentleness is the fitting characteristic of a nurse.
+
+    among you--Greek, "in the midst of you," that is, in our intercourse with you being as one of yourselves.
+
+    nurse--a suckling mother.
+
+    her--Greek, "her own children" (compare [[1TH.2.11]]). So [[GAL.4.19]].
+
+@1TH.2.8
+  note:
+    So--to be joined to "we were willing"; "As a nurse cherisheth . . . so we were willing," &c. [ALFORD]. But BENGEL, "So," that is, seeing that we have such affection for you.
+
+    being affectionately desirous--The oldest reading in the Greek implies, literally, to connect one's self with another; to be closely attached to another.
+
+    willing--The Greek is stronger, "we were well content"; "we would gladly have imparted," &c. "even our own lives" (so the Greek for "souls" ought to be translated); as we showed in the sufferings we endured in giving you the Gospel ([[ACT.17.1-34]]). As a nursing mother is ready to impart not only her milk to them, but her life for them, so we not only imparted gladly the spiritual milk of the word to you, but risked our own lives for your spiritual nourishment, imitating Him who laid down His life for His friends, the greatest proof of love ([[JHN.15.13]]).
+
+    ye were--Greek, "ye were become," as having become our spiritual children.
+
+    dear--Greek, "dearly beloved."
+
+@1TH.2.9
+  note:
+    labour and travail--The Greek for "labor" means hardship in bearing; that for "travail," hardship in doing; the former, toil with the utmost solicitude; the latter, the being wearied with fatigue [GROTIUS]. ZANCHIUS refers the former to spiritual (see [[1TH.3.5]]), the latter to manual labor. I would translate, "weariness (so the Greek is translated, [[2CO.11.27]]) and travail" (hard labor, toil).
+
+    for--omitted in the oldest manuscripts.
+
+    labouring--Greek, "working," namely, at tent-making ([[ACT.18.3]]).
+
+    night and day--The Jews reckoned the day from sunset to sunset, so that "night" is put before "day" (compare [[ACT.20.31]]). Their labors with their hands for a scanty livelihood had to be engaged in not only by day, but by night also, in the intervals between spiritual labors.
+
+    because we would not be chargeable--Greek, "with a view to not burdening any of you" ([[2CO.11.9-10]]).
+
+    preached unto you--Greek, "unto and among you." Though but "three Sabbaths" are mentioned, [[ACT.17.2]], these refer merely to the time of his preaching to the Jews in the synagogue. When rejected by them as a body, after having converted a few Jews, he turned to the Gentiles; of these (whom he preached to in a place distinct from the synagogue) "a great multitude believed" ([[ACT.17.4]], where the oldest manuscripts read, "of the devout [proselytes] and Greeks a great multitude"); then after he had, by labors continued among the Gentiles for some time, gathered in many converts, the Jews, provoked by his success, assaulted Jason's house, and drove him away. His receiving "once and again" supplies from Philippi, implies a longer stay at Thessalonica than three weeks ([[PHP.4.16]]).
+
+@1TH.2.10
+  note:
+    Ye are witnesses--as to our outward conduct.
+
+    God--as to our inner motives.
+
+    holily--towards God.
+
+    justly--towards men.
+
+    unblamably--in relation to ourselves.
+
+    behaved ourselves--Greek, "were made to be," namely, by God.
+
+    among you that believe--rather, "before (that is, in the eyes of) you that believe"; whatever we may have seemed in the eyes of the unbelieving. As [[1TH.2.9]] refers to their outward occupation in the world; so [[1TH.2.10]], to their character among believers.
+
+@1TH.2.11
+  note:
+    exhorted and comforted--Exhortation leads one to do a thing willingly; consolation, to do it joyfully [BENGEL], ([[1TH.5.14]]). Even in the former term, "exhorted," the Greek includes the additional idea of comforting and advocating one's cause: "encouragingly exhorted." Appropriate in this case, as the Thessalonians were in sorrow, both through persecutions, and also through deaths of friends ([[1TH.4.13]]).
+
+    charged--"conjured solemnly," literally, "testifying"; appealing solemnly to you before God.
+
+    every one of you--in private ([[ACT.20.20]]), as well as publicly. The minister, if he would be useful, must not deal merely in generalities, but must individualize and particularize.
+
+    as a father--with mild gravity. The Greek is, "his own children."
+
+@1TH.2.12
+  note:
+    worthy of God--"worthy of the Lord" ([[COL.1.10]]); "worthily of the saints" ([[ROM.16.2]], Greek): ". . . of the Gospel" ([[PHP.1.27]]) ". . . of the vocation wherewith ye are called" ([[EPH.4.1]]). Inconsistency would cause God's name to be "blasphemed among the Gentiles" ([[ROM.2.24]]). The Greek article is emphatical, "Worthy of THE God who is calling you."
+
+    hath called--So one of the oldest manuscripts and Vulgate. Other oldest manuscripts, "Who calleth us."
+
+    his kingdom--to be set up at the Lord's coming.
+
+    glory--that ye may share His glory ([[JHN.17.22]]; [[COL.3.4]]).
+
+@1TH.2.13
+  note:
+    For this cause--Seeing ye have had such teachers ([[1TH.2.10-12]]) [BENGEL], "we also (as well as 'all that believe' in Macedonia and Achaia) thank God without ceasing ('always' . . . 'in our prayers,' [[1TH.1.2]]), that when ye received the word of God which ye heard from us (literally, 'God's word of hearing from us,' [[ROM.10.16-17]]), ye accepted it not as the word of men, but, even as it is truly, the word of God." ALFORD omits the "as" of English Version. But the "as" is required by the clause, "even as it is truly." "Ye accepted it, not (as) the word of men (which it might have been supposed to be), but (as) the word of God, even as it really is." The Greek for the first "received," implies simply the hearing of it; the Greek of the second is "accepted," or "welcomed" it. The proper object of faith, it hence appears, is the word of God, at first oral, then for security against error, written ([[JHN.20.30-31]]; [[ROM.15.4]]; [[GAL.4.30]]). Also, that faith is the work of divine grace, is implied by Paul's thanksgiving.
+
+    effectually worketh also in you that believe--"Also," besides your accepting it with your hearts, it evidences itself in your lives. It shows its energy in its practical effects on you; for instance, working in you patient endurance in trial ([[1TH.2.14]]; compare [[GAL.3.5]]; [[GAL.5.6]]).
+
+@1TH.2.14
+  note:
+    followers--Greek, "imitators." Divine working is most of all seen and felt in affliction.
+
+    in Judea--The churches of Judea were naturally the patterns to other churches, as having been the first founded, and that on the very scene of Christ's own ministry. Reference to them is specially appropriate here, as the Thessalonians, with Paul and Silas, had experienced from Jews in their city persecutions ([[ACT.17.5-9]]) similar to those which "the churches in Judea" experienced from Jews in that country.
+
+    in Christ Jesus--not merely "in God"; for the synagogues of the Jews (one of which the Thessalonians were familiar with, [[ACT.17.1]]) were also in God. But the Christian churches alone were not only in God, as the Jews in contrast to the Thessalonian idolaters were, but also in Christ, which the Jews were not.
+
+    of your own countrymen--including primarily the Jews settled at Thessalonica, from whom the persecution originated, and also the Gentiles there, instigated by the Jews; thus, "fellow countrymen" (the Greek term, according to Herodian, implies, not the enduring relation of fellow citizenship, but sameness of country for the time being), including naturalized Jews and native Thessalonians, stand in contrast to the pure "Jews" in Judea ([[MAT.10.36]]). It is an undesigned coincidence, that Paul at this time was suffering persecutions of the Jews at Corinth, whence he writes ([[ACT.18.5-6]], [[ACT.18.12]]); naturally his letter would the more vividly dwell on Jewish bitterness against Christians.
+
+    even as they-- ([[HEB.10.32-34]]). There was a likeness in respect to the nation from which both suffered, namely, Jews, and those their own countrymen; in the cause for which, and in the evils which, they suffered, and also in the steadfast manner in which they suffered them. Such sameness of fruits, afflictions, and experimental characteristics of believers, in all places and at all times, is a subsidiary evidence of the truth of the Gospel.
+
+@1TH.2.15
+  note:
+    the Lord Jesus--rather as Greek, "Jesus THE LORD." This enhances the glaring enormity of their sin, that in killing Jesus they killed the LORD (Compare [[ACT.3.14-15]]).
+
+    their own--omitted in the oldest manuscripts.
+
+    prophets-- ([[MAT.21.33-41]]; [[MAT.23.31-37]]; [[LUK.13.33]]).
+
+    persecuted us--rather as Greek (see Margin), "By persecution drove us out" ([[LUK.11.49]]).
+
+    please not God--that is, they do not make it their aim to please God. He implies that with all their boast of being God's peculiar people, they all the while are "no pleasers of God," as certainly as, by the universal voice of the world, which even they themselves cannot contradict, they are declared to be perversely "contrary to all men." JOSEPHUS [Against Apion, 2.14], represents one calling them "Atheists and Misanthropes, the dullest of barbarians"; and TACITUS [Histories, 5.5], "They have a hostile hatred of all other men." However, the contrariety to all men here meant is, in that they "forbid us to speak to the Gentiles that they may be saved" ([[1TH.2.16]]).
+
+@1TH.2.16
+  note:
+    Forbidding--Greek, "Hindering us from speaking," &c.
+
+    to fill up their sins alway--Tending thus "to the filling up (the full measure of, [[GEN.15.16]]; [[DAN.8.23]]; [[MAT.23.32]]) their sins at all times," that is, now as at all former times. Their hindrance of the Gospel preaching to the Gentiles was the last measure added to their continually accumulating iniquity, which made them fully ripe for vengeance.
+
+    for--Greek, "but." "But," they shall proceed no further, for ([[2TI.3.8]]) "the" divine "wrath has (so the Greek) come upon (overtaken unexpectedly; the past tense expressing the speedy certainty of the divinely destined stroke) them to the uttermost"; not merely partial wrath, but wrath to its full extent, "even to the finishing stroke" [EDMUNDS]. The past tense implies that the fullest visitation of wrath was already begun. Already in A.D. 48, a tumult had occurred at the Passover in Jerusalem, when about thirty thousand (according to some) were slain; a foretaste of the whole vengeance which speedily followed ([[LUK.19.43-44]]; [[LUK.21.24]]).
+
+@1TH.2.17
+  note:
+    But we--resumed from [[1TH.2.13]]; in contrast to the Jews, [[1TH.2.15-16]].
+
+    taken--rather as Greek, "severed (violently, [[ACT.17.7-10]]) from you," as parents bereft of their children. So "I will not leave you comfortless," Greek, "orphanized" ([[JHN.14.18]]).
+
+    for a short time--literally, "for the space of an hour." "When we had been severed from you but a very short time (perhaps alluding to the suddenness of his unexpected departure), we the more abundantly (the shorter was our separation; for the desire of meeting again is the more vivid, the more recent has been the parting) endeavored," &c. (Compare [[2TI.1.4]]). He does not hereby, as many explain, anticipate a short separation from them, which would be a false anticipation; for he did not soon revisit them. The Greek past participle also forbids their view.
+
+@1TH.2.18
+  note:
+    Wherefore--The oldest manuscripts read, "Because," or "Inasmuch as."
+
+    we would--Greek, "we wished to come"; we intended to come.
+
+    even I Paul--My fellow missionaries as well as myself wished to come; I can answer for myself that I intended it more than once. His slightly distinguishing himself here from his fellow missionaries, whom throughout this Epistle he associates with himself in the plural, accords with the fact that Silvanus and Timothy stayed at Berea when Paul went on to Athens; where subsequently Timothy joined him, and was thence sent by Paul alone to Thessalonica ([[1TH.3.1]]).
+
+    Satan hindered us--On a different occasion "the Holy Ghost, the Spirit of Jesus" (so the oldest manuscripts read), [[ACT.16.6-7]], forbad or hindered them in a missionary design; here it is Satan, acting perhaps by wicked men, some of whom had already driven him out of Thessalonica ([[ACT.17.13-14]]; compare [[JHN.13.27]]), or else by some more direct "messenger of Satan--a thorn in the flesh" ([[2CO.12.7]]; compare [[2CO.11.14]]). In any event, the Holy Ghost and the providence of God overruled Satan's opposition to further His own purpose. We cannot, in each case, define whence hindrances in good undertakings arise; Paul in this case, by inspiration, was enabled to say; the hindrance was from Satan. GROTIUS thinks Satan's mode of hindering Paul's journey to Thessalonica was by instigating the Stoic and Epicurean philosophers to cavil, which entailed on Paul the necessity of replying, and so detained him; but he seems to have left Athens leisurely ([[ACT.17.33-34]]; [[ACT.18.1]]). The Greek for "hindered" is literally, "to cut a trench between one's self and an advancing foe, to prevent his progress"; so Satan opposing the progress of the missionaries.
+
+@1TH.2.19
+  note:
+    For--giving the reason for his earnest desire to see them.
+
+    Are not even ye in the presence of . . . Christ--"Christ" is omitted in the oldest manuscripts. Are not even ye (namely, among others; the "even" or "also," implies that not they alone will be his crown) our hope, joy, and crown of rejoicing before Jesus, when He shall come ([[2CO.1.14]]; [[PHP.2.16]]; [[PHP.4.1]])? The "hope" here meant is his hope (in a lower sense), that these his converts might be found in Christ at His advent ([[1TH.3.13]]). Paul's chief "hope" was JESUS CHRIST ([[1TI.1.1]]).
+
+@1TH.2.20
+  note:
+    Emphatical repetition with increased force. Who but ye and our other converts are our hope, &c., hereafter, at Christ's coming? For it is ye who ARE now our glory and joy.
+
+    Next: 1 Thessalonians Chapter 3
+
+@1TH.3.2
+  note:
+    minister of God and our fellow labourer--Some oldest manuscripts read, "fellow workman with God"; others, "minister of God." The former is probably genuine, as copyists probably altered it to the latter to avoid the bold phrase, which, however, is sanctioned by [[1CO.3.9]]; [[2CO.6.1]]. The English Version reading is not well supported, and is plainly compounded out of the two other readings. Paul calls Timothy "our brother" here; but in [[1CO.4.17]], "my son." He speaks thus highly of one so lately ordained, both to impress the Thessalonians with a high respect for the delegate sent to them, and to encourage Timothy, who seems to have been of a timid character ([[1TI.4.12]]; [[1TI.5.23]]). "Gospel ministers do the work of God with Him, for Him, and under Him" [EDMUNDS].
+
+    establish--Greek, "confirm." In [[2TH.3.3]], GOD is said to "stablish": He is the true establisher: ministers are His "instruments."
+
+    concerning--Greek, "in behalf of," that is, for the furtherance of your faith. The Greek for "comfort" includes also the idea, "exhort." The Thessalonians in their trials needed both ([[1TH.3.3]]; compare [[ACT.14.22]]).
+
+@1TH.3.3
+  note:
+    moved--"shaken," "disturbed." The Greek is literally said of dogs wagging the tail in fawning on one. Therefore TITTMANN explains it, "That no man should, amidst his calamities, be allured by the flattering hope of a more pleasant life to abandon his duty." So ELSNER and BENGEL, "cajoled out of his faith." In afflictions, relatives and opponents combine with the ease-loving heart itself in flatteries, which it needs strong faith to overcome.
+
+    yourselves know--We always candidly told you so ([[1TH.3.4]]; [[ACT.14.22]]). None but a religion from God would have held out such a trying prospect to those who should embrace it, and yet succeed in winning converts.
+
+    we--Christians.
+
+    appointed thereunto--by God's counsel ([[1TH.5.9]]).
+
+@1TH.3.4
+  note:
+    that we should suffer--Greek, "that we are about (we are sure) to suffer" according to the appointment of God ([[1TH.3.3]]).
+
+    even as--"even (exactly) as it both came to pass and ye know"; ye know both that it came to pass, and that we foretold it (compare [[JHN.13.19]]). The correspondence of the event to the prediction powerfully confirms faith: "Forewarned, forearmed" [EDMUNDS]. The repetition of "ye know," so frequently, is designed as an argument, that being forewarned of coming affliction, they should be less readily "moved" by it.
+
+@1TH.3.5
+  note:
+    For this cause--Because I know of your "tribulation" having actually begun ([[1TH.3.4]]).
+
+    when I--Greek, "when I also (as well as Timothy, who, Paul delicately implies, was equally anxious respecting them, compare "we," [[1TH.3.1]]), could no longer contain myself (endure the suspense)."
+
+    I sent--Paul was the actual sender; hence the "I" here: Paul, Silas, and Timothy himself had agreed on the mission already, before Paul went to Athens: hence the "we," (see on [[1TH.3.1]]).
+
+    to know--to learn the state of your faith, whether it stood the trial ([[COL.4.8]]).
+
+    lest . . . have tempted . . . and . . . be--The indicative is used in the former sentence, the subjunctive in the latter. Translate therefore, "To know . . . whether haply the tempter have tempted you (the indicative implying that he supposed such was the case), and lest (in that case) our labor may prove to be in vain" (compare [[GAL.4.11]]). Our labor in preaching would in that case be vain, so far as ye are concerned, but not as concerns us in so far as we have sincerely labored ([[ISA.49.4]]; [[1CO.3.8]]).
+
+@1TH.3.6
+  note:
+    Join "now" with "come"; "But Timotheus having just now come from you unto us" [ALFORD]. Thus it appears (compare [[ACT.18.5]]) Paul is writing from Corinth.
+
+    your faith and charity-- ([[1TH.1.3]]; compare [[2TH.1.3]], whence it seems their faith subsequently increased still more). Faith was the solid foundation: charity the cement which held together the superstructure of their practice on that foundation. In that charity was included their "good (kindly) remembrance" of their teachers.
+
+    desiring greatly--Greek, "having a yearning desire for."
+
+    we also--The desires of loving friends for one another's presence are reciprocal.
+
+@1TH.3.7
+  note:
+    over you--in respect to you.
+
+    in--in the midst of: notwithstanding "all our distress (Greek, 'necessity') and affliction," namely, external trials at Corinth, whence Paul writes (compare [[1TH.3.6]], with [[ACT.18.5-10]]).
+
+@1TH.3.8
+  note:
+    now--as the case is; seeing ye stand fast.
+
+    we live--we flourish. It revives us in our affliction to hear of your steadfastness ([[PSA.22.26]]).
+
+    if--implying that the vivid joy which the missionaries "now" feel, will continue if the Thessalonians continue steadfast. They still needed exhortation, [[1TH.3.10]]; therefore he subjoins the conditional clause, "if ye," &c. ([[PHP.4.1]]).
+
+@1TH.3.9
+  note:
+    For what thanks--what sufficient thanks?
+
+    render . . . again--in return for His goodness ([[PSA.116.12]]).
+
+    for you--"concerning you."
+
+    for all the joy--on account of all the joy. It was "comfort," [[1TH.3.7]], now it is more, namely, joy.
+
+    for your sakes--on your account.
+
+    before our God--It is a joy which will bear God's searching eye: a joy as in the presence of God, not self-seeking, but disinterested, sincere, and spiritual (compare [[1TH.2.20]]; [[JHN.15.11]]).
+
+@1TH.3.10
+  note:
+    Night and day--(See on [[1TH.2.9]]). Night is the season for the saint's holiest meditations and prayers ([[2TI.1.3]]).
+
+    praying--connected with, "we joy"; we joy while we pray; or else as ALFORD, What thanks can we render to God while we pray? The Greek implies a beseeching request.
+
+    exceedingly--literally, "more than exceeding abundantly" (compare [[EPH.3.20]]).
+
+    that which is lacking--Even the Thessalonians had points in which they needed improvement [BENGEL], ([[LUK.17.5]]). Their doctrinal views as to the nearness of Christ's coming, and as to the state of those who had fallen asleep, and their practice in some points, needed correction ([[1TH.4.1-9]]). Paul's method was to begin by commending what was praiseworthy, and then to correct what was amiss; a good pattern to all admonishers of others.
+
+@1TH.3.11
+  note:
+    Translate, "May God Himself, even our Father (there being but one article in the Greek, requires this translation, 'He who is at once God and our Father'), direct," &c. The "Himself" stands in contrast with "we" ([[1TH.2.18]]); we desired to come but could not through Satan's hindrance; but if God Himself direct our way (as we pray), none can hinder Him ([[2TH.2.16-17]]). It is a remarkable proof of the unity of the Father and Son, that in the Greek here, and in [[2TH.2.16-17]], the verb is singular, implying that the subject, the Father and Son, are but one in essential Being, not in mere unity of will. Almost all the chapters in both Epistles to the Thessalonians are sealed, each with its own prayer ([[1TH.5.23]]; [[2TH.1.11]]; [[2TH.2.16]]; [[2TH.3.5]], [[2TH.3.16]]) [BENGEL]. Paul does not think the prosperous issue of a journey an unfit subject for prayer ([[ROM.1.10]]; [[ROM.15.32]]) [EDMUNDS]. His prayer, though the answer was deferred, in about five years afterwards was fulfilled in his return to Macedonia.
+
+@1TH.3.12
+  note:
+    The "you" in the Greek is emphatically put first; "But" (so the Greek for "and") what concerns "YOU," whether we come or not, "may the Lord make you to increase and abound in love," &c. The Greek for "increase" has a more positive force; that for "abound" a more comparative force, "make you full (supplying 'that which is lacking,' [[1TH.3.10]]) and even abound." "The Lord" may here be the Holy Spirit; so the Three Persons of the Trinity will be appealed to (compare [[1TH.3.13]]), as in [[2TH.3.5]]. So the Holy Ghost is called "the Lord" ([[2CO.3.17]]). "Love" is the fruit of the Spirit ([[GAL.5.22]]), and His office is "to stablish in holiness" ([[1TH.3.13]]; [[1PE.1.2]]).
+
+@1TH.3.13
+  note:
+    your hearts--which are naturally the spring and seat of unholiness.
+
+    before God, even our Father--rather, "before Him who is at once God and our Father." Before not merely men, but Him who will not be deceived by the mere show of holiness, that is, may your holiness be such as will stand His searching scrutiny.
+
+    coming--Greek, "presence," or "arrival."
+
+    with all his saints--including both the holy angels and the holy elect of men ([[1TH.4.14]]; [[DAN.7.10]]; Zac 14:5; [[MAT.25.31]]; [[2TH.1.7]]). The saints are "His" ([[ACT.9.13]]). We must have "holiness" if we are to be numbered with His holy ones or "saints." On "unblameable," compare [[REV.14.5]]. This verse (compare [[1TH.3.12]]) shows that "love" is the spring of true "holiness" ([[MAT.5.44-48]]; [[ROM.13.10]]; [[COL.3.14]]). God is He who really "stablishes"; Timothy and other ministers are but instruments ([[1TH.3.2]]) in "stablishing."
+
+    Next: 1 Thessalonians Chapter 4
+
+@1TH.4.2
+  note:
+    by the Lord Jesus--by His authority and direction, not by our own. He uses the strong term, "commandments," in writing to this Church not long founded, knowing that they would take it in a right spirit, and feeling it desirable that they should understand he spake with divine authority. He seldom uses the term in writing subsequently, when his authority was established, to other churches. [[1CO.7.10]]; [[1CO.11.17]]; and [[1TI.1.5]] ([[1TH.4.18]], where the subject accounts for the strong expression) are the exceptions. "The Lord" marks His paramount authority, requiring implicit obedience.
+
+@1TH.4.3
+  note:
+    For--enforcing the assertion that his "commandments" were "by (the authority of) the Lord Jesus" ([[1TH.4.2]]). Since "this is the will of God," let it be your will also.
+
+    fornication--not regarded as a sin at all among the heathen, and so needing the more to be denounced ([[ACT.15.20]]).
+
+@1TH.4.4
+  note:
+    know--by moral self-control.
+
+    how to possess his vessel--rather as Greek, "how to acquire (get for himself) his own vessel," that is, that each should have his own wife so as to avoid fornication ([[1TH.4.3]]; [[1CO.7.2]]). The emphatical position of "his own" in the Greek, and the use of "vessel" for wife, in [[1PE.3.7]], and in common Jewish phraseology, and the correct translation "acquire," all justify this rendering.
+
+    in sanctification-- ([[ROM.6.19]]; [[1CO.6.15]], [[1CO.6.18]]). Thus, "his own" stands in opposition to dishonoring his brother by lusting after his wife ([[1TH.4.6]]).
+
+    honour-- ([[HEB.13.4]]) contrasted with "dishonor their own bodies" ([[ROM.1.24]]).
+
+@1TH.4.5
+  note:
+    in the lust--Greek, "passion"; which implies that such a one is unconsciously the passive slave of lust.
+
+    which know not God--and so know no better. Ignorance of true religion is the parent of unchastity ([[EPH.4.18-19]]). A people's morals are like the objects of their worship ([[DEU.7.26]]; [[PSA.115.8]]; [[ROM.1.23-24]]).
+
+@1TH.4.6
+  note:
+    go beyond--transgress the bounds of rectitude in respect to his "brother."
+
+    defraud--"overreach" [ALFORD]; "take advantage of" [EDMUNDS].
+
+    in any matter--rather as Greek, "in the matter"; a decorous expression for the matter now in question; the conjugal honor of his neighbor as a husband, [[1TH.4.4]]; [[1TH.4.7]] also confirms this view; the word "brother" enhances the enormity of the crime. It is your brother whom you wrong (compare [[PRO.6.27-33]]).
+
+    the Lord--the coming Judge ([[2TH.1.7-8]]).
+
+    avenger--the Righter.
+
+    of all such--Greek, "concerning all these things;" in all such cases of wrongs against a neighbor's conjugal honor.
+
+    testified--Greek, "constantly testified [ALFORD].
+
+@1TH.4.7
+  note:
+    unto uncleanness--Greek, "for the purpose of."
+
+    unto--rather as Greek, "in"; marking that "holiness" is the element in which our calling has place; in a sphere of holiness. Saint is another name for Christian.
+
+@1TH.4.8
+  note:
+    despiseth, &c.--Greek, "setteth at naught" such engagements imposed on him in his calling, [[1TH.4.7]]; in relation to his "brother," [[1TH.4.6]]. He who doth so, "sets at naught not man (as for instance his brother), but God" ([[PSA.51.4]]) is used of despising or rejecting God's minister, it may mean here, "He who despiseth" or "rejecteth" these our ministerial precepts.
+
+    who hath also given unto us--So some oldest manuscripts read, but most oldest manuscripts read, "Who (without 'also') giveth (present) unto you" (not "us").
+
+    his Spirit--Greek, "His own Spirit, the Holy (One)"; thus emphatically marking "holiness" ([[1TH.4.7]]) as the end for which the Holy (One) is being given. "Unto you," in the Greek, implies that the Spirit is being given unto, into (put "into" your hearts), and among you (compare [[1TH.2.9]]; [[EPH.4.30]]). "Giveth" implies that sanctification is not merely a work once for all accomplished in the past, but a present progressive work. So the Church of England Catechism, "sanctifieth (present) all the elect people of God." "His own" implies that as He gives you that which is essentially identical with Himself, He expects you should become like Himself ([[1PE.1.16]]; [[2PE.1.4]]).
+
+@1TH.4.9
+  note:
+    brotherly love, &c.--referring here to acts of brotherly kindness in relieving distressed brethren. Some oldest manuscripts support English Version reading, "YE have"; others, and those the weightiest, read, "WE have." We need not write, as ye yourselves are taught, and that by God: namely, in the heart by the Holy Spirit ([[JHN.6.45]]; [[HEB.8.11]]; [[1JN.2.20]], [[1JN.2.27]]).
+
+    to love--Greek, "with a view to," or "to the end of your loving one another." Divine teachings have their confluence in love [BENGEL].
+
+@1TH.4.10
+  note:
+    And indeed--Greek, "For even."
+
+@1TH.4.11
+  note:
+    study to be quiet--Greek, "make it your ambition to be quiet, and to do your own business." In direct contrast to the world's ambition, which is, "to make a great stir," and "to be busybodies" ([[2TH.3.11-12]]).
+
+    work with your own hands--The Thessalonian converts were, it thus seems, chiefly of the working classes. Their expectation of the immediate coming of Christ led some enthusiasts among them to neglect their daily work and be dependent on the bounty of others. See end of [[1TH.4.12]]. The expectation was right in so far as that the Church should be always looking for Him; but they were wrong in making it a ground for neglecting their daily work. The evil, as it subsequently became worse, is more strongly reproved in [[2TH.3.6-12]].
+
+@1TH.4.12
+  note:
+    honestly--in the Old English sense, "becomingly," as becomes your Christian profession; not bringing discredit on it in the eyes of the outer world, as if Christianity led to sloth and poverty ([[ROM.13.13]]; [[1PE.2.12]]).
+
+    them . . . without--outside the Christian Church ([[MRK.4.11]]).
+
+    have lack of nothing--not have to beg from others for the supply of your wants (compare [[EPH.4.28]]). So far from needing to beg from others, we ought to work and get the means of supplying the need of others. Freedom from pecuniary embarrassment is to be desired by the Christian on account of the liberty which it bestows.
+
+@1TH.4.13
+  note:
+    The leading topic of Paul's preaching at Thessalonica having been the coming kingdom ([[ACT.17.7]]), some perverted it into a cause for fear in respect to friends lately deceased, as if these would be excluded from the glory which those found alive alone should share. This error Paul here corrects (compare [[1TH.5.10]]).
+
+    I would not--All the oldest manuscripts and versions have "we would not." My fellow labourers (Silas and Timothy) and myself desire that ye should not be ignorant.
+
+    them which are asleep--The oldest manuscripts read present tense, "them which are sleeping"; the same as "the dead in Christ" ([[1TH.4.16]]), to whose bodies ([[DAN.12.2]], not their souls; [[ECC.12.7]]; [[2CO.5.8]]) death is a calm and holy sleep, from which the resurrection shall waken them to glory. The word "cemetery" means a sleeping-place. Observe, the glory and chief hope of the Church are not to be realized at death, but at the Lord's coming; one is not to anticipate the other, but all are to be glorified together at Christ's coming ([[COL.3.4]]; [[HEB.11.40]]). Death affects the mere individual; but the coming of Jesus the whole Church; at death our souls are invisibly and individually with the Lord; at Christ's coming the whole Church, with all its members, in body and soul, shall be visibly and collectively with Him. As this is offered as a consolation to mourning relatives, the mutual recognition of the saints at Christ's coming is hereby implied.
+
+    that ye sorrow not, even as others--Greek, "the rest"; all the rest of the world besides Christians. Not all natural mourning for dead friends is forbidden: for the Lord Jesus and Paul sinlessly gave way to it ([[JHN.11.31]], [[JHN.11.33]], [[JHN.11.35]]; [[PHP.2.27]]); but sorrow as though there were "no hope," which indeed the heathen had not ([[EPH.2.12]]): the Christian hope here meant is that of the resurrection. [[PSA.16.9]], [[PSA.16.11]]; [[PSA.17.15]]; [[PSA.73.24]]; [[PRO.14.32]], show that the Old Testament Church, though not having the hope so bright ([[ISA.38.18-19]]), yet had this hope. Contrast CATULLUS [Carmina 5.4], "When once our brief day has set, we must sleep one everlasting night." The sepulchral inscriptions of heathen Thessalonica express the hopeless view taken as to those once dead: as AESCHYLUS writes, "Of one once dead there is no resurrection." Whatever glimpses some heathen philosophers, had of the existence of the soul after death, they had none whatever of the body ([[ACT.17.18]], [[ACT.17.20]], [[ACT.17.32]]).
+
+@1TH.4.14
+  note:
+    For if--confirmation of his statement, [[1TH.4.13]], that the removal of ignorance as to the sleeping believers would remove undue grief respecting them. See [[1TH.4.13]], "hope." Hence it appears our hope rests on our faith ("if we believe"). "As surely as we all believe that Christ died and rose again (the very doctrine specified as taught at Thessalonica, [[ACT.17.3]]), so also will God bring those laid to sleep by Jesus with Him (Jesus)." (So the order and balance of the members of the Greek sentence require us to translate). Believers are laid in sleep by Jesus, and so will be brought back from sleep with Jesus in His train when He comes. The disembodied souls are not here spoken of; the reference is to the sleeping bodies. The facts of Christ's experience are repeated in the believer's. He died and then rose: so believers shall die and then rise with Him. But in His case death is the term used, [[1CO.15.3]], [[1CO.15.6]], &c.; in theirs, sleep; because His death has taken for them the sting from death. The same Hand that shall raise them is that which laid them to sleep. "Laid to sleep by Jesus," answers to "dead in Christ" ([[1TH.4.16]]).
+
+@1TH.4.15
+  note:
+    by the word of the Lord--Greek, "in," that is, in virtue of a direct revelation from the Lord to me. So [[1KI.20.35]]. This is the "mystery," a truth once hidden, now revealed, which Paul shows ([[1CO.15.51-52]]).
+
+    prevent--that is, "anticipate." So far were the early Christians from regarding their departed brethren as anticipating them in entering glory, that they needed to be assured that those who remain to the coming of the Lord "will not anticipate them that are asleep." The "we" means whichever of us are alive and remain unto the coming of the Lord. The Spirit designed that believers in each successive age should live in continued expectation of the Lord's coming, not knowing but that they should be among those found alive at His coming ([[MAT.24.42]]). It is a sad fall from this blessed hope, that death is looked for by most men, rather than the coming of our Lord. Each successive generation in its time and place represents the generation which shall actually survive till His coming ([[MAT.25.13]]; [[ROM.13.11]]; [[1CO.15.51]]; [[JAS.5.9]]; [[1PE.4.5-6]]). The Spirit subsequently revealed by Paul that which is not inconsistent with the expectation here taught of the Lord's coming at any time; namely, that His coming would not be until there should be a "falling away first" ([[2TH.2.2-3]]); but as symptoms of this soon appeared, none could say but that still this precursory event might be realized, and so the Lord come in his day. Each successive revelation fills in the details of the general outline first given. So Paul subsequently, while still looking mainly for the Lord's coming to clothe him with his body from heaven, looks for going to be with Christ in the meanwhile ([[2CO.5.1-10]]; [[PHP.1.6]], [[PHP.1.23]]; [[PHP.3.20-21]]; [[PHP.4.5]]). EDMUNDS well says, The "we" is an affectionate identifying of ourselves with our fellows of all ages, as members of the same body, under the same Head, Christ Jesus. So [[HOS.12.4]], "God spake with us in Beth-el," that is, with Israel. "We did rejoice," that is, Israel at the Red Sea ([[PSA.66.6]]). Though neither Hosea, nor David, was alive at the times referred to, yet each identifies himself with those that were present.
+
+@1TH.4.16
+  note:
+    himself--in all the Majesty of His presence in person, not by deputy.
+
+    descend--even as He ascended ([[ACT.1.11]]).
+
+    with--Greek, "in," implying one concomitant circumstance attending His appearing.
+
+    shout--Greek, "signal shout," "war shout." Jesus is represented as a victorious King, giving the word of command to the hosts of heaven in His train for the last onslaught, at His final triumph over sin, death, and Satan ([[REV.19.11-21]]).
+
+    the voice of . . . archangel--distinct from the "signal shout." Michael is perhaps meant ([[JUD.1.9]]; [[REV.12.7]]), to whom especially is committed the guardianship of the people of God ([[DAN.10.13]]).
+
+    trump of God--the trumpet blast which usually accompanies God's manifestation in glory ([[EXO.19.16]]; [[PSA.47.5]]); here the last of the three accompaniments of His appearing: as the trumpet was used to convene God's people to their solemn convocations ([[NUM.10.2]], [[NUM.10.10]]; [[NUM.31.6]]), so here to summon God's elect together, preparatory to their glorification with Christ ([[PSA.50.1-5]]; [[MAT.24.31]]; [[1CO.15.52]]).
+
+    shall rise first--previously to the living being "caught up." The "first" here has no reference to the first resurrection, as contrasted with that of "the rest of the dead." That reference occurs elsewhere ([[MAT.13.41-42]], [[MAT.13.50]]; [[JHN.5.29]]; [[1CO.15.23-24]]; [[REV.20.5-6]]); it simply stands in opposition to "then," [[1TH.4.17]]. FIRST, "the dead in Christ" shall rise, THEN the living shall be caught up. The Lord's people alone are spoken of here.
+
+@1TH.4.17
+  note:
+    we which are alive . . . shall be caught up--after having been "changed in a moment" ([[1CO.15.51-52]]). Again he says, "we," recommending thus the expression to Christians of all ages, each generation bequeathing to the succeeding one a continually increasing obligation to look for the coming of the Lord. [EDMUNDS].
+
+    together with them--all together: the raised dead, and changed living, forming one joint body.
+
+    in the clouds--Greek, "in clouds." The same honor is conferred on them as on their Lord. As He was taken in a cloud at His ascension ([[ACT.1.9]]), so at His return with clouds ([[REV.1.7]]), they shall be caught up in clouds. The clouds are His and their triumphal chariot ([[PSA.104.3]]; [[DAN.7.13]]). ELLICOTT explains the Greek, "robed round by upbearing clouds" [Aids to Faith].
+
+    in the air--rather, "into the air"; caught up into the region just above the earth, where the meeting (compare [[MAT.25.1]], [[MAT.25.6]]) shall take place between them ascending, and their Lord descending towards the earth. Not that the air is to be the place of their lasting abode with Him.
+
+    and so shall we ever be with the Lord--no more parting, and no more going out ([[REV.3.12]]). His point being established, that the dead in Christ shall be on terms of equal advantage with those found alive at Christ's coming, he leaves undefined here the other events foretold elsewhere (as not being necessary to his discussion), Christ's reign on earth with His saints ([[1CO.6.2-3]]), the final judgment and glorification of His saints in the new heaven and earth.
+
+@1TH.4.18
+  note:
+    comfort one another--in your mourning for the dead ([[1TH.4.13]]).
+
+    Next: 1 Thessalonians Chapter 5
+
+@1TH.5.2
+  note:
+    as a thief in the night--The apostles in this image follow the parable of their Lord, expressing how the Lord's coming shall take men by surprise ([[MAT.24.43]]; [[2PE.3.10]]). "The night is wherever there is quiet unconcern" [BENGEL]. "At midnight" (perhaps figurative: to some parts of the earth it will be literal night), [[MAT.25.6]]. The thief not only gives no notice of his approach but takes all precaution to prevent the household knowing of it. So the Lord ([[REV.16.15]]). Signs will precede the coming, to confirm the patient hope of the watchful believer; but the coming itself shall be sudden at last ([[MAT.24.32-36]]; [[LUK.21.25-32]], [[LUK.21.35]]).
+
+@1TH.5.3
+  note:
+    they--the men of the world. [[1TH.5.5-6]]; [[1TH.4.13]], "others," all the rest of the world save Christians.
+
+    Peace-- ([[JDG.18.7]], [[JDG.18.9]], [[JDG.18.27-28]]; [[JER.6.14]]; Eze 13:10).
+
+    then--at the very moment when they least expect it. Compare the case of Belshazzar, [[DAN.5.1-6]], [[DAN.5.9]], [[DAN.5.26-28]]; Herod, [[ACT.12.21-23]].
+
+    sudden--"unawares" ([[LUK.21.34]]).
+
+    as travail--"As the labor pang" comes in an instant on the woman when otherwise engaged ([[PSA.48.6]]; [[ISA.13.8]]).
+
+    shall not escape--Greek, "shall not at all escape." Another awful feature of their ruin: there shall be then no possibility of shunning it however they desire it ([[AMO.9.2-3]]; [[REV.6.15-16]]).
+
+@1TH.5.4
+  note:
+    not in darkness--not in darkness of understanding (that is, spiritual ignorance) or of the moral nature (that is, a state of sin), [[EPH.4.18]].
+
+    that--Greek, "in order that"; with God results are all purposed.
+
+    that day--Greek, "THE day"; the day of the Lord ([[HEB.10.25]], "the day"), in contrast to "darkness."
+
+    overtake--unexpectedly (compare [[JHN.12.35]]).
+
+    as a thief--The two oldest manuscripts read, "as (the daylight overtakes) thieves" ([[JOB.24.17]]). Old manuscripts and Vulgate read as English Version.
+
+@1TH.5.5
+  note:
+    The oldest manuscripts read, "FOR ye are all," &c. Ye have no reason for fear, or for being taken by surprise, by the coming of the day of the Lord: "For ye are all sons (so the Greek) of light and sons of day"; a Hebrew idiom, implying that as sons resemble their fathers, so you are in character light (intellectually and morally illuminated in a spiritual point of view), [[LUK.16.8]]; [[JHN.12.36]].
+
+    are not of--that is, belong not to night nor darkness. The change of person from "ye" to "we" implies this: Ye are sons of light because ye are Christians; and we, Christians, are not of night nor darkness.
+
+@1TH.5.6
+  note:
+    others--Greek, "the rest" of the world: the unconverted ([[1TH.4.13]]). "Sleep" here is worldly apathy to spiritual things ([[ROM.13.11]]; [[EPH.5.14]]); in [[1TH.5.7]], ordinary sleep; in [[1TH.5.10]], death.
+
+    watch--for Christ's coming; literally, "be wakeful." The same Greek occurs in [[1CO.15.34]]; [[2TI.2.26]].
+
+    be sober--refraining from carnal indulgence, mental or sensual ([[1PE.5.8]]).
+
+@1TH.5.7
+  note:
+    This verse is to be taken in the literal sense. Night is the time when sleepers sleep, and drinking men are drunk. To sleep by day would imply great indolence; to be drunken by day, great shamelessness. Now, in a spiritual sense, "we Christians profess to be day people, not night people; therefore our work ought to be day work, not night work; our conduct such as will bear the eye of day, and such has no need of the veil of night" [EDMUNDS], ([[1TH.5.8]]).
+
+@1TH.5.8
+  note:
+    Faith, hope, and love, are the three pre-eminent graces ([[1TH.1.3]]; [[1CO.13.13]]). We must not only be awake and sober, but also armed; not only watchful, but also guarded. The armor here is only defensive; in [[EPH.6.13-17]], also offensive. Here, therefore, the reference is to the Christian means of being guarded against being surprised by the day of the Lord as a thief in the night. The helmet and breastplate defend the two vital parts, the head and the heart respectively. "With head and heart right, the whole man is right" [EDMUNDS]. The head needs to be kept from error, the heart from sin. For "the breastplate of righteousness," [[EPH.6.14]], we have here "the breastplate of faith and love"; for the righteousness which is imputed to man for justification, is "faith working by love" ([[ROM.4.3]], [[ROM.4.22-24]]; [[GAL.5.6]]). "Faith," as the motive within, and "love," exhibited in outward acts, constitute the perfection of righteousness. In [[EPH.6.17]] the helmet is "salvation"; here, "the hope of salvation." In one aspect "salvation" is a present possession ([[JHN.3.36]]; [[JHN.5.24]]; [[1JN.5.13]]); in another, it is a matter of "hope" ([[ROM.8.24-25]]). Our Head primarily wore the "breastplate of righteousness" and "helmet of salvation," that we might, by union with Him, receive both.
+
+@1TH.5.9
+  note:
+    For--assigning the ground of our "hopes" ([[1TH.5.8]]).
+
+    appointed us--Translate, "set" ([[ACT.13.47]]), in His everlasting purpose of love ([[1TH.3.3]]; [[2TI.1.9]]). Contrast [[ROM.9.22]]; [[JUD.1.4]].
+
+    to--that is, unto wrath.
+
+    to obtain--Greek, "to the acquisition of salvation"; said, according to BENGEL, Of One saved out of a general wreck, when all things else have been lost: so of the elect saved out of the multitude of the lost ([[2TH.2.13-14]]). The fact of God's "appointment" of His grace "through Jesus Christ" ([[EPH.1.5]]), takes away the notion of our being able to "acquire" salvation of ourselves. Christ "acquired (so the Greek for 'purchased') the Church (and its salvation) with His own blood" ([[ACT.20.28]]); each member is said to be appointed by God to the "acquiring of salvation." In the primary sense, God does the work; in the secondary sense, man does it.
+
+@1TH.5.10
+  note:
+    died for us--Greek, "in our behalf."
+
+    whether we wake or sleep--whether we be found at Christ's coming awake, that is, alive, or asleep, that is, in our graves.
+
+    together--all of us together; the living not preceding the dead in their glorification "with Him" at His coming ([[1TH.4.13]]).
+
+@1TH.5.11
+  note:
+    comfort yourselves--Greek, "one another." Here he reverts to the same consolatory strain as in [[1TH.4.18]].
+
+    edify one another--rather as Greek, "edify (ye) the one the other"; "edify," literally, "build up," namely, in faith, hope, and love, by discoursing together on such edifying topics as the Lord's coming, and the glory of the saints ([[MAL.3.16]]).
+
+@1TH.5.12
+  note:
+    beseech--"Exhort" is the expression in [[1TH.5.14]]; here, "we beseech you," as if it were a personal favor (Paul making the cause of the Thessalonian presbyters, as it were, his own).
+
+    know--to have a regard and respect for. Recognize their office, and treat them accordingly (compare [[1CO.16.18]]) with reverence and with liberality in supplying their needs ([[1TI.5.17]]). The Thessalonian Church having been newly planted, the ministers were necessarily novices ([[1TI.3.6]]), which may have been in part the cause of the people's treating them with less respect. Paul's practice seems to have been to ordain elders in every Church soon after its establishment ([[ACT.14.23]]).
+
+    them which labour . . . are over . . . admonish you--not three classes of ministers, but one, as there is but one article common to the three in the Greek. "Labor" expresses their laborious life; "are over you," their pre-eminence as presidents or superintendents ("bishops," that is, overseers, [[PHP.1.1]], "them that have rule over you," literally, leaders, [[HEB.13.17]]; "pastors," literally, shepherds, [[EPH.4.11]]); "admonish you," one of their leading functions; the Greek is "put in mind," implying not arbitrary authority, but gentle, though faithful, admonition ([[2TI.2.14]], [[2TI.2.24-25]]; [[1PE.5.3]]).
+
+    in the Lord--Their presidency over you is in divine things; not in worldly affairs, but in things appertaining to the Lord.
+
+@1TH.5.13
+  note:
+    very highly--Greek, "exceeding abundantly."
+
+    for their work's sake--The high nature of their work alone, the furtherance of your salvation and of the kingdom of Christ, should be a sufficient motive to claim your reverential love. At the same time, the word "work," teaches ministers that, while claiming the reverence due to their office, it is not a sinecure, but a "work"; compare "labor" (even to weariness: so the Greek), [[1TH.5.12]].
+
+    be at peace among yourselves--The "and" is not in the original. Let there not only be peace between ministers and their flocks, but also no party rivalries among yourselves, one contending in behalf of some one favorite minister, another in behalf of another ([[MRK.9.50]]; [[1CO.1.12]]; [[1CO.4.6]]).
+
+@1TH.5.14
+  note:
+    brethren--This exhortation to "warm (Greek, 'admonish,' as in [[1TH.5.12]]) the unruly (those 'disorderly' persons, [[2TH.3.6]], [[2TH.3.11]], who would not work, and yet expected to be maintained, literally, said of soldiers who will not remain in their ranks, compare [[1TH.4.11]]; also those insubordinate as to Church discipline, in relation to those 'over' the Church, [[1TH.5.12]]), comfort the feeble-minded (the faint-hearted, who are ready to sink 'without hope' in afflictions, [[1TH.4.13]], and temptations)," applies to all clergy and laity alike, though primarily the duty of the clergy (who are meant in [[1TH.5.12]])."
+
+    support--literally, "lay fast hold on so as to support."
+
+    the weak--spiritually. Paul practiced what he preached ([[1CO.9.22]]).
+
+    be patient toward all men--There is no believer who needs not the exercise of patience "toward" him; there is none to whom a believer ought not to show it; many show it more to strangers than to their own families, more to the great than to the humble; but we ought to show it "toward all men" [BENGEL]. Compare "the long-suffering of our Lord" ([[2CO.10.1]]; [[2PE.3.15]]).
+
+@1TH.5.15
+  note:
+    ([[ROM.12.17]]; [[1PE.3.9]].)
+
+    unto any man--whether unto a Christian, or a heathen, however great the provocation.
+
+    follow--as a matter of earnest pursuit.
+
+@1TH.5.16
+  note:
+    In order to "rejoice evermore," we must "pray without ceasing" ([[1TH.5.17]]). He who is wont to thank God for all things as happening for the best, will have continuous joy [THEOPHYLACT]. [[EPH.6.18]]; [[PHP.4.4]], [[PHP.4.6]], "Rejoice in the Lord . . . by prayer and supplication with thanksgiving"; [[ROM.14.17]], "in the Holy Ghost"; [[ROM.12.12]], "in hope"; [[ACT.5.41]], "in being counted worthy to suffer shame for Christ's name"; [[JAS.1.2]], in falling "into divers temptations."
+
+@1TH.5.17
+  note:
+    The Greek is, "Pray without intermission"; without allowing prayerless gaps to intervene between the times of prayer.
+
+@1TH.5.18
+  note:
+    In every thing--even what seems adverse: for nothing is really so (compare [[ROM.8.28]]; [[EPH.5.20]]). See Christ's example ([[MAT.15.36]]; [[MAT.26.27]]; [[LUK.10.21]]; [[JHN.11.41]]).
+
+    this--That ye should "rejoice evermore, pray without ceasing, (and) in every thing give thanks," "is the will of God in Christ Jesus (as the Mediator and Revealer of that will, observed by those who are in Christ by faith, compare [[PHP.3.14]]) concerning you." God's will is the believer's law. LACHMANN rightly reads commas at the end of the three precepts ([[1TH.5.16-18]]), making "this" refer to all three.
+
+@1TH.5.19
+  note:
+    Quench not--the Spirit being a holy fire: "where the Spirit is, He burns" [BENGEL] ([[MAT.3.11]]; [[ACT.2.3]]; [[ACT.7.51]]). Do not throw cold water on those who, under extraordinary inspiration of the Spirit, stand up to speak with tongues, or reveal mysteries, or pray in the congregation. The enthusiastic exhibitions of some (perhaps as to the nearness of Christ's coming, exaggerating Paul's statement, [[2TH.2.2]], By spirit), led others (probably the presiding ministers, who had not always been treated with due respect by enthusiastic novices, [[1TH.5.12]]), from dread of enthusiasm, to discourage the free utterances of those really inspired, in the Church assembly. On the other hand, the caution ([[1TH.5.21]]) was needed, not to receive "all" pretended revelations as divine, without "proving" them.
+
+@1TH.5.20
+  note:
+    prophesyings--whether exercised in inspired teaching, or in predicting the future. "Despised" by some as beneath "tongues," which seemed most miraculous; therefore declared by Paul to be a greater gift than tongues, though the latter were more showy ([[1CO.14.5]]).
+
+@1TH.5.21
+  note:
+    Some of the oldest manuscripts insert "But." You ought indeed not to "quench" the manifestations of "the Spirit," nor "despise prophesyings"; "but," at the same time, do not take "all" as genuine which professes to be so; "prove (test) all" such manifestations. The means of testing them existed in the Church, in those who had the "discerning of spirits" ([[1CO.12.10]]; [[1CO.14.29]]; [[1JN.4.1]]). Another sure test, which we also have, is, to try the professed revelation whether it accords with Scripture, as the noble Bereans did ([[ISA.8.20]]; [[ACT.17.11]]; [[GAL.1.8-9]]). This precept negatives the Romish priest's assumption of infallibly laying down the law, without the laity having the right, in the exercise of private judgment, to test it by Scripture. LOCKE says, Those who are for laying aside reason in matters of revelation, resemble one who would put out his eyes in order to use a telescope.
+
+    hold fast that which is good--Join this clause with the next clause ([[1TH.5.22]]), not merely with the sentence preceding. As the result of your "proving all things," and especially all prophesyings, "hold fast ([[LUK.8.15]]; [[1CO.11.2]]; [[HEB.2.1]]) the good, and hold yourselves aloof from every appearance of evil" ("every evil species" [BENGEL and WAHL]). Do not accept even a professedly spirit-inspired communication, if it be at variance with the truth taught you ([[2TH.2.2]]).
+
+@1TH.5.22
+  note:
+    TITTMANN supports English Version, "from every evil appearance" or "semblance." The context, however, does not refer to evil appearances IN OURSELVES which we ought to abstain from, but to holding ourselves aloof from every evil appearance IN OTHERS; as for instance, in the pretenders to spirit-inspired prophesyings. In many cases the Christian should not abstain from what has the semblance ("appearance") of evil, though really good. Jesus healed on the sabbath, and ate with publicans and sinners, acts which wore the appearance of evil, but which were not to be abstained from on that account, being really good. I agree with TITTMANN rather than with BENGEL, whom ALFORD follows. The context favors this sense: However specious be the form or outward appearance of such would-be prophets and their prophesyings, hold yourselves aloof from every such form when it is evil, literally, "Hold yourselves aloof from every evil appearance" or "form."
+
+@1TH.5.23
+  note:
+    the very God--rather as the Greek, "the God of peace Himself"; who can do for you by His own power what I cannot do by all my monitions, nor you by all your efforts ([[ROM.16.20]]; [[HEB.13.20]]), namely, keep you from all evil, and give you all that is good.
+
+    sanctify you--for holiness is the necessary condition of "peace" ([[PHP.4.6-9]]).
+
+    wholly--Greek, "(so that you should be) perfect in every respect" [TITTMANN].
+
+    and--that is, "and so (omit 'I pray God'; not in the Greek) may your . . . spirit and soul and body be preserved," &c.
+
+    whole--A different Greek word from "wholly." Translate, "entire"; with none of the integral parts wanting [TITTMANN]. It refers to man in his normal integrity, as originally designed; an ideal which shall be attained by the glorified believer. All three, spirit, soul, and body, each in its due place, constitute man "entire." The "spirit" links man with the higher intelligences of heaven, and is that highest part of man which is receptive of the quickening Holy Spirit ([[1CO.15.47]]). In the unspiritual, the spirit is so sunk under the lower animal soul (which it ought to keep under) that such are termed "animal" (English Version. "sensual," having merely the body of organized matter, and the soul the immaterial animating essence), having not the Spirit (compare [[1CO.2.14]]; see on [[1CO.15.44]]; [[1CO.15.46-48]]; [[JHN.3.6]]). The unbeliever shall rise with an animal (soul-animated) body, but not like the believer with a spiritual (spirit-endued) body like Christ's ([[ROM.8.11]]).
+
+    blameless unto--rather as Greek, "blamelessly (so as to be in a blameless state) at the coming of Christ." In Hebrew, "peace" and "wholly" (perfect in every respect) are kindred terms; so that the prayer shows what the title "God of peace" implies. BENGEL takes "wholly" as collectively, all the Thessalonians without exception, so that no one should fail. And "whole (entire)," individually, each one of them entire, with "spirit, soul, and body." The mention of the preservation of the body accords with the subject ([[1TH.4.16]]). TRENCH better regards "wholly" as meaning, "having perfectly attained the moral end," namely, to be a full-grown man in Christ. "Whole," complete, with no grace which ought to be wanting in a Christian.
+
+@1TH.5.24
+  note:
+    Faithful--to His covenant promises ([[JHN.10.27-29]]; [[1CO.1.9]]; [[1CO.10.23]]; [[PHP.1.6]]).
+
+    he that calleth you--God, the caller of His people, will cause His calling not to fall short of its designed end.
+
+    do it--preserve and present you blameless at the coming of Christ ([[1TH.5.23]]; [[ROM.8.30]]; [[1PE.5.10]]). You must not look at the foes before and behind, on the right hand and on the left, but to God's faithfulness to His promises, God's zeal for His honor, and God's love for those whom He calls.
+
+@1TH.5.25
+  note:
+    Some oldest manuscripts read, "Pray ye also for (literally, 'concerning') us"; make us and our work the subject of your prayers, even as we have been just praying for you ([[1TH.5.23]]). Others omit the "also." The clergy need much the prayers of their flocks. Paul makes the same request in the Epistles to Romans, Ephesians, Philippians, Colossians, Philemon, and in Second Corinthians; not so in the Epistles to Timothy and Titus, whose intercessions, as his spiritual sons, he was already sure of; nor in the Epistles, I Corinthians, and Galatians, as these Epistles abound in rebuke.
+
+@1TH.5.26
+  note:
+    Hence it appears this Epistle was first handed to the elders, who communicated it to "the brethren."
+
+    holy kiss--pure and chaste. "A kiss of charity" ([[1PE.5.14]]). A token of Christian fellowship in those days (compare [[LUK.7.45]]; [[ACT.20.37]]), as it is a common mode of salutation in many countries. The custom hence arose in the early Church of passing the kiss through the congregation at the holy communion [JUSTIN MARTYR, Apology, 1.65; Apostolic Constitutions, 2.57], the men kissing the men, and the women the women, in the Lord. So in the Syrian Church each takes his neighbor's right hand and gives the salutation, "Peace."
+
+@1TH.5.27
+  note:
+    I charge--Greek, "I adjure you."
+
+    read unto all--namely, publicly in the congregation at a particular time. The Greek aorist tense implies a single act done at a particular time. The earnestness of his adjuration implies how solemnly important he felt this divinely inspired message to be. Also, as this was the FIRST of the Epistles of the New Testament, he makes this the occasion of a solemn charge, that so its being publicly read should be a sample of what should be done in the case of the others, just as the Pentateuch and the Prophets were publicly read under the Old Testament, and are still read in the synagogue. Compare the same injunction as to the public reading of the Apocalypse, the LAST of the New Testament canon ([[REV.1.3]]). The "all" includes women and children, and especially those who could not read it themselves ([[DEU.31.12]]; [[JOS.8.33-35]]). What Paul commands with an adjuration, Rome forbids under a curse [BENGEL]. Though these Epistles had difficulties, the laity were all to hear them read ([[1PE.4.11]]; [[2PE.3.10]]; even the very young, [[2TI.1.5]]; [[2TI.3.15]]). "Holy" is omitted before "brethren" in most of the oldest manuscripts, though some of them support it.
+
+@1TH.5.28
+  note:
+    (See on [[2CO.13.14]].) Paul ends as he began ([[1TH.1.1]]), with "grace." The oldest manuscripts omit "Amen," which probably was the response of the Church after the public reading of the Epistle.
+
+    The subscription is a comparatively modern addition. The Epistle was not, as it states, written from Athens, but from Corinth; for it is written in the names of Silas and Timothy (besides Paul), who did not join the apostle before he reached the latter city ([[ACT.18.5]]).
+
+    Next: 2 Thessalonians Introduction

@@ -1,0 +1,1306 @@
+# Source: Jamieson-Fausset-Brown Bible Commentary (Ecclesiastes)
+# Upstream: https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json
+# License: Public Domain (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Jamieson-Fausset-Brown Bible Commentary — Ecclesiastes"
+v11n eng
+by source:jamieson-fausset-brown
+
+@ECC
+  note: #introduction
+    The Hebrew title is Koheleth, which the speaker in it applies to himself ([[ECC.1.12]]), "I, Koheleth, was king over Israel." It means an Assembler or Convener of a meeting and a Preacher to such a meeting. The feminine form of the Hebrew noun, and its construction once ([[ECC.7.27]]) with a feminine verb, show that it not only signifies Solomon, the Preacher to assemblies (in which case it is construed with the verb or noun masculine), but also Divine Wisdom (feminine in Hebrew) speaking by the mouth of the inspired king. In six cases out of seven it is construed with the masculine. Solomon was endowed with inspired wisdom ([[1KI.3.5-14]]; [[1KI.6.11-12]]; [[1KI.9.1-9]]; [[1KI.11.9-11]]), specially fitting him for the task. The Orientals delight in such meetings for grave discourse. Thus the Arabs formerly had an assembly yearly, at Ocadh, for hearing and reciting poems. Compare "Masters of assemblies" (see on [[ECC.12.11]], also [[ECC.12.9]]). "The Preacher taught the people knowledge," probably viva voce ("orally"); [[1KI.4.34]]; [[1KI.10.2]], [[1KI.10.8]], [[1KI.10.24]]; [[2CH.9.1]], [[2CH.9.7]], [[2CH.9.23]], plainly refer to a somewhat public divan met for literary discussion. So "spake," thrice repeated ([[1KI.4.32-33]]), refers not to written compositions, but to addresses spoken in assemblies convened for the purpose. The Holy Ghost, no doubt, signifies also by the term that Solomon's doctrine is intended for the "great congregation," the Church of all places and ages ([[PSA.22.25]]; [[PSA.49.2-4]]).
+
+    Solomon was plainly the author ([[ECC.1.12]], [[ECC.1.16]]; [[ECC.2.15]]; [[ECC.12.9]]). That the Rabbins attribute it to Isaiah or Hezekiah is explicable by supposing that one or the other inserted it in the canon. The difference of its style, as compared with Proverbs and Song of Solomon, is due to the difference of subjects, and the different period of his life in which each was written; the Song, in the fervor of his first love to God; Proverbs, about the same time, or somewhat later; but Ecclesiastes in late old age, as the seal and testimony of repentance of his apostasy in the intervening period: [[PSA.89.30]], [[PSA.89.33]] proves his penitence. The substitution of the title Koheleth for Solomon (that is, peace), may imply that, having troubled Israel, meantime he forfeited his name of peace ([[1KI.11.14]], [[1KI.11.23]]); but now, having repented, he wishes to be henceforth a Preacher of righteousness. The alleged foreign expressions in the Hebrew may have been easily imported, through the great intercourse there was with other nations during his long reign. Moreover, supposed Chaldaisms may be fragments preserved from the common tongue of which Hebrew, Syriac, Chaldee, and Arabic were offshoots.
+
+    THE SCOPE of Ecclesiastes is to show the vanity of all mere human pursuits, when made the chief end, as contrasted with the real blessedness of true wisdom, that is, religion. The immortality of the soul is dwelt on incidentally, as subsidiary to the main scope. Moses' law took this truth for granted but drew its sanctions of rewards and punishments in accordance with the theocracy, which was under a special providence of God as the temporal King of Israel, from the present life, rather than the future. But after Israel chose an earthly king, God withdrew, in part, His extraordinary providence, so that under Solomon, temporal rewards did not invariably follow virtue, and punishments vice (compare [[ECC.2.16]]; [[ECC.3.19]]; [[ECC.4.1]]; [[ECC.5.8]]; [[ECC.7.15]]; [[ECC.8.14]]; [[ECC.9.2]], [[ECC.9.11]]). Hence the need arises to show that these anomalies will be rectified hereafter, and this is the grand "conclusion," therefore, of the "whole" book, that, seeing there is a coming judgment, and seeing that present goods do not satisfy the soul, "man's whole duty is to fear God and keep his commandments" ([[ECC.12.13-14]]), and meanwhile, to use, in joyful and serene sobriety, and not abuse, the present life ([[ECC.3.12-13]]).
+
+    It is objected that sensual epicurism seems to be inculcated ([[ECC.3.12-13]], [[ECC.3.22]], &c.); but it is a contented, thankful enjoyment of God's present gifts that is taught, as opposed to a murmuring, anxious, avaricious spirit, as is proved by [[ECC.5.18]], compare with [[ECC.5.11-15]], not making them the chief end of life; not the joy of levity and folly; a misunderstanding which he guards against in [[ECC.7.2-6]]; [[ECC.11.9]]; [[ECC.12.1]]. Again, [[ECC.7.16]]; [[ECC.9.2-10]], might seem to teach fatalism and skepticism. But these are words put in the mouth of an objector; or rather, they were the language of Solomon himself during his apostasy, finding an echo in the heart of every sensualist, who wishes to be an unbeliever, and, who, therefore, sees difficulties enough in the world around wherewith to prop up his wilful unbelief. The answer is given ([[ECC.7.17-18]]; [[ECC.9.11-12]]; [[ECC.11.1]], [[ECC.11.6]]; [[ECC.12.13]]). Even if these passages be taken as words of Solomon, they are to be understood as forbidding a self-made "righteousness," which tries to constrain God to grant salvation to imaginary good works and external strictness with which it wearies itself; also, that speculation which tries to fathom all God's inscrutable counsels ([[ECC.8.17]]), and that carefulness about the future forbidden in [[MAT.6.25]].
+
+    THE CHIEF GOOD is that the possession of that which makes us happy, is to be sought as the end, for its own sake; whereas, all other things are but means towards it. Philosophers, who made it the great subject of inquiry, restricted it to the present life, treating the eternal as unreal, and only useful to awe the multitude with. But Solomon shows the vanity of all human things (so-called philosophy included) to satisfy the soul, and that heavenly wisdom alone is the chief good. He had taught so when young ([[PRO.1.20]]; [[PRO.8.1]]); so also; in Song of Solomon, he had spiritualized the subject in an allegory; and now, after having long personally tried the manifold ways in which the worldly seek to reach happiness, he gives the fruit of his experience in old age.
+
+    It is divided into two parts-- [[ECC.1.1-6.10]] showing the vanity of earthly things; [[ECC.6.10-12.14]], the excellence of heavenly wisdom. Deviations from strict logical methods occur in these divisions, but in the main they are observed. The deviations make it the less stiff and artificial, and the more suited to all capacities. It is in poetry; the hemistichal division is mostly observed, but occasionally not so. The choice of epithets, imagery, inverted order of words, ellipses, parallelism, or, in its absence, similarity of diction, mark versification.
+
+    Next: Ecclesiastes Chapter 1
+
+@ECC.1.2
+  note:
+    The theme proposed of the first part of his discourse.
+
+    Vanity of vanities--Hebraism for the most utter vanity. So "holy of holies" ([[EXO.26.33]]); "servant of servants" ([[GEN.9.25]]). The repetition increases the force.
+
+    all--Hebrew, "the all"; all without exception, namely, earthly things.
+
+    vanity--not in themselves, for God maketh nothing in vain ([[1TI.4.4-5]]), but vain when put in the place of God and made the end, instead of the means ([[PSA.39.5-6]]; [[PSA.62.9]]; [[MAT.6.33]]); vain, also, because of the "vanity" to which they are "subjected" by the fall ([[ROM.8.20]]).
+
+@ECC.1.3
+  note:
+    What profit . . . labour--that is, "What profit" as to the chief good ([[MAT.16.26]]). Labor is profitable in its proper place ([[GEN.2.15]]; [[GEN.3.19]]; [[PRO.14.23]]).
+
+    under the sun--that is, in this life, as opposed to the future world. The phrase often recurs, but only in Ecclesiastes.
+
+@ECC.1.4
+  note:
+    earth . . . for ever-- ([[PSA.104.5]]). While the earth remains the same, the generations of men are ever changing; what lasting profit, then, can there be from the toils of one whose sojourn on earth, as an individual, is so brief? The "for ever" is comparative, not absolute ([[PSA.102.26]]).
+
+@ECC.1.5
+  note:
+    ([[PSA.19.5-6]]). "Panting" as the Hebrew for "hasteth"; metaphor, from a runner ([[PSA.19.5]], "a strong man") in a "race." It applies rather to the rising sun, which seems laboriously to mount up to the meridian, than to the setting sun; the accents too favor MAURER, "And (that too, returning) to his place, where panting he riseth."
+
+@ECC.1.6
+  note:
+    according to his circuits--that is, it returns afresh to its former circuits, however many be its previous veerings about. The north and south winds are the two prevailing winds in Palestine and Egypt.
+
+@ECC.1.7
+  note:
+    By subterraneous cavities, and by evaporation forming rain clouds, the fountains and rivers are supplied from the sea, into which they then flow back. The connection is: Individual men are continually changing, while the succession of the race continues; just as the sun, wind, and rivers are ever shifting about, while the cycle in which they move is invariable; they return to the point whence they set out. Hence is man, as in these objects of nature which are his analogue, with all the seeming changes "there is no new thing" ([[ECC.1.9]]).
+
+@ECC.1.8
+  note:
+    MAURER translates, "All words are wearied out," that is, are inadequate, as also, "man cannot express" all the things in the world which undergo this ceaseless, changeless cycle of vicissitudes: "The eye is not satisfied with seeing them," &c. But it is plainly a return to the idea ([[ECC.1.3]]) as to man's "labor," which is only wearisome and profitless; "no new" good can accrue from it ([[ECC.1.9]]); for as the sun, &c., so man's laborious works move in a changeless cycle. The eye and ear are two of the taskmasters for which man toils. But these are never "satisfied" ([[ECC.6.7]]; [[PRO.27.20]]). Nor can they be so hereafter, for there will be nothing "new." Not so the chief good, Jesus Christ ([[JHN.4.13-14]]; [[REV.21.5]]).
+
+@ECC.1.9
+  note:
+    Rather, "no new thing at all"; as in [[NUM.11.6]]. This is not meant in a general sense; but there is no new source of happiness (the subject in question) which can be devised; the same round of petty pleasures, cares, business, study, wars, &c., being repeated over and over again [HOLDEN].
+
+@ECC.1.10
+  note:
+    old time--Hebrew, "ages."
+
+    which was--The Hebrew plural cannot be joined to the verb singular. Therefore translate: "It hath been in the ages before; certainly it hath been before us" [HOLDEN]. Or, as MAURER: "That which has been (done) before us (in our presence, [[1CH.16.33]]), has been (done) already in the old times."
+
+@ECC.1.11
+  note:
+    The reason why some things are thought "new," which are not really so, is the imperfect record that exists of preceding ages among their successors.
+
+    those that . . . come after--that is, those that live still later than the "things, rather the persons or generations, [[ECC.1.4]], with which this verse is connected, the six intermediate verses being merely illustrations of [[ECC.1.4]] [WEISS], that are to come" ([[ECC.2.16]]; [[ECC.9.5]]).
+
+@ECC.1.12
+  note:
+    Resumption of [[ECC.1.1]], the intermediate verses being the introductory statement of his thesis. Therefore, "the Preacher" (Koheleth) is repeated.
+
+    was king--instead of "am," because he is about to give the results of his past experience during his long reign.
+
+    in Jerusalem--specified, as opposed to David, who reigned both in Hebron and Jerusalem; whereas Solomon reigned only in Jerusalem. "King of Israel in Jerusalem," implies that he reigned over Israel and Judah combined; whereas David, at Hebron, reigned only over Judah, and not, until he was settled in Jerusalem, over both Israel and Judah.
+
+@ECC.1.13
+  note:
+    this sore travail--namely, that of "searching out all things done under heaven." Not human wisdom in general, which comes afterwards ([[ECC.2.12]], &c.), but laborious enquiries into, and speculations about, the works of men; for example, political science. As man is doomed to get his bread, so his knowledge, by the sweat of his brow ([[GEN.3.19]]) [GILL].
+
+    exercised--that is, disciplined; literally, "that they may thereby chastise, or humble themselves."
+
+@ECC.1.14
+  note:
+    The reason is here given why investigation into man's "works" is only "sore travail" ([[ECC.1.13]]); namely, because all man's ways are vain ([[ECC.1.18]]) and cannot be mended ([[ECC.1.15]]).
+
+    vexation of--"a preying upon"
+
+    the Spirit--MAURER translates; "the pursuit of wind," as in [[ECC.5.16]]; [[HOS.12.1]], "Ephraim feedeth on wind." But old versions support the English Version.
+
+@ECC.1.15
+  note:
+    Investigation ([[ECC.1.13]]) into human ways is vain labor, for they are hopelessly "crooked" and "cannot be made straight" by it ([[ECC.7.13]]). God, the chief good, alone can do this ([[ISA.40.4]]; [[ISA.45.2]]).
+
+    wanting-- ([[DAN.5.27]]).
+
+    numbered--so as to make a complete number; so equivalent to "supplied" [MAURER]. Or, rather, man's state is utterly wanting; and that which is wholly defective cannot be numbered or calculated. The investigator thinks he can draw up, in accurate numbers, statistics of man's wants; but these, including the defects in the investigator's labor, are not partial, but total.
+
+@ECC.1.16
+  note:
+    communed with . . . heart-- ([[GEN.24.45]]).
+
+    come to great estate--Rather, "I have magnified and gotten" (literally, "added," increased), &c.
+
+    all . . . before me in Jerusalem--namely, the priests, judges, and two kings that preceded Solomon. His wisdom exceeded that of all before Jesus Christ, the antitypical Koheleth, or "Gatherer of men," ([[LUK.13.34]]), and "Wisdom" incarnate ([[MAT.11.19]]; [[MAT.12.42]]).
+
+    had . . . experience--literally, "had seen" ([[JER.2.31]]). Contrast with this glorying in worldly wisdom ([[JER.9.23-24]]).
+
+@ECC.1.17
+  note:
+    wisdom . . . madness--that is, their effects, the works of human wisdom and folly respectively. "Madness," literally, "vaunting extravagance"; [[ECC.2.12]]; [[ECC.7.25]], &c., support English Version rather than DATHE, "splendid matters." "Folly" is read by English Version with some manuscripts, instead of the present Hebrew text, "prudence." If Hebrew be retained, understand "prudence," falsely so called ([[1TI.6.20]]), "craft" ([[DAN.8.25]]).
+
+@ECC.1.18
+  note:
+    wisdom . . . knowledge--not in general, for wisdom, &c., are most excellent in their place; but speculative knowledge of man's ways ([[ECC.1.13]], [[ECC.1.17]]), which, the farther it goes, gives one the more pain to find how "crooked" and "wanting" they are ([[ECC.1.15]]; [[ECC.12.12]]).
+
+    He next tries pleasure and luxury, retaining however, his worldly "wisdom" ([[ECC.3.9]]), but all proves "vanity" in respect to the chief good.
+
+    Next: Ecclesiastes Chapter 2
+
+@ECC.2.2
+  note:
+    laughter--including prosperity, and joy in general ([[JOB.8.21]]).
+
+    mad--that is, when made the chief good; it is harmless in its proper place.
+
+    What doeth it?--Of what avail is it in giving solid good? ([[ECC.7.6]]; [[PRO.14.13]]).
+
+@ECC.2.3
+  note:
+    Illustration more at large of [[ECC.2.1-2]].
+
+    I sought--I resolved, after search into many plans.
+
+    give myself unto wine--literally, "to draw my flesh," or "body to wine" (including all banquetings). Image from a captive drawn after a chariot in triumph ([[ROM.6.16]], [[ROM.6.19]]; [[1CO.12.2]]); or, one "allured" ([[2PE.2.18-19]]).
+
+    yet acquainting . . . wisdom--literally, "and my heart (still) was behaving, or guiding itself," with wisdom [GESENIUS]. MAURER translates: "was weary of (worldly) wisdom." But the end of [[ECC.2.9]] confirms English Version.
+
+    folly--namely, pleasures of the flesh, termed "mad," [[ECC.2.2]].
+
+    all the days, &c.--(See Margin and [[ECC.6.12]]; [[JOB.15.20]]).
+
+@ECC.2.4
+  note:
+    ([[1KI.7.1-8]]; [[1KI.9.1]], [[1KI.9.19]]; [[1KI.10.18]], &c.).
+
+    vineyards-- ([[SNG.8.11]]).
+
+@ECC.2.5
+  note:
+    gardens--Hebrew, "paradises," a foreign word; Sanskrit, "a place enclosed with a wall"; Armenian and Arabic, "a pleasure ground with flowers and shrubs near the king's house, or castle." An earthly paradise can never make up for the want of the heavenly ([[REV.2.7]]).
+
+@ECC.2.6
+  note:
+    pools--artificial, for irrigating the soil ([[GEN.2.10]]; [[NEH.2.14]]; [[ISA.1.30]]). Three such reservoirs are still found, called Solomon's cisterns, a mile and a half from Jerusalem.
+
+    wood that bringeth forth--rather, "the grove that flourisheth with trees" [LOWTH].
+
+@ECC.2.7
+  note:
+    born in my house--These were esteemed more trustworthy servants than those bought ([[GEN.14.14]]; [[GEN.15.2-3]]; [[GEN.17.12-13]], [[GEN.17.27]]; [[JER.2.14]]), called "songs of one's handmaid" ([[EXO.23.12]]; compare [[GEN.12.16]]; [[JOB.1.3]]).
+
+@ECC.2.8
+  note:
+    ([[1KI.10.27]]; [[2CH.1.15]]; [[2CH.9.20]]).
+
+    peculiar treasure of kings and . . . provinces--contributed by them, as tributary to him ([[1KI.4.21]], [[1KI.4.24]]); a poor substitute for the wisdom whose "gain is better than fine gold" ([[PRO.3.14-15]]).
+
+    singers--so David ([[2SA.19.35]]).
+
+    musical instruments . . . of all sorts--introduced at banquets ([[ISA.5.12]]; [[AMO.6.5-6]]); rather, "a princess and princesses," from an Arabic root. One regular wife, or queen ([[EST.1.9]]); Pharaoh's daughter ([[1KI.3.1]]); other secondary wives, "princesses," distinct from the "concubines" ([[1KI.11.3]]; [[PSA.45.10]]; [[SNG.6.8]]) [WEISS, GESENIUS]. Had these been omitted, the enumeration would be incomplete.
+
+@ECC.2.9
+  note:
+    great--opulent ([[GEN.24.35]]; [[JOB.1.3]]; see [[1KI.10.23]]).
+
+    remained-- ([[ECC.2.3]]).
+
+@ECC.2.10
+  note:
+    my labour--in procuring pleasures.
+
+    this--evanescent "joy" was my only "portion out of all my labor" ([[ECC.3.22]]; [[ECC.5.18]]; [[ECC.9.9]]; [[1KI.10.5]]).
+
+@ECC.2.11
+  note:
+    But all these I felt were only "vanity," and of "no profit" as to the chief good. "Wisdom" (worldly common sense, sagacity), which still "remained with me" ([[ECC.2.9]]), showed me that these could not give solid happiness.
+
+@ECC.2.12
+  note:
+    He had tried (worldly) wisdom ([[ECC.1.12-18]]) and folly (foolish pleasure) ([[ECC.2.1-11]]); he now compares them ([[ECC.2.12]]) and finds that while (worldly)
+
+    wisdom excelleth folly ([[ECC.2.13-14]]), yet the one event, death, befalls both ([[ECC.2.14-16]]), and that thus the wealth acquired by the wise man's "labor" may descend to a "fool" that hath not labored ([[ECC.2.18-19]], [[ECC.2.21]]); therefore all his labor is vanity ([[ECC.2.22-23]]).
+
+    what can the man do . . . already done-- ([[ECC.1.9]]). Parenthetical. A future investigator can strike nothing out "new," so as to draw a different conclusion from what I draw by comparing "wisdom and madness." HOLDEN, with less ellipsis, translates, "What, O man, shall come after the king?" &c. Better, GROTIUS, "What man can come after (compete with) the king in the things which are done?" None ever can have the same means of testing what all earthly things can do towards satisfying the soul; namely, worldly wisdom, science, riches, power, longevity, all combined.
+
+@ECC.2.13
+  note:
+    ([[PRO.17.24]]). The worldly "wise" man has good sense in managing his affairs, skill and taste in building and planting, and keeps within safe and respectable bounds in pleasure, while the "fool" is wanting in these respects ("darkness," equivalent to fatal error, blind infatuation), yet one event, death, happens to both ([[JOB.21.26]]).
+
+@ECC.2.15
+  note:
+    why was I--so anxious to become, &c. ([[2CH.1.10]]).
+
+    Then--Since such is the case.
+
+    this--namely, pursuit of (worldly) wisdom; it can never fill the place of the true wisdom ([[JOB.28.28]]; [[JER.8.9]]).
+
+@ECC.2.16
+  note:
+    remembrance--a great aim of the worldly ([[GEN.11.4]]). The righteous alone attain it ([[PSA.112.6]]; [[PRO.10.7]]).
+
+    for ever--no perpetual memorial.
+
+    that which now is--MAURER, "In the days to come all things shall be now long ago forgotten."
+
+@ECC.2.17
+  note:
+    Disappointed in one experiment after another, he is weary of life. The backslider ought to have rather reasoned as the prodigal ([[HOS.2.6-7]]; [[LUK.15.17-18]]).
+
+    grievous unto me-- ([[JOB.10.1]]).
+
+@ECC.2.18
+  note:
+    One hope alone was left to the disappointed worldling, the perpetuation of his name and riches, laboriously gathered, through his successor. For selfishness is mostly at the root of worldly parents' alleged providence for their children. But now the remembrance of how he himself, the piously reared child of David, had disregarded his father's dying charge ([[1CH.28.9]]), suggested the sad misgivings as to what Rehoboam, his son by an idolatrous Ammonitess, Naamah, should prove to be; a foreboding too fully realized ([[1KI.12.1-18]]; [[1KI.14.21-31]]).
+
+@ECC.2.20
+  note:
+    I gave up as desperate all hope of solid fruit from my labor.
+
+@ECC.2.21
+  note:
+    Suppose "there is a man," &c.
+
+    equity--rather "with success," as the Hebrew is rendered ([[ECC.11.6]]), "prosper," though Margin gives "right" [HOLDEN and MAURER].
+
+    evil--not in itself, for this is the ordinary course of things, but "evil," as regards the chief good, that one should have toiled so fruitlessly.
+
+@ECC.2.22
+  note:
+    Same sentiment as in [[ECC.2.21]], interrogatively.
+
+@ECC.2.23
+  note:
+    The only fruit he has is, not only sorrows in his days, but all his days are sorrows, and his travail (not only has griefs connected with it, but is itself), grief.
+
+@ECC.2.24
+  note:
+    English Version gives a seemingly Epicurean sense, contrary to the general scope. The Hebrew, literally is, "It is not good for man that he should eat," &c., "and should make his soul see good" (or "show his soul, that is, himself, happy"), &c. [WEISS]. According to HOLDEN and WEISS, [[ECC.3.12]], [[ECC.3.22]] differ from this verse in the text and meaning; here he means, "It is not good that a man should feast himself, and falsely make as though his soul were happy"; he thus refers to a false pretending of happiness acquired by and for one's self; in [[ECC.3.12]], [[ECC.3.22]]; [[ECC.5.18-19]], to real seeing, or finding pleasure when God gives it. There it is said to be good for a man to enjoy with satisfaction and thankfulness the blessings which God gives; here it is said not to be good to take an unreal pleasure to one's self by feasting, &c.
+
+    This also I saw--I perceived by experience that good (real pleasure) is not to be taken at will, but comes only from the hand of God [WEISS] ([[PSA.4.6]]; [[ISA.57.19-21]]). Or as HOLDEN, "It is the appointment from the hand of God, that the sensualist has no solid satisfaction" (good).
+
+@ECC.2.25
+  note:
+    hasten--after indulgences ([[PRO.7.23]]; [[PRO.19.2]]), eagerly pursue such enjoyments. None can compete with me in this. If I, then, with all my opportunities of enjoyment, failed utterly to obtain solid pleasure of my own making, apart from God, who else can? God mercifully spares His children the sad experiment which Solomon made, by denying them the goods which they often desire. He gives them the fruits of Solomon's experience, without their paying the dear price at which Solomon bought it.
+
+@ECC.2.26
+  note:
+    True, literally, in the Jewish theocracy; and in some measure in all ages ([[JOB.27.16-17]]; [[PRO.13.22]]; [[PRO.28.8]]). Though the retribution be not so visible and immediate now as then, it is no less real. Happiness even here is more truly the portion of the godly ([[PSA.84.11]]; [[MAT.5.5]]; [[MRK.10.29-30]]; [[ROM.8.28]]; [[1TI.4.8]]).
+
+    that he--the sinner
+
+    may give--that is, unconsciously and in spite of himself. The godly Solomon had satisfaction in his riches and wisdom, when God gave them ([[2CH.1.11-12]]). The backsliding Solomon had no happiness when he sought it in them apart from God; and the riches which he heaped up became the prey of Shishak ([[2CH.12.9]]).
+
+    Earthly pursuits are no doubt lawful in their proper time and order ([[ECC.3.1-8]]), but unprofitable when out of time and place; as for instance, when pursued as the solid and chief good ([[ECC.3.9-10]]); whereas God makes everything beautiful in its season, which man obscurely comprehends ([[ECC.3.11]]). God allows man to enjoy moderately and virtuously His earthly gifts ([[ECC.3.12-13]]). What consoles us amidst the instability of earthly blessings is, God's counsels are immutable ([[ECC.3.14]]).
+
+    Next: Ecclesiastes Chapter 3
+
+@ECC.3.2
+  note:
+    time to die-- ([[PSA.31.15]]; [[HEB.9.27]]).
+
+    plant--A man can no more reverse the times and order of "planting," and of "digging up," and transplanting, than he can alter the times fixed for his "birth" and "death." To try to "plant" out of season is vanity, however good in season; so to make earthly things the chief end is vanity, however good they be in order and season. GILL takes it, not so well, figuratively ([[JER.18.7]], [[JER.18.9]]; [[AMO.9.15]]; [[MAT.15.13]]).
+
+@ECC.3.3
+  note:
+    time to kill--namely, judicially, criminals; or, in wars of self-defense; not in malice. Out of this time and order, killing is murder.
+
+    to heal--God has His times for "healing" (literally, [[ISA.38.5]], [[ISA.38.21]]; figuratively, [[DEU.32.39]]; [[HOS.6.1]]; spiritually, [[PSA.147.3]]; [[ISA.57.19]]). To heal spiritually, before the sinner feels his wound, would be "out of time," and so injurious.
+
+    time to break down--cities, as Jerusalem, by Nebuchadnezzar.
+
+    build up--as Jerusalem, in the time of Zerubbabel; spiritually ([[AMO.9.11]]), "the set time" ([[PSA.102.13-16]]).
+
+@ECC.3.4
+  note:
+    mourn--namely, for the dead ([[GEN.23.2]]).
+
+    dance--as David before the ark ([[2SA.6.12-14]]; [[PSA.30.11]]); spiritually ([[MAT.9.15]]; [[LUK.6.21]]; [[LUK.15.25]]). The Pharisees, by requiring sadness out of time, erred seriously.
+
+@ECC.3.5
+  note:
+    cast away stones--as out of a garden or vineyard ([[ISA.5.2]]).
+
+    gather--for building; figuratively, the Gentiles, once castaway stones, were in due time made parts of the spiritual building ([[EPH.2.19-20]]), and children of Abraham ([[MAT.3.9]]); so the restored Jews hereafter ([[PSA.102.13-14]]; Zac 9:16).
+
+    refrain . . . embracing-- ([[JOL.2.16]]; [[1CO.7.5-6]]).
+
+@ECC.3.6
+  note:
+    time to get--for example, to gain honestly a livelihood ([[EPH.4.23]]).
+
+    lose--When God wills losses to us, then is our time to be content.
+
+    keep--not to give to the idle beggar ([[2TH.3.10]]).
+
+    cast away--in charity ([[PRO.11.24]]); or to part with the dearest object, rather than the soul ([[MRK.9.43]]). To be careful is right in its place, but not when it comes between us and Jesus Christ ([[LUK.10.40-42]]).
+
+@ECC.3.7
+  note:
+    rend--garments, in mourning ([[JOL.2.13]]); figuratively, nations, as Israel from Judah, already foretold, in Solomon's time ([[1KI.11.30-31]]), to be "sewed" together hereafter (Eze 37:15, Eze 37:22).
+
+    silence-- ([[AMO.5.13]]), in a national calamity, or that of a friend ([[JOB.2.13]]); also not to murmur under God's visitation ([[LEV.10.3]]; [[PSA.39.1-2]], [[PSA.39.9]]).
+
+@ECC.3.8
+  note:
+    hate--for example, sin, lusts ([[LUK.14.26]]); that is, to love God so much more as to seem in comparison to hate "father or mother," when coming between us and God.
+
+    a time of war . . . peace-- ([[LUK.14.31]]).
+
+@ECC.3.9
+  note:
+    But these earthly pursuits, while lawful in their season, are "unprofitable" when made by man, what God never intended them to be, the chief good. Solomon had tried to create an artificial forced joy, at times when he ought rather to have been serious; the result, therefore, of his labor to be happy, out of God's order, was disappointment. "A time to plant" ([[ECC.3.2]]) refers to his planting ([[ECC.2.5]]); "laugh" ([[ECC.3.4]]), to [[ECC.2.1-2]]; "his mirth," "laughter"; "build up," "gather stones" ([[ECC.3.3]], [[ECC.3.5]]), to his "building" ([[ECC.2.4]]); "embrace," "love," to his "princess" (see on [[ECC.2.8]]); "get" (perhaps also "gather," [[ECC.3.5-6]]), to his "gathering" ([[ECC.2.8]]). All these were of "no profit," because not in God's time and order of bestowing happiness.
+
+@ECC.3.10
+  note:
+    (See on [[ECC.1.13]]).
+
+@ECC.3.11
+  note:
+    his time--that is, in its proper season ([[PSA.1.3]]), opposed to worldlings putting earthly pursuits out of their proper time and place (see on [[ECC.3.9]]).
+
+    set the world in their heart--given them capacities to understand the world of nature as reflecting God's wisdom in its beautiful order and times ([[ROM.1.19-20]]). "Everything" answers to "world," in the parallelism.
+
+    so that--that is, but in such a manner that man only sees a portion, not the whole "from beginning to end" ([[ECC.8.17]]; [[JOB.26.14]]; [[ROM.11.33]]; [[REV.15.4]]). PARKHURST, for "world," translates: "Yet He hath put obscurity in the midst of them," literally, "a secret," so man's mental dimness of sight as to the full mystery of God's works. So HOLDEN and WEISS. This incapacity for "finding out" (comprehending) God's work is chiefly the fruit of the fall. The worldling ever since, not knowing God's time and order, labors in vain, because out of time and place.
+
+@ECC.3.12
+  note:
+    in them--in God's works ([[ECC.3.11]]), as far as relates to man's duty. Man cannot fully comprehend them, but he ought joyfully to receive ("rejoice in") God's gifts, and "do good" with them to himself and to others. This is never out of season ([[GAL.6.9-10]]). Not sensual joy and self-indulgence ([[PHP.4.4]]; [[JAS.4.16-17]]).
+
+@ECC.3.13
+  note:
+    Literally, "And also as to every man who eats . . . this is the gift of God" ([[ECC.3.22]]; [[ECC.5.18]]). When received as God's gifts, and to God's glory, the good things of life are enjoyed in their due time and order ([[ACT.2.46]]; [[1CO.10.31]]; [[1TI.4.3-4]]).
+
+@ECC.3.14
+  note:
+    ([[1SA.3.12]]; [[2SA.23.5]]; [[PSA.89.34]]; [[MAT.24.35]]; [[JAS.1.17]]).
+
+    for ever--as opposed to man's perishing labors ([[ECC.2.15-18]]).
+
+    any thing taken from it--opposed to man's "crooked and wanting" works ([[ECC.1.15]]; [[ECC.7.13]]). The event of man's labors depends wholly on God's immutable purpose. Man's part, therefore, is to do and enjoy every earthly thing in its proper season ([[ECC.3.12-13]]), not setting aside God's order, but observing deep reverence towards God; for the mysteriousness and unchangeableness of God's purposes are designed to lead "man to fear before Him." Man knows not the event of each act: otherwise he would think himself independent of God.
+
+@ECC.3.15
+  note:
+    Resumption of [[ECC.1.9]]. Whatever changes there be, the succession of events is ordered by God's "everlasting" laws ([[ECC.3.14]]), and returns in a fixed cycle.
+
+    requireth that . . . past--After many changes, God's law requires the return of the same cycle of events, as in the past, literally, "that which is driven on." The Septuagint and Syriac translate: "God requireth (that is, avengeth) the persecuted man"; a transition to [[ECC.3.16-17]]. The parallel clauses of the verse support English Version.
+
+@ECC.3.16
+  note:
+    Here a difficulty is suggested. If God "requires" events to move in their perpetual cycle, why are the wicked allowed to deal unrighteously in the place where injustice ought least of all to be; namely, "the place of judgment" ([[JER.12.1]])?
+
+@ECC.3.17
+  note:
+    Solution of it. There is a coming judgment in which God will vindicate His righteous ways. The sinner's "time" of his unrighteous "work" is short. God also has His "time" and "work" of judgment; and, meanwhile, is overruling, for good at last, what seems now dark. Man cannot now "find out" the plan of God's ways ([[ECC.3.11]]; [[PSA.97.2]]). If judgment instantly followed every sin, there would be no scope for free will, faith, and perseverance of saints in spite of difficulties. The previous darkness will make the light at last the more glorious.
+
+    there-- ([[JOB.3.17-19]]) in eternity, in the presence of the Divine Judge, opposed to the "there," in the human place of judgment ([[ECC.3.16]]): so "from thence" ([[GEN.49.24]]).
+
+@ECC.3.18
+  note:
+    estate--The estate of fallen man is so ordered (these wrongs are permitted), that God might "manifest," that is, thereby prove them, and that they might themselves see their mortal frailty, like that of the beasts.
+
+    sons of men--rather, "sons of Adam," a phrase used for "fallen men." The toleration of injustice until the judgment is designed to "manifest" men's characters in their fallen state, to see whether the oppressed will bear themselves aright amidst their wrongs, knowing that the time is short, and there is a coming judgment. The oppressed share in death, but the comparison to "beasts" applies especially to the ungodly oppressors ([[PSA.49.12]], [[PSA.49.20]]). They too need to be "manifested" ("proved"), whether, considering that they must soon die as the "beasts," and fearing the judgment to come, they will repent ([[DAN.4.27]]).
+
+@ECC.3.19
+  note:
+    Literally, "For the sons of men (Adam) are a mere chance, as also the beast is a mere chance." These words can only be the sentiments of the skeptical oppressors. God's delay in judgment gives scope for the "manifestation" of their infidelity ([[ECC.8.11]]; [[PSA.55.19]]; [[2PE.3.3]],4). They are "brute beasts," morally ([[ECC.3.18]]; [[JUD.1.10]]); and they end by maintaining that man, physically, has no pre-eminence over the beast, both alike being "fortuities." Probably this was the language of Solomon himself in his apostasy. He answers it in [[ECC.3.21]]. If [[ECC.3.19-20]] be his words, they express only that as regards liability to death, excluding the future judgment, as the skeptic oppressors do, man is on a level with the beast. Life is "vanity," if regarded independently of religion. But [[ECC.3.21]] points out the vast difference between them in respect to the future destiny; also ([[ECC.3.17]]) beasts have no "judgment" to come.
+
+    breath--vitality.
+
+@ECC.3.21
+  note:
+    Who knoweth--Not doubt of the destination of man's spirit ([[ECC.12.7]]); but "how few, by reason of the outward mortality to which man is as liable as the beast and which is the ground of the skeptic's argument, comprehend the wide difference between man and the beast" ([[ISA.53.1]]). The Hebrew expresses the difference strongly, "The spirit of man that ascends, it belongeth to on high; but the spirit of the beast that descends, it belongeth to below, even to the earth." Their destinations and proper element differ utterly [WEISS].
+
+@ECC.3.22
+  note:
+    (Compare [[ECC.3.12]]; [[ECC.5.18]]). Inculcating a thankful enjoyment of God's gifts, and a cheerful discharge of man's duties, founded on fear of God; not as the sensualist ([[ECC.11.9]]); not as the anxious money-seeker ([[ECC.2.23]]; [[ECC.5.10-17]]).
+
+    his portion--in the present life. If it were made his main portion, it would be "vanity" ([[ECC.2.1]]; [[LUK.16.25]]).
+
+    for who, &c.--Our ignorance as to the future, which is God's "time" ([[ECC.3.11]]), should lead us to use the present time in the best sense and leave the future to His infinite wisdom ([[MAT.6.20]], [[MAT.6.25]], [[MAT.6.31-34]]).
+
+    Next: Ecclesiastes Chapter 4
+
+@ECC.4.2
+  note:
+    A profane sentiment if severed from its connection; but just in its bearing on Solomon's scope. If religion were not taken into account ([[ECC.3.17]], [[ECC.3.19]]), to die as soon as possible would be desirable, so as not to suffer or witness "oppressions"; and still more so, not to be born at all ([[ECC.7.1]]). Job ([[JOB.3.12]]; [[JOB.21.7]]), David ([[PSA.73.3]], &c.), Jeremiah ([[JER.12.1]]), Habakkuk ([[HAB.1.13]]), all passed through the same perplexity, until they went into the sanctuary, and looked beyond the present to the "judgment" ([[PSA.73.17]]; [[HAB.2.20]]; [[HAB.3.17-18]]). Then they saw the need of delay, before completely punishing the wicked, to give space for repentance, or else for accumulation of wrath ([[ROM.2.15]]); and before completely rewarding the godly, to give room for faith and perseverance in tribulation ([[PSA.92.7-12]]). Earnests, however, are often even now given, by partial judgments of the future, to assure us, in spite of difficulties, that God governs the earth.
+
+@ECC.4.3
+  note:
+    not seen--nor experienced.
+
+@ECC.4.4
+  note:
+    right--rather, "prosperous" (see on [[ECC.2.21]]). Prosperity, which men so much covet, is the very source of provoking oppression ([[ECC.4.1]]) and "envy," so far is it from constituting the chief good.
+
+@ECC.4.5
+  note:
+    Still the
+
+    fool (the wicked oppressor) is not to be envied even in this life, who "folds his hands together" in idleness ([[PRO.6.10]]; [[PRO.24.33]]), living on the means he wrongfully wrests from others; for such a one
+
+    eateth his own flesh--that is, is a self-tormentor, never satisfied, his spirit preying on itself ([[ISA.9.20]]; [[ISA.49.26]]).
+
+@ECC.4.6
+  note:
+    Hebrew; "One open hand (palm) full of quietness, than both closed hands full of travail." "Quietness" (mental tranquillity flowing from honest labor), opposed to "eating one's own flesh" ([[ECC.4.5]]), also opposed to anxious labor to gain ([[ECC.4.8]]; [[PRO.15.16-17]]; [[PRO.16.8]]).
+
+@ECC.4.7
+  note:
+    A vanity described in [[ECC.4.8]].
+
+@ECC.4.8
+  note:
+    not a second--no partner.
+
+    child--"son or brother," put for any heir ([[DEU.25.5-10]]).
+
+    eye-- ([[ECC.1.8]]). The miser would not be able to give an account of his infatuation.
+
+@ECC.4.9
+  note:
+    Two--opposed to "one" ([[ECC.4.8]]). Ties of union, marriage, friendship, religious communion, are better than the selfish solitariness of the miser ([[GEN.2.18]]).
+
+    reward--Advantage accrues from their efforts being conjoined. The Talmud says, "A man without a companion is like a left hand without the right.
+
+@ECC.4.10
+  note:
+    if they fall--if the one or other fall, as may happen to both, namely, into any distress of body, mind, or soul.
+
+@ECC.4.11
+  note:
+    (See on [[1KI.1.1]]). The image is taken from man and wife, but applies universally to the warm sympathy derived from social ties. So Christian ties ([[LUK.24.32]]; [[ACT.28.15]]).
+
+@ECC.4.12
+  note:
+    one--enemy.
+
+    threefold cord--proverbial for a combination of many--for example, husband, wife, and children ([[PRO.11.14]]); so Christians ([[LUK.10.1]]; [[COL.2.2]], [[COL.2.19]]). Untwist the cord, and the separate threads are easily "broken."
+
+@ECC.4.13
+  note:
+    The "threefold cord" [[ECC.4.12]] of social ties suggests the subject of civil government. In this case too, he concludes that kingly power confers no lasting happiness. The "wise" child, though a supposed case of Solomon, answers, in the event foreseen by the Holy Ghost, to Jeroboam, then a poor but valiant youth, once a "servant" of Solomon, and ([[1KI.11.26-40]]) appointed by God through the prophet Ahijah to be heir of the kingdom of the ten tribes about to be rent from Rehoboam. The "old and foolish king" answers to Solomon himself, who had lost his wisdom, when, in defiance of two warnings of God ([[1KI.3.14]]; [[1KI.9.2-9]]), he forsook God.
+
+    will no more be admonished--knows not yet how to take warning (see Margin) God had by Ahijah already intimated the judgment coming on Solomon ([[1KI.11.11-13]]).
+
+@ECC.4.14
+  note:
+    out of prison--Solomon uses this phrase of a supposed case; for example, Joseph raised from a dungeon to be lord of Egypt. His words are at the same time so framed by the Holy Ghost that they answer virtually to Jeroboam, who fled to escape a "prison" and death from Solomon, to Shishak of Egypt ([[1KI.11.40]]). This unconscious presaging of his own doom, and that of Rehoboam, constitutes the irony. David's elevation from poverty and exile, under Saul (which may have been before Solomon's mind), had so far their counterpart in that of Jeroboam.
+
+    whereas . . . becometh poor--rather, "though he (the youth) was born poor in his kingdom" (in the land where afterwards he was to reign).
+
+@ECC.4.15
+  note:
+    "I considered all the living," the present generation, in relation to ("with") the "second youth" (the "legitimate successor" of the "old king," as opposed to the "poor youth," the one first spoken of, about to be raised from poverty to a throne), that is, Rehoboam.
+
+    in his stead--the old king's.
+
+@ECC.4.16
+  note:
+    Notwithstanding their now worshipping the rising sun, the heir-apparent, I reflected that "there were no bounds, no stability ([[2SA.15.6]]; [[2SA.20.1]]), no check on the love of innovation, of all that have been before them," that is, the past generation; so
+
+    also they that come after--that is, the next generation,
+
+    shall not rejoice in him--namely, Rehoboam. The parallel, "shall not rejoice," fixes the sense of "no bounds," no permanent adherence, though now men rejoice in him.
+
+    Next: Ecclesiastes Chapter 5
+
+@ECC.5.2
+  note:
+    rash--opposed to the considerate reverence ("keep thy foot," [[ECC.5.1]]). This verse illustrates [[ECC.5.1]], as to prayer in the house of God ("before God," [[ISA.1.12]]); so [[ECC.5.4-6]] as to vows. The remedy to such vanities is stated ([[ECC.5.6]]). "Fear thou God."
+
+    God is in heaven--Therefore He ought to be approached with carefully weighed words, by thee, a frail creature of earth.
+
+@ECC.5.3
+  note:
+    As much "business," engrossing the mind, gives birth to incoherent "dreams," so many words, uttered inconsiderately in prayer, give birth to and betray "a fool's speech" ([[ECC.10.14]]), [HOLDEN and WEISS]. But [[ECC.5.7]] implies that the "dream" is not a comparison, but the vain thoughts of the fool (sinner, [[PSA.73.20]]), arising from multiplicity of (worldly) "business." His "dream" is that God hears him for his much speaking ([[MAT.6.7]]), independently of the frame of mind [English Version and MAURER].
+
+    fool's voice--answers to "dream" in the parallel; it comes by the many "words" flowing from the fool's "dream."
+
+@ECC.5.4
+  note:
+    When thou vowest a vow unto God--Hasty words in prayer ([[ECC.5.2-3]]) suggest the subject of hasty vows. A vow should not be hastily made ([[JDG.11.35]]; [[1SA.14.24]]). When made, it must be kept ([[PSA.76.11]]), even as God keeps His word to us ([[EXO.12.41]], [[EXO.12.51]]; [[JOS.21.45]]).
+
+@ECC.5.5
+  note:
+    ([[DEU.23.21]], [[DEU.23.23]]).
+
+@ECC.5.6
+  note:
+    thy flesh--Vow not with "thy mouth" a vow (for example, fasting), which the lusts of the flesh ("body," [[ECC.2.3]], Margin) may tempt thee to break ([[PRO.20.25]]).
+
+    angel--the "messenger" of God ([[JOB.33.23]]); minister ([[REV.1.20]]); that is, the priest ([[MAL.2.7]]) "before" whom a breach of a vow was to be confessed ([[LEV.5.4-5]]). We, Christians, in our vows (for example, at baptism, the Lord's Supper, &c.) vow in the presence of Jesus Christ, "the angel of the covenant" ([[MAL.3.1]]), and of ministering angels as witnesses ([[1CO.11.10]]; [[1TI.5.21]]). Extenuate not any breach of them as a slight error.
+
+@ECC.5.7
+  note:
+    (See on [[ECC.5.3]]). God's service, which ought to be our chief good, becomes by "dreams" (foolish fancies as of God's requirements of us in worship), and random "words," positive "vanity." The remedy is, whatever fools may do, "Fear thou God" ([[ECC.12.13]]).
+
+@ECC.5.8
+  note:
+    As in [[ECC.3.16]], so here the difficulty suggests itself. If God is so exact in even punishing hasty words ([[ECC.5.1-6]]), why does He allow gross injustice? In the remote "provinces," the "poor" often had to put themselves for protection from the inroads of Philistines, &c., under chieftains, who oppressed them even in Solomon's reign ([[1KI.12.4]]).
+
+    the matter--literally, "the pleasure," or purpose ([[ISA.53.10]]). Marvel not at this dispensation of God's will, as if He had abandoned the world. Nay, there is coming a capital judgment at last, and an earnest of it in partial punishments of sinners meanwhile.
+
+    higher than the highest-- ([[DAN.7.18]]).
+
+    regardeth-- ([[2CH.16.9]]).
+
+    there be higher--plural, that is, the three persons of the Godhead, or else, "regardeth not only the 'highest' kings, than whom He 'is higher,' but even the petty tyrants of the provinces, namely, the high ones who are above them" (the poor) [WEISS].
+
+@ECC.5.9
+  note:
+    "The profit (produce) of the earth is (ordained) for (the common good of) all: even the king himself is served by (the fruits of) the field" ([[2CH.26.10]]). Therefore the common Lord of all, high and low, will punish at last those who rob the "poor" of their share in it ([[PRO.22.22-23]]; [[AMO.8.4-7]]).
+
+@ECC.5.10
+  note:
+    Not only will God punish at last, but meanwhile the oppressive gainers of "silver" find no solid "satisfaction" in it.
+
+    shall not be satisfied--so the oppressor "eateth his own flesh" (see on [[ECC.4.1]] and [[ECC.4.5]]).
+
+    with increase--is not satisfied with the gain that he makes.
+
+@ECC.5.11
+  note:
+    they . . . that eat them--the rich man's dependents ([[PSA.23.5]]).
+
+@ECC.5.12
+  note:
+    Another argument against anxiety to gain riches. "Sleep . . . sweet" answers to "quietness" ([[ECC.4.6]]); "not suffer . . . sleep," to "vexation of spirit." Fears for his wealth, and an overloaded stomach without "laboring" (compare [[ECC.4.5]]), will not suffer the rich oppressor to sleep.
+
+@ECC.5.13
+  note:
+    Proofs of God's judgments even in this world ([[PRO.11.31]]). The rich oppressor's wealth provokes enemies, robbers, &c. Then, after having kept it for an expected son, he loses it beforehand by misfortune ("by evil travail"), and the son is born to be heir of poverty. [[ECC.2.19]], [[ECC.2.23]] gives another aspect of the same subject.
+
+@ECC.5.16
+  note:
+    Even supposing that he loses not his wealth before death, then at least he must go stripped of it all ([[PSA.49.17]]).
+
+    laboured for the wind-- ([[HOS.12.1]]; [[1CO.9.26]]).
+
+@ECC.5.17
+  note:
+    eateth--appropriately put for "liveth" in general, as connected with [[ECC.5.11-12]], [[ECC.5.18]].
+
+    darkness--opposed to "light (joy) of countenance" ([[ECC.8.1]]; [[PRO.16.15]]).
+
+    wrath--fretfulness, literally, "His sorrow is much, and his infirmity (of body) and wrath."
+
+@ECC.5.18
+  note:
+    Returns to the sentiment ([[ECC.3.12-13]], [[ECC.3.22]]); translate: "Behold the good which I have seen, and which is becoming" (in a man).
+
+    which God giveth--namely, both the good of his labor and his life.
+
+    his portion--legitimately. It is God's gift that makes it so when regarded as such. Such a one will use, not abuse, earthly things ([[1CO.7.31]]). Opposed to the anxious life of the covetous ([[ECC.5.10]], [[ECC.5.17]]).
+
+@ECC.5.19
+  note:
+    As [[ECC.5.18]] refers to the "laboring" man ([[ECC.5.12]]), so [[ECC.5.19]] to the "rich" man, who gets wealth not by "oppression" ([[ECC.5.8]]), but by "God's gift." He is distinguished also from the "rich" man ([[ECC.6.2]]) in having received by God's gift not only "wealth," but also "power to eat thereof," which that one has not.
+
+    to take his portion--limits him to the lawful use of wealth, not keeping back from God His portion while enjoying his own.
+
+@ECC.5.20
+  note:
+    He will not remember much, looking back with disappointment, as the ungodly do ([[ECC.2.11]]), on the days of his life.
+
+    answereth . . . in the joy--God answers his prayers in giving him "power" to enjoy his blessings. GESENIUS and Vulgate translate, "For God (so) occupies him with joy," &c., that he thinks not much of the shortness and sorrows of life. HOLDEN, "Though God gives not much (as to real enjoyment), yet he remembers (with thankfulness) the days; for (he knows) God exercises him by the joy," &c. (tries him by prosperity), so Margin, but English Version is simplest.
+
+    Next: Ecclesiastes Chapter 6
+
+@ECC.6.2
+  note:
+    for his soul--that is, his enjoyment.
+
+    God giveth him not power to eat--This distinguishes him from the "rich" man in [[ECC.5.19]]. "God hath given" distinguishes him also from the man who got his wealth by "oppression" ([[ECC.5.8]], [[ECC.5.10]]).
+
+    stranger--those not akin, nay, even hostile to him ([[JER.51.51]]; [[LAM.5.2]]; [[HOS.7.9]]). He seems to have it in his "power" to do as he will with his wealth, but an unseen power gives him up to his own avarice: God wills that he should toil for "a stranger" ([[ECC.2.26]]), who has found favor in God's sight.
+
+@ECC.6.3
+  note:
+    Even if a man (of this character) have very many (equivalent to "a hundred," [[2KI.10.1]]) children, and not have a "stranger" as his heir ([[ECC.6.2]]), and live long ("days of years" express the brevity of life at its best, [[GEN.47.9]]), yet enjoy no real "good" in life, and lie unhonored, without "burial," at death ([[2KI.9.26]], [[2KI.9.35]]), the embryo is better than he. In the East to be without burial is the greatest degradation. "Better the fruit that drops from the tree before it is ripe than that left to hang on till rotten" [HENRY].
+
+@ECC.6.4
+  note:
+    he--rather "it," "the untimely birth." So "its," not "his name."
+
+    with vanity--to no purpose; a type of the driftless existence of him who makes riches the chief good.
+
+    darkness--of the abortive; a type of the unhonored death and dark future beyond the grave of the avaricious.
+
+@ECC.6.5
+  note:
+    this--yet "it has more rest than" the toiling, gloomy miser.
+
+@ECC.6.6
+  note:
+    If the miser's length of "life" be thought to raise him above the abortive, Solomon answers that long life, without enjoying real good, is but lengthened misery, and riches cannot exempt him from going whither "all go." He is fit neither for life, nor death, nor eternity.
+
+@ECC.6.7
+  note:
+    man--rather, "the man," namely, the miser ([[ECC.6.3-6]]). For not all men labor for the mouth, that is, for selfish gratification.
+
+    appetite--Hebrew, "the soul." The insatiability of the desire prevents that which is the only end proposed in toils, namely, self-gratification; "the man" thus gets no "good" out of his wealth ([[ECC.6.3]]).
+
+@ECC.6.8
+  note:
+    For--"However" [MAURER]. The "for" means (in contrast to the insatiability of the miser), For what else is the advantage which the wise man hath above the fool?"
+
+    What--advantage, that is, superiority, above him who knows not how to walk uprightly
+
+    hath the poor who knoweth to walk before the living?--that is, to use and enjoy life aright ([[ECC.5.18-19]]), a cheerful, thankful, godly "walk" ([[PSA.116.9]]).
+
+@ECC.6.9
+  note:
+    Answer to the question in [[ECC.6.8]]. This is the advantage:
+
+    Better is the sight of the eyes--the wise man's godly enjoyment of present seen blessings
+
+    than the (fool's) wandering--literally, walking ([[PSA.73.9]]), of the desire, that is, vague, insatiable desires for what he has not ([[ECC.6.7]]; [[HEB.13.5]]).
+
+    this--restless wandering of desire, and not enjoying contentedly the present ([[1TI.6.6]], [[1TI.6.8]]).
+
+@ECC.6.10
+  note:
+    Part II begins here. Since man's toils are vain, what is the chief good? ([[ECC.6.12]]). The answer is contained in the rest of the book.
+
+    That which hath been--man's various circumstances
+
+    is named already--not only has existed, [[ECC.1.9]]; [[ECC.3.15]], but has received its just name, "vanity," long ago,
+
+    and it is known that it--vanity
+
+    is man--Hebrew, "Adam," equivalent to man "of red dust," as his Creator appropriately named him from his frailty.
+
+    neither may he contend, &c.-- ([[ROM.9.20]]).
+
+@ECC.6.11
+  note:
+    "Seeing" that man cannot escape from the "vanity," which by God's "mighty" will is inherent in earthly things, and cannot call in question God's wisdom in these dispensations (equivalent to "contend," &c.),
+
+    what is man the better--of these vain things as regards the chief good? None whatever.
+
+@ECC.6.12
+  note:
+    For who knoweth, &c.--The ungodly know not what is really "good" during life, nor "what shall be after them," that is, what will be the event of their undertakings ([[ECC.3.22]]; [[ECC.8.7]]). The godly might be tempted to "contend with God" ([[ECC.6.10]]) as to His dispensations; but they cannot fully know the wise purposes served by them now and hereafter. Their sufferings from the oppressors are more really good for them than cloudless prosperity; sinners are being allowed to fill up their measure of guilt. Retribution in part vindicates God's ways even now. The judgment shall make all clear. In [[ECC.7.1-29]], he states what is good, in answer to this verse.
+
+    Next: Ecclesiastes Chapter 7
+
+@ECC.7.2
+  note:
+    Proving that it is not a sensual enjoyment of earthly goods which is meant in [[ECC.3.13]]; [[ECC.5.18]]. A thankful use of these is right, but frequent feasting Solomon had found dangerous to piety in his own case. So Job's fear ([[ECC.1.4-5]]). The house of feasting often shuts out thoughts of God and eternity. The sight of the dead in the "house of mourning" causes "the living" to think of their own "end."
+
+@ECC.7.3
+  note:
+    Sorrow--such as arises from serious thoughts of eternity.
+
+    laughter--reckless mirth ([[ECC.2.2]]).
+
+    by the sadness . . . better-- ([[PSA.126.5-6]]; [[2CO.4.17]]; [[HEB.12.10-11]]). MAURER translates: "In sadness of countenance there is (may be) a good (cheerful) heart." So Hebrew, for "good," equivalent to "cheerful" ([[ECC.11.9]]); but the parallel clause supports English Version.
+
+@ECC.7.5
+  note:
+    ([[PSA.141.4-5]]). Godly reproof offends the flesh, but benefits the spirit. Fools' songs in the house of mirth please the flesh, but injure the soul.
+
+@ECC.7.6
+  note:
+    crackling--answers to the loud merriment of fools. It is the very fire consuming them which produces the seeming merry noise ([[JOL.2.5]]). Their light soon goes out in the black darkness. There is a paronomasia in the Hebrew, Sirim ("thorns"), Sir ("pot"). The wicked are often compared to "thorns" ([[2SA.23.6]]; [[NAM.1.10]]). Dried cow-dung was the common fuel in Palestine; its slowness in burning makes the quickness of a fire of thorns the more graphic, as an image of the sudden end of fools ([[PSA.118.12]]).
+
+@ECC.7.7
+  note:
+    oppression--recurring to the idea ([[ECC.3.16]]; [[ECC.5.8]]). Its connection with [[ECC.7.4-6]] is, the sight of "oppression" perpetrated by "fools" might tempt the "wise" to call in question God's dispensations, and imitate the folly (equivalent to "madness") described ([[ECC.7.5]],6). WEISS, for "oppression," translates, "distraction," produced by merriment. But [[ECC.5.8]] favors English Version.
+
+    a gift--that is, the sight of bribery in "places of judgment" ([[ECC.3.16]]) might cause the wise to lose their wisdom (equivalent to "heart"), ([[JOB.12.6]]; [[JOB.21.6-7]]; [[JOB.24.1]], &c.). This suits the parallelism better than "a heart of gifts"; a benevolent heart, as WEISS.
+
+@ECC.7.8
+  note:
+    connected with [[ECC.7.7]]. Let the "wise" wait for "the end," and the "oppressions" which now (in "the beginning") perplex their faith, will be found by God's working to be overruled to their good. "Tribulation worketh patience" ([[ROM.5.3]]), which is infinitely better than "the proud spirit" that prosperity might have generated in them, as it has in fools ([[PSA.73.2-3]], [[PSA.73.12-14]], [[PSA.73.17-26]]; [[JAS.5.11]]).
+
+@ECC.7.9
+  note:
+    angry--impatient at adversity befalling thee, as Job was ([[ECC.5.2]]; [[PRO.12.16]]).
+
+@ECC.7.10
+  note:
+    Do not call in question God's ways in making thy former days better than thy present, as Job did ([[JOB.29.2-5]]). The very putting of the question argues that heavenly "wisdom" (Margin) is not as much as it ought made the chief good with thee.
+
+@ECC.7.11
+  note:
+    Rather, "Wisdom, as compared with an inheritance, is good," that is, is as good as an inheritance; "yea, better (literally, and a profit) to them that see the sun" (that is, the living, [[ECC.11.7]]; [[JOB.3.16]]; [[PSA.49.19]]).
+
+@ECC.7.12
+  note:
+    Literally, (To be) in (that is, under) the shadow ([[ISA.30.2]]) of wisdom (is the same as to be) in (under) the shadow of money; wisdom no less shields one from the ills of life than money does.
+
+    is, that--rather, "the excellency of the knowledge of wisdom giveth life," that is, life in the highest sense, here and hereafter ([[PRO.3.18]]; [[JHN.17.3]]; [[2PE.1.3]]). Wisdom (religion) cannot be lost as money can. It shields one in adversity, as well as prosperity; money, only in prosperity. The question in [[ECC.7.10]] implies a want of it.
+
+@ECC.7.13
+  note:
+    Consider as to God's work, that it is impossible to alter His dispensations; for who can, &c.
+
+    straight . . . crooked--Man cannot amend what God wills to be "wanting" and "adverse" ([[ECC.1.15]]; [[JOB.12.14]]).
+
+@ECC.7.14
+  note:
+    consider--resumed from [[ECC.7.13]]. "Consider," that is, regard it as "the work of God"; for "God has made (Hebrew, for 'set') this (adversity) also as well as the other (prosperity)." "Adversity" is one of the things which "God has made crooked," and which man cannot "make straight." He ought therefore to be "patient" ([[ECC.7.8]]).
+
+    after him--equivalent to "that man may not find anything (to blame) after God" (that is, after "considering God's work," [[ECC.7.13]]). Vulgate and Syriac, "against Him" (compare [[ECC.7.10]]; [[ROM.3.4]]).
+
+@ECC.7.15
+  note:
+    An objection entertained by Solomon
+
+    in the days of his vanity--his apostasy ([[ECC.8.14]]; [[JOB.21.7]]).
+
+    just . . . perisheth-- ([[1KI.21.13]]). Temporal not eternal death ([[JHN.10.28]]). But see on [[ECC.7.16]]; "just" is probably a self-justiciary.
+
+    wicked . . . prolongeth--See the antidote to the abuse of this statement in [[ECC.8.12]].
+
+@ECC.7.16
+  note:
+    HOLDEN makes [[ECC.7.16]] the scoffing inference of the objector, and [[ECC.7.17]] the answer of Solomon, now repentant. So ([[1CO.15.32]]) the skeptic's objection; ([[1CO.15.33]]) the answer. However, "Be not righteous over much," may be taken as Solomon's words, forbidding a self-made righteousness of outward performances, which would wrest salvation from God, instead of receiving it as the gift of His grace. It is a fanatical, pharisaical righteousness, separated from God; for the "fear of God" is in antithesis to it ([[ECC.7.18]]; [[ECC.5.3]], [[ECC.5.7]]; [[MAT.6.1-7]]; [[MAT.9.14]]; [[MAT.23.23-24]]; [[ROM.10.3]]; [[1TI.4.3]]).
+
+    over wise-- ([[JOB.11.12]]; [[ROM.12.3]], [[ROM.12.16]]), presumptuously self-sufficient, as if acquainted with the whole of divine truth.
+
+    destroy thyself--expose thyself to needless persecution, austerities and the wrath of God; hence to an untimely death. "Destroy thyself" answers to "perisheth" ([[ECC.7.15]]); "righteous over much," to "a just man." Therefore in [[ECC.7.15]] it is self-justiciary, not a truly righteous man, that is meant.
+
+@ECC.7.17
+  note:
+    over much wicked--so worded, to answer to "righteous over much." For if not taken thus, it would seem to imply that we may be wicked a little. "Wicked" refers to "wicked man" ([[ECC.7.15]]); "die before thy time," to "prolongeth his life," antithetically. There may be a wicked man spared to "live long," owing to his avoiding gross excesses ([[ECC.7.15]]). Solomon says, therefore, Be not so foolish (answering antithetically to "over wise," [[ECC.7.16]]), as to run to such excess of riot, that God will be provoked to cut off prematurely thy day of grace ([[ROM.2.5]]). The precept is addressed to a sinner. Beware of aggravating thy sin, so as to make thy case desperate. It refers to the days of Solomon's "vanity" (apostasy, [[ECC.7.15]]), when only such a precept would be applicable. By litotes it includes, "Be not wicked at all."
+
+@ECC.7.18
+  note:
+    this . . . this--the two opposite excesses ([[ECC.7.16-17]]), fanatical, self-wise righteousness, and presumptuous, foolhardy wickedness.
+
+    he that feareth God shall come forth of them all--shall escape all such extremes ([[PRO.3.7]]).
+
+@ECC.7.19
+  note:
+    Hebrew, "The wisdom," that is, the true wisdom, religion ([[2TI.3.15]]).
+
+    than ten mighty--that is, able and valiant generals ([[ECC.7.12]]; [[ECC.9.13-18]]; [[PRO.21.22]]; [[PRO.24.5]]). These "watchmen wake in vain, except the Lord keep the city" ([[PSA.127.1]]).
+
+@ECC.7.20
+  note:
+    Referring to [[ECC.7.16]]. Be not "self-righteous," seek not to make thyself "just" before God by a superabundance of self-imposed performances; "for true 'wisdom,' or 'righteousness,' shows that there is not a just man," &c.
+
+@ECC.7.21
+  note:
+    As therefore thou being far from perfectly "just" thyself, hast much to be forgiven by God, do not take too strict account, as the self-righteous do ([[ECC.7.16]]; [[LUK.18.9]], [[LUK.18.11]]), and thereby shorten their lives ([[ECC.7.15-16]]), of words spoken against thee by others, for example, thy servant: Thou art their "fellow servant" before God ([[MAT.18.32-35]]).
+
+@ECC.7.22
+  note:
+    ([[1KI.2.44]]).
+
+@ECC.7.23
+  note:
+    All this--resuming the "all" in [[ECC.7.15]]; [[ECC.7.15-22]] is therefore the fruit of his dearly bought experience in the days of his "vanity."
+
+    I will be wise--I tried to "be wise," independently of God. But true wisdom was then "far from him," in spite of his human wisdom, which he retained by God's gift. So "over wise" ([[ECC.7.16]]).
+
+@ECC.7.24
+  note:
+    That . . . far off . . . deep--True wisdom is so when sought independently of "fear of God" ([[ECC.7.18]]; [[DEU.30.12-13]]; [[JOB.11.7-8]]; [[JOB.28.12-20]], [[JOB.28.28]]; [[PSA.64.6]]; [[ROM.10.6-7]]).
+
+@ECC.7.25
+  note:
+    Literally, "I turned myself and mine heart to." A phrase peculiar to Ecclesiastes, and appropriate to the penitent turning back to commune with his heart on his past life.
+
+    wickedness of folly--He is now a step further on the path of penitence than in [[ECC.1.17]]; [[ECC.2.12]], where "folly" is put without "wickedness" prefixed.
+
+    reason--rather, "the right estimation" of things. HOLDEN translates also "foolishness (that is, sinful folly, answering to 'wickedness' in the parallel) of madness" (that is, of man's mad pursuits).
+
+@ECC.7.26
+  note:
+    "I find" that, of all my sinful follies, none has been so ruinous a snare in seducing me from God as idolatrous women ([[1KI.11.3-4]]; [[PRO.5.3-4]]; [[PRO.22.14]]). As "God's favor is better than life," she who seduces from God is "more bitter than death."
+
+    whoso pleaseth God--as Joseph ([[GEN.39.2-3]], [[GEN.39.9]]). It is God's grace alone that keeps any from falling.
+
+@ECC.7.27
+  note:
+    this--namely, what follows in [[ECC.7.28]].
+
+    counting one by one--by comparing one thing with another [HOLDEN and MAURER].
+
+    account--a right estimate. But [[ECC.7.28]] more favors GESENIUS. "Considering women one by one."
+
+@ECC.7.28
+  note:
+    Rather, referring to his past experience, "Which my soul sought further, but I found not."
+
+    one man--that is, worthy of the name, "man," "upright"; not more than one in a thousand of my courtiers ([[JOB.33.23]]; [[PSA.12.1]]). Jesus Christ alone of men fully realizes the perfect ideal of "man." "Chiefest among ten thousand" ([[SNG.5.10]]). No perfect "woman" has ever existed, not even the Virgin Mary. Solomon, in the word "thousand," alludes to his three hundred wives and seven hundred concubines. Among these it was not likely that he should find the fidelity which one true wife pays to one husband. Connected with [[ECC.7.26]], not an unqualified condemnation of the sex, as [[PRO.12.4]]; [[PRO.31.10]], &c., prove.
+
+@ECC.7.29
+  note:
+    The "only" way of accounting for the scarcity of even comparatively upright men and women is that, whereas God made man upright, they (men) have, &c. The only account to be "found" of the origin of evil, the great mystery of theology, is that given in Holy Writ ([[GEN.2.1-3.24]]). Among man's "inventions" was the one especially referred to in [[ECC.7.26]], the bitter fruits of which Solomon experienced, the breaking of God's primeval marriage law, joining one man to "one" woman ([[MAT.19.4-6]]). "Man" is singular, namely, Adam; "they," plural, Adam, Eve, and their posterity.
+
+    Next: Ecclesiastes Chapter 8
+
+@ECC.8.2
+  note:
+    the king's--Jehovah, peculiarly the king of Israel in the theocracy; [[ECC.8.3-4]], prove it is not the earthly king who is meant.
+
+    the oath of God--the covenant which God made with Abraham and renewed with David; Solomon remembered [[PSA.89.35]], "I have sworn," &c. ([[PSA.89.36]]), and the penalties if David's children should forsake it ([[PSA.89.30-32]]); inflicted on Solomon himself; yet God not "utterly" forsaking him ([[PSA.89.33-34]]).
+
+@ECC.8.3
+  note:
+    hasty--rather, "Be not terror-struck so as to go out of His sight." Slavishly "terror-struck" is characteristic of the sinner's feeling toward God; he vainly tries to flee out of His sight ([[PSA.139.7]]); opposed to the "shining face" of filial confidence ([[ECC.8.1]]; [[JHN.8.33-36]]; [[ROM.8.2]]; [[1JN.4.18]]).
+
+    stand not--persist not.
+
+    for he doeth--God inflicts what punishment He pleases on persisting sinners ([[JOB.23.13]]; [[PSA.115.3]]). True of none save God.
+
+@ECC.8.4
+  note:
+    God's very "word" is "power." So the gospel word ([[ROM.1.16]]; [[HEB.4.12]]).
+
+    who may say, &c.-- ([[JOB.9.12]]; [[JOB.33.13]]; [[ISA.45.9]]; [[DAN.4.35]]). Scripture does not ascribe such arbitrary power to earthly kings.
+
+@ECC.8.5
+  note:
+    feel--experience.
+
+    time--the neglect of the right "times" causes much of the sinful folly of the spiritually unwise ([[ECC.3.1-11]]).
+
+    judgment--the right manner [HOLDEN]. But as God's future "judgment" is connected with the "time for every purpose" in [[ECC.3.17]], so it is here. The punishment of persisting sinners ([[ECC.8.3]]) suggests it. The wise man realizes the fact, that as there is a fit "time" for every purpose, so for the "judgment." This thought cheers him in adversity ([[ECC.7.14]]; [[ECC.8.1]]).
+
+@ECC.8.6
+  note:
+    therefore the misery, &c.--because the foolish sinner does not think of the right "times" and the "judgment."
+
+@ECC.8.7
+  note:
+    he--the sinner, by neglecting times (for example, "the accepted time, and the day of salvation, [[2CO.6.2]]), is taken by surprise by the judgment ([[ECC.3.22]]; [[ECC.6.12]]; [[ECC.9.12]]). The godly wise observe the due times of things ([[ECC.3.1]]), and so, looking for the judgment, are not taken by surprise, though not knowing the precise "when" ([[1TH.5.2-4]]); they "know the time" to all saving purposes ([[ROM.13.11]]).
+
+@ECC.8.8
+  note:
+    spirit--"breath of life" ([[ECC.3.19]]), as the words following require. Not "wind," as WEISS thinks ([[PRO.30.4]]). This verse naturally follows the subject of "times" and "judgment" ([[ECC.8.6-7]]).
+
+    discharge--alluding to the liability to military service of all above twenty years old ([[NUM.1.3]]), yet many were exempted ([[DEU.20.5-8]]). But in that war (death) there is no exemption.
+
+    those . . . given to--literally, the master of it. Wickedness can get money for the sinner, but cannot deliver him from the death, temporal and eternal, which is its penalty ([[ISA.28.15]], [[ISA.28.18]]).
+
+@ECC.8.9
+  note:
+    his own hurt--The tyrannical ruler "hurts" not merely his subjects, but himself; so Rehoboam ([[1KI.12.1-33]]); but the "time" of "hurt" chiefly refers to eternal ruin, incurred by "wickedness," at "the day of death" ([[ECC.8.8]]), and the "time" of "judgment" ([[ECC.8.6]]; [[PRO.8.36]]).
+
+@ECC.8.10
+  note:
+    the wicked--namely, rulers ([[ECC.8.9]]).
+
+    buried--with funeral pomp by man, though little meriting it ([[JER.22.19]]); but this only formed the more awful contrast to their death, temporal and eternal, inflicted by God ([[LUK.16.22-23]]).
+
+    come and gone from the place of the holy--went to and came from the place of judicature, where they sat as God's representatives ([[PSA.82.1-6]]), with pomp [HOLDEN]. WEISS translates, "Buried and gone (utterly), even from the holy place they departed." As Joab, by Solomon's command, was sent to the grave from the "holy place" in the temple, which was not a sanctuary to murderers ([[EXO.21.14]]; [[1KI.2.28]], [[1KI.2.31]]). The use of the very word "bury" there makes this view likely; still "who had come and gone" may be retained. Joab came to the altar, but had to go from it; so the "wicked rulers" ([[ECC.8.9]]) (including high priests) came to, and went from, the temple, on occasions of solemn worship, but did not thereby escape their doom.
+
+    forgotten-- ([[PRO.10.7]]).
+
+@ECC.8.11
+  note:
+    The reason why the wicked persevere in sin: God's delay in judgment ([[MAT.24.48-51]]; [[2PE.3.8-9]]). "They see not the smoke of the pit, therefore they dread not the fire" [SOUTH], ([[PSA.55.19]]). Joab's escape from the punishment of his murder of Abner, so far from "leading him to repentance," as it ought ([[ROM.2.4]]), led him to the additional murder of Amasa.
+
+@ECC.8.12
+  note:
+    He says this, lest the sinner should abuse the statement ([[ECC.7.15]]), "A wicked man prolongeth his life."
+
+    before him--literally, "at His presence"; reverently serve Him, realizing His continual presence.
+
+@ECC.8.13
+  note:
+    neither shall he prolong--not a contradiction to [[ECC.8.12]]. The "prolonging" of his days there is only seeming, not real. Taking into account his eternal existence, his present days, however seemingly long, are really short. God's delay ([[ECC.8.11]]) exists only in man's short-sighted view. It gives scope to the sinner to repent, or else to fill up his full measure of guilt; and so, in either case, tends to the final vindication of God's ways. It gives exercise to the faith, patience, and perseverance of saints.
+
+    shadow-- ([[ECC.6.12]]; [[JOB.8.9]]).
+
+@ECC.8.14
+  note:
+    An objection is here started (entertained by Solomon in his apostasy), as in [[ECC.3.16]]; [[ECC.7.15]], to the truth of retributive justice, from the fact of the just and the wicked not now receiving always according to their respective deserts; a cavil, which would seem the more weighty to men living under the Mosaic covenant of temporal sanctions. The objector adds, as Solomon had said, that the worldling's pursuits are "vanity" ([[ECC.8.10]]), "I say (not 'said') this also is vanity. Then I commend mirth," &c. [HOLDEN]. [[ECC.8.14-15]] may, however, be explained as teaching a cheerful, thankful use of God's gifts "under the sun," that is, not making them the chief good, as sensualists do, which [[ECC.2.2]]; [[ECC.7.2]], forbid; but in "the fear of God," as [[ECC.3.12]]; [[ECC.5.18]]; [[ECC.7.18]]; [[ECC.9.7]], opposed to the abstinence of the self-righteous ascetic ([[ECC.7.16]]), and of the miser ([[ECC.5.17]]).
+
+@ECC.8.15
+  note:
+    no better thing, &c.--namely, for the "just" man, whose chief good is religion, not for the worldly.
+
+    abide--Hebrew, "adhere"; not for ever, but it is the only sure good to be enjoyed from earthly labors (equivalent to "of his labor the days of his life"). Still, the language resembles the skeptical precept ([[1CO.15.32]]), introduced only to be refuted; and "abide" is too strong language, perhaps, for a religious man to apply to "eating" and "mirth."
+
+@ECC.8.16
+  note:
+    Reply to [[ECC.8.14-15]]. When I applied myself to observe man's toils after happiness (some of them so incessant as not to allow sufficient time for "sleep"), then ([[ECC.8.17]], the apodosis) I saw that man cannot find out (the reason of) God's inscrutable dealings with the "just" and with the "wicked" here ([[ECC.8.14]]; [[ECC.3.11]]; [[JOB.5.9]]; [[ROM.11.33]]); his duty is to acquiesce in them as good, because they are God's, though he sees not all the reasons for them ([[PSA.73.16]]). It is enough to know "the righteous are in God's hand" ([[ECC.9.1]]). "Over wise" ([[ECC.7.16]]); that is, Speculations above what is written are vain.
+
+    Next: Ecclesiastes Chapter 9
+
+@ECC.9.2
+  note:
+    All things . . . alike--not universally; but as to death. [[ECC.9.2-10]] are made by HOLDEN the objection of a skeptical sensualist. However, they may be explained as Solomon's language. He repeats the sentiment already implied in [[ECC.2.14]]; [[ECC.3.20]]; [[ECC.8.14]].
+
+    one event--not eternally; but death is common to all.
+
+    good--morally.
+
+    clean--ceremonially.
+
+    sacrificeth--alike to Josiah who sacrificed to God, and to Ahab who made sacrifice to Him cease.
+
+    sweareth--rashly and falsely.
+
+@ECC.9.3
+  note:
+    Translate, "There is an evil above all (evils) that are done," &c., namely, that not only "there is one event to all," but "also the heart of the sons of men" makes this fact a reason for "madly" persisting in "evil while they live, and after that," &c., sin is "madness."
+
+    the dead-- ([[PRO.2.18]]; [[PRO.9.18]]).
+
+@ECC.9.4
+  note:
+    For--rather, "Nevertheless." English Version rightly reads as the Margin, Hebrew, "that is joined," instead of the text, "who is to be chosen?"
+
+    hope--not of mere temporal good ([[JOB.14.7]]); but of yet repenting and being saved.
+
+    dog--metaphor for the vilest persons ([[1SA.24.14]]).
+
+    lion--the noblest of animals ([[PRO.30.30]]).
+
+    better--as to hope of salvation; the noblest who die unconverted have no hope; the vilest, so long as they have life, have hope.
+
+@ECC.9.5
+  note:
+    know that they shall die--and may thereby be led "so to number their days, that they may apply their hearts to wisdom" ([[ECC.7.1-4]]; [[PSA.90.12]]).
+
+    dead know not anything--that is, so far as their bodily senses and worldly affairs are concerned ([[JOB.14.21]]; [[ISA.63.16]]); also, they know no door of repentance open to them, such as is to all on earth.
+
+    neither . . . reward--no advantage from their worldly labors ([[ECC.2.18-22]]; [[ECC.4.9]]).
+
+    memory--not of the righteous ([[PSA.112.6]]; [[MAL.3.16]]), but the wicked, who with all the pains to perpetuate their names ([[PSA.49.11]]) are soon "forgotten" ([[ECC.8.10]]).
+
+@ECC.9.6
+  note:
+    love, and . . . hatred, &c.--(referring to [[ECC.9.1]]; see on [[ECC.9.1]]). Not that these cease in a future world absolutely (Eze 32:27; [[REV.22.11]]); but as the end of this verse shows, relatively to persons and things in this world. Man's love and hatred can no longer be exercised for good or evil in the same way as here; but the fruits of them remain. What he is at death he remains for ever. "Envy," too, marks the wicked as referred to, since it was therewith that they assailed the righteous (see on [[ECC.9.1]]).
+
+    portion--Their "portion" was "in this life" ([[PSA.17.14]]), that they now "cannot have any more."
+
+@ECC.9.7
+  note:
+    Addressed to the "righteous wise," spoken of in [[ECC.9.1]]. Being "in the hand of God," who now accepteth "thy works" in His service, as He has previously accepted thy person ([[GEN.4.4]]), thou mayest "eat . . . with a cheerful (not sensually 'merry') heart" ([[ECC.3.13]]; [[ECC.5.18]]; [[ACT.2.46]]).
+
+@ECC.9.8
+  note:
+    white--in token of joy ([[ISA.61.3]]). Solomon was clad in white (JOSEPHUS, Antiquities, 8:7,3); hence his attire is compared to the "lilies" ([[MAT.6.29]]), typical of the spotless righteousness of Jesus Christ, which the redeemed shall wear ([[REV.3.18]]; [[REV.7.14]]).
+
+    ointment-- ([[PSA.23.5]]), opposed to a gloomy exterior ([[2SA.14.2]]; [[PSA.45.7]]; [[MAT.6.17]]); typical, also ([[ECC.7.1]]; [[SNG.1.3]]).
+
+@ECC.9.9
+  note:
+    wife . . . lovest--godly and true love, opposed to the "snares" of the "thousand" concubines ([[ECC.7.26]], [[ECC.7.28]]), "among" whom Solomon could not find the true love which joins one man to one woman ([[PRO.5.15]], [[PRO.5.18-19]]; [[PRO.18.22]]; [[PRO.19.14]]).
+
+@ECC.9.10
+  note:
+    Whatsoever--namely, in the service of God. This and last verse plainly are the language of Solomon, not of a skeptic, as HOLDEN would explain it.
+
+    hand, &c.-- ([[LEV.12.8]], Margin; [[1SA.10.7]], Margin).
+
+    thy might--diligence ([[DEU.6.5]]; [[JER.48.10]], Margin).
+
+    no work . . . in the grave-- ([[JHN.9.4]]; [[REV.14.13]]). "The soul's play-day is Satan's work-day; the idler the man the busier the tempter" [SOUTH].
+
+@ECC.9.11
+  note:
+    This verse qualifies the sentiment, [[ECC.9.7-9]]. Earthly "enjoyments," however lawful in their place ([[ECC.3.1]]), are to give way when any work to be done for God requires it. Reverting to the sentiment ([[ECC.8.17]]), we ought, therefore, not only to work God's work "with might" ([[ECC.9.10]]), but also with the feeling that the event is wholly "in God's hand" ([[ECC.9.1]]).
+
+    race . . . not to the swift-- ([[2SA.18.23]]); spiritually ([[ZEP.3.19]]; [[ROM.9.16]]).
+
+    nor . . . battle to . . . strong-- ([[1SA.17.47]]; [[2CH.14.9]], [[2CH.14.11]], [[2CH.14.15]]; [[PSA.33.16]]).
+
+    bread--livelihood.
+
+    favour--of the great.
+
+    chance--seemingly, really Providence. But as man cannot "find it out" ([[ECC.3.11]]), he needs "with all might" to use opportunities. Duties are ours; events, God's.
+
+@ECC.9.12
+  note:
+    his time--namely, of death ([[ECC.7.15]]; [[ISA.13.22]]). Hence the danger of delay in doing the work of God, as one knows not when his opportunity will end ([[ECC.9.10]]).
+
+    evil net--fatal to them. The unexpected suddenness of the capture is the point of comparison. So the second coming of Jesus Christ, "as a snare" ([[LUK.21.35]]).
+
+    evil time--as an "evil net," fatal to them.
+
+@ECC.9.13
+  note:
+    Rather, "I have seen wisdom of this kind also," that is, exhibited in the way which is described in what follows [MAURER].
+
+@ECC.9.14
+  note:
+    ([[2SA.20.16-22]]).
+
+    bulwarks--military works of besiegers.
+
+@ECC.9.15
+  note:
+    poor--as to the temporal advantages of true wisdom, though it often saves others. It receives little reward from the world, which admires none save the rich and great.
+
+    no man remembered-- ([[GEN.40.23]]).
+
+@ECC.9.16
+  note:
+    Resuming the sentiment ([[ECC.7.19]]; [[PRO.21.22]]; [[PRO.24.5]]).
+
+    poor man's wisdom is despised--not the poor man mentioned in [[ECC.9.15]]; for his wisdom could not have saved the city, had "his words not been heard"; but poor men in general. So Paul ([[ACT.27.11]]).
+
+@ECC.9.17
+  note:
+    The words of wise, &c.--Though generally the poor wise man is not heard ([[ECC.9.16]]), yet "the words of wise men, when heard in quiet (when calmly given heed to, as in [[ECC.9.15]]), are more serviceable than," &c.
+
+    ruleth--as the "great king" ([[ECC.9.14]]). Solomon reverts to "the rulers to their own hurt" ([[ECC.8.9]]).
+
+@ECC.9.18
+  note:
+    one sinner, &c.-- ([[JOS.7.1]], [[JOS.7.11-12]]). Though wisdom excels folly ([[ECC.9.16]]; [[ECC.7.19]]), yet a "little folly (equivalent to sin) can destroy much good," both in himself ([[ECC.10.1]]; [[JAS.2.10]]) and in others. "Wisdom" must, from the antithesis to "sinner," mean religion. Thus typically, the "little city" may be applied to the Church ([[LUK.12.32]]; [[HEB.12.22]]); the great king to Satan ([[JHN.12.31]]); the despised poor wise man, Jesus Christ ([[ISA.53.2-3]]; [[MRK.6.3]]; [[2CO.8.9]]; [[EPH.1.7-8]]; [[COL.2.3]]).
+
+    Next: Ecclesiastes Chapter 10
+
+@ECC.10.2
+  note:
+    ([[ECC.2.14]]).
+
+    right--The right hand is more expert than the left. The godly wise is more on his guard than the foolish sinner, though at times he slip. Better a diamond with a flaw, than a pebble without one.
+
+@ECC.10.3
+  note:
+    by the way--in his ordinary course; in his simplest acts ([[PRO.6.12-14]]). That he "saith," virtually, "that he" himself, &c. [Septuagint]. But Vulgate, "He thinks that every one (else whom he meets) is a fool."
+
+@ECC.10.4
+  note:
+    spirit--anger.
+
+    yielding pacifieth-- ([[PRO.15.1]]). This explains "leave not thy place"; do not in a resisting spirit withdraw from thy post of duty ([[ECC.8.3]]).
+
+@ECC.10.5
+  note:
+    as--rather, "by reason of an error" [MAURER and HOLDEN].
+
+@ECC.10.6
+  note:
+    rich--not in mere wealth, but in wisdom, as the antithesis to "folly" (for "foolish men") shows. So Hebrew, rich, equivalent to "liberal," in a good sense ([[ISA.32.5]]). Mordecai and Haman ([[EST.3.1-2]]; [[EST.6.6-11]]).
+
+@ECC.10.7
+  note:
+    servants upon horses--the worthless exalted to dignity ([[JER.17.25]]); and vice versa ([[2SA.15.30]]).
+
+@ECC.10.8
+  note:
+    The fatal results to kings of such an unwise policy; the wrong done to others recoils on themselves ([[ECC.8.9]]); they fall into the pit which they dug for others ([[EST.7.10]]; [[PSA.7.15]]; [[PRO.26.27]]). Breaking through the wise fences of their throne, they suffer unexpectedly themselves; as when one is stung by a serpent lurking in the stones of his neighbor's garden wall ([[PSA.80.12]]), which he maliciously pulls down ([[AMO.5.19]]).
+
+@ECC.10.9
+  note:
+    removeth stones--namely, of an ancient building [WEISS]. His neighbor's landmarks [HOLDEN]. Cuts out from the quarry [MAURER].
+
+    endangered--by the splinters, or by the head of the hatchet, flying back on himself. Pithy aphorisms are common in the East. The sense is: Violations of true wisdom recoil on the perpetrators.
+
+@ECC.10.10
+  note:
+    iron . . . blunt--in "cleaving wood" ([[ECC.10.9]]), answering to the "fool set in dignity" ([[ECC.10.6]]), who wants sharpness. More force has then to be used in both cases; but "force" without judgment "endangers" one's self. Translate, "If one hath blunted his iron" [MAURER]. The preference of rash to judicious counsellors, which entailed the pushing of matters by force, proved to be the "hurt" of Rehoboam ([[1KI.12.1-33]]).
+
+    wisdom is profitable to direct--to a prosperous issue. Instead of forcing matters by main "strength" to one's own hurt ([[ECC.9.16]], [[ECC.9.18]]).
+
+@ECC.10.11
+  note:
+    A "serpent will bite" if "enchantment" is not used; "and a babbling calumniator is no better." Therefore, as one may escape a serpent by charms ([[PSA.58.4-5]]), so one may escape the sting of a calumniator by discretion ([[ECC.10.12]]), [HOLDEN]. Thus, "without enchantment" answers to "not whet the edge" ([[ECC.10.10]]), both expressing, figuratively, want of judgment. MAURER translates, "There is no gain to the enchanter" (Margin, "master of the tongue") from his enchantments, because the serpent bites before he can use them; hence the need of continual caution. [[ECC.10.8-10]], caution in acting; [[ECC.10.11]] and following verses, caution in speaking.
+
+@ECC.10.12
+  note:
+    gracious--Thereby he takes precaution against sudden injury ([[ECC.10.11]]).
+
+    swallow up himself-- ([[PRO.10.8]], [[PRO.10.14]], [[PRO.10.21]], [[PRO.10.32]]; [[PRO.12.13]]; [[PRO.15.2]]; [[PRO.22.11]]).
+
+@ECC.10.13
+  note:
+    Illustrating the folly and injuriousness of the fool's words; last clause of [[ECC.10.12]].
+
+@ECC.10.14
+  note:
+    full of words-- ([[ECC.5.2]]).
+
+    a man cannot tell what shall be-- ([[ECC.3.22]]; [[ECC.6.12]]; [[ECC.8.7]]; [[ECC.11.2]]; [[PRO.27.1]]). If man, universally (including the wise man), cannot foresee the future, much less can the fool; his "many words" are therefore futile.
+
+@ECC.10.15
+  note:
+    labour . . . wearieth-- ([[ISA.55.2]]; [[HAB.2.13]]).
+
+    knoweth not how to go to the city--proverb for ignorance of the most ordinary matters ([[ECC.10.3]]); spiritually, the heavenly city ([[PSA.107.7]]; [[MAT.7.13-14]]). MAURER connects [[ECC.10.15]] with the following verses. The labor (vexation) caused by the foolish (injurious princes, [[ECC.10.4-7]]) harasses him who "knows not how to go to the city," to ingratiate himself with them there. English Version is simpler.
+
+@ECC.10.16
+  note:
+    a child--given to pleasures; behaves with childish levity. Not in years; for a nation may be happy under a young prince, as Josiah.
+
+    eat in the morning--the usual time for dispensing justice in the East ([[JER.21.12]]); here, given to feasting ([[ISA.5.11]]; [[ACT.2.15]]).
+
+@ECC.10.17
+  note:
+    son of nobles--not merely in blood, but in virtue, the true nobility ([[SNG.7.1]]; [[ISA.32.5]], [[ISA.32.8]]).
+
+    in due season-- ([[ECC.3.1]]), not until duty has first been attended to.
+
+    for strength--to refresh the body, not for revelry (included in "drunkenness").
+
+@ECC.10.18
+  note:
+    building--literally, "the joining of the rafters," namely, the kingdom ([[ECC.10.16]]; [[ISA.3.6]]; [[AMO.9.11]]).
+
+    hands-- ([[ECC.4.5]]; [[PRO.6.10]]).
+
+    droppeth--By neglecting to repair the roof in time, the rain gets through.
+
+@ECC.10.19
+  note:
+    Referring to [[ECC.10.18]]. Instead of repairing the breaches in the commonwealth (equivalent to "building"), the princes "make a feast for laughter ([[ECC.10.16]]), and wine maketh their life glad ([[PSA.104.15]]), and (but) money supplieth (answereth their wishes by supplying) all things," that is, they take bribes to support their extravagance; and hence arise the wrongs that are perpetrated ([[ECC.10.5-6]]; [[ECC.3.16]]; [[ISA.1.23]]; [[ISA.5.23]]). MAURER takes "all things" of the wrongs to which princes are instigated by "money"; for example, the heavy taxes, which were the occasion of Rehoboam losing ten tribes ([[1KI.12.4]], &c.).
+
+@ECC.10.20
+  note:
+    thought--literally, "consciousness."
+
+    rich--the great. The language, as applied to earthly princes knowing the "thought," is figurative. But it literally holds good of the King of kings ([[PSA.139.1-24]]), whose consciousness of every evil thought we should ever realize.
+
+    bed-chamber--the most secret place ([[2KI.6.12]]).
+
+    bird of the air, &c.--proverbial (compare [[HAB.2.11]]; [[LUK.19.40]]); in a way as marvellous and rapid, as if birds or some winged messenger carried to the king information of the curse so uttered. In the East superhuman sagacity was attributed to birds (see on [[JOB.28.21]]; hence the proverb).
+
+    Next: Ecclesiastes Chapter 11
+
+@ECC.11.2
+  note:
+    portion--of thy bread.
+
+    seven--the perfect number.
+
+    eight--even to more than seven; that is, "to many" (so "waters," [[ECC.11.1]]), nay, even to very many in need ([[JOB.5.19]]; [[MIC.5.5]]).
+
+    evil--The day may be near, when you will need the help of those whom you have bound to you by kindnesses ([[LUK.16.9]]). The very argument which covetous men use against liberality (namely, that bad times may come), the wise man uses for it.
+
+@ECC.11.3
+  note:
+    clouds--answering to "evil" ([[ECC.11.2]]), meaning, When the times of evil are fully ripe, evil must come; and speculations about it beforehand, so as to prevent one sowing seed of liberality, are vain ([[ECC.11.4]]).
+
+    tree--Once the storm uproots it, it lies either northward or southward, according as it fell. So man's character is unchangeable, whether for hell or heaven, once that death overtakes him ([[REV.22.11]], [[REV.22.14-15]]). Now is his time for liberality, before the evil days come ([[ECC.12.1]]).
+
+@ECC.11.4
+  note:
+    Therefore sow thy charity in faith, without hesitancy or speculation as to results, because they may not seem promising ([[ECC.9.10]]). So in [[ECC.11.1]], man is told to "cast his bread corn" on the seemingly unpromising "waters" ([[PSA.126.5-6]]). The farmer would get on badly, who, instead of sowing and reaping, spent his time in watching the wind and clouds.
+
+@ECC.11.5
+  note:
+    spirit--How the soul animates the body! Thus the transition to the formation of the body "in the womb" is more natural, than if with MAURER we translate it "wind" ([[ECC.1.6]]; [[JHN.3.8]]).
+
+    bones . . . grow-- ([[JOB.10.8-9]]; [[PSA.139.15-16]]).
+
+    knowest not the works of God-- ([[ECC.3.11]]; [[ECC.8.17]]; [[ECC.9.12]]).
+
+@ECC.11.6
+  note:
+    morning . . . evening--early and late; when young and when old; in sunshine and under clouds.
+
+    seed--of godly works ([[HOS.10.12]]; [[2CO.9.10]]; [[GAL.6.7]]).
+
+    prosper-- ([[ISA.55.10-11]]).
+
+    both . . . alike--Both the unpromising and the promising sowing may bear good fruit in others; certainly they shall to the faithful sower.
+
+@ECC.11.7
+  note:
+    light--of life ([[ECC.7.11]]; [[PSA.49.19]]). Life is enjoyable, especially to the godly.
+
+@ECC.11.8
+  note:
+    But while man thankfully enjoys life, "let him remember" it will not last for ever. The "many days of darkness," that is, the unseen world ([[JOB.10.21-22]]; [[PSA.88.12]]), also days of "evil" in this world ([[ECC.11.2]]), are coming; therefore sow the good seed while life and good days last, which are not too long for accomplishing life's duties.
+
+    All that cometh--that is, All that followeth in the evil and dark days is vain, as far as work for God is concerned ([[ECC.9.10]]).
+
+@ECC.11.9
+  note:
+    Rejoice--not advice, but warning. So [[1KI.22.15]], is irony; if thou dost rejoice (carnally, [[ECC.2.2]]; [[ECC.7.2]], not moderately, as in [[ECC.5.18]]), &c., then "know that . . . God will bring thee into judgment" ([[ECC.3.17]]; [[ECC.12.14]]).
+
+    youth . . . youth--distinct Hebrew words, adolescence or boyhood (before [[ECC.11.10]]), and full-grown youth. It marks the gradual progress in self-indulgence, to which the young especially are prone; they see the roses, but do not discover the thorns, until pierced by them. Religion will cost self-denial, but the want of it infinitely more ([[LUK.14.28]]).
+
+@ECC.11.10
+  note:
+    sorrow--that is, the lusts that end in "sorrow," opposed to "rejoice," and "heart cheer thee" ([[ECC.11.9]]), Margin, "anger," that is, all "ways of thine heart"; "remove," &c., is thus opposed to "walk in," &c. ([[ECC.11.9]]).
+
+    flesh--the bodily organ by which the sensual thoughts of the "heart" are embodied in acts.
+
+    childhood--rather, "boyhood"; the same Hebrew word as the first, "youth" in [[ECC.11.9]]. A motive for self-restraint; the time is coming when the vigor of youth on which thou reliest, will seem vain, except in so far as it has been given to God ([[ECC.12.1]]).
+
+    youth--literally, the dawn of thy days.
+
+    Next: Ecclesiastes Chapter 12
+
+@ECC.12.2
+  note:
+    Illustrating "the evil days" ([[JER.13.16]]). "Light," "sun," &c., express prosperity; "darkness," pain and calamity ([[ISA.13.10]]; [[ISA.30.26]]).
+
+    clouds . . . after . . . rain--After rain sunshine (comfort) might be looked for, but only a brief glimpse of it is given, and the gloomy clouds (pains) return.
+
+@ECC.12.3
+  note:
+    keepers of the house--namely, the hands and arms which protected the body, as guards do a palace ([[GEN.49.24]]; [[JOB.4.19]]; [[2CO.5.1]]), are now palsied.
+
+    strong men . . . bow-- ([[JDG.16.25]], [[JDG.16.30]]). Like supporting pillars, the feet and knees ([[SNG.5.15]]); the strongest members ([[PSA.147.10]]).
+
+    grinders--the molar teeth.
+
+    cease--are idle.
+
+    those that look out of the windows--the eyes; the powers of vision, looking out from beneath the eyelids, which open and shut like the casement of a window.
+
+@ECC.12.4
+  note:
+    doors--the lips, which are closely shut together as doors, by old men in eating, for, if they did not do so, the food would drop out ([[JOB.41.14]]; [[PSA.141.3]]; [[MIC.7.5]]).
+
+    in the streets--that is, toward the street, "the outer doors" [MAURER and WEISS].
+
+    sound of . . . grinding--The teeth being almost gone, and the lips "shut" in eating, the sound of mastication is scarcely heard.
+
+    the bird--the cock. In the East all mostly rise with the dawn. But the old are glad to rise from their sleepless couch, or painful slumbers still earlier, namely, when the cock crows, before dawn ([[JOB.7.4]]) [HOLDEN]. The least noise awakens them [WEISS].
+
+    daughters of music--the organs that produce and that enjoy music; the voice and ear.
+
+@ECC.12.5
+  note:
+    that which is high--The old are afraid of ascending a hill.
+
+    fears . . . in the way--Even on the level highway they are full of fears of falling, &c.
+
+    almond . . . flourish--In the East the hair is mostly dark. The white head of the old among the dark-haired is like an almond tree, with its white blossoms, among the dark trees around [HOLDEN]. The almond tree flowers on a leafless stock in winter (answering to old age, in which all the powers are dormant), while the other trees are flowerless. GESENIUS takes the Hebrew for flourishes from a different root, casts off; when the old man loses his gray hairs, as the almond tree casts its white flowers.
+
+    grasshoppers--the dry, shrivelled, old man, his backbone sticking out, his knees projecting forwards, his arms backwards, his head down, and the apophyses enlarged, is like that insect. Hence arose the fable, that Tithonus in very old age was changed into a grasshopper [PARKHURST]. "The locust raises itself to fly"; the old man about to leave the body is like a locust when it is assuming its winged form, and is about to fly [MAURER].
+
+    a burden--namely, to himself.
+
+    desire shall fail--satisfaction shall be abolished. For "desire," Vulgate has "the caper tree," provocative of lust; not so well.
+
+    long home-- ([[JOB.16.22]]; [[JOB.17.13]]).
+
+    mourners-- ([[JER.9.17-20]]), hired for the occasion ([[MAT.9.23]]).
+
+@ECC.12.6
+  note:
+    A double image to represent death, as in [[ECC.12.1-5]], old age: (1) A lamp of frail material, but gilded over, often in the East hung from roofs by a cord of silk and silver interwoven; as the lamp is dashed down and broken, when the cord breaks, so man at death; the golden bowl of the lamp answers to the skull, which, from the vital preciousness of its contents, may be called "golden"; "the silver cord" is the spinal marrow, which is white and precious as silver, and is attached to the brain. (2) A fountain, from which water is drawn by a pitcher let down by a rope wound round a wheel; as, when the pitcher and wheel are broken, water can no more be drawn, so life ceases when the vital energies are gone. The "fountain" may mean the right ventricle of the heart; the "cistern," the left; the pitcher, the veins; the wheel, the aorta, or great artery [SMITH]. The circulation of the blood, whether known or not to Solomon, seems to be implied in the language put by the Holy Ghost into his mouth. This gloomy picture of old age applies to those who have not "remembered their Creator in youth." They have none of the consolations of God, which they might have obtained in youth; it is now too late to seek them. A good old age is a blessing to the godly ([[GEN.15.15]]; [[JOB.5.26]]; [[PRO.16.31]]; [[PRO.20.29]]).
+
+@ECC.12.7
+  note:
+    dust--the dust-formed body.
+
+    spirit--surviving the body; implying its immortality ([[ECC.3.11]]).
+
+@ECC.12.8
+  note:
+    A summary of the first part.
+
+    Vanity, &c.--Resumption of the sentiment with which the book began ([[ECC.1.2]]; [[1JN.2.17]]).
+
+@ECC.12.9
+  note:
+    gave good heed--literally, "he weighed." The "teaching the people" seems to have been oral; the "proverbs," in writing. There must then have been auditories assembled to hear the inspired wisdom of the Preacher. See the explanation of Koheleth in the Introduction, and chapter 1 ([[1KI.4.34]]).
+
+    that which is written, &c.--rather, (he sought) "to write down uprightly (or, 'aright') words of truth" [HOLDEN and WEISS]. "Acceptable" means an agreeable style; "uprightly . . . truth," correct sentiment.
+
+@ECC.12.11
+  note:
+    goads--piercing deeply into the mind ([[ACT.2.37]]; [[ACT.9.5]]; [[HEB.4.12]]); evidently inspired words, as the end of the verse proves.
+
+    fastened--rather, on account of the Hebrew genders, (The words) "are fastened (in the memory) like nails" [HOLDEN].
+
+    masters of assemblies--rather, "the masters of collections (that is, collectors of inspired sayings, [[PRO.25.1]]), are given ('have published them as proceeding' [HOLDEN]) from one Shepherd," namely, the Spirit of Jesus Christ [WEISS], (Eze 37:24). However, the mention of "goads" favors the English Version, "masters of assemblies," namely, under-shepherds, inspired by the Chief Shepherd ([[1PE.5.2-4]]). SCHMIDT translates, "The masters of assemblies are fastened (made sure) as nails," so [[ISA.22.23]].
+
+@ECC.12.12
+  note:
+    (See on [[ECC.1.18]]).
+
+    many books--of mere human composition, opposed to "by these"; these inspired writings are the only sure source of "admonition."
+
+    (over much) study--in mere human books, wearies the body, without solidly profiting the soul.
+
+@ECC.12.13
+  note:
+    The grand inference of the whole book.
+
+    Fear God--The antidote to following creature idols, and "vanities," whether self-righteousness ([[ECC.7.16]], [[ECC.7.18]]), or wicked oppression and other evils ([[ECC.8.12-13]]), or mad mirth ([[ECC.2.2]]; [[ECC.7.2-5]]), or self-mortifying avarice ([[ECC.8.13]], [[ECC.8.17]]), or youth spent without God ([[ECC.11.9]]; [[ECC.12.1]]).
+
+    this is the whole duty of man--literally, "this is the whole man," the full ideal of man, as originally contemplated, realized wholly by Jesus Christ alone; and, through Him, by saints now in part, hereafter perfectly ([[1JN.3.22-24]]; [[REV.22.14]]).
+
+@ECC.12.14
+  note:
+    For God shall bring every work into judgment--The future judgment is the test of what is "vanity," what solid, as regards the chief good, the grand subject of the book.
+
+    Next: Song of Solomon (Canticles) Introduction

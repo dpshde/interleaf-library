@@ -1,0 +1,811 @@
+# Source: unfoldingWord Translation Notes (NAM)
+# Upstream: https://git.door43.org/unfoldingWord/en_tn/raw/branch/master/tn_NAM.tsv
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "unfoldingWord Translation Notes — Nahum"
+v11n eng
+by source:unfoldingword-tn
+
+@NAM
+  note: #introduction #translation-note
+    Introduction to Nahum
+
+    General Introduction
+
+    Outline of Nahum
+
+    1. Nahum introduces this book ([[NAM.1.1]])
+    2. Yahweh will destroy his enemies ([[NAM.1.2-6]])
+    3. Yahweh cares for his people and will destroy Nineveh ([[NAM.1.7-15]])
+    4. Nahum describes how Nineveh will fall ([[NAM.2.1-3.19]])
+
+    What is the book of Nahum about?
+
+    The book of Nahum contains prophecies about how Yahweh would judge and punish Nineveh.
+
+    Nineveh was the capital city of the Assyrian Empire. The Assyrian Empire was very powerful and cruel. It was conquering and absorbing the kingdoms all around it. The Assyrians had already conquered the northern kingdom of Israel. They were threatening the southern kingdom of Judah. The audience of the book is the people of Judah. This book was to encourage their faith in God and to give them confidence that the Assyrians would be defeated.
+
+    How should the title of this book be translated?
+
+    “The Book of Nahum” or just “Nahum” is the traditional title of this book. Translators may choose to call it “The Prophecies of Nahum.” (See: translate-names)
+
+    Who wrote the book of Nahum?
+
+    The prophet Nahum spoke these prophecies, and either he or one of his disciples wrote them down. Nahum was a prophet from Elkosh, an unknown city, probably in Judah.
+
+    Nahum mentions the destruction of Thebes, a city in Egypt, as a past event, which happened about 663 B.C. He prophesied about the destruction of Nineveh, which happened in 612 B.C. Therefore, the book of Nahum was written sometime between 663 and 612 B.C. (See: prophet)
+
+    Translation Issues
+
+    Personification
+
+    In this prophecy, Yahweh often addresses the people of Judah and the people of Nineveh as simply “Judah” and “Nineveh,” using the names of the nation and city to represent the people. He also uses verbs in the singular that describe the nation or city doing things that people do, such as Judah wearing a yoke and shackles [[NAM.1.13]] or celebrating festivals and fulfilling vows [[NAM.1.15]]. He describes Nineveh as a soldier who guards walls, watches a road, and strengthens his loins [[NAM.2.1]], and also as a prostitute whom Yahweh will strip naked and cover with filth [[NAM.3.4-6]], and as a drunkard who hides himself [[NAM.3.11]]. If it is not clear that these things describe the people as a whole, you could explain this in a footnote or use one of the ideas in personification.
+
+    Short, unconnected statements
+
+    In the descriptions of the battle for Nineveh, Nahum uses short statements that are not connected to the rest of the prophecy. For example, it is difficult to tell who “He” and “they” are in [[NAM.2.5]] or who is saying “Stop, stop” in [[NAM.2.8]]. There is no explanation of who the statements of [[NAM.2.10]] apply to, “Empty and desolate and ruined! And the heart is melted, and a shaking of knees, and anguish {is} in all loins, and all of their faces gather beauty.” The statements of [[NAM.3.1-3]] are similar. The reason seems to be that Nahum is reproducing in his description the confusion and anguish and the overwhelming of the senses that occurs in battle. Try to reproduce this effect in your translation in a way that makes sense in your language.
+
+@NAM.1
+  note: #chapter-intro #translation-note
+    Nahum 1 Chapter Introduction
+
+    Structure and Formatting
+
+    Some translations prefer to set apart extended quotations, prayers and songs. The ULT and many other English translations set the lines of the entire book (except for verse 1 of this chapter) farther to the right on the page than regular text to show that they are poetic prophecy. (See: prophet)
+
+    Despite being divided into three chapters, this book consists of one long prophecy.
+
+    Outline of chapter 1
+
+    1. Nahum introduces this book ([[NAM.1.1]])
+    2. Yahweh will destroy his enemies ([[NAM.1.2-6]])
+    3. Yahweh cares for his people and will destroy Nineveh ([[NAM.1.7-15]])
+
+    Religious and Cultural Concepts in This Chapter
+
+    Yahweh’s anger against Nineveh
+
+    This prophecy should be read in reference to the book of Jonah. That book described how the people of Nineveh, Assyria’s capital city, repented when Jonah warned them that Yahweh was angry with them. The book of Nahum, written a little over one hundred years later than the book of Jonah, indicates that the Ninevites had returned to their evil ways and would soon be punished by God. Reading the two books together shows God’s mercy and patience and also his anger and judgment for cruelty, evil, and sin.
+
+    Complete destruction
+
+    At the time of Nahum’s prophecy, Assyria controlled almost the entire Near East. The Assyrians were terribly violent and cruel to the peoples that they conquered, including Israel. Because of this, Nahum prophesied that the Assyrians would be completely destroyed as a nation and as a people ([[NAM.1.14]]). This prophecy came true very suddenly in 612 B.C.
+
+    Translation Issues in This Chapter
+
+    Direct Address
+
+    The audience for this book is the people of Judah. They are in danger of attack by the cruel and powerful nation of Assyria, represented in this book by its capital, Nineveh. This chapter begins by describing Yahweh’s anger at his enemies and his love for his people. Then Yahweh begins to address Nineveh directly in verse 9 and continues to do so in various places throughout the book. The people of Nineveh are not part of the audience of this book, however. The address to Nineveh is intended to show the people of Judah Yahweh’s attitude toward the people of Nineveh and their evil actions. This direct address is also to let the people of Judah know that Yahweh will destroy Nineveh. Yahweh also addresses Judah directly in verses 12, 13, and 15.
+
+@NAM.1.1
+  note: #translate-unknown #translation-note
+    Quote: הָ⁠אֶלְקֹשִֽׁי
+    An **Elkoshite** is someone from a place called Elkosh. If your readers would not be familiar with this place, you could use a more general term. Alternate translation: [who lived at Elkosh]
+  note: #figs-metaphor #translation-note
+    Quote: מַשָּׂ֖א
+    The author is speaking of a message as though it were a **burden**, that is, a heavy load to carry. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The pronouncement about]
+
+@NAM.1.2
+  note: #figs-parallelism #translation-note
+    Quote: אֵ֣ל קַנּ֤וֹא וְ⁠נֹקֵם֙ יְהוָ֔ה נֹקֵ֥ם יְהוָ֖ה וּ⁠בַ֣עַל חֵמָ֑ה
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. Hebrew poetry was based on this kind of repetition, and it would be good to show this to your readers by including both phrases in your translation rather than combining them. However, if it would be helpful to your readers, you could connect the phrases in a way that shows that the second phrase is repeating the first one, not saying something additional. Alternate translation: [Yahweh is a jealous and avenging God; yes, Yahweh is an avenger and master of wrath]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠נוֹטֵ֥ר ה֖וּא לְ⁠אֹיְבָֽי⁠ו
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply **wrath** from earlier in the sentence if it would be clearer in your language. Alternate translation: [and he maintains wrath against his enemies]
+  note: #figs-idiom #translation-note
+    Quote: וּ⁠בַ֣עַל חֵמָ֑ה
+    Here, **master of wrath** is an expression that means that Yahweh is extremely angry. If this phrase does not have that meaning in your language, use a comparable expression from your language that does have that meaning, or state the meaning plainly. Alternate translation: [and wrathful beyond human ability] or [and is supremely angry]
+  note: #figs-abstractnouns #translation-note
+    Quote: נֹקֵ֤ם & לְ⁠צָרָ֔י⁠ו
+    If your language does not use an abstract noun for the idea of **vengeance**, you could express the same idea in another way. Alternate translation: [avenges himself on his adversaries]
+  note: #figs-parallelism #translation-note
+    Quote: נֹקֵ֤ם יְהוָה֙ לְ⁠צָרָ֔י⁠ו וְ⁠נוֹטֵ֥ר ה֖וּא לְ⁠אֹיְבָֽי⁠ו
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. Hebrew poetry was based on this kind of repetition, and it would be good to show this to your readers by including both phrases in your translation rather than combining them. However, if it would be helpful to your readers, you could connect the phrases with a word other than **and** in order to show that the second phrase is repeating the first one, not saying something additional. Alternate translation: [Yahweh takes vengeance on his adversaries, indeed, he maintains against his enemies]
+
+@NAM.1.3
+  note: #figs-idiom #translation-note
+    Quote: אֶ֤רֶךְ אַפַּ֨יִם֙
+    Here, **long of nostrils** is an idiom that means “slow to become angry.” If this phrase does not have that meaning in your language, you could use an idiom from your language that does have that meaning or state the meaning plainly. Alternate translation: [is patient] or [is slow to anger]
+  note: #figs-reduplication #translation-note
+    Quote: וְ⁠נַקֵּ֖ה לֹ֣א יְנַקֶּ֑ה
+    The author is repeating the verb **acquit** in order to intensify the idea that it expresses. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the emphasis. Alternate translation: [he will certainly not leave the guilty unpunished] or [he surely does not clear the guilty]
+  note: #figs-abstractnouns #translation-note
+    Quote: ו⁠גדול־כֹּ֔חַ
+    If your language does not use an abstract noun for the idea of **power**, you could express the same idea in another way. Alternate translation: [and very strong] or [and very mighty]
+
+@NAM.1.4
+  note: #figs-explicit #translation-note
+    Quote: אֻמְלַ֤ל בָּשָׁן֙
+    Nahum assumes that his readers will understand that **Bashan** refers to a region with which they would be familiar, and more specifically, refers to the plant life growing there. You could include this information if that would be helpful to your readers. Alternate translation: [The plants growing at Bashan wither]
+  note: #figs-metaphor #translation-note
+    Quote: גּוֹעֵ֤ר
+    The author says that Yahweh **rebukes** the sea as if Yahweh were scolding the sea as one might scold a person. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [He controls]
+  note: #translate-names #translation-note
+    Quote: וְ⁠כַרְמֶ֔ל
+    **Carmel** is the name of a mountain with many plants. If your readers would not be familiar with this place, you could include an explanation. Alternate translation: [also the plants of Mount Carmel]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠כַרְמֶ֔ל
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply “wither” from other parts of the sentence if it would be clearer in your language. Alternate translation: [the plants growing on Mount Carmel wither]
+
+@NAM.1.5
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠הַ⁠גְּבָע֖וֹת הִתְמֹגָ֑גוּ
+    The author is using extreme language of physical events to emphasize how powerful Yahweh is. If it would be clearer in your language, you could express this in a non-figurative way. Alternate translation: [and the hills crumble]
+  note: #figs-ellipsis #translation-note
+    Quote: יֹ֥שְׁבֵי בָֽ⁠הּ
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply **shake** from earlier in the sentence if it would be clearer in your language. Alternate translation: [the dwellers in it shake before his face]
+
+@NAM.1.6
+  note: #figs-idiom #translation-note
+    Quote: בַּ⁠חֲר֣וֹן אַפּ֑⁠וֹ
+    Here, **the burning of his nose** is an idiom meaning that someone is angry. If this phrase does not have that meaning in your language, use an idiom from your language that does have that meaning or state the meaning plainly. Alternate translation: [against his fierce anger]
+  note: #figs-rquestion #translation-note
+    Quote: וּ⁠מִ֥י יָק֖וּם בַּ⁠חֲר֣וֹן אַפּ֑⁠וֹ
+    The author is using the question form to emphasize that no one can resist when Yahweh is angry. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [No one can resist his fierce anger!]
+  note: #figs-idiom #translation-note
+    Quote: לִ⁠פְנֵ֤י
+    Here, **To the face of** is an idiom that means “In the presence of.” If this phrase does not have that meaning in your language, you could use an idiom from your language that does have that meaning or state the meaning plainly. Alternate translation: [In the presence of] or [Confronted with] or [Before]
+  note: #figs-abstractnouns #translation-note
+    Quote: לִ⁠פְנֵ֤י זַעְמ⁠וֹ֙ & חֲמָת⁠וֹ֙ נִתְּכָ֣ה כָ⁠אֵ֔שׁ
+    If your language does not use abstract nouns for the ideas of **indignation** and **wrath**, you could express the same ideas in other ways. Alternate translation: [When he is furious at someone … When he is wrathful, it is as though fire pours out from him]
+  note: #figs-rquestion #translation-note
+    Quote: לִ⁠פְנֵ֤י זַעְמ⁠וֹ֙ מִ֣י יַֽעֲמ֔וֹד
+    The author is using the question form to emphasize that no one can endure when Yahweh is angry. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [No one can endure when he is angry!]
+  note: #figs-parallelism #translation-note
+    Quote: לִ⁠פְנֵ֤י זַעְמ⁠וֹ֙ מִ֣י יַֽעֲמ֔וֹד וּ⁠מִ֥י יָק֖וּם בַּ⁠חֲר֣וֹן אַפּ֑⁠וֹ
+    These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words. Hebrew poetry was based on this kind of repetition, and you may choose to show this to your readers by including both phrases in your translation rather than combining them. If it would be helpful to your readers, you could connect the phrases with a word other than **And** in order to show that the second phrase is repeating the first one, not saying something additional. Alternate translation: [To the face of his indignation, who can stand? I say again, who can arise against the burning of his nose]
+
+@NAM.1.7
+  note: #figs-possession #translation-note
+    Quote: בְּ⁠י֣וֹם צָרָ֑ה
+    The author is using the possessive form to describe a **day** that is characterized by **trouble**. If your language would not use the possessive form for this, you could express this as a time when trouble happens. Alternate translation: [in a time when there is trouble]
+  note: #figs-metaphor #translation-note
+    Quote: חֹ֥סֵי בֽ⁠וֹ
+    The author is speaking of Yahweh as if he were a **refuge**, that is, a safe place to hide. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [those who come to him for protection]
+  note: #figs-ellipsis #translation-note
+    Quote: לְ⁠מָע֖וֹז
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply “he is” from earlier in the sentence if it would be clearer in your language. Alternate translation: [for he is a stronghold]
+
+@NAM.1.8
+  note: #figs-personification #translation-note
+    Quote: וְ⁠אֹיְבָ֖י⁠ו יְרַדֶּף־חֹֽשֶׁךְ
+    Here, **darkness** represents all kinds of bad things, and Nahum speaks of it as if it were a person pursuing his enemies. It means that Yahweh will not allow his enemies to escape their punishment. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [his enemies will not escape their punishment]
+  note: #translation-note #writing-pronouns
+    Quote: מְקוֹמָ֑⁠הּ
+    The pronoun **its** refers to Nineveh. If this is not clear for your readers, you could use the city’s name here. Alternate translation: [to Nineveh’s place]
+
+@NAM.1.9
+  note: #figs-personification #translation-note
+    Quote: לֹֽא־תָק֥וּם
+    The author is speaking of **trouble** as if it were a person who could **rise up**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [will not happen] or [will not come upon you]
+  note: #figs-rquestion #translation-note
+    Quote: מַה־תְּחַשְּׁבוּ⁠ן֙ אֶל־יְהוָ֔ה
+    Nahum is using the question form to strongly communicate that it is useless to plot against Yahweh. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [Whatever you are plotting against Yahweh, it does not matter]
+  note: #figs-abstractnouns #translation-note
+    Quote: צָרָֽה
+    If your language does not use an abstract noun for the idea of **trouble**, you could express the same idea in another way. Alternate translation: [troubling events]
+  note: #figs-yousingular #translation-note
+    Quote: תְּחַשְּׁבוּ⁠ן֙
+    Here, **you** is plural. It refers to the Ninevites, so use the plural form in your translation if your language marks that distinction.
+  note: #translation-note #writing-pronouns
+    Quote: תְּחַשְּׁבוּ⁠ן֙
+    The pronoun **you** refers to the Ninevites. If this is not clear for your readers, you could use the people’s name here. Alternate translation: [are you Ninevites plotting]
+
+@NAM.1.10
+  note: #figs-activepassive #translation-note
+    Quote: אֻ֨כְּל֔וּ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God will destroy them]
+  note: #translation-note #writing-pronouns
+    Quote: וּ⁠כְ⁠סָבְאָ֖⁠ם & אֻ֨כְּל֔וּ
+    The pronouns **their** and **they** refer to the Ninevites. If this is not clear for your readers, you could use the people’s name here. Alternate translation: [and the Ninevites’ drink … the Ninevites are devoured]
+  note: #figs-simile #translation-note
+    Quote: עַד־סִירִ֣ים סְבֻכִ֔ים וּ⁠כְ⁠סָבְאָ֖⁠ם סְבוּאִ֑ים אֻ֨כְּל֔וּ
+    The author is saying that the Ninevites are like tangled thorn bushes and dried stubble in a fire and like the drink in their own hands, because all of these things are quickly consumed. If it would be helpful in your language, you could state that explicitly. Alternate translation: [as tangled thorn bushes are in a fire and as a drink is in the hands of a Ninevite, they are quickly consumed]
+
+@NAM.1.11
+  note: #figs-abstractnouns #translation-note
+    Quote: חֹשֵׁ֥ב & רָעָ֑ה יֹעֵ֖ץ בְּלִיָּֽעַל
+    If your language does not use abstract nouns for the ideas of **evil** and **wickedness**, you could express the same ideas in another way. Alternate translation: [an evil plotter … a wicked advisor]
+  note: #figs-parallelism #translation-note
+    Quote: חֹשֵׁ֥ב & רָעָ֑ה יֹעֵ֖ץ בְּלִיָּֽעַל
+    These two clauses mean basically the same thing. The second clause emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine the clauses or connect them with a word that shows that the second clause is repeating the first one, not saying something additional. Alternate translation: [a plotter of evil … indeed, an advisor of wickedness]
+  note: #figs-yousingular #translation-note
+    Quote: מִמֵּ֣⁠ךְ
+    Here, **you** is singular. It refers to Nineveh, so use the singular form in your translation if your language marks that distinction.
+  note: #translation-note #writing-pronouns
+    Quote: מִמֵּ֣⁠ךְ
+    The pronoun **you** refers to Nineveh. If this is not clear for your readers, you could add the city’s name here. Alternate translation: [From you, Nineveh]
+  note: #figs-apostrophe #translation-note
+    Quote: מִמֵּ֣⁠ךְ יָצָ֔א
+    Nahum has been referring to Nineveh in the third person, but now he addresses the city directly in the second person. He does this even though he knows that the people of Nineveh cannot hear him. He does this in order to more powerfully express his prophecy against the people of Nineveh to his audience, the people of Judah. If it would be helpful in your language, you could express the transition here more clearly or add the name of the city. Alternate translation: [This is what I say to Nineveh: From you came out] or [From you, Nineveh, came out]
+
+@NAM.1.12
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠עִ֨נִּתִ֔⁠ךְ
+    The pronoun **you** refers to the people of Judah. If this is not clear for your readers, you could use the nation’s name here. Alternate translation: [Though I have afflicted you, Judah]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠עָבָ֑ר
+    In this verse, the word **he** refers to the “plotter of evil” in verse 10. It is probable, however, that this person represents the many plotters of evil in Nineveh, and so **he** here refers to all of them as a group. If it would be helpful in your language, you could say this plainly. Alternate translation: [and those plotters have passed away]
+  note: #figs-activepassive #translation-note
+    Quote: נָגֹ֖זּוּ
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God has sheared them]
+  note: #figs-explicit #translation-note
+    Quote: נָגֹ֖זּוּ
+    The implication is that they are **sheared** like sheep. You could include this information if that would be helpful to your readers. Alternate translation: [they have been sheared like sheep]
+  note: #translate-tense #translation-note
+    Quote: נָגֹ֖זּוּ וְ⁠עָבָ֑ר
+    The author uses the past tense here in order to refer to something that will certainly happen in the future. If it would not be natural to do that in your language, you could use the future tense. Alternate translation: [they will be sheared, and he will pass away]
+  note: #figs-explicit #translation-note
+    Quote: שְׁלֵמִים֙
+    The implication is that **they are full** in strength. You could include this information if that would be helpful to your readers. Alternate translation: [they are at full strength]
+  note: #translation-note #writing-pronouns
+    Quote: שְׁלֵמִים֙
+    The pronoun **they** refers to the Ninevites. If this is not clear for your readers, you could use the people’s name here. Alternate translation: [the Ninevites are full]
+
+@NAM.1.13
+  note: #figs-metaphor #translation-note
+    Quote: וּ⁠מוֹסְרֹתַ֖יִ⁠ךְ אֲנַתֵּֽק
+    The author is speaking of oppression as if it were **shackles** that bind a prisoner. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [and I will relieve your oppression]
+  note: #translation-note #writing-pronouns
+    Quote: מֵֽ⁠עָלָ֑יִ⁠ךְ וּ⁠מוֹסְרֹתַ֖יִ⁠ךְ
+    The pronouns **you** and **your** refer to the people of Judah. If this is not clear for your readers, you could use the nation’s name here. Alternate translation: [from upon you, Judah, and your shackles] or [off of you, people of Judah, and your shackles]
+  note: #translation-note #writing-pronouns
+    Quote: מֹטֵ֖⁠הוּ
+    In this verse, the word **his** continues to refer to the “plotter of evil” in verse 10, who represents the many plotters of evil in Nineveh, and so, as in verse 12, **his** here refers to all of them as a group. If it would be helpful in your language, you could use a plural pronoun. Alternate translation: [their yoke]
+  note: #figs-metaphor #translation-note
+    Quote: מֹטֵ֖⁠הוּ
+    The author is speaking of oppression as if it were a **yoke** that weighs down a work animal. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [their control over you]
+
+@NAM.1.14
+  note: #figs-metaphor #translation-note
+    Quote: אַכְרִ֨ית
+    The author is speaking of destroying something as if it were **cut off**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [I will eliminate]
+  note: #figs-idiom #translation-note
+    Quote: לֹֽא־יִזָּרַ֥ע מִ⁠שִּׁמְ⁠ךָ֖
+    Here, **sown from your name** is an idiom that means “descendants who will carry on your name.” If this phrase does not have that meaning in your language, you could use an idiom from your language that does have that meaning, or you could state the meaning plainly. Alternate translation: [There will not be descendants to carry on your name]
+  note: #translation-note #writing-pronouns
+    Quote: עָלֶ֨י⁠ךָ֙
+    The pronoun **you** here refers to the people of Nineveh. If this is not clear for your readers, you could use the city’s name here. Alternate translation: [concerning you, Nineveh] or [concerning you, people of Nineveh]
+
+@NAM.1.15
+  note: #figs-genericnoun #translation-note
+    Quote: בְּלִיַּ֖עַל
+    The word **wicked** represents evil people in general, not one particular person. If it would be helpful in your language, you could use a more natural expression. Alternate translation: [wicked people]
+  note: #figs-metaphor #translation-note
+    Quote: הִנֵּ֨ה
+    The author is using the term **Behold** to: (1) tell his readers to actually look toward the mountains, from which a messenger will come. (2) focus his readers’ attention on what he is about to say. Your language may have a comparable expression that you could use in your translation. Alternate translation: [Listen] or [See]
+  note: #translation-note #writing-poetry
+    Quote: חָגִּ֧י & חַגַּ֖יִ⁠ךְ
+    Here, **Celebrate your celebrations** is an emphatic construction that uses a verb and its object that come from the same root. You may be able to use the same construction in your language to express the meaning here. Alternatively, your language may have another way of showing the emphasis.
+  note: #figs-metonymy #translation-note
+    Quote: יְהוּדָ֛ה
+    Here, **Judah** represents the people who live in Judah. Alternate translation: [people of Judah]
+  note: #figs-activepassive #translation-note
+    Quote: כֻּלֹּ֥⁠ה נִכְרָֽת
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God has completely eliminated him]
+  note: #figs-metaphor #translation-note
+    Quote: כֻּלֹּ֥⁠ה נִכְרָֽת
+    The author is speaking of destroying someone as if they were **cut off**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [he is completely eliminated]
+  note: #translation-note #writing-pronouns
+    Quote: כֻּלֹּ֥⁠ה נִכְרָֽת
+    The pronoun **he** refers to the wicked. If you have decided to use a plural form for **wicked**, you could use a plural pronoun here, or repeat your form for **wicked**. Alternate translation: [they are completely cut off] or [those wicked people are completely cut off]
+  note: #figs-metonymy #translation-note
+    Quote: רַגְלֵ֤י מְבַשֵּׂר֙
+    Here, **feet** represents the action that the herald does with his feet, that is, he is coming. Alternate translation: [a herald is coming]
+
+@NAM.2
+  note: #chapter-intro #translation-note
+    Nahum 2 Chapter Introduction
+
+    Structure and Formatting
+
+    If you have decided to set the text of this book into short lines of poetry, you will want to continue to do so in this chapter.
+
+    Despite being divided into three chapters, this book contains one long prophecy.
+
+    Outline of chapter 2
+
+    1. Description of the battle that destroys Nineveh ([[NAM.2.1-10]])
+    2. Comparison of Nineveh to a lion’s den ([[NAM.2.11-13]])
+
+    Translation Issues
+
+    Past and present for future
+
+    In this chapter, Nahum describes a battle for Nineveh in which the city is destroyed. He describes the battle and the resulting devastation of the city as though he is watching it happen, probably because God showed it to him in a vision ([[NAM.1.1]]). However, the actual battle and destruction did not happen until many years after Nahum spoke this prophecy. If it would be helpful in your translation, you could explain this in a footnote, or you could change the verbs to future so that your readers will know that Nahum was predicting something that would happen later; it was not happening at that time.
+
+    Extended metaphor
+
+    There is an extended metaphor in [[NAM.2.11-13]]. In this metaphor, Yahweh compares Nineveh to a lion’s den and its inhabitants to lions who kill and devour their enemies. If this is unclear for your readers, you may want to provide an explanation in a footnote. (See: extended metaphor).
+
+@NAM.2.1
+  note: #figs-abstractnouns #translation-note
+    Quote: אַמֵּ֥ץ כֹּ֖חַ מְאֹֽד
+    If your language does not use an abstract noun for the idea of **power**, you could express the same idea in another way. Alternate translation: [make yourself much more powerful]
+  note: #figs-idiom #translation-note
+    Quote: חַזֵּ֣ק מָתְנַ֔יִם
+    Here, **strengthen {your} loins** is a common expression that means to prepare yourself to do something that is physically demanding, in this case, to fight. If this phrase does not have that meaning in your language, you could use a comparable expression from your language that does have that meaning or state the meaning plainly. Alternate translation: [summon your strength] or [prepare yourself for battle]
+  note: #translate-tense #translation-note
+    Quote: עָלָ֥ה
+    The author uses the past tense here in order to refer to something that will certainly happen in the future. If it would not be natural to do that in your language, you could use the future tense. Alternate translation: [will come up]
+  note: #figs-apostrophe #translation-note
+    Quote: עָלָ֥ה מֵפִ֛יץ עַל־פָּנַ֖יִ⁠ךְ
+    Nahum turns from addressing Judah to addressing Nineveh. He does this even though he knows that the people of Nineveh cannot hear him. His purpose is to more powerfully express his prophecy against the people of Nineveh to his audience, the people of Judah. If it would be helpful in your language, you could express the transition here more clearly or add the name of the city. Alternate translation: [To Nineveh, I say: A scatterer has come up against your face] or [A scatterer has come up against your face, Nineveh]
+  note: #figs-metonymy #translation-note
+    Quote: פָּנַ֖יִ⁠ךְ
+    Here, **face** represents the whole person. Alternate translation: [you]
+  note: #translation-note #writing-pronouns
+    Quote: פָּנַ֖יִ⁠ךְ
+    The pronoun **your** refers to the Ninevites. If this is not clear for your readers, you could use the people’s name here. Alternate translation: [your face, Ninevites]
+
+@NAM.2.2
+  note: #translation-note #writing-poetry
+    Quote: בְקָקוּ⁠ם֙ בֹּֽקְקִ֔ים
+    Here, **plunderers plundered** is an emphatic construction that uses a verb and its object that come from the same root. You may be able to use the same construction in your language to express the meaning here. Alternatively, your language may have another way of showing the emphasis.
+  note: #translate-tense #translation-note
+    Quote: שָׁ֤ב
+    The author uses the past tense here in order to refer to something that will certainly happen in the future. If it would not be natural to do that in your language, you could use the future tense. Alternate translation: [will restore]
+  note: #figs-abstractnouns #translation-note
+    Quote: שָׁ֤ב יְהוָה֙ אֶת־גְּא֣וֹן יַעֲקֹ֔ב כִּ⁠גְא֖וֹן יִשְׂרָאֵ֑ל
+    If your language does not use an abstract noun for the idea of **majesty**, you could express the same idea in another way. Alternate translation: [Yahweh has made Jacob great again; he has made Israel great as well]
+
+@NAM.2.3
+  note: #grammar-collectivenouns #translation-note
+    Quote: בְּ⁠אֵשׁ & הָ⁠רֶ֖כֶב
+    In this verse, the word **chariot** is singular in form, but it refers to all of the chariots as a group. If it would be helpful in your language, you could say this plainly. Alternate translation: [the chariots flash with fire of]
+  note: #figs-metaphor #translation-note
+    Quote: בְּ⁠אֵשׁ־פְּלָד֥וֹת
+    The author is speaking of **metal** as if it were **fire** because of how it gleams in the sunlight. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [has metal that flashes like fire in the sunlight]
+  note: #translation-note #writing-pronouns
+    Quote: גִּבֹּרֵ֜י⁠הוּ
+    The pronoun **his** refers to Yahweh. If this is not clear for your readers, you could use the name. Alternate translation: [Yahweh’s mighty men]
+  note: #figs-metonymy #translation-note
+    Quote: וְ⁠הַ⁠בְּרֹשִׁ֖ים
+    Here, the word **cypresses** represents spears made from shafts of cypress wood. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [and the spears made with cypress shafts]
+  note: #figs-ellipsis #translation-note
+    Quote: מְתֻלָּעִ֔ים
+    The author is leaving out a word that in many languages a sentence would need in order to be complete. You could supply a word for the clothing if that would be clearer in your language. Alternate translation: [are clothed in scarlet uniforms]
+
+@NAM.2.4
+  note: #figs-explicit #translation-note
+    Quote: יִתְהוֹלְל֣וּ
+    The implication is that the chariots are rushing wildly and without control. You could include this information if that would be helpful to your readers. Alternate translation: [rush wildly and uncontrollably]
+  note: #figs-simile #translation-note
+    Quote: כַּ⁠בְּרָקִ֖ים יְרוֹצֵֽצוּ
+    The author is saying that the chariots are like lightning because they move with great speed. If it would be helpful in your language, you could state that explicitly. Alternate translation: [they flash quickly from one place to another like lightning]
+  note: #figs-simile #translation-note
+    Quote: כַּ⁠לַּפִּידִ֔ם
+    The author is saying that the chariots are like torches because they shine brightly. If it would be helpful in your language, you could state that explicitly. Alternate translation: [bright, like blazing torches]
+
+@NAM.2.5
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠הֻכַ֖ן הַ⁠סֹּכֵֽךְ
+    If your language does not use a passive form like **is prepared**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [They prepare the siege shelter]
+  note: #translation-note #writing-pronouns
+    Quote: חֽוֹמָתָ֔⁠הּ
+    The pronoun **her** refers to Nineveh. If this is not clear for your readers, you could use the name. Alternate translation: [to Nineveh’s wall]
+  note: #translation-note #writing-pronouns
+    Quote: יִזְכֹּר֙
+    The pronoun **He** could refer to: (1) Yahweh or Yahweh’s chosen commander, the “scatterer” from verse 1. Alternate translation: [The attacker calls]; or (2) The commander of Nineveh’s army. Alternate translation: [Nineveh’s commander calls]
+
+@NAM.2.6
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠הַֽ⁠הֵיכָ֖ל נָמֽוֹג
+    The author is speaking of **the palace** as if it could melt to express how the flood of water will destroy the palace. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [and the floodwaters have destroyed the palace]
+  note: #figs-activepassive #translation-note
+    Quote: נִפְתָּ֑חוּ
+    If your language does not use a passive form like **have been opened**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [have opened] or [stand open]
+  note: #translate-unknown #translation-note
+    Quote: שַׁעֲרֵ֥י הַ⁠נְּהָר֖וֹת
+    This refers to the gates that controlled the flow and direction of the river.
+  note: #translate-tense #translation-note
+    Quote: שַׁעֲרֵ֥י הַ⁠נְּהָר֖וֹת נִפְתָּ֑חוּ וְ⁠הַֽ⁠הֵיכָ֖ל נָמֽוֹג
+    The author uses the past tense here in order to refer to something that will certainly happen in the future. If it would not be natural to do that in your language, you could use the future tense. Alternate translation: [The gates of the rivers will open, and the palace will melt away]
+
+@NAM.2.7
+  note: #figs-activepassive #translation-note
+    Quote: גֻּלְּתָ֣ה
+    If your language does not use a passive form like **she is taken**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [her enemies take her into exile]
+  note: #figs-personification #translation-note
+    Quote: גֻּלְּתָ֣ה הֹֽעֲלָ֑תָה וְ⁠אַמְהֹתֶ֗י⁠הָ
+    Nahum speaks of Nineveh as if the city were a woman who had female servants and who could be led away into exile. He also speaks of the female inhabitants of the city as if they served this woman. If it would be helpful in your language, you could express the meaning plainly. Alternate translation: [the inhabitants of Nineveh are taken into exile; they are led away, and the women of Nineveh]
+  note: #translation-note #writing-pronouns
+    Quote: גֻּלְּתָ֣ה הֹֽעֲלָ֑תָה וְ⁠אַמְהֹתֶ֗י⁠הָ
+    The pronouns **she** and **her** refer to Nineveh. If this is not clear for your readers, you could use the name. Alternate translation: [Nineveh is taken into exile; Nineveh is led away, and Nineveh’s female servants]
+  note: #figs-activepassive #translation-note
+    Quote: הֹֽעֲלָ֑תָה
+    If your language does not use a passive form like **she is led away**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [they lead her away]
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠הֻצַּ֖ב
+    If your language does not use this passive form, you could express the idea in active form or in another way that is natural in your language. If you need to say who did the action, it is clear from the context that it was God. Alternate translation: [God has established it]
+  note: #figs-metonymy #translation-note
+    Quote: לִבְבֵ⁠הֶֽן
+    Here, **hearts** represents chests. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [their chests]
+  note: #translate-symaction #translation-note
+    Quote: מְתֹפְפֹ֖ת עַל־לִבְבֵ⁠הֶֽן
+    When people beat on their hearts or chests it was a symbolic action to show that they were sad. If this would not be clear to your readers, you could explain the significance of this action in the text or in a footnote. Alternate translation: [beating on their hearts in sadness]
+
+@NAM.2.8
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠הֵ֣מָּה
+    The pronoun **they** refers to the people of Nineveh. If this is not clear for your readers, you could use the name. Alternate translation: [now the people of Nineveh]
+  note: #figs-simile #translation-note
+    Quote: כִ⁠בְרֵֽכַת־מַ֖יִם
+    The author is saying that Nineveh was like a pool of water because it was calm and undisturbed. If it would be helpful in your language, you could state that explicitly. Alternate translation: [was undisturbed, like a smooth pool of water]
+  note: #figs-metonymy #translation-note
+    Quote: מִ֣⁠ימֵי הִ֑יא
+    Here, **her days** represents the time when Nineveh was a city. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [during the time when Nineveh was a city]
+  note: #figs-explicit #translation-note
+    Quote: עִמְד֥וּ עֲמֹ֖דוּ
+    The implication is that the officials are the ones calling out to the people. You could include this information if that would be helpful to your readers. Alternate translation: [The officials call out, “Stop, stop …”]
+
+@NAM.2.9
+  note: #figs-explicit #translation-note
+    Quote: בֹּ֥זּוּ כֶ֖סֶף בֹּ֣זּוּ זָהָ֑ב וְ⁠אֵ֥ין קֵ֨צֶה֙ לַ⁠תְּכוּנָ֔ה כָּבֹ֕ד מִ⁠כֹּ֖ל כְּלִ֥י חֶמְדָּֽה
+    The implication is that these are the words of the attackers. You could include this information if that would be helpful to your readers. Alternate translation: [The attackers say, “Plunder silver, plunder gold, for there is no end to the supply; a wealth of all things of delight”]
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠אֵ֥ין קֵ֨צֶה֙ לַ⁠תְּכוּנָ֔ה
+    The author is using an exaggeration to emphasize how much wealth Nineveh had. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [for there is an abundance available]
+  note: #figs-possession #translation-note
+    Quote: כְּלִ֥י חֶמְדָּֽה
+    The author is using the possessive form to describe **things** that are characterized by **delight**. If your language would not use the possessive form for this, you could use an adjective. Alternate translation: [delightful things]
+
+@NAM.2.10
+  note: #figs-ellipsis #translation-note
+    Quote: בּוּקָ֥ה וּ⁠מְבוּקָ֖ה וּ⁠מְבֻלָּקָ֑ה
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [Nineveh is empty and desolate and ruined]
+  note: #figs-metonymy #translation-note
+    Quote: וְ⁠חַלְחָלָה֙ בְּ⁠כָל־מָתְנַ֔יִם
+    Here, **loins** represents the abdomen area where people feel strong emotions. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [everyone feels anguish inside them]
+  note: #grammar-collectivenouns #translation-note
+    Quote: וְ⁠לֵ֨ב
+    In this verse, the word **heart** is singular in form, but it refers to each person’s heart as a group. If it would be helpful in your language, you could say this plainly. Alternate translation: [And everyone’s heart]
+  note: #figs-metaphor #translation-note
+    Quote: וְ⁠לֵ֨ב נָמֵ֜ס
+    Nahum is speaking of a **heart** as if it could melt, using this expression to communicate how people have lost their courage. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The people experience a loss of courage]
+  note: #figs-metonymy #translation-note
+    Quote: קִבְּצ֥וּ פָארֽוּר
+    Nahum is using the term **beauty** to mean paleness by association with the way pale skin was considered beautiful in that culture. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [become pale]
+
+@NAM.2.11
+  note: #figs-rquestion #translation-note
+    Quote: אַיֵּה֙ מְע֣וֹן אֲרָי֔וֹת וּ⁠מִרְעֶ֥ה ה֖וּא לַ⁠כְּפִרִ֑ים אֲשֶׁ֣ר הָלַךְ֩ אַרְיֵ֨ה לָבִ֥יא שָׁ֛ם גּ֥וּר אַרְיֵ֖ה וְ⁠אֵ֥ין מַחֲרִֽיד
+    The author is using the question form to emphasize that this place is gone. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [That lions’ den, that feeding place for the young lions, where the lion walked, the lioness there, and the cubs of the lion, where nothing made them afraid—that place is gone!]
+  note: #figs-ellipsis #translation-note
+    Quote: גּ֥וּר אַרְיֵ֖ה
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [the cubs of the lion also walked there]
+  note: #figs-ellipsis #translation-note
+    Quote: לָבִ֥יא שָׁ֛ם
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [the lioness also walked there]
+  note: #figs-exmetaphor #translation-note
+    Quote: מְע֣וֹן אֲרָי֔וֹת
+    Here through verse 13 Nahum uses an extended metaphor in which he speaks of the people of Nineveh as though they were lions, and of their victims as though they were the lion’s prey. See the discussion in the chapter introduction.
+
+@NAM.2.12
+  note: #figs-parallelism #translation-note
+    Quote: וַ⁠יְמַלֵּא־טֶ֣רֶף חֹרָ֔י⁠ו וּ⁠מְעֹֽנֹתָ֖י⁠ו טְרֵפָֽה
+    These two clauses mean basically the same thing. The second clause emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could connect the clauses with a word that shows that the second clause is repeating the first one, not saying something additional. Alternate translation: [he filled his caves with prey, that is, his dens with torn carcasses]
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠מְחַנֵּ֖ק
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [and strangling victims]
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠מְעֹֽנֹתָ֖י⁠ו
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [he filled his dens]
+  note: #figs-ellipsis #translation-note
+    Quote: טֹרֵף֙ בְּ⁠דֵ֣י
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [tearing enough prey]
+
+@NAM.2.13
+  note: #figs-ellipsis #translation-note
+    Quote: הִנְ⁠נִ֣י אֵלַ֗יִ⁠ךְ
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [Behold, I am against you]
+  note: #figs-metaphor #translation-note
+    Quote: הִנְ⁠נִ֣י אֵלַ֗יִ⁠ךְ
+    Yahweh is using the term **Behold** to focus attention on what he is about to say. Your language may have a comparable expression that you could use in your translation. Alternate translation: [Listen carefully—I am against you]
+  note: #figs-idiom #translation-note
+    Quote: וְ⁠הִכְרַתִּ֤י
+    The phrase **I will cut off** is an expression that means that Yahweh will take it away. Your language may have a comparable expression that you could use in your translation. Alternate translation: [I will take away]
+  note: #figs-ellipsis #translation-note
+    Quote: נְאֻם֙
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [this is the declaration of]
+  note: #grammar-collectivenouns #translation-note
+    Quote: רִכְבָּ֔⁠הּ
+    In this verse, the word **chariot** is singular in form, but it refers to all of the chariots as a group. If it would be helpful in your language, you could say this plainly. Alternate translation: [her chariots] or [your chariots]
+  note: #translation-note #writing-pronouns
+    Quote: רִכְבָּ֔⁠הּ
+    The pronoun **her** refers to the city of Nineveh. Since Yahweh is speaking directly to the city of Nineveh in the rest of the verse, it may be more natural in your language to continue using direct address here. Alternate translation: [your chariot]
+  note: #figs-metaphor #translation-note
+    Quote: תֹּ֣אכַל חָ֑רֶב
+    Yahweh is speaking of **the sword** as if it could **devour** like an animal. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [soldiers will kill]
+
+@NAM.3
+  note: #chapter-intro #translation-note
+    Nahum 3 Chapter Introduction
+
+    Structure and Formatting
+
+    If you have decided to set the text of this book into short lines of poetry, you will want to continue to do so in this chapter.
+
+    Despite being divided into three chapters, the book contains one long prophecy.
+
+    Outline of chapter 3
+
+    1. Woe to Nineveh ([[NAM.3.1-3]])
+    2. Nineveh the prostitute ([[NAM.3.4-7]])
+    3. The example of Thebes ([[NAM.3.8-11]])
+    4. The destruction of Nineveh is sure ([[NAM.3.12-19]])
+
+    Religious and Cultural Concepts in This Chapter
+
+    The Locusts in [[NAM.3.15-17]]
+
+    Locust attacks occurred often in the ancient Near East. A locust is a kind of grasshopper that would come in countless numbers. There would be so many that they would darken the sky like a black cloud that blocked the sunlight. They often came after a long period of no rain. They came down on whatever crops were surviving in the fields and stripped them bare. The locusts could not be stopped, and they caused terrible damage. For this reason, locust invasions served as a powerful image of overwhelming military attacks in the Old Testament.
+
+    Translation Issue
+
+    There is an extended metaphor in [[NAM.3.4-7]]. In this metaphor, Yahweh compares Nineveh to a prostitute who brings men under her control by charm and witchcraft. Both prostitution and witchcraft were associated with idol worship, and in the Bible, prostitution is used as a metaphor for idol worship. Just as a prostitute is not faithful to a husband, people who worship idols are not faithful to the only true God, the one who deserves worship. Nineveh was a very powerful and prosperous city, and thus, it was attractive to others to adopt Nineveh’s ways and to worship Nineveh’s gods. If this is unclear for your readers, you may want to provide an explanation in a footnote. (See: extended metaphor).
+
+@NAM.3.1
+  note: #figs-metonymy #translation-note
+    Quote: כֻּלָּ֗⁠הּ כַּ֤חַשׁ
+    Here, **lies** represents lying people. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [It is full of lying people]
+  note: #figs-metonymy #translation-note
+    Quote: עִ֣יר דָּמִ֑ים
+    The phrase **the city of bloodshed** represents the murderous people in Nineveh. If it would be helpful in your language, you could use an equivalent expression from your language or state the meaning plainly. Alternate translation: [to the murderous people in Nineveh]
+
+@NAM.3.2
+  note: #grammar-collectivenouns #translation-note
+    Quote: שׁ֔וֹט & רַ֣עַשׁ אוֹפָ֑ן וְ⁠ס֣וּס דֹּהֵ֔ר וּ⁠מֶרְכָּבָ֖ה מְרַקֵּדָֽה
+    In this verse, the words **whip**, **wheel**, **horse**, and **chariot** are singular in form, but each refers to multiple items as a group. If it would be helpful in your language, you could say this plainly. Alternate translation: [whips … rattling wheels and galloping horses and bounding chariots]
+
+@NAM.3.3
+  note: #translation-note #writing-pronouns
+    Quote: בִּ⁠גְוִיָּתָֽ⁠ם
+    The pronoun **their** refers to the Ninevites. If this is not clear for your readers, you could use the name. Alternate translation: [the Ninevites’ dead bodies]
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠אֵ֥ין קֵ֨צֶה֙ לַ⁠גְּוִיָּ֔ה
+    The author is using an exaggeration to emphasize how many bodies there are. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The dead bodies are endless] or [The dead bodies never stop]
+  note: #translation-note #writing-pronouns
+    Quote: יכשלו
+    The pronoun **they** refers to the attackers. If this is not clear for your readers, you could use the name. Alternate translation: [the attackers stumble over]
+  note: #grammar-collectivenouns #translation-note
+    Quote: פָּרָ֣שׁ מַעֲלֶ֗ה וְ⁠לַ֤הַב חֶ֨רֶב֙ וּ⁠בְרַ֣ק חֲנִ֔ית
+    In this verse, the words **horseman**, **sword**, and **spear** are singular in form, but each refers to multiple items as a group. If it would be helpful in your language, you could say this plainly. Alternate translation: [The charging horsemen and flashing swords and gleaming spears]
+  note: #figs-ellipsis #translation-note
+    Quote: פָּרָ֣שׁ מַעֲלֶ֗ה וְ⁠לַ֤הַב חֶ֨רֶב֙ וּ⁠בְרַ֣ק חֲנִ֔ית
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [There are charging horsemen and flashing swords and gleaming spears]
+
+@NAM.3.4
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠מִשְׁפָּח֖וֹת
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [and she sells peoples]
+  note: #figs-exmetaphor #translation-note
+    Quote: זְנוּנֵ֣י זוֹנָ֔ה
+    From here through verse 7, Nahum uses an extended metaphor in which he speaks of the people of Nineveh as though they were a prostitute who is also a witch. See the discussion in the chapter introduction.
+  note: #figs-ellipsis #translation-note
+    Quote: מֵ⁠רֹב֙
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [This is happening from the many]
+
+@NAM.3.5
+  note: #translation-note #writing-pronouns
+    Quote: אֵלַ֗יִ⁠ךְ
+    The pronoun **you** refers to Nineveh, which Yahweh has been describing as a prostitute. If this is not clear for your readers, you could use the name. Alternate translation: [against you, Nineveh the prostitute]
+  note: #figs-metaphor #translation-note
+    Quote: הִנְ⁠נִ֣י אֵלַ֗יִ⁠ךְ
+    Yahweh is using the term **Behold** to focus attention on what he is about to say. Your language may have a comparable expression that you could use in your translation. See how you translated this in [[NAM.2.13]]. Alternate translation: [Listen carefully—I am against you]
+  note: #figs-ellipsis #translation-note
+    Quote: וּ⁠מַמְלָכ֖וֹת קְלוֹנֵֽ⁠ךְ
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words from earlier in the sentence if it would be clearer in your language. Alternate translation: [and I will show the kingdoms your shame]
+  note: #figs-ellipsis #translation-note
+    Quote: נְאֻם֙
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [this is the declaration of]
+  note: #figs-abstractnouns #translation-note
+    Quote: קְלוֹנֵֽ⁠ךְ
+    If your language does not use an abstract noun for the idea of **shame**, you could express the same idea in another way. Alternate translation: [how shameful you are]
+
+@NAM.3.6
+  note: #translate-symaction #translation-note
+    Quote: וְ⁠הִשְׁלַכְתִּ֥י עָלַ֛יִ⁠ךְ שִׁקֻּצִ֖ים
+    The word translated as **filth** refers to all kinds of garbage. Throwing garbage on a person was a sign of strong contempt. Alternate translation: [I will show utter contempt for you]
+  note: #translation-note #writing-pronouns
+    Quote: עָלַ֛יִ⁠ךְ
+    The pronoun **you** refers to Nineveh, which Yahweh described as a prostitute in [[NAM.3.4]]. If this is not clear for your readers, you could use the name. Alternate translation: [on you, Nineveh the prostitute]
+
+@NAM.3.7
+  note: #figs-rquestion #translation-note
+    Quote: מִ֖י יָנ֣וּד לָ֑⁠הּ
+    The author is using the question form to emphasize that no one will sympathize with Nineveh. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [no one will sympathize with her!]
+  note: #figs-rquestion #translation-note
+    Quote: מֵ⁠אַ֛יִן אֲבַקֵּ֥שׁ מְנַחֲמִ֖ים לָֽ⁠ךְ
+    The author is using the question form to emphasize that no one will comfort Nineveh. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [I cannot find anyone to comfort you!]
+  note: #figs-activepassive #translation-note
+    Quote: שָׁדְּדָ֣ה נִֽינְוֵ֔ה
+    If your language does not use a passive form like **is destroyed**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Attackers have destroyed Nineveh]
+  note: #translate-tense #translation-note
+    Quote: שָׁדְּדָ֣ה נִֽינְוֵ֔ה
+    The author uses the past tense here in order to refer to something that will certainly happen in the future. If it would not be natural to do that in your language, you could use the future tense. Alternate translation: [Nineveh will be destroyed]
+
+@NAM.3.8
+  note: #figs-parallelism #translation-note
+    Quote: אֲשֶׁר־חֵ֣יל יָ֔ם מִ⁠יָּ֖ם חוֹמָתָֽ⁠הּ
+    These two phrases mean basically the same thing. The second phrase emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could connect the phrases with a word other than **and** in order to show that the second phrase is repeating the first one, not saying something additional. Alternate translation: [whose defense was the sea, that is, water was her wall]
+  note: #figs-rquestion #translation-note
+    Quote: הֲ⁠תֵֽיטְבִי֙ מִ⁠נֹּ֣א אָמ֔וֹן הַ⁠יֹּֽשְׁבָה֙ בַּ⁠יְאֹרִ֔ים מַ֖יִם סָבִ֣יב לָ֑⁠הּ אֲשֶׁר־חֵ֣יל יָ֔ם מִ⁠יָּ֖ם חוֹמָתָֽ⁠הּ
+    The author is using the question form to emphasize that Nineveh is not better than Thebes. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [You are not better than Thebes, which was situated on the Nile River, with water all around her, whose defense was the sea, with water as her wall!]
+  note: #figs-ellipsis #translation-note
+    Quote: מִ⁠יָּ֖ם חוֹמָתָֽ⁠הּ
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [whose wall was water]
+  note: #figs-metaphor #translation-note
+    Quote: מִ⁠יָּ֖ם חוֹמָתָֽ⁠הּ
+    The author is speaking of **water** as if it were a **wall** because it protected the city. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [protected by water like a wall]
+  note: #translate-unknown #translation-note
+    Quote: מִ⁠נֹּ֣א אָמ֔וֹן
+    **Thebes** refers to the powerful capital city of ancient Egypt in North Africa. It was conquered by Assyria in 663 B.C. If your readers would not be familiar with this place, you could describe it in a footnote.
+
+@NAM.3.9
+  note: #translation-note #writing-pronouns
+    Quote: בְּ⁠עֶזְרָתֵֽ⁠ךְ
+    The pronoun **your** refers to Thebes. If this is not clear for your readers, you could use the name or continue with a third-person pronoun. Alternate translation: [among Thebes’ allies] or [among her allies]
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠אֵ֣ין קֵ֑צֶה
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [and there was no end to that strength]
+  note: #figs-hyperbole #translation-note
+    Quote: וְ⁠אֵ֣ין קֵ֑צֶה
+    The author is using an exaggeration to emphasize how much strength Egypt and Cush provided to Thebes. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [and their strength seemed limitless]
+  note: #translate-unknown #translation-note
+    Quote: וְ⁠לוּבִ֔ים
+    **Libya** refers to a region in North Africa west of Egypt that contained several related kingdoms. If your readers would not be familiar with this place, you could use a more general term. Alternate translation: [and the kingdoms of Libya]
+  note: #figs-abstractnouns #translation-note
+    Quote: עָצְמָ֛⁠ה
+    If your language does not use an abstract noun for the idea of **strength**, you could express the same idea in another way. Alternate translation: [made her strong]
+  note: #translate-unknown #translation-note
+    Quote: פּ֣וּט
+    **Put** was a region in North Africa, probably bordering the Mediterranean Sea west of Egypt. If your readers would not be familiar with this place, you could use a more general term. Alternate translation: [the region of Put]
+
+@NAM.3.10
+  note: #figs-idiom #translation-note
+    Quote: בְּ⁠רֹ֣אשׁ כָּל־חוּצ֑וֹת
+    Here, **head of every street** is an idiom that means “every intersection of streets.” If this phrase does not have that meaning in your language, you could use an idiom from your language that does have that meaning or state the meaning plainly. Alternate translation: [at every intersection]
+  note: #figs-nominaladj #translation-note
+    Quote: גְּדוֹלֶ֖י⁠הָ
+    The author is using the adjective **great** as a noun to mean important people. Your language may use adjectives in the same way. If not, you could translate this word with an equivalent phrase. Alternate translation: [her important people]
+  note: #translation-note #writing-pronouns
+    Quote: הִ֗יא לַ⁠גֹּלָה֙
+    The pronoun **she** refers to the people of Thebes. If this is not clear for your readers, you could use the name. Alternate translation: [Thebes as an exile] or [the people of Thebes as exiles]
+  note: #figs-activepassive #translation-note
+    Quote: וְ⁠כָל־גְּדוֹלֶ֖י⁠הָ רֻתְּק֥וּ
+    If your language does not use a passive form like **were bound**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [and her enemies bound all her great ones]
+  note: #translation-note #writing-pronouns
+    Quote: יַדּ֣וּ
+    The pronoun **they** refers to the enemies of Thebes. If this is not clear for your readers, you could use the name. Alternate translation: [the enemies of Thebes cast]
+  note: #figs-activepassive #translation-note
+    Quote: עֹלָלֶ֛י⁠הָ יְרֻטְּשׁ֖וּ
+    If your language does not use a passive form like **were dashed in pieces**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [her enemies dashed her young children in pieces]
+
+@NAM.3.11
+  note: #translation-note #writing-pronouns
+    Quote: אַ֣תְּ
+    The pronoun **You** refers to the people of the city of Nineveh. If this is not clear for your readers, you could use the name. Alternate translation: [You, Nineveh]
+  note: #figs-activepassive #translation-note
+    Quote: תְּהִ֖י נַֽעֲלָמָ֑ה
+    If your language does not use a passive form like **be hidden**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [you will hide yourself]
+  note: #figs-metaphor #translation-note
+    Quote: תִּשְׁכְּרִ֔י
+    The author is speaking of the people being **drunk** to express how they will stagger and be confused when their enemies attack them. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [stagger around in confusion]
+
+@NAM.3.12
+  note: #figs-metaphor #translation-note
+    Quote: כָּ֨ל־מִבְצָרַ֔יִ⁠ךְ תְּאֵנִ֖ים עִם־בִּכּוּרִ֑ים
+    The author is speaking of **fortresses** as if they were **fig trees with first fruits** because they will be easy to capture, just as ripe figs are easy to pick. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [All of your fortresses will be as easy to capture as ripe figs are to pick]
+
+@NAM.3.13
+  note: #figs-explicit #translation-note
+    Quote: בְּרִיחָֽיִ⁠ך
+    The implication is that these **bars** are the wooden beams that secure the gates. You could include this information if that would be helpful to your readers. Alternate translation: [the wooden beams that secure your gates]
+  note: #figs-metaphor #translation-note
+    Quote: הִנֵּ֨ה
+    The author is using the term **Behold** to focus attention on what he is about to say. Your language may have a comparable expression that you could use in your translation. Alternate translation: [Listen carefully]
+  note: #translate-tense #translation-note
+    Quote: נִפְתְּח֖וּ & אָכְלָ֥ה
+    The author uses the past tense here in order to refer to something that will certainly happen in the future. If it would not be natural to do that in your language, you could use the future tense. Alternate translation: [will be opened … will devour]
+  note: #figs-metaphor #translation-note
+    Quote: נָשִׁים֙
+    The author is speaking of **people** as if they were **women** because women did not have the physical strength or training to be a soldier and so, would not be able to defend the city. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [are weak and unable to fight] or [are ineffective] or [are powerless]
+  note: #translation-note #writing-pronouns
+    Quote: עַמֵּ֤⁠ךְ
+    The pronoun **your** refers to Nineveh. If this is not clear for your readers, you could use the name. Alternate translation: [your people, Nineveh]
+  note: #figs-reduplication #translation-note
+    Quote: פָּת֥וֹחַ נִפְתְּח֖וּ
+    Nahum is repeating forms of the verb **open** here in order to intensify the idea that it expresses. If your language can repeat words for intensification, it would be appropriate to do that here in your translation. If not, your language may have another way of expressing the emphasis. Alternate translation: [have been opened wide]
+
+@NAM.3.14
+  note: #translation-note #writing-pronouns
+    Quote: לָ֔⁠ךְ
+    The pronoun **yourself** refers to Nineveh. If this is not clear for your readers, you could use the name. Alternate translation: [for yourself, Nineveh]
+  note: #translate-unknown #translation-note
+    Quote: מֵ֤י מָצוֹר֙ שַֽׁאֲבִי־לָ֔⁠ךְ
+    The phrase **siege water** refers to water that is stored to last through a time when enemies surround a city, separating the people in the city from their normal source of water. If your readers would not be familiar with this concept, you could explain the idea. Alternate translation: [Draw water to store for when enemies surround the city]
+  note: #figs-genericnoun #translation-note
+    Quote: מַלְבֵּֽן
+    The phrase **brick mold** represents brick molds in general, not one particular mold. If it would be helpful in your language, you could use a more natural expression. Alternate translation: [the brick molds]
+
+@NAM.3.15
+  note: #figs-ellipsis #translation-note
+    Quote: כַּ⁠יֶּ֔לֶק
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [as the creeping locust multiplies itself]
+  note: #figs-ellipsis #translation-note
+    Quote: כַּ⁠יָּ֑לֶק
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [as completely as the creeping locust devours plants]
+  note: #figs-ellipsis #translation-note
+    Quote: כָּ⁠אַרְבֶּֽה
+    The author is leaving out some of the words that in many languages a sentence would need in order to be complete. You could supply these words if it would be clearer in your language. Alternate translation: [as the swarming locust multiplies itself]
+  note: #translation-note #writing-pronouns
+    Quote: שָׁ֚ם תֹּאכְלֵ֣⁠ךְ אֵ֔שׁ
+    The pronoun **you** in this verse refers to Nineveh. If this is not clear for your readers, you could add the name. Alternate translation: [Fire will devour you there, Nineveh]
+  note: #figs-metaphor #translation-note
+    Quote: תַּכְרִיתֵ֣⁠ךְ
+    The author is using the phrase **the sword will cut you off** to mean “the sword will end your life.” If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [will end your life]
+
+@NAM.3.16
+  note: #translation-note #writing-pronouns
+    Quote: הִרְבֵּית֙
+    The pronoun **You** refers to Nineveh. If this is not clear for your readers, you could add the name. Alternate translation: [You, Nineveh, have multiplied]
+  note: #figs-simile #translation-note
+    Quote: יֶ֥לֶק פָּשַׁ֖ט וַ⁠יָּעֹֽף
+    The author is saying that the merchants will be like locusts because they will take everything valuable and leave, as locusts do, and they will do this suddenly, as locusts strip off their skin and fly away. If it would be helpful in your language, you could state that explicitly. Alternate translation: [they will be like locusts that strip the land and themselves and then fly away]
+  note: #figs-hyperbole #translation-note
+    Quote: מִ⁠כּוֹכְבֵ֖י הַ⁠שָּׁמָ֑יִם
+    The author is using an extreme comparison to emphasize how many merchants Nineveh has. If it would be clearer in your language, you could express this in a non-figurative way. Alternate translation: [to a very great number]
+  note: #figs-explicit #translation-note
+    Quote: פָּשַׁ֖ט
+    Here, **stripped** seems to have a double meaning. It can refer to the locust stripping itself of its outer skin, which releases its wings so that it can fly, but it also can refer to stripping a land or city of its valuable things. If possible, use a term that could have either meaning.
+
+@NAM.3.17
+  note: #figs-ellipsis #translation-note
+    Quote: וְ⁠טַפְסְרַ֖יִ⁠ךְ כְּ⁠ג֣וֹב גֹּבָ֑י
+    The author is leaving out a word that in many languages a sentence would need in order to be complete. You could supply this word if it would be clearer in your language. Alternate translation: [and your generals are like a swarm of locusts]
+  note: #translation-note #writing-pronouns
+    Quote: וְ⁠נוֹדַ֔ד & מְקוֹמ֖⁠וֹ
+    The pronouns **it** and **its** here refer to the locust swarm. If it would be helpful in your language, you could use plural forms to refer to the locusts. Alternate translation: [and they fly away and their place]
+  note: #figs-simile #translation-note
+    Quote: מִנְּזָרַ֨יִ⁠ךְ֙ כָּֽ⁠אַרְבֶּ֔ה וְ⁠טַפְסְרַ֖יִ⁠ךְ כְּ⁠ג֣וֹב גֹּבָ֑י
+    The author is saying that the guards and generals are like locusts because they are unreliable and disloyal, just as locusts fly away when conditions change. If it would be helpful in your language, you could state that explicitly. Alternate translation: [Your guards and generals are as unreliable and disloyal as locusts]
+  note: #figs-parallelism #translation-note
+    Quote: מִנְּזָרַ֨יִ⁠ךְ֙ כָּֽ⁠אַרְבֶּ֔ה וְ⁠טַפְסְרַ֖יִ⁠ךְ כְּ⁠ג֣וֹב גֹּבָ֑י
+    These two phrases mean basically the same thing. The second phrase emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could combine the phrases as in the UST, or connect the phrases with a word other than **and** in order to show that the second phrase is repeating the first one, not saying something additional. Alternate translation: [Your guards are like the locust, indeed, your generals, like a swarm of locusts]
+
+@NAM.3.18
+  note: #figs-euphemism #translation-note
+    Quote: נָמ֤וּ & יִשְׁכְּנ֖וּ
+    The author is referring to death in a polite way by using the phrases **asleep** and **lying down**. If it would be helpful in your language, you could use a more normal polite way of referring to this in your language, or you could state this plainly. Alternate translation: [have died … are dead]
+  note: #figs-parallelism #translation-note
+    Quote: נָמ֤וּ רֹעֶ֨י⁠ךָ֙ & יִשְׁכְּנ֖וּ אַדִּירֶ֑י⁠ךָ
+    These two phrases mean basically the same thing. The second phrase emphasizes the meaning of the first by repeating the same idea with different words. If it would be helpful to your readers, you could connect the phrases with a word other than **and** in order to show that the second phrase is repeating the first one, not saying something additional. Alternate translation: [your shepherds are asleep; that is, your nobles are lying down]
+  note: #figs-apostrophe #translation-note
+    Quote: נָמ֤וּ רֹעֶ֨י⁠ךָ֙ מֶ֣לֶךְ אַשּׁ֔וּר
+    Nahum has been addressing the people of Nineveh, which is the capital city of the nation of Assyria, but now he addresses the king who rules in Nineveh. He does this even though he knows that the king cannot hear him, in order to more powerfully express his prophecy against the people of Assyria and its leaders. If it would be helpful in your language, you could introduce this more clearly and put the rest of this address (through verse 19) in quote marks. Alternate translation: [This is what I would say to the king of Assyria: “Your shepherds are asleep …”]
+  note: #figs-activepassive #translation-note
+    Quote: נָפֹ֧שׁוּ עַמְּ⁠ךָ֛
+    If your language does not use a passive form like **are scattered**, you could express the idea in active form or in another way that is natural in your language. Alternate translation: [Enemies have scattered your people]
+  note: #figs-metaphor #translation-note
+    Quote: רֹעֶ֨י⁠ךָ֙
+    The author is speaking of **shepherds** as if they were leaders because they guide and protect people as shepherds guide and protect sheep. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [your leaders]
+
+@NAM.3.19
+  note: #figs-abstractnouns #translation-note
+    Quote: אֵין־כֵּהָ֣ה לְ⁠שִׁבְרֶ֔⁠ךָ
+    If your language does not use abstract nouns for the ideas of **relief** and **destruction**, you could express the same ideas in other ways. Alternate translation: [No one can help you when you are destroyed]
+  note: #figs-rquestion #translation-note
+    Quote: כִּ֗י עַל־מִ֛י לֹֽא־עָבְרָ֥ה רָעָתְ⁠ךָ֖ תָּמִֽיד
+    The author is using the question form to emphasize that Nineveh has done evil to everyone. If you would not use the question form for this purpose in your language, you could translate this as a statement or an exclamation. Alternate translation: [For you have done endless evil to everyone!]
+  note: #figs-metaphor #translation-note
+    Quote: נַחְלָ֖ה מַכָּתֶ֑⁠ךָ
+    The author is speaking of Nineveh as though it were a person with a deadly **wound**. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [The end of your kingdom is very soon]
+  note: #figs-hyperbole #translation-note
+    Quote: רָעָתְ⁠ךָ֖ תָּמִֽיד
+    Nahum is using an exaggeration to emphasize how much evil Nineveh and her king did to people of other nations. If it would be helpful in your language, you could state the meaning plainly. Alternate translation: [your great abundance of evil deeds]
+  note: #translation-note #writing-poetry
+    Quote: שֹׁמְעֵ֣י שִׁמְעֲ⁠ךָ֗
+    Here, **hearing the news** is an emphatic construction that uses a verb and its object, both of which come from the same root. You may be able to use the same construction in your language to express the meaning here. Alternatively, your language may have another way of showing the emphasis.
+  note: #translate-symaction #translation-note
+    Quote: תָּ֤קְעוּ כַף֙
+    People clap their hands as a symbolic action to show that they are joyful. If this would not be clear to your readers, you could explain the significance of this action in the text or in a footnote. Alternate translation: [will clap their hands with joy]

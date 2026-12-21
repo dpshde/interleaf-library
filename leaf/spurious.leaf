@@ -1,0 +1,483 @@
+# Source: Tischendorf's Spurious Passages of the GNT
+# Upstream: https://bible.helloao.org/api/c/spurious/complete.simple.json
+# License: Public Domain / Open (see upstream licenseUrl) (https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Spurious)
+title "Tischendorf's Spurious Passages of the GNT"
+v11n eng
+by source:spurious
+
+@MAT.5.23
+  note: #textual-criticism
+    without a cause
+
+@MAT.6.13
+  note: #textual-criticism
+    For thine is the Kingdom, and the power, and the glory, for ever. Amen.
+
+@MAT.6.25
+  note: #textual-criticism
+    or what ye shall drink*
+
+@MAT.16.2
+  note: #textual-criticism
+    When it is evening, ye say, it will be fair weather: for the sky is red.
+
+@MAT.16.3
+  note: #textual-criticism
+    This entire verse
+
+@MAT.17.21
+  note: #textual-criticism
+    and fasting
+
+@MAT.18.12
+  note: #textual-criticism
+    into the mountains
+
+@MAT.22.13
+  note: #textual-criticism
+    and take him away
+
+@MAT.23.35
+  note: #textual-criticism
+    son of Barachias*
+
+@MAT.24.10
+  note: #textual-criticism
+    and shall hate one another*
+
+@MAT.24.31
+  note: #textual-criticism
+    sound of a*
+
+@MAT.24.41
+  note: #textual-criticism
+    women shall be
+
+@MAT.25.6
+  note: #textual-criticism
+    cometh
+
+@MAT.27.52
+  note: #textual-criticism
+    and the graves were opened*
+
+@MAT.27.53
+  note: #textual-criticism
+    and went*
+
+@MAT.28.19
+  note: #textual-criticism
+    therefore
+
+@MRK.4.37
+  note: #textual-criticism
+    so that it was now full*
+
+@MRK.6.51
+  note: #textual-criticism
+    beyond measure and wondered
+
+@MRK.7.8
+  note: #textual-criticism
+    For as the washing of pots and cups: and many other such like things as ye do
+
+@MRK.7.14
+  note: #textual-criticism
+    unto me every one of you
+
+@MRK.9.24
+  note: #textual-criticism
+    with tears
+
+@MRK.9.29
+  note: #textual-criticism
+    and fasting
+
+@MRK.9.44
+  note: #textual-criticism
+    This entire verse
+
+@MRK.9.45
+  note: #textual-criticism
+    into the fire that shall never be quenched
+
+@MRK.9.46
+  note: #textual-criticism
+    This entire verse
+
+@MRK.9.47
+  note: #textual-criticism
+    fire
+
+@MRK.9.49
+  note: #textual-criticism
+    and every sacrifice shall be salted with salt
+
+@MRK.10.24
+  note: #textual-criticism
+    for them that trust in riches
+
+@MRK.10.30
+  note: #textual-criticism
+    houses and brethren and sisters and mothers and children and lands with persecutions*
+
+@MRK.14.30
+  note: #textual-criticism
+    twice*
+
+@MRK.14.68
+  note: #textual-criticism
+    and the cock crew
+
+@MRK.14.72
+  note: #textual-criticism
+    the second time*
+    twice*
+
+@MRK.16.9
+  note: #textual-criticism
+    All these verses
+
+@LUK.2.40
+  note: #textual-criticism
+    in spirit
+
+@LUK.8.45
+  note: #textual-criticism
+    and sayest thou, Who touched me?
+
+@LUK.16.16
+  note: #textual-criticism
+    and every man presseth into it
+
+@LUK.17.12
+  note: #textual-criticism
+    which stood afar off* Luke17:35 women
+
+@LUK.18.11
+  note: #textual-criticism
+    with himself*
+
+@LUK.22.43
+  note: #textual-criticism
+    This entire verse
+
+@LUK.22.44
+  note: #textual-criticism
+    This entire verse
+
+@LUK.22.68
+  note: #textual-criticism
+    me, nor let me go
+
+@LUK.23.5
+  note: #textual-criticism
+    teaching*
+
+@LUK.23.34
+  note: #textual-criticism
+    Then said Jesus, Father forgive them; for they know not what they do
+
+@LUK.24.42
+  note: #textual-criticism
+    and of an honeycomb
+
+@JHN.1.25
+  note: #textual-criticism
+    asked him, and*
+
+@JHN.3.13
+  note: #textual-criticism
+    which is in heaven
+
+@JHN.4.9
+  note: #textual-criticism
+    for the Jews have no dealings with the Samaritans
+
+@JHN.5.3
+  note: #textual-criticism
+    waiting for the moving of the water
+
+@JHN.5.4
+  note: #textual-criticism
+    This entire verse
+
+@JHN.5.25
+  note: #textual-criticism
+    and now is*
+
+@JHN.8.1
+  note: #textual-criticism
+    all these verses
+
+@JHN.8.59
+  note: #textual-criticism
+    going through the midst of them and so passed by
+
+@JHN.16.16
+  note: #textual-criticism
+    because I go to the Father
+
+@JHN.19.23
+  note: #textual-criticism
+    and also his coat*
+
+@JHN.21.25
+  note: #textual-criticism
+    This entire verse
+
+@ACT.6.3
+  note: #textual-criticism
+    Holy Ghost and (should read "spirit of")
+
+@ACT.6.8
+  note: #textual-criticism
+    faith (should read "grace")
+
+@ACT.8.37
+  note: #textual-criticism
+    This entire verse
+
+@ACT.9.31
+  note: #textual-criticism
+    churches (should read "church") were (should read "was")
+
+@ACT.15.32
+  note: #textual-criticism
+    and confirmed them*
+
+@ACT.18.5
+  note: #textual-criticism
+    pressed in the spirit (should read "earnestly occupied with the Word
+
+@ACT.18.21
+  note: #textual-criticism
+    I must by all means keep this feast that cometh in Jerusalem: but
+
+@ROM.3.22
+  note: #textual-criticism
+    and upon all
+
+@ROM.6.12
+  note: #textual-criticism
+    it in
+
+@ROM.7.6
+  note: #textual-criticism
+    that being dead (should read "being dead to that")
+
+@ROM.8.26
+  note: #textual-criticism
+    for us
+
+@ROM.11.6
+  note: #textual-criticism
+    But if it be of works, then it is no more grace; otherwise work is no more work
+
+@ROM.14.6
+  note: #textual-criticism
+    and he that regardeth not the day, to the Lord he doth not regard it
+
+@1CO.2.1
+  note: #textual-criticism
+    testimony (should read "mystery")
+
+@1CO.6.20
+  note: #textual-criticism
+    and in your spirit, which are God's
+
+@1CO.7.5
+  note: #textual-criticism
+    fasting and
+
+@1CO.10.28
+  note: #textual-criticism
+    for the earth is the Lord's and the fulness thereof
+
+@1CO.15.24
+  note: #textual-criticism
+    cometh
+
+@2CO.4.14
+  note: #textual-criticism
+    by (should read "with")
+
+@GAL.3.1
+  note: #textual-criticism
+    that ye should not obey the truth
+
+@GAL.3.17
+  note: #textual-criticism
+    in Christ
+
+@GAL.5.19
+  note: #textual-criticism
+    adultery
+
+@GAL.5.21
+  note: #textual-criticism
+    murders
+
+@EPH.5.9
+  note: #textual-criticism
+    Spirit (should read "light")
+
+@EPH.5.30
+  note: #textual-criticism
+    of his flesh, and of his bones
+
+@2TH.2.9
+  note: #textual-criticism
+    Even him
+
+@1TI.3.16
+  note: #textual-criticism
+    God (should read "who")*
+
+@1TI.4.12
+  note: #textual-criticism
+    in spirit*
+
+@1TI.6.5
+  note: #textual-criticism
+    from such withdraw thyself*
+
+@2TI.3.3
+  note: #textual-criticism
+    without natural affection*
+
+@HEB.12.18
+  note: #textual-criticism
+    mount that might be touched and that burned with fire (should read "fire that might be touched and burned
+
+@HEB.12.20
+  note: #textual-criticism
+    or thrust through with a dart*
+
+@JAS.5.16
+  note: #textual-criticism
+    Confess your faults (should read "Therefore confess your sins")*
+
+@1PE.2.5
+  note: #textual-criticism
+    spiritual (before the word "sacrifices")
+
+@1PE.3.8
+  note: #textual-criticism
+    courteous (should read "humble")
+
+@2PE.1.1
+  note: #textual-criticism
+    God and our (should read "our Lord and")*
+
+@1JN.3.16
+  note: #textual-criticism
+    of God
+
+@1JN.5.7
+  note: #textual-criticism
+    in heaven, the Father, the Word and the Holy Ghost: and these three are one
+
+@1JN.5.8
+  note: #textual-criticism
+    And there are three that bear witness in earth
+
+@1JN.5.13
+  note: #textual-criticism
+    and that ye may believe on the name of the Son of God
+
+@REV.1.17
+  note: #textual-criticism
+    unto me, Fear not*
+
+@REV.2.22
+  note: #textual-criticism
+    their (should read "her")*
+
+@REV.5.3
+  note: #textual-criticism
+    neither under the earth*
+
+@REV.5.9
+  note: #textual-criticism
+    us (omitted by the Alexandrian Ms., one of the three oldest Mss. known)
+
+@REV.5.10
+  note: #textual-criticism
+    us (should read "them")
+    we (should read "they")
+
+@REV.5.13
+  note: #textual-criticism
+    and under the earth*
+
+@REV.6.2
+  note: #textual-criticism
+    to conquer (should read "he conquered")*
+
+@REV.9.4
+  note: #textual-criticism
+    neither any green thing*
+
+@REV.9.13
+  note: #textual-criticism
+    the four horns of*
+
+@REV.10.6
+  note: #textual-criticism
+    and the sea, and the things which are therein*
+
+@REV.11.17
+  note: #textual-criticism
+    and art to come*
+
+@REV.12.12
+  note: #textual-criticism
+    inhabiters of* of (before the words "the sea")
+
+@REV.14.5
+  note: #textual-criticism
+    before the throne of God*
+
+@REV.14.12
+  note: #textual-criticism
+    here are they*
+
+@REV.16.5
+  note: #textual-criticism
+    and shalt be (should read "the holy")*
+
+@REV.16.7
+  note: #textual-criticism
+    another out of*
+
+@REV.16.11
+  note: #textual-criticism
+    and their sores*
+    of their deeds*
+
+@REV.16.17
+  note: #textual-criticism
+    from the throne*
+
+@REV.18.22
+  note: #textual-criticism
+    of whatsoever craft he be*
+    and the stone of a millstone shall be heard no more at all in thee*
+
+@REV.20.5
+  note: #textual-criticism
+    But the rest of the dead lived not again until the thousand years were finished*
+
+@REV.21.24
+  note: #textual-criticism
+    of them which are saved*
+    and honor*
+
+@REV.21.26
+  note: #textual-criticism
+    and honor*
+
+@REV.22.3
+  note: #textual-criticism
+    more*

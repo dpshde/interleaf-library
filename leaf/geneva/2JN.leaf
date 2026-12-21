@@ -1,0 +1,34 @@
+# Source: Geneva Bible Translation Notes (2 John)
+# Upstream: https://bible.helloao.org/api/c/geneva/complete.simple.json
+# License: Public Domain / Open (see upstream licenseUrl) (https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Geneva)
+title "Geneva Bible Translation Notes — 2 John"
+v11n eng
+by source:geneva
+
+@2JN.1.1
+  note:
+    - (a) This is not a proper name, but is to be taken as it sounds that is to say, the worthy and noble lady.
+    - (b) Excellent and honourable woman.
+    - (1) The bond of Christian union is the true and constant profession of the truth.
+
+@2JN.1.3
+  note:
+    (c) With true knowledge which always has love united with it, and following it.
+
+@2JN.1.4
+  note:
+    - (2) This true profession consists both in love towards one another which the Lord has commanded, and also especially in wholesome and sound doctrine, which also is delivered to us: for the commandment of God is a sound and sure foundation both of the rule of conduct and of doctrine, and these cannot be separated from one another,
+    - (d) According as the truth directs them.
+
+@2JN.1.7
+  note:
+    (3) Antichrists fighting against the person and office of Christ had already crept into the Church, in the time of the apostles.
+
+@2JN.1.8
+  note:
+    - (4) He that makes shipwreck of doctrine, loses all.
+    - (e) Beware, and take good heed.
+
+@2JN.1.10
+  note:
+    (5) We should have nothing to do with those who defend perverse doctrine.
