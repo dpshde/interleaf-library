@@ -1,0 +1,536 @@
+# Source: Haydock's Catholic Bible Commentary (1859) (Amos)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain (via andcross-studio/open-library CC0-1.0) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Haydock's Catholic Bible Commentary (1859) — Amos"
+v11n eng
+by source:george-leo-haydock
+
+@AMO
+  note: #introduction
+    Amos prophesied in Israel about the same time as Osee, and was called from following the cattle to denounce God's judgments to the people of Israel and the neighbouring nations, for their repeated crimes, in which they continued with repentance. (Challoner) --- The kingdom was then almost free from idolatry, except that of the calves, yet dissolute and flourishing under Jeroboam II. The prophet spoke at Bethel, (chap. vii.) till the idolatrous priest, Amasias, forced him to flee to Thecua, four leagues south of Jerusalem, where he continued to prophesy against the various nations of Damascus, Juda, &c., but particularly against Israel, chap. i., &c. How long he continued is uncertain. St. Jerome and others account his style rustic; but St. Augustine (Doct. iv. 7.) as good a judge, pronounces that it was eloquent, and like that of the other inspired writers, suited to the speakers. (Calmet) --- Amos means "one carrying," or "a people torn away." (St. Jerome in Joel.) (Haydock) --- He deals in metaphors agreeably to his pastoral education, but is profound in sense. (St. Jerome, ep. ad Paulin.) --- After denouncing judgments on different nations, he foretells the coming of Christ and abundance of grace. (Worthington)
+
+@AMO.1
+  note: #chapter-intro
+    The prophet threatens Damascus, Gaza, Tyre, Edom, and Ammon with the judgments of God, for their obstinacy in sin.
+
+@AMO.1.1
+  note:
+    Herdsmen. St. Jerome's manuscripts after Aquila, have "pastorals," (Haydock) pastoralibus. (Calmet) --- Theodotion retains Nokedim. Septuagint read Accarim, (Haydock) substituting r for d, (St. Jerome) and perhaps á for n. (Haydock) --- They have also "Jerusalem," for Israel, though the prophecy regard the latter. The country south of Thecua has no towns, and is solely for pasture. (St. Jerome) --- Amos might have many flocks, like Mesa and king Dejotarus, 4 Kings iii. 4. (Calmet) --- David was taken from the flocks to be king, and Amos to be a prophet. (Worthington) --- King. These two lived long in prosperity. (Calmet) --- Earthquake. Many understand this of a great earthquake, which, they say, was felt at the time that king Ozias attempted to offer incense in the temple. But the best chronologists prove that the earthquake here spoken of must have been before that time: because Jeroboam the second, under whom Amos prophesied, was dead long before that attempt of Ozias. (Challoner) --- This is asserted by Usher. Yet his arguments are not conclusive. If the attempt and earthquake happened in the 23d year of Ozias, Amos might commence the year of the world 3215, six years before the death of Jeroboam, 4 Kings xv. 5., and Zacharias xi. 15. (Calmet) --- Josephus ([Antiquities?] ix. 1.) fixes upon the former period. Jeroboam, however, died inthe 38th of Ozias, who was deposed 14 years later. (Worthington)
+
+@AMO.1.2
+  note:
+    Carmel. "God's vineyard," may denote any fruitful mountain. Amos refers to pastoral affairs. (Calmet)
+
+@AMO.1.3
+  note:
+    Three---four. That is, for their many unrepented of crimes. (Challoner) --- Three is the first number of which we can say "many or all." Four denotes excess. Thus God forgives many sins, yet punishes when they become excessive. (Worthington) --- Thus profane authors say, (Calmet) Terque quaterque pectus percussa decorum. (Virgil, Aeneid iv.) --- Convert it. That is, I will not spare them, nor turn away the punishments I design to inflict upon them. (Challoner) --- My decree is absolute. --- Wains, designed to make the corn come out, (Calmet) or to cut the straw. (St. Jerome) --- Such instruments were sometimes trailed over men. Septuagint, "they have sawed the pregnant women," &c. This circumstance is borrowed from 4 Kings viii. Damascus was often at war with Israel. But Jeroboam punished it as Theglathphalassar did afterwards, ver. 5., and 4 Kings xvi. 9. Amos might witness the ravages of the former. (Calmet) --- Azael, or Hazael, who slew his master, Benadad. (Haydock)
+
+@AMO.1.5
+  note:
+    Plain. The city "Bikhath-Aven," or the latter word, probably denotes Baal, as the Syrians style Baal-Bek, the city which the Greeks call Heliopolis. The valley between the two mountains extending northward, is still called Bucca. --- Pleasure. Hebrew, "Beth Heden." We find Eden in a delightful part of Libanus. --- Cyrene, not in Africa, but on the river Cyrus, in Albania, 4 Kings xv. 29.
+
+@AMO.1.6
+  note:
+    Edom. The Philistines and Tyrians (ver. 9.) exercised this inhumanity on the Idomeans, probably before they had thrown off the yoke of Juda, under Joram, (4 Kings viii. 21.) as the Lord seems concerned for them; (Calmet) or they sold the captive Israelites to Edom, to increase their misery. (St. Jerome) --- Septuagint, "the captivity of Solomon," or the subjects of that monarch. But the Hebrew word means also perfect, (Haydock) or absolute, (Jeremias xiii. 19.; Calmet) or "pacific," seizing the citizens in times of peace. (Haydock)
+
+@AMO.1.7
+  note:
+    Gaza. Ozias, Ezechias, and Psammetichus, ravaged the country, 2 Paralipomenon xxvi. 6., 4 Kings xviii. 8., and Isaias xiv. 29. The Philistines recovered strength; but Nabuchodonosor, Alexander, and the Machabees conquered them again.
+
+@AMO.1.9
+  note:
+    Brethren; for Edom and the Jews sprung from the same stock. Some think that he alludes to the alliance between the king of Tyre and David. But that had long ceased, and was not agreeable to the law; (Exodus xxii. 32., and 3 Kings ix. 13.; Calmet) at least when it was attended with much danger. (Haydock)
+
+@AMO.1.10
+  note:
+    Thereof. Salmanasar besieged it five years (Menander) and Nabuchodonosor thirteen, when he destroyed Tyre, Ezechiel xxvi.
+
+@AMO.1.11
+  note:
+    Sword. Edom was subdued by David, and remained tributary till Joram. It attempted to recover its liberty under Josaphat, though the Hebrew text have improperly Aram, 2 Paralipomenon xx. 2, 23. The two nations were often at variance. (Calmet) --- Cast off. Septuagint, "violated the womb, or the mother on the earth."
+
+@AMO.1.12
+  note:
+    Houses, &c. Septuagint, "its foundations," (Haydock) or the fortified country. (St. Jerome) --- Bosor lay towards Philadelphia, in the ancient territory of Edom. Their strong places were seized by Ozias, by the Chaldeans, and by the Machabees.
+
+@AMO.1.13
+  note:
+    Border. They pretended that Galaad belonged to them, [[JDG.11.12]]. David subdued Ammon; but after the division of the kingdom, they recovered their independence, and took occasion to commit these cruelties, while Israel had to contend with Syria. Jeremias (xlix. 1.) speaks of a later period.
+
+@AMO.1.14
+  note:
+    Rabba, the capital, called also Philadelphia. Ozias and Joatham attacked the people with advantage. (Calmet)
+
+@AMO.1.15
+  note:
+    Melchom, the god or idol of the Ammonites, otherwise called Moloch, and Melech; which, in Hebrew, signifies a king, or Melchom their king. (Challoner) --- He assumed the title of "their king," [[JDG.11.14]]., and Jeremias xlix. 3. (Haydock) --- Blind people, who could not see the vanity of such impotent gods! (Calmet) --- Both he. Septuagint, "and their priests." (Haydock)
+
+@AMO.2
+  note: #chapter-intro
+    The judgments with which God threatens Moab, Juda, and Israel for their sins, and their ingratitude.
+
+@AMO.2.1
+  note:
+    Ashes. Some think that he alludes to 4 Kings iii. 27., or rather to some war, the ashes of the dead were disturbed. (Calmet) --- Both these acts of inhumanity deserved severe punishment. (Worthington)
+
+@AMO.2.2
+  note:
+    Fire: war under Ozias. (Calmet) --- Carioth. Septuagint, "the cities." Carioth has this meaning, but is was also the name of a great city, Jeremias xlviii. 24. (Haydock)
+
+@AMO.2.3
+  note:
+    Judge, ruler, or head, shall be no more.
+
+@AMO.2.4
+  note:
+    Walked. After Solomon, scarcely a good prince appeared, till the days of Amos. Juda imitated the idolatry of Israel, hoping thus to find assistance. (Calmet) --- His crime was the more grievous, as they had the law. (Worthington)
+
+@AMO.2.5
+  note:
+    Fire. Under Joathan, Rasin, &c., invaded the country. Achaz increased the misery, by applying to the Assyrians. (Calmet)
+
+@AMO.2.6
+  note:
+    Just man. Joseph, (Rupert) or our Saviour, (Sanctius) or any other. The expression is proverbial, Ezechiel xiii. 19. (Calmet) --- Israel contemned the law, and adopted the abominations of all. (Worthington)
+
+@AMO.2.7
+  note:
+    Humble, provoking him to anger. --- Name. Such incests caused infidels to blaspheme, [[LEV.18.8]]. (Calmet) --- They must be punished with severity. (Worthington)
+
+@AMO.2.8
+  note:
+    Altar. Herein they offended doubly, ([[EXO.22.26]].) as they used the garments of others to hide their shameful actions, 4 Kings xxiii. 7. (Calmet) --- Septuagint, "and tying up their garments with cords, they made veils touching the altar, and drank wine procured by calumnies," (Haydock) or "rapine," &c. (Chaldean) --- Condemned by them unjustly, though some think that a very delicious and intoxicating wine is meant, such as was given to people in grief, [[PRO.31.6]]., and [[MRK.15.23]]. Helena learnt in Egypt how to compose such wine. (Homer, Odyssey iv.) --- Feasting in temples on carpets was an ancient custom.
+
+@AMO.2.9
+  note:
+    Beneath. The Israelites seemed like locusts in comparison, Numbers xiii. 34.
+
+@AMO.2.11
+  note:
+    Nazarites. Some went secretly to Jerusalem for this purpose; or perhaps they performed these rites illegally at Bethel: for many parts of the law were observed, though not perfectly, chap iv. 4. The Nazarites were in high estimation, [[LAM.4.7]]. But the dissolute Israelites (Calmet) derided them as well as the prophets, (Haydock) and attempted to make them transgress. (Calmet)
+
+@AMO.2.13
+  note:
+    I will screek. Unable to bear any longer the enormous load of your sins, &c. The Spirit of God, as St. Jerome takes notice, accommodates itself to the education of the prophet, and inspires him with encouragements taken from country affairs. (Challoner) --- Septuagint, "I am overturned." Hebrew, "pressed." (Calmet)
+
+@AMO.2.14
+  note:
+    Swift. Jeroboam I. Other kings are described afterwards. (St. Jerome) --- In the latter times all was in confusion. (Calmet)
+
+@AMO.3
+  note: #chapter-intro
+    The evils that shall fall upon Israel for their sins.
+
+@AMO.3.1
+  note:
+    Family, including all the posterity of Jacob. (Worthington) --- He afterwards addresses the ten tribes in particular. (St. Jerome) (Calmet)
+
+@AMO.3.2
+  note:
+    Known, with love, (Haydock) and favoured with the law, &c. Above all, styling you my people, [[EXO.19.6]]., and Ezechiel xx. 5. (Calmet) --- Visit. That is, punish. (Challoner) --- I will treat you like my children, that I may spare you in eternity. (Calmet)
+
+@AMO.3.3
+  note:
+    Agreed? As they cannot do this well, so neither can man be acceptable to God, unless he keep his laws. (Worthington) --- The prophet here proves his mission, intimating that if he were not inspired, he would soon be open to detection. He had been banished from Bethel, chap. vii. By many similes, he shows that the event will prove the sincerity of his character, and that he cannot resist the holy spirit which is in him.
+
+@AMO.3.4
+  note:
+    Nothing? Thus, should I inveigh against your crimes, if there were no need?
+
+@AMO.3.5
+  note:
+    Somewhat? When the prophet speaks, has he no reason? God shews that he has sent him, by inflicting the punishments which he denounces.
+
+@AMO.3.6
+  note:
+    Afraid. Yet you can hear these terrible truths without consternation! Will you therefore escape? (Calmet) --- Evil. He speaks of the evil of punishments of war, famine, pestilence, desolution, &c., but not of the evil of sin, of which God is not the author. (Challoner) --- All evil of punishment is sent by God, either to reclaim sinners or to be the beginning of sorrows, if they die impenitent. (Worthington) --- You know that He rewards or punishes. If, therefore, what I foretell come to pass, do not blame me.
+
+@AMO.3.7
+  note:
+    Prophets. In vain then would you silence them, chap. ii. 12, and vii. 12. He always tends to the conclusion, ver. 8. (Calmet)
+
+@AMO.3.9
+  note:
+    Azotus. Septuagint, "Assyrians." --- Follies. Septuagint, "wonders." Let your greatest enemies know what crimes you commit against yourselves (Haydock) and others.
+
+@AMO.3.11
+  note:
+    About, As oxen tread out corn, going round a tree. (Calmet) --- Septuagint, "Tyre even all around, thy land shall be a desert." Tsar means "Tyre and tribulation," according to St. Jerome's master. (Haydock)
+
+@AMO.3.12
+  note:
+    Ear: things of small value. Thus few even of the poor will escape the Assyrians. (Menochius) --- Damascus. Some render "couch side." But there is no proof of this being accurate. Jeroboam II subdued Damascus, and reigned in prosperity. Who would then have thought that Israel should so soon be removed into Media? (Calmet) --- Septuagint, "over-against the tribe of Juda, and in Damascus, priests hear," &c. They probably left hares, (Haydock) "couches," (Aquila) untranslated, and some person has substituted "priests." (St. Jerome) --- Only the miserable (Menochius) or fugitives escape the enemy. (Haydock)
+
+@AMO.3.14
+  note:
+    Bethel. Manahem seems to have sent one of the calves to engage Phul to come to his assistance, Osee x. 5., and 4 Kings xv. 19. Salmanasar had both, Osee viii. 5. Josias afterwards defiled the profane altars, 4 Kings xxiii. 15. --- Horns, made of brass, which the Assyrians carried off. (Calmet) --- The fairest possessions of sinners will at last perish. (Worthington)
+
+@AMO.3.15
+  note:
+    Winter. Septuagint, "winged house," to keep off cold, (St. Jerome) or to give air. (Calmet) --- Summer-house. The noblemen had such is cooler regions. (Menochius) --- The kings of Persia passed the summer at Ecbatana. (Xenophon, Cyrop. viii.) --- Palladius (i. 12.) orders that the summer apartments must look to the north. --- Ivory. Many ornaments of this nature appeared in them, (Calmet) whence Achab's palace was so called, 3 Kings xxii. 39. (Haydock)
+
+@AMO.4
+  note: #chapter-intro
+    The Israelites are reproved for their oppressing the poor, for their idolatry, and their incorrigibleness.
+
+@AMO.4.1
+  note:
+    Fat kine. He means the great ones that lived in plenty and wealth, (Challoner) and without restraint, (Isaias xv. 5., and Jeremias xlvi. 20.; Calmet) having no compassion for the poor. (Worthington) --- The women who had too great an ascendency over their husbands, like Jezabel, may also be meant. (Theodoret; Grotius) --- In many parts of the East the women affect being fat.
+
+@AMO.4.2
+  note:
+    Holiness. He has none but himself to swear by, [[HEB.6.13]]. His word is infallible; but he condescends to use an oath to make a deeper impression on man. --- Pikes; spits, or large shields. Hebrew also, "They will lead you away with hooks, (in the nose, Isaias xxxvii. 29.) and your children with fish-hooks," or pots. You shall be treated like victims, being either roasted or boiled. No part shall be left.
+
+@AMO.4.3
+  note:
+    Breaches of the city. (Calmet) --- Septuagint, "naked." Hebrew, "apart." (Haydock) --- The victors shall divide you among them. (Calmet) --- Armon, a foreign country; some understand it of Armenia, (Challoner) and this is the general opinion. (Menochius) --- Septuagint, "on Mount Remmon." Theodotion, "Mona." Israel was removed into Armenia, "the mountain of Menni," Jeremias li. 27.
+
+@AMO.4.4
+  note:
+    Galgal. Thither the people went of their own accord, as to a place of devotion, Osee iv. 15. Amos ironically tells them to proceed, as Christ addressed the Jews, [[MAT.23.32]]. (Calmet) --- After many admonitions have proved fruitless, God suffers infidels to act as they please. (Worthington) --- This is the most dreadful of his judgments. (Haydock) --- Morning, with haste. --- Three days. This also may denote the false exactitude of the Israelites to perform what God did not require, while they neglected the most essential duties, like the Pharisees. It may also imply the giving tithes every third year, ([[DEU.14.28]].) or presenting themselves at the three great festivals, [[EXO.23.14]]. The schismatics observed parts of the law, and had a devotion of their own choice. (Calmet)
+
+@AMO.4.5
+  note:
+    With. Hebrew mechamets, (Haydock) also "without leaven." It was expressly forbidden, ([[LEV.2.11]].) though not in the first fruits, [[LEV.23.17]]. --- It, to beg that God would remember you, [[NUM.10.10]]. Hence the Pharisees did so when they gave alms, ([[MAT.6.2]].; Calmet) but out of ostentation. (Haydock) --- Septuagint, "And they read the law of their own invention, (Theodoret) or of God, out of the land, (which the Jews were not to do; St. Chrysostom, or. 3. c. Jud. Const. Apost. vi. 24.) and proclaimed praise or confession." (Haydock) --- These interpreters read inaccurately, (Calmet) krau méuts thure, &c., yet S. Jerome explains their words of heretics reading the Scriptures out of the true Church, and misapplying them.
+
+@AMO.4.6
+  note:
+    Dulness, (stuporem) as when the teeth have bitten at a stone (Haydock) and are edged, Jeremias xxxi. 29. Septuagint, "gnashing." Hebrew, "cleanness," through want of food. Eliseus foretold a famine under Achab, 4 Kings viii. 1. That of Joel (i.) seems to have happened later than this. (Calmet) --- God sent these afflictions for their amendment. (Worthington)
+
+@AMO.4.7
+  note:
+    Months. The latter rain falls in April. See [[DEU.11.14]]. (Calmet) --- Harvest. Septuagint have as usual, "vintage." But this is less accurate, as it never rains in the preceding summer months. (St. Jerome)
+
+@AMO.4.9
+  note:
+    Wind. Protestants, "blasting." (Haydock) --- "Pestilential air," (Septuagint, Symmachus, &c.) which destroys the corn (Calmet) and men. (Haydock)
+
+@AMO.4.10
+  note:
+    Egypt, as I published the Egyptians, (Calmet) or the Hebrews, when they came thence, and wished to return. (Chaldean; St. Cyril) --- Horses. I have deprived you of them, (Haydock) under Achab and Joachaz, 4 Kings vi. and xiii. --- Nostrils. Hazael slew many subjects of Jehu, 4 Kings x. 32. (Calmet) --- The stench of their carcasses and of the locusts caused death or the plague. (Haydock)
+
+@AMO.4.11
+  note:
+    Burning. This comparison shews the condition of Israel. Hardly any escaped, Zacharias iii. 2., and [[1CO.3.15]]. (Calmet)
+
+@AMO.4.12
+  note:
+    These. He mentions not what, to keep them in greater suspense and dread; (St. Jerome) or he will put in execution what he had threatened before, ver. 2. --- Meet. Septuagint, "beseech." Aquila, "oppose," or to receive the Messias. (St. Jerome) --- Prepare by repentance to find mercy. (Calmet) --- After long captivity, Christ will save some. (Worthington)
+
+@AMO.4.13
+  note:
+    Wind. Septuagint, "the Spirit, and announcing to man his Christ," (Haydock) or Cyrus. (Theodotion) --- But this version has read improperly. (Calmet) --- Some hence brought an argument against the divinity of the Holy Spirit. (St. Jerome) --- Mist. Septuagint, "the morning and the cloud," spreading light or darkness over man. --- Earth, on the wings of the wind, [[PSA.17.11]]. (Calmet)
+
+@AMO.5
+  note: #chapter-intro
+    A lamentation for Israel: an exhortation to return to God.
+
+@AMO.5.1
+  note:
+    Lamentation. Such canticles were usual, Isaias xiv. --- Israel. It no longer formed a separate kingdom. (Calmet) --- When the people fear no evil, God laments for them. (Worthington)
+
+@AMO.5.3
+  note:
+    City, before (Calmet) or after the captivity. It required a long time to fill the cities as they had been. (Haydock) --- When the Assyrians invaded the country, it was greatly reduced. (Calmet)
+
+@AMO.5.5
+  note:
+    Bethel,...Galgal,...Bersabee. The places where they worshipped their idols. (Challoner) --- They had all been honoured by the patriarchs. Bersabee had belonged to Juda under Achab, 3 Kings xix. 3. But it was originally in the tribe of Simeon, and Jeroboam II recovered all that had been lost, 4 Kings xiv. 25. (Calmet) --- Unprofitable. Hebrew leaven, "for vanity," (Haydock) Bethaven.
+
+@AMO.5.6
+  note:
+    Joseph. His two grandchildren gave name to the principal tribes of the kingdom. --- Bethel. Septuagint, "Israel," which seems preferable. (Calmet) --- Yet Bethel may stand, as it denotes the apostate Israelites.
+
+@AMO.5.7
+  note:
+    You. Septuagint, "the Lord, [God] who does judgment on high, and has placed justice on the earth; (8) who maketh and transformeth all things, and turneth," &c. (Haydock) --- Hebrew agrees with the Vulgate. (Calmet)
+
+@AMO.5.8
+  note:
+    Arcturus and Orion. Arcturus is a bright star in the north, Orion a beautiful constellation in the south. (Challoner) --- Shepherds in Arabia and Spain are well acquainted with the stars. (Calmet) --- We have examined the meaning of cima and cesil, [[JOB.9.9]]., and xxxviii. 31. St. Jerome's master asserts that the latter means "efflugence." Cima is rendered the Pleiades by Aquila and Theodotion; "the seven stars," by Protestants. (Haydock) --- When such allusions to the heathen mythology occur, they give no sanction to it, but serve to explain what is meant. (St. Jerome) --- Morning, affording comfort, chap. iv. 13. --- Earth, by floods (Calmet) or rain. (St. Jerome)
+
+@AMO.5.9
+  note:
+    With a smile. That is, with all ease, and without making any effort. (Challoner) --- Aquila has "grinning," to shew displeasure. (St. Jerome) --- Hebrew, "he strengthens the oppressor against the strong," so that those whom he pleases to chastise cannot escape.
+
+@AMO.5.10
+  note:
+    They, the wicked, could not endure Amos, (chap. vii. 12.) nor those who rebuked them.
+
+@AMO.5.12
+  note:
+    Grievous. Hebrew also, "numerous."
+
+@AMO.5.13
+  note:
+    Time. It is to no purpose speaking to the deaf, ([[SIR.32.9]].) or throwing pearls before swine, [[MAT.7.6]]. Amos was silent for a while, till God opened his mouth again, chap. iii. 8., and vii. 12.
+
+@AMO.5.14
+  note:
+    Said. Probably Amaias took occasion, from the flourishing state of the kingdom, to assert that the Lord approved of their conduct. (Calmet)
+
+@AMO.5.15
+  note:
+    May be. God will not be wanting on his side. But this implies that man may find a difficulty in seeking good, and neglect to do it, though he may if he please, with God's assistance. (Worthington) --- Remnant. Posterity. (Calmet)
+
+@AMO.5.16
+  note:
+    Lament. Such hired mourners often seemed more grieved than those who were really affected. (Horace, art.) All were invited to join in the common sorrow, Jeremias ix. 17., and xlviii. 31.
+
+@AMO.5.18
+  note:
+    The day. Some imprudently laughed at the prophets, Isaias v. 19., and Jeremias xvii. 15. Others wished for the coming of the Lord, not reflecting that he would punish their guilt. (Calmet) --- Thus many, through impatience, desire to die. We must rather repent, and leave our lives at God's disposal. (St. Jerome)
+
+@AMO.5.19
+  note:
+    Serpent. All his attempts would thus proved abortive. The Israelites were not ruined by Phul, or by Theglathphalassar. But the serpent, (Haydock) Salmanasar, came and took them in their own houses, 4 Kings xvii. 7. (Calmet)
+
+@AMO.5.21
+  note:
+    Festivities. Some were still observed, chap. iv. 4.
+
+@AMO.5.22
+  note:
+    Vows. Hebrew, "peace-offerings of your meries;" a sort of oxen, [[2KI.6.13]]., and 3 Kings i. 9. Septuagint, "the salvation of your appearance," or what you offer for your welfare.
+
+@AMO.5.23
+  note:
+    Harp. Praise ill becomes the sinner, [[SIR.15.9]]., and [[PSA.49.17]].
+
+@AMO.5.24
+  note:
+    Mighty. Hebrew, "Ethan." Let your virtue appear, or the greatest miseries will shortly overwhelm you. (Calmet)
+
+@AMO.5.25
+  note:
+    Did you offer, &c. Except the sacrifices that were offered at the first, in the dedication of the tabernacle, the Israelites offered no sacrifices in the desert. (Challoner) --- They ceased after the beginning of the second year. (St. Augustine, q. 47 in Exodus, Leviticus vii., &c.) (Worthington) --- God did not require sacrifices when the people came out of Egypt, Jeremias vii. 22., and [[DEU.12.8]]. They were not performed so regularly in the desert, (Calmet) and the people still bore a secret affection for idols, (ver. 26.) which rendered all their victims useless. (Haydock)
+
+@AMO.5.26
+  note:
+    A tabernacle, &c. All this alludes to the idolatry which they committed, when they were drawn away by the daughters of Moab to the worship of their gods, Numbers xxv. (Challoner) --- They imitated the superstitions of Egypt, and bore the image of Osiris, adorned with a star and crescent, on a sort of base, under a canopy. Hebrew, "You carried the tents of your king and the base of your statues, the star of your gods, which you have made for yourselves." Septuagint by changing (Calmet) ciun into Rephan, or raiphan, (Haydock) have caused great confusion among commentators. If any change were requisite, (Calmet) cima (Haydock) would be preferable, ver. 8., and [[JOB.9.9]]. Yet the Hebrew seems to be correct, and chiun denotes a pedestal rather than an idol. Some read Kevan, the Saturn of the Arabs, &c., and think that Rephan has been mistaken for it. The only difficulty is the authority of St. Stephen, who follows the Septuagint, [[ACT.7.43]]. Yet he probably spoke in Syriac, and might pronounce Chevan; though St. Luke might adopt the Septuagint in a matter of so little consequence. (Calmet, Diss.) --- This decision may not probably give satisfaction to those who reflect that both these authors were under the immediate influence of the Holy Ghost, and that if an error had crept into the copy of the Septuagint, he would have corrected it. Truth is always of sufficient consequence. See Kennicott, Diss. ii. p. 344. (Haydock) --- Chiun and Rephan are "expressive of the same" god or idol, representing the machine of the heavens. The people of Peru worshipped Choun. (Parkhurst, p. 137.) --- Remvan may be Remmon, (4 Kings v. 18.) or Saturn. (Grotius) --- In a Coptic alphabet of the planets it is thus explained: (De Dieu. Collier. Dict. Sept. and Acts) "You have taken the tabernacle of Moloch, and the star of your Rempham, figures," &c. Protestants marginal note, "the Siccuth, your king, and Chiun, your images, the star," &c. (Haydock)
+
+@AMO.5.27
+  note:
+    Damascus, or Babylon, (Acts vii.) into Mesopotamia, &c. The sense is the same. (Calmet) --- When the apostles quote passages, "they do not consider the words but the sense." (St. Jerome) --- One Greek copy, however, has Damascus in the Acts. (Haydock)
+
+@AMO.6
+  note: #chapter-intro
+    The desolation of Israel, for their pride and luxury.
+
+@AMO.6.1
+  note:
+    Wealthy. Septuagint, Syriac, and Arabic, "despisers of Sion." Hebrew also, "who hate Sion." The prophecy wholly regards Israel. (Calmet) --- It is a great crime for the rich to neglect the poor; but still more so, when wealthy clergymen shew no compassion for the spiritual or corporal wants of their neighbours. (Worthington) --- State. Hebrew, "to whom the house of Israel comes" for judgment.
+
+@AMO.6.2
+  note:
+    Chalane. Ctesiphon (Calmet) was built on its ruins, [[GEN.10.10]]. (Haydock) --- Why do you imitate these cities? or, has their greatness protected them? Phul probably took Chalane, and Jeroboam II the other cities, ver. 15., and 4 Kings xiv. 25. At that time there was no appearance of the kingdom being destroyed; yet Amos composes a funeral canticle, to shew the certainty of the event.
+
+@AMO.6.3
+  note:
+    Separated. Hebrew, "remove the evil day," as if it would not overtake you, Ezechiel xii. 22. Septuagint, "who are praying (Calmet) or coming (Grabe) to the evil day, approaching and touching false sabbaths." (Haydock) --- They pray to be delivered, while they continue (Calmet) their false worship. (Haydock)
+
+@AMO.6.4
+  note:
+    Ivory, with which the beds for eating were adorned, ver. 7. (Calmet) --- Wanton. Hebrew, "stretch themselves out upon their," &c. (Haydock)
+
+@AMO.6.5
+  note:
+    David. They think they excel him in music; but he consecrated his talent to a better purpose. (Calmet) --- Septuagint, "they deemed them stable, and not fugitive things." (Haydock) --- They have placed their chief good in such pleasures. (Theodoret) (Calmet)
+
+@AMO.6.6
+  note:
+    In bowels. Septuagint, "refined," (Haydock) or cleared of the dregs. --- Joseph, of their brethren, or they seem to have no share in the sufferings of mankind, [[PSA.72.5]].
+
+@AMO.6.7
+  note:
+    Luxurious. Hebrew, "the feast of those who stretch themselves out, shall," &c. Septuagint, "the neighing shall be removed from Ephraim." His lusts shall be punished, Jeremias v. 8. --- Some translate [the] Hebrew, "the mourning of those who stretch themselves on their beds is at hand." Others, "their funeral feast is distant." None shall bewail their death. So ambiguous is the original. (Calmet)
+
+@AMO.6.8
+  note:
+    Jacob. God loved the humility of the patriarch, and hated the pride of his posterity. (Worthington)
+
+@AMO.6.9
+  note:
+    Die. Their numbers will not protect them from the plague.
+
+@AMO.6.10
+  note:
+    Burn. After the captivity, it was more common to bury or to embalm the dead. (Calmet)
+  note:
+    Ver. 11. Lord. He has done it. Do not repine. (Theodoret; St. Cyril) --- Hebrew, "Be silent, and not to remember the," &c. He will offer comfort. (Calmet) --- Still, none will return to the Lord. (St. Jerome)
+
+@AMO.6.11
+  note:
+    Ver. 12. Clefts. All shall perish, (Calmet) both Israel and Juda. (Chaldean) (Grotius) --- But he speaks only of the former.
+
+@AMO.6.12
+  note:
+    Ver. 13. Buffles, which cannot be tamed. Hebrew, "with oxen." We must understand, on rocks. (Calmet) --- Septuagint, "Shall they be silent when they are with females?" (Haydock) --- To turn the works of justice into sins, is no less unnatural than to plough with wild buffles. (Worthington)
+
+@AMO.6.13
+  note:
+    Ver. 14. Naught: in your idols, which are nothing, ([[1CO.8.4]].) or in your own strength, fortifications, or allies. --- Horns: glory and power. (Calmet) --- Parata tollo cornua. (Horace, epod. 6.)
+
+@AMO.6.14
+  note:
+    Ver. 15. Nation; the Assyrians. --- Desert, commonly called Bezor, (Calmet) between Damietta and Rhinocorura. (St. Jerome) --- The whole territory of Israel, reaching so far, (ver. 2.) shall be laid waste. (Calmet)
+
+@AMO.7
+  note: #chapter-intro
+    The prophet sees, in three visions, evils coming upon Israel: he is accused of treason by the false priest of Bethel.
+
+@AMO.7.1
+  note:
+    The locust, &c. These judgments by locusts and fire, which by the prophet's intercession were moderated, signify the former invasions of the Assyrians under Phul and Theglathphalassar, before the utter desolation of Israel by Salmanasar. (Challoner) --- Locusts denoted the Assyrian invaders, 4 Kings xviii. (Worthington) --- Formed. Literally, "the maker of the locust, in the beginning of the herbs shooting," &c., (Haydock) in spring. (St. Jerome) --- They pasture in our January: yet the grass of autumn may be meant. The king took the best which grows in summer. (Calmet) --- Septuagint, "and lo, a swarm of locusts coming in the morning; and lo, one bruchus, Gog, the king," (Haydock) or "against king Gog." (Calmet) --- Aquila has, "of the king of Gaza." He probably left the original term, (St. Jerome) gizze. (Haydock) --- The invasion of the Assyrians, Chaldeans, and Scythians is insinuated. (Theodoret) --- The latter came the year after the earthquake, chap. i. (Pezron.) --- This was the first vision of Amos. (Calmet) --- He saw the first and last inroads of the Assyrians, as well as the prosperity of Jeroboam. (Menochius)
+
+@AMO.7.2
+  note:
+    When. Septuagint, "If it shall eat up," &c. (Haydock) --- Little. After Jeroboam II, the kingdom fell to decay, when Manahem called in the Assyrians. (Calmet)
+
+@AMO.7.3
+  note:
+    The. Septuagint, "Repent, O Lord, on this head, and this shall," &c. --- Not be: the grass shall not be totally devoured. (Haydock) --- The king of the Assyrians invaded Juda in vain, 4 Kings xix. (Worthington)
+
+@AMO.7.4
+  note:
+    Part of the land, if the prophet had not interposed; (ver. 6.; Calmet) or rather civil wars desolated a great part of the kingdom, before the Lord was appeased. (Haydock) --- The fire foreshewed the captivity of the two tribes, 4 Kings xxiv. (Worthington)
+
+@AMO.7.6
+  note:
+    The. Septuagint, as ver. 3. (Haydock) --- We read not of locusts being sent, ver. 1. But fire of war certainly raged before the final catastrophe of Jehu's family, when Sellum slew Zacharias, 4 Kings xv. 8. (Calmet)
+
+@AMO.7.7
+  note:
+    Plastered. Hebrew, "wall, made by a plumb-line, with a plumb-line in his hand." (Protestants) (Haydock) --- But Septuagint, Syriac, &c., seem more literal, (Calmet) "on a wall of adamant, and a diamond in his hand." Hebrew anac, (Haydock) whence a diamond was called anactites, (Orpheus) or anachites. (Pliny, [Natural History?] xxxvii. 4.) --- Saturn had a scythe of adamant, and walls of this kind were deemed impervious even to the inhabitants of heaven. Thus Virgil describes the gates of hell: Porta adversa ingens solidoque adamante columnae, Vis ut nulla virum non ipsi exscindere ferro Coelicolae valeant. ----- (Aeneid vi.) --- God appearing on such a wall, intimated that the separation between him and his people was complete. (Calmet) --- Hic murus aheneus esto. (Horace, i. ep. 1.)
+
+@AMO.7.8
+  note:
+    Plaster. Septuagint, "I will no more pass over it," the adamantine wall. I will hide their faults no longer. (Haydock) --- This third vision alluded to the distress of the ten tribes, 4 Kings xv. 20. (Worthington)
+
+@AMO.7.9
+  note:
+    Idol. Hebrew, "Isaac." (Calmet) --- Septuagint, "laughter." (Haydock) --- Isaac had resided for some time at Bersabee, which was a place frequented by idolaters, chap. v. 5., and viii. 14. Josias overthrew (4 Kings xxiii. 8.; Calmet) the profane "altars." (Haydock) --- Sword. His son Zacharias was slain after six months reign, ver. 6, 11.
+
+@AMO.7.10
+  note:
+    Words. Nothing could be more unfounded. Amos had indeed denounced many judgments; but he was not wanting in respect to the king. (Calmet)
+
+@AMO.7.11
+  note:
+    Sword. The prophet did not say this, but that the Lord would rise up against the house of Jeroboam with the sword; which was verified when Zacharias, the son and successor of Jeroboam, was slain by the sword, 4 Kings xv. 10. (Challoner) --- The false prophet was therefore guilty of a lie. They accuse the preachers of truth as traitors. (Worthington) --- Thus many missionary priests have been traduced in England. (Haydock)
+
+@AMO.7.12
+  note:
+    Seer. This was the ancient title of prophets; ([[1KI.9.9]].; Calmet) but it is here used contumeliously. (Haydock) --- We know not whether Amasias acted by the king's order or not. He was less afraid of the predictions than of losing his employment. (Calmet)
+
+@AMO.7.13
+  note:
+    Sanctuary, or "palace." (Kimchi) --- The kings resided commonly in Samaria; but they came hither to practise their religion, and had a palace. (Calmet) --- The king's choice was all that Amasias regarded, as many seem still to do, without examining whether the religion be true or false! Will the king screen them from the indignation of the just Judge at the hour of death? (Haydock)
+
+@AMO.7.14
+  note:
+    I am not a prophet. That is, I am not a prophet by education: nor is prophesying my calling or profession: but I am a herdsman, whom God was pleased to send hither to prophesy to Israel. (Challoner) --- He speaks with the like humility as [John] the baptist, [[JHN.1.21]]., and [[LUK.7.26]]. It seems the prophets usually left their trade, and applied to meditation, Zacharias viii. 5. Septuagint, "I was not a prophet, nor," &c. --- Plucking. Septuagint (Theodotion), "pricking." (Calmet) --- This was requisite to make the fruit ripen in four days' time. (Pliny, [Natural History?] xiii. 7., and xvi. 27. --- Wild fig-trees have three sorts of fruits. The flies which proceed from some of them, prick the sweet figs, and make them ripen. (Tournefort i. let. 8.) --- Amos probably conveyed such wild figs to be near those of the garden, while at other times he fed his cattle.
+
+@AMO.7.16
+  note:
+    Drop; menaces, Ezechiel xx. 46. Septuagint, "thou shalt not disturb (Calmet) or threaten the house of Jacob." (St. Jerome) --- Idol; the calf, worshipped in Bethel. (Challoner) --- Hebrew, "Isaac," as [in] ver. 9. (Haydock)
+
+@AMO.7.17
+  note:
+    Play. Symmachus has better, "shall be treated as a harlot." A "husband would rather hear that his wife had been slain than defiled." (St. Jerome) --- Line, and divided among strangers. --- Land, out of Palestine. All other countries were deemed unclean. Amasias was probably exiled, or led captive by Theglathphalassar, as Salmanasar did not come till sixty-two years after the death of Jeroboam. We know no more of the history of Amasias. The martyrologies say he slew Amos. (Calmet) --- His name means "rigid," and he was a true image of a heretic. "All that he possesses shall fall to the share of devils." (St. Jerome)
+
+@AMO.8
+  note: #chapter-intro
+    Under the figure of a hook, which bringeth down the fruit, the approaching desolation of Israel is foreshewed, for their avarice and injustices.
+
+@AMO.8.1
+  note:
+    Hook. Hebrew, "basket of summer fruit." Septuagint, "bird-cage or net." (Haydock) --- Israel was ripe for destruction, ver. 2., and chap. vii. 8. (Calmet) --- Not only those who were near, (4 Kings xv. 29.) but the rest also were taken, (4 Kings xvii. 6.) as we pull with a hook the fruit which we cannot reach otherwise. (Worthington)
+
+@AMO.8.3
+  note:
+    Temple, when God comes like a mighty warrior; or when the profane temples shall be pillaged, chap. ix. 1. Hebrew also, "the canticles of the temple or palace shall be changed into lamentations." --- Place. Hebrew, "a multitude of dead bodies shall be cast in every place. Keep silence." (Calmet)
+
+@AMO.8.5
+  note:
+    Month: the first day was observed as a festival, [[NUM.10.10]]. (Haydock) --- At the expiration of the month usurers demanded their money. (Horace, i. sat. 3.; Aristophanes, Nub. ii. 1.) --- Corn, to sell after the sabbatical year, when it was dearest. Sabbath also denotes all "festivals." These misers think that there are too many. --- Sicle. Having a large measure to buy, and a small one to sell again, [[DEU.25.13]]., and [[PRO.20.10]].
+
+@AMO.8.6
+  note:
+    Shoes, for almost nothing. Thus they forced the poor to serve, or to sell their effects.
+
+@AMO.8.7
+  note:
+    Jacob, because the rich despise the poor. It may also mean, that he swore by heaven, or the temple, ([[LEV.26.19]].) or that he would destroy the high places. (Calmet)
+
+@AMO.8.8
+  note:
+    Altogether. Septuagint, "its total ruin shall rise as a river." --- Egypt. The whole land shall be visited with misery, as Egypt is by the Nile. (Haydock) --- The enemy shall retire with the booty. The Nile overflows in summer, and covers Egypt for six weeks, carrying much earth with its impetuous waves, Isaias xviii. 2.
+
+@AMO.8.9
+  note:
+    Light. Usher (the year of the world 3213.) explains this of an eclipse, at Pentecost. The Fathers generally understand that which accompanied the death of Christ; but it only implies great desolation and terror, Jeremias xv. 9., and [[JOL.3.11]]. (St. Jerome, &c.) (Calmet) --- In their greatest prosperity, calamities shall unexpectedly fall upon them. (Worthington)
+
+@AMO.8.10
+  note:
+    Baldness, the hair being cut in mourning, [[JOB.1.20]]. --- Son, most afflicted, Zacharias xii. 10., and Jeremias vi. 26. (Calmet)
+
+@AMO.8.11
+  note:
+    Lord. During the siege provisions were wanting, but instruction still more so. (Worthington) --- Israel had banished Amos. They would be left destitute. We find no prophet among them during the captivity, except Tobias, Tobias xiii. 3. We may apply this to the state of the Jews since the death of Christ. They have no guides. (Calmet) --- They read incessantly, and do not understand (St. Jerome; Mercer.) the Bible, which none will ever penetrate who refuse to receive the key from the Church. (Haydock)
+
+@AMO.8.12
+  note:
+    Sea to sea: from west to south, or to the ocean; in whatever part of the world they may be. (Calmet)
+
+@AMO.8.14
+  note:
+    Sin. Septuagint, "propitiation," which the pagans deemed requisite; (Horace, i. ode 2.) or worship (Haydock) of Baal, (4 Kings xvii. 16.; Calmet) and all the other superstitions. (Haydock) --- Way. Septuagint, "thy God," or religion, ([[ACT.9.2]].) or pilgrimage to Bersabee, chap. v. 5. Perhaps the true God was here adored; but it was in a manner which he condemned. (Calmet) --- In vain do those pretend to honour Him, who follow the traditions of unbelieving men. (Haydock)
+
+@AMO.9
+  note: #chapter-intro
+    The certainty of the desolation of Israel: the restoring of the tabernacle of David, and the conversion of the Gentiles to the Church; which shall flourish for ever.
+
+@AMO.9.1
+  note:
+    Altar, in Jerusalem, chap. viii. 3., and i. 2. God is going to punish Israel, (Calmet) or the two tribes. (Chaldean) (St. Jerome) --- The ruin of the altar and temple, imply the abolishing of sacrifices during the captivity, at Babylon. (Worthington) --- But Amos speaks rather of Israel. (Calmet) --- Sword. The princes and people are all guilty. Septuagint, "strike or cut on the heads of all." (Haydock)
+
+@AMO.9.2
+  note:
+    Hell; to the deepest caves, where they used to flee, [[PSA.138.8]].
+
+@AMO.9.3
+  note:
+    Top, in woods, or caverns. --- Serpent. Fishes and sea monsters are so called.
+
+@AMO.9.5
+  note:
+    A river. Septuagint, "the river of Egypt," chap. viii. 8., and v. 24. (Calmet) --- Grabe's edition has "its consummation (or utter ruin) shall rise up as a river." (Haydock)
+
+@AMO.9.6
+  note:
+    Ascension, or his high throne. (Challoner) --- Septuagint, "the ascent, and hath founded the declaration (Haydock) or promise upon," &c., which must be explained in a moral sense. (Calmet) --- Bundle. That is, his Church, bound up together by the bands of one faith and communion, (Challoner) which God will protect, and punish sinners. (Worthington) --- Hebrew, "his apartments in heaven, and his assembly (or footstool) on earth." --- Sea, by floods, or rather by rain, chap. v. 8. (Calmet)
+
+@AMO.9.7
+  note:
+    Ethiopians. That is, as black as they, by your iniquities. (Challoner) Chus was father of the Scythians, Arabs, &c. Yet none of these nations were under the peculiar protection of God. The Israelites depended too much on this prerogative, (Calmet) which they deserved to lose by their sins. (Haydock) --- God brought them out of Egypt. But he also took the Philistines from Caphtor, (Calmet) and enabled them to settle in the country. (Haydock) --- Cappadocia. Cyprus, ([[GEN.10.14]].) or rather Crete, 1 Kings. (Calmet) --- Cyrene, (Symmachus) "wall," (Theodotion) or "pit." (Septuagint) Theglathphalassar took Aram or the people of Damascus into captivity. (Calmet) --- Their future return is represented as already past. (Vatable; Mercer.)
+
+@AMO.9.9
+  note:
+    Ground, to be mixed with the good corn. --- Israel shall be purified in captivity. (Calmet) --- Though many perished, God still preserved his Church. (Worthington)
+
+@AMO.9.10
+  note:
+    Us. Such infidels delayed repentance, (Haydock) or laughed at the menaces of impending ruin, chap. v. 18. (Calmet)
+
+@AMO.9.11
+  note:
+    David. St. James, after St. Peter, explains this of the vocation of the Gentiles, [[ACT.15.15]]. (Worthington) --- After the fall of Israel, Juda still flourished: but this cannot be meant. The prosperity after the return from Babylon, or rather under Jesus Christ, must fulfil the prediction. Zorobalel had a very precarious authority, and the Machabees were not of the tribe of Juda, nor was their kingdom so flourishing or durable. (Calmet)
+
+@AMO.9.12
+  note:
+    Edom, subdued by Hircan, with the surrounding nations. The same letters may be read Adam, "man," as the Septuagint have, agreeably to [[ACT.15.17]]. (Calmet) --- "That the rest of men might seek the Lord, (Grabe substitutes me) and all the nations upon whom my," &c. Edom and all mankind shall receive the glad tidings of salvation. (Haydock)
+
+@AMO.9.13
+  note:
+    Shall overtake, &c. By this is meant the great abundance of spiritual blessings; which, as it were, by a constant succession, shall enrich the Church of Christ. (Challoner) --- Munster, and his imitator, Clarius, see nothing but an allegory in this abundance and return, ver. 14. Yet the literal sense ought to be adopted, when it involves no contradiction. (Houbigant, pref. p. 297.) --- God promised a succession of crops to the faithful Israelites, ([[LEV.26.5]].) and the return of the ten tribes is frequently specified. (Calmet)

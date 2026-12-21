@@ -1,0 +1,890 @@
+# Source: Haydock's Catholic Bible Commentary (1859) (Wisdom of Solomon)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain (via andcross-studio/open-library CC0-1.0) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Haydock's Catholic Bible Commentary (1859) — Wisdom of Solomon"
+v11n eng
+by source:george-leo-haydock
+
+@WIS
+  note: #introduction
+    This book is so called, because it treats of the excellence of Wisdom, the means to obtain it, and the happy fruits it produces. It is written in the person of Solomon, and contains his sentiments. But it is uncertain who was the writer. It abounds with instructions and exhortations to kings and magistrates to administer justice in the commonwealth, teaching all kinds of virtues under the general names of justice and wisdom. It contains also many prophecies of Christ's coming, passion, resurrection, and other Christian mysteries. The whole may be divided into three parts: [1.] In the six first chapters, the author admonishes all superiors to love and exercise justice and wisdom. [2.] In the next three, he teacheth that wisdom proceedeth only from God, and is procured by prayer, and a good life. [3.] In the other ten chapters, he sheweth the excellent effects, and utility of wisdom and justice. (Challoner) --- Their authority is surely greater than that of the Jews, (Calmet) whom Protestants choose to follow. (Haydock) --- Before they attack us, they must, however, answer this prescription. (Calmet) --- St. Irenaeus, Clement of Alexandria, Origen, St. Athanasius, &c., attribute this book to Solomon; and, though St. Jerome and St. Augustine call this in question, they maintain its divine authority. Sometimes the Fathers abstain from urging it against the Jews, because they[the Jews] reject it, for the same reason as our Saviour proved the immortality of the soul, against the Sadducees, from the books of Moses alone, though other texts might have been adduced. The Councils of Carthage, 419, Florence, Trent, &c., declare this book canonical, (Worthington) agreeably to the ancient Fathers. (St. Augustine, Praed. xiv., and City of God xvii. 20., &c.) --- Philo (St. Jerome) the elder, (Worthington; Menochius) one of the Septuagint (Genebrard) might compile this work from the sentences of Solomon, preserved by tradition, as Sirach's son did that of Ecclesiasticus; (Worthington) or it is styled "Solomon's Wisdom," (Septuagint; Haydock) on account of its resembling his works, in like manner as the Second of Kings is called Samuel's, though he wrote none of that book. (Worthington) --- Sixtus (Bib. viii. haer. ix.) and others, maintain, that this was written originally in Hebrew, and some think by Solomon; being translated by the Septuagint. But these go too far. (Calmet) --- The nine first chapters seem, however, to be the production of Solomon, though the latter may have been added by the Greek translator, (Houbigant) who must, therefore, have been divinely inspired. (Haydock) --- The sentiments are very grand, (Calmet) and contain a prediction of the sufferings of the just one, whence we may infer, that the name of the author was originally in the title, like that of all other prophets. The arguments which Calmet adduces, to prove that Solomon was not the author of the first part of this work, may easily be refuted. In the New Testament, that part is frequently quoted, whence we may gather, that it was allowed to be the work of Solomon. (Houbigant, praef. p. 176.) --- Some style this work Panaretos, as being an exhortation to all virtues. (Calmet) --- All the five sapiential books (Proverbs, &c.) are cited under the title of Wisdom in the mass-book. Superiors are here admonished to act with justice, and taught that wisdom is to be obtained by prayer, and by a good life, chap. ix. Its effect and utility (Worthington) form the subject of the latter part. See Apocrypha, vol. i. p. 597. (Haydock)
+
+@WIS.1
+  note: #chapter-intro
+    An exhortation to seek God sincerely, who cannot be deceived, and desireth not our death.
+
+@WIS.1.1
+  note:
+    Goodness. Entertain just sentiments of the Deity, and avoid all duplicity. This truth is placed in the strongest light in the five first chapters, or preface.
+
+@WIS.1.3
+  note:
+    Unwise. He shews that their wisdom is all folly, and that they cannot withstand his power. (Calmet) --- There are mortal sins of thought. (Worthington)
+
+@WIS.1.4
+  note:
+    Subject. Or "enslaved to sin." (Haydock) --- Soul and body are intimately connected, so that the actions of one defile the other, and banish wisdom.
+
+@WIS.1.5
+  note:
+    Discipline. The instructive light of the Holy Ghost. --- Understanding. Those who deny God or Providence, (Calmet) and lead a wicked life, are abandoned. (Haydock) --- Not abide. Elegchthesetai: "He shall be connected or manifested," shewing that he will not acquit the guilty, ver. 6. (Menochius) --- When Solomon fell, his wisdom ceased. Iniquity soon betrays itself. (Calmet)
+
+@WIS.1.7
+  note:
+    That. St. Augustine reads hic, "this who," more correctly than hoc, as it refers to the spirit, (Calmet) which having made and filled all things, must be perfectly acquainted with every transaction. (Haydock)
+
+@WIS.1.10
+  note:
+    Jealousy. God is strong and jealous, Exodus xx. (Calmet) --- He examines the smallest deviation from the paths of rectitude. (Haydock)
+
+@WIS.1.12
+  note:
+    Seek not with such eagerness (zelare) your own ruin, (Calmet) by an evil life, (Worthington) or rather throw not the blame on death, as if you were necessitated to sin. God created man to be immortal.
+
+@WIS.1.14
+  note:
+    Health. Good, [[GEN.1.31]]. (Calmet) --- Poison, or medicine, (Worthington) medicamentum. (Worthington) --- Poison and wild beasts become noxious to man only after sin. It is this which infects the veins. All may derive an antidote from Jesus Christ.
+
+@WIS.1.16
+  note:
+    It. Septuagint, auton. --- Death. The wicked strive (Menochius) to draw upon themselves the second death (Calmet) as they will not repent. (Worthington) (Isaias xxviii. 15.) (Haydock)
+
+@WIS.2
+  note: #chapter-intro
+    The vain reasonings of the wicked: their persecuting the just, especially the Son of God.
+
+@WIS.2.1
+  note:
+    Right. He shews how the wicked brought death into the world, and expresses the sentiments of the epicureans, as in Ecclesiastes. The six first chapters are a sort of paraphrase of the nine first of Proverbs, in which the attractions of virtue and of pleasure are contrasted, &c. (Calmet) --- Remedy. Literally, "refreshment." Septuagint, "healing." --- Hell, or the grave. (Haydock) --- They reject as fabulous, the accounts of people being raised to life by miracle. (Calmet) --- They suppose that the soul is mortal, and that there is neither reward nor punishment after death. (Worthington)
+
+@WIS.2.2
+  note:
+    Nothing. Septuagint, "by chance." The epicureans imagined that the first man was produced by the conflux of atoms. (Lucret. i. 5.) (Calmet) --- Smoke, or vanishes like it. --- And speech. Budaeus would substitute "a little spark." --- Speech may be used for "thing." Our life is something like a spark. (Menochius) --- Speech is an effect of the rational soul, as a spark comes from fire. (Calmet)
+
+@WIS.2.5
+  note:
+    Sealed, like one in the tomb, [[MAT.27.66]]. The epicureans were well convinced of the fragility of our nature: but they drew false inferences from it, pretending that we should enjoy ourselves now, as there will be no future life. This they ought to have proved. (Calmet)
+
+@WIS.2.6
+  note:
+    Come. From the disbelief of future rewards and punishments proceeds the epicure's life. (Worthington)
+
+@WIS.2.7
+  note:
+    Time. Alexandrian Septuagint, "of spring." (Haydock) --- Youth is the spring of life. The voluptuous conclude, from the transitory nature of things, that we should make use of them. Would it not be more rational to despise them? (Calmet)
+
+@WIS.2.11
+  note:
+    Worth. Strange maxims! which few will dare to proclaim, though they act according to them. (Calmet)
+
+@WIS.2.12
+  note:
+    Just. Infidels are not content to live in riot: they also persecute the just. (Worthington) --- This passage points out the conduct of the Jews towards our Saviour, in so striking a manner, that Grotius would assert it has been altered by some Christian. But the Fathers adduce it as a clear prediction (Calmet) of the Jewish malice, [[MAT.27.41]]., and [[MRK.14.53]]. (Worthington)
+
+@WIS.2.13
+  note:
+    Knowledge. The prophets spoke to sinners in the name of God, and many of them lost their lives in the cause. Christ appeared as a new star, to promote their welfare; yet this only serves to irritate them. (Calmet) ([[JHN.8.16]].)
+
+@WIS.2.20
+  note:
+    Words. Or he shall be punished for what he has said. (Syriac, Vat.[Vatable?], &c.) ([[MAT.26.61]].) (Calmet) --- We shall hence form a judgment of his real merits, (Menochius) unless this be spoken ironically; as if the just had foolishly flattered himself with the divine protection, [[MAT.27.43]]. (Haydock)
+
+@WIS.2.22
+  note:
+    Secrets. The disbelief of mysteries leads to a dissolute life, and to the persecution of the just. (Worthington) --- The pagans knew not the advantages of suffering, and even the apostles were ignorant of the mystery of the cross, till after the resurrection. (Calmet)
+
+@WIS.2.24
+  note:
+    Envy. Lucifer thought that the honour of the hypostatic union (Calmet) belonged to the angelical, rather than to the human nature; and this he was guilty of envy, (Haydock) and strove to become like the most High, Isaias xiv. 14. (St. Bernard, ser. xvii. in Canticle of Canticles) (Cornelius a Lapide, &c.)
+
+@WIS.3
+  note: #chapter-intro
+    The happiness of the just: and the unhappiness of the wicked.
+
+@WIS.3.1
+  note:
+    Of death, is not in Septuagint. During life the just are protected by God, ([[LUK.12.7]].) and still more in death. This passage is very applicable to martyrs. (Calmet) --- Temporal death is to the just the road to happiness, where they shall not incur damnation, or the torment of death. Though the martyrs seem to be utterly destroyed, they pass to joys eternal and unspeakable. (Worthington)
+
+@WIS.3.2
+  note:
+    Die. In this the wicked are not under a mistake; but they err when they suppose that the just shall be no more. If the hopes of the pious were confined to this world, they would be the most miserable of all, [[1CO.15.19]]. (Calmet)
+
+@WIS.3.6
+  note:
+    Holocaust. The sufferings (Menochius) which they have voluntarily endured, cause them to be pleasing to God. (Haydock) (Zacharias xiii. 9.) --- Time of judgment, or of death. (Calmet) --- Septuagint, "at the time of their visitation, they shall shine, and," &c., ver. 7., and [[MAT.13.43]]. (Haydock) (Zacharias xii. 6.)
+
+@WIS.3.8
+  note:
+    Judge. All the just shall approve of God's condemning the wicked. (Worthington) --- They shall be invested with power, (Apocalypse ii. 26., and [[MAT.19.28]].) which, like that of Christ, will be of a spiritual nature, (Haydock) and will appear most terrible at the last day, [[MAT.28.18]]., and Apocalypse xix. 6. (Calmet)
+
+@WIS.3.9
+  note:
+    Elect. Septuagint add, "and a visitation for his saints." Charity secures both faith and hope; which, without it, are unavailing to happiness. (Haydock) --- Those who have the virtue of hope, will await the completion of God's promises.
+
+@WIS.3.12
+  note:
+    Foolish. Dissolute, as the sequel shews, [[PRO.9.13]]., and [[ROM.1.26]]. The family of the wicked imitate his conduct, and become his torment. (Calmet) --- This is often the case. In the moral sense, the sensuality and works of the impious are corrupt. (Worthington)
+
+@WIS.3.13
+  note:
+    Barren. The Jews deemed this a reproach. But it is better than to have children by a crime. (Menochius) --- Fruit. Her good works shall serve instead of children for her glory, at the hour of death.
+
+@WIS.3.16
+  note:
+    Perfection. Literally, "shall be in consummation," or wholly destroyed. (Haydock) --- They shall not come to age, or Septuagint, "initiated." The pagans excluded the base-born from their mysteries, as the Church does from holy orders; and experience shews, that the fruits of adultery are often miserable, (Calmet) and while they imitate their parents, they can have no hope, ver. 18.
+
+@WIS.3.18
+  note:
+    Trial. Literally, "of knowing" (Haydock) the works of all. The crime of adulterers is not imputed to their offspring; and it sometimes happens, that the children of saints are cast away.
+
+@WIS.4
+  note: #chapter-intro
+    The difference between the chaste and the adulterous generations: and between the death of the just, and the wicked.
+
+@WIS.4.1
+  note:
+    Glory. The offspring of the chaste is happy, (Calmet) and honourable: (Haydock) very different from that of adulterers. (Calmet) --- Bodily chastity is a great virtue; but purity of faith is more requisite to please God, being the foundation of all virtues. (Worthington)
+
+@WIS.4.2
+  note:
+    Itself. Virtue extorts the esteem even of worldlings. Antiochus wept for Onias, 2 Machabees iv. 37. (Calmet) --- Sublatum ex oculis quaerimus invidi. (Horace, iii. od. 24.) --- Conflicts. In the cause of continence. (Calmet)
+
+@WIS.4.3
+  note:
+    Slips. Vitulamina, a word, to which the people were so habituated, that it could not be altered. (St. Augustine, de Doct. xii.) --- Yet some read better (Calmet) plantationes. (St. Bonaventure) (Lyranus) --- The offspring of the unchaste will not prosper, chap. iii. 16.
+
+@WIS.4.6
+  note:
+    Beds. Literally, "sleep," somnis, upnon, chap. vii. 2. (Haydock) --- Whether the children live or die, they are a reproach to their parents, as those who see them enquire about their birth.
+
+@WIS.4.7
+  note:
+    Death. He is always ready; but dies in his youth. (Calmet) --- Whenever death comes, it is for his advantage, and if he depart in his youth, his immaculate life is to be preferred before the old age of the wicked, ver. 16. (Worthington)
+
+@WIS.4.11
+  note:
+    Away. Like Henoch, [[GEN.5.24]]., and [[HEB.11.5]]. (Calmet) --- "Bad conversations corrupt the best manners," [[1CO.15.33]]., and Isaias lvii. 1. But could not God have supported the just under temptation? Undoubtedly. His judgments are unsearchable. (St. Augustine, de Praed. xiv.) (Calmet) --- The holy doctor thence proves, that those who die in a just state, might have forfeited it, if they had lived longer. God knew this possibility, and that it would not take place, and his foreknowledge agrees with man's free-will, which some, inclining to Pelagianism, would controvert. They objected to this authority: and he was therefore obliged to prove that the book of Wisdom is canonical. (Ibid.[St. Augustine, de Praed. xiv.?]) (Worthington)
+
+@WIS.4.12
+  note:
+    Bewitching. Thus the pleasures and goods of the world are well described. For as fascination consists in a delusion of the people, who suppose that their senses are deceived by vain appearances; so it is the mistake of worldlings to believe that the objects of their desires are real goods, and contain no danger.
+
+@WIS.4.19
+  note:
+    Speechless. The damned shall have no excuse, being condemned by their own conscience, (Worthington) which shall be instead of a thousand witnesses. (Menochius) --- In three words, three different punishments are specified.
+
+@WIS.4.20
+  note:
+    Against. Conscience will condemn or acquit those who have no other law, [[ROM.2.15]]. (Calmet)
+
+@WIS.5
+  note: #chapter-intro
+    The fruitless repentance of the wicked in another world: the reward of the just.
+
+@WIS.5.1
+  note:
+    Then. At the day of judgment. The just and the reprobate know each other's condition, [[LUK.16.20]]. --- Labours. Defrauding them of their wages, ([[LEV.19.13]].) or plundering them. Septuagint, "despised, (Calmet) or frustrated his labours." (Haydock) --- Worldlings deride those who strive to obtain the goods of eternity, (Calmet) and think they labour in vain. (Worthington)
+
+@WIS.5.3
+  note:
+    Within. Or among themselves. --- Repenting. In despair. --- Reproach. We diverted ourselves with turning them to ridicule. (Calmet) --- This change of sentiment (Haydock) proceeds not from the love of virtue, and is useless. (Worthington)
+
+@WIS.5.5
+  note:
+    God. As they styled themselves truly, through the merits of Christ, chap. ii. 18.
+
+@WIS.5.6
+  note:
+    Understanding in not in the Roman (Calmet) or the Alexandrian copy [of the Septuagint]. (Haydock) --- Some read "of justice," [[EPH.5.11]]. (Calmet)
+
+@WIS.5.9
+  note:
+    Post. Septuagint, "fame." --- Fama malum quo non aliud velocius ullum Mobilitate viget, viresque acquirit eundo. (Virgil, Aeneid iv.)
+
+@WIS.5.13
+  note:
+    Ver. 14. Such, &c. This is not in the original; but supplied to complete the sense, (Calmet) as otherwise the following remarks would seem to be the confession of the damned in hell, (Haydock) or before the judgment-seat. (Castro.) --- The past time is used to shew the certainty of the event. (Worthington)
+  note:
+    Virtue. How quickly passes the life of man, ([[PRO.30.18]].) and how few leave behind them a good reputation! Many of those whose actions are recorded in history, were falsely admired, (Calmet) and indeed the scourges of mankind. (Haydock)
+
+@WIS.5.14
+  note:
+    Ver. 15. Dust. Septuagint, [[PSA.1.4]]. Literally, "like the tender beard, (Haydock) or wool." Lanugo. (Calmet)
+
+@WIS.5.15
+  note:
+    Ver. 16. Care. Literally, "thought." (Haydock) --- God thinks and provides for them.
+
+@WIS.5.16
+  note:
+    Ver. 17. Crown. The Scripture thus represents the glory of the blessed, because there is nothing more desirable than independence. But the happiness of the elect will be to throw their crowns at the foot of God's throne, (Apocalypse vii. 10.; Calmet) in whom they find every advantage. (St. Augustine, ser. i. de vit. apost.)
+
+@WIS.5.17
+  note:
+    Ver. 18. Armour. Septuagint, "he will take zeal, his complete armour." (Haydock) --- See Isaias lix. 17., and [[EPH.6.16]]. (Calmet) --- The misery of the damned is unchangeable. (Worthington)
+
+@WIS.5.20
+  note:
+    Ver. 21. Unwise. "As we have sinned in all, we are wounded by every thing." (St. Gregory, hom. 25.; Ev.)
+
+@WIS.5.21
+  note:
+    Ver. 22. Directly. Straight to the mark. (Menochius)
+
+@WIS.5.22
+  note:
+    Ver. 23. Casting. He alludes to the ballista, used to throw stones, Josue x. 11. These comparisons shew the power of God over all nature. (Calmet)
+
+@WIS.6
+  note: #chapter-intro
+    An address to princes to seek after wisdom: she is easily found by those that seek her.
+
+@WIS.6.1
+  note:
+    Ver. 2. Kings. The author puts these words in the mouth of Solomon to give them greater weight, (Calmet) or rather (Haydock) as the inspiration of God is the most unexceptionable authority, and it would be of no service to introduce a false personage speaking; these nine first chapters were written by Solomon, though the original has since disappeared. This has been the case with respect to the original text of Tobias and Judith, (Houbigant) as well as to that of the many canticles and parables which Solomon wrote. (Haydock)
+  note:
+    Wisdom, &c. This is not in Greek, and seems out of its place, being taken from [[PRO.16.32]]., or [[ECC.9.16]]. (Calmet) --- The connection with the preceding is observable in the next verse. (Haydock)
+
+@WIS.6.3
+  note:
+    Ver. 4. Power. All power is from God, and to be respected, even though the magistrate should sometimes abuse his authority. (Worthington) ([[ROM.13.1]].) --- They must render an account to the common master, 2 Paralipomenon xix. 6.
+
+@WIS.6.5
+  note:
+    Ver. 6. Rule. How severely did God chastise Moses, David, and Ezechias.
+
+@WIS.6.6
+  note:
+    Ver. 7. Little, and ignorant. Those in power ought to know, and to perform their duty.
+
+@WIS.6.7
+  note:
+    Ver. 8. Equally. In proportion to their exigencies, or he punishes all as they deserve. It is not clear that he speaks of grace, as the Pelagians would assert, (Calmet) abusing this passage. See St. Augustine, ep. cvi., or clxxxvii.
+
+@WIS.6.8
+  note:
+    Ver. 9. Mighty. This cannot be too often inculcated, (ver. 6.) lest the great should forget God and themselves. (Calmet) --- Each must render an account of his charge, and be punished accordingly if he offend. (St. Gregory, hom. ix. Evang.) (Worthington)
+
+@WIS.6.9
+  note:
+    Ver. 10. Kings. Septuagint, "tyrants." But this title was not formerly odious.
+
+@WIS.6.10
+  note:
+    Ver. 11. Just. Septuagint, "holy." The Jewish judges were generally priests. --- Answer. The sovereign judge, to whom Job and David confidently appeal.
+
+@WIS.6.12
+  note:
+    Ver. 13. Seek her. With the assistance of divine grace, [[DEU.30.11]]., and [[ROM.10.6]]. The advantages of wisdom invite us to seek her. (Calmet)
+
+@WIS.6.14
+  note:
+    Ver. 15. Door. Ready to introduce herself. (Haydock) ([[PRO.1.20]]., and viii. 34., and ix. 1.)
+
+@WIS.6.15
+  note:
+    Ver. 16. Think. With eager desire to be guided by her maxims. (Calmet)
+
+@WIS.6.16
+  note:
+    Ver. 17. Providence. To facilitate our just designs, Proverbs ix. (Menochius) --- She is on the watch to save us. (Haydock)
+
+@WIS.6.17
+  note:
+    Ver. 18. Discipline. We must begin with a sincere desire of instruction, and submit to correction, (Calmet) if we would come near to God, ver. 20. (Haydock) --- Wisdom is attained by this gradation. (Worthington)
+
+@WIS.6.20
+  note:
+    Ver. 21. Everlasting is not in Greek. Wisdom conducts to the throne, (ver. 22.; Calmet) which shall last for ever. (Haydock) --- The sense of the Vulgate is very just, chap. v. 17.
+
+@WIS.6.22
+  note:
+    Ver. 24. Now. The pagans attributed the invention of wisdom to Socrates, or to Pythagoras. But she proceeds from the bosom of God, and was practised long before their times.
+
+@WIS.6.23
+  note:
+    Ver. 25. Envy. I will not imitate such, chap. vii. 13. Wisdom ought to be diffused. (Calmet)
+
+@WIS.6.24
+  note:
+    Ver. 26. World. The wicked is ransomed and healed by the wise. (Philo.)
+
+@WIS.7
+  note: #chapter-intro
+    The excellence of wisdom: how she is to be found.
+
+@WIS.7.1
+  note:
+    Myself. Solomon acquired wisdom, and all others may do it.
+
+@WIS.7.6
+  note:
+    Out. Augustus asked a little before his death: "Have we acted our part (personae) well enough?" (Suetonius) --- Life is like a stage; before and after which, all are equal.
+
+@WIS.7.7
+  note:
+    Wherefore, as I had no advantage over others naturally, I asked for the wisdom requisite to fill so important an office, 3 Kings ix. 10. (Calmet) --- Solomon, whose sayings are here recorded, prayed for wisdom. (Worthington)
+
+@WIS.7.8
+  note:
+    Preferred. I did not ask for extensive dominions, &c. (Calmet) --- In [[PRO.8.10]]., &c., as well as here, some things refer to the uncreated, and others to created wisdom. (Menochius)
+
+@WIS.7.13
+  note:
+    Not. [[SIR.20.32]]., and [[MAT.25.25]]. Such disinterestedness deserves to be imitated by all the learned, chap. vi. 25.
+
+@WIS.7.14
+  note:
+    God. Coming near to him, chap. vi. 20., and [[1CO.6.16]]. The wise do not seek for glory; but it follows them.
+
+@WIS.7.15
+  note:
+    Would. With sincerity, and in a sententious and captivating manner, 3 Kings ix. 24. (Calmet) --- Thoughts. Praesumere has this meaning. (Haydock) --- Presumption is far removed from true wisdom. Solomon manifested his greatness of soul by his buildings, and wise regulations.
+
+@WIS.7.18
+  note:
+    Times. Or "things." (St. Ambrose, Abr. ii. 7.) --- Times past, present, and future, (Origen, hom. xxi.) or the three seasons; autumn, the beginning of the civil year, summer the end, and spring or winter, the middle. (Grotius) --- Their. The "seasons," as the Greek implies, (Calmet) and the vicissitudes of heat and cold. (Menochius)
+
+@WIS.7.22
+  note:
+    Holy. These are the proper epithets of the spirit of wisdom, (Worthington) or of the Holy Ghost. (Cornelius a Lapide; Lorin.) --- They may also be applicable to the wisdom which resides in man: one, in essence, manifold, in its operations, subtle, knowing all things; (chap. i. 7.) eloquent, to persuade; (Calmet) Greek, "easily moved, or moving," eukineton, (Haydock) active. Greek, "open (Calmet) or entire."
+
+@WIS.7.24
+  note:
+    For wisdom, which is the same with the Spirit, and the Son of God, ver. 25.
+
+@WIS.7.25
+  note:
+    Glory. As St. Paul testifies of Jesus Christ, [[HEB.1.3]]. (Eusebius; Demon. Evang. iv. 5.) --- It may also be understood of the wisdom given to the prophets and saints, ver. 27. Plato thought this to be a vapour, or fire proceeding from God. (In Protag. Philo. de Som.) --- Some apply the passage to the blessed Virgin [Mary]. (Cornelius a Lapide, v. 26.) (Calmet) See [[PRO.1.2]]. (Worthington)
+
+@WIS.7.26
+  note:
+    Goodness. This is particularly noticed, as he speaks of the favours received. It was also an effect of infinite goodness, that the Deity should communicate itself substantially, in the generation of the Son, and the procession of the Holy Ghost. (Menochius)
+
+@WIS.7.27
+  note:
+    Prophets. No age or nation has been left destitute by God. Among the Gentiles, Job was a saint. (Haydock) --- The philosophers also knew God, ([[ROM.1.21]].) and taught many important truths, (Calmet) though they erred in other respects, and dishonoured their profession. True religion has always subsisted, and saints, (Haydock) yea even pagan philosophers, have borne witness to the truth. (Clement of Alexandria, &c.) (Calmet)
+
+@WIS.7.30
+  note:
+    Evil. Or disgrace. (Grotius) --- The brightest days are succeeded by night. The divine wisdom never fails, though that of man is subject to change, as Solomon has taught us by his own woeful example. (Calmet)
+
+@WIS.8
+  note: #chapter-intro
+    Further praises of wisdom: and her fruits.
+
+@WIS.8.1
+  note:
+    She. The uncreated wisdom is infinite; and the created is the most excellent of God's gifts. (Worthington) --- Sweetly. God is every where present, (St. Bernard) and directeth all with ease. (St. Augustine, ep. ad Dard. q. i.)
+
+@WIS.8.4
+  note:
+    Works. Directing us to imitate them, as much as possible. (Haydock) --- She teaches us how to refer all to God, (Menochius) while mere philosophers stop at vain speculations, and barren admiration of the Deity.
+
+@WIS.8.6
+  note:
+    Are. Wisdom is an universal teacher. But she particularly inculcates virtue. All science which has not this tendency is vain. (Calmet)
+
+@WIS.8.8
+  note:
+    Speeches. Rhetoric, (Grotius) or doubtful matters, as Solomon discovered the real mother, 3 Kings iii. 27. --- Arguments. Greek, "riddles," which were much in fashion, 3 Kings x. 1. (Calmet) --- Wonders. Such as comets and eclipses. (Menochius) --- When Anaxagoras discovered the latter, he durst not write, but only instructed his disciples in secret, for fear of being taken for an atheist, or magician. (Plut.[Plutarch?] in Nicias.) --- The sciences, which are now common, were formerly confined to few; and the people looked upon eclipses as so many prodigies. The wise man is possessed of all natural sciences, and can predict the changes of weather, &c. --- Ages. Forming a judgment of futurity from past occurrences.
+
+@WIS.8.13
+  note:
+    After me. He speaks to the great, who are more sensible of glory. Solomon's fame would have continued untarnished, if he had not fallen, (Calmet) and we may hope that he repented, and verified this prediction. (Haydock) --- It is not certain that he obtained immortal glory. (Worthington)
+
+@WIS.8.15
+  note:
+    Of me. Wisdom is the best protection. --- Good and valiant. These are the two most essential qualifications of kings.
+
+@WIS.8.19
+  note:
+    Received. "By lot," sortitus, (Haydock) to exclude all preceding merit. (St. Augustine, de Gen. lit. x. 18.) --- Good soul. Natural dispositions (Pineda) are perfected by grace and labour. (Calmet)
+
+@WIS.8.20
+  note:
+    More good. The pre-existence of souls seems to be insinuated, though this is not clear, and the opinion is now rejected. Some are born with a better disposition for learning than others. (St. Augustine, contra Jul. iv. 3.) --- Yet none possess any seeds of virtue by nature, or are more infected than others, with original sin, as some heretics would assert. (Calmet)
+
+@WIS.8.21
+  note:
+    Continent. All good must come from God. (Haydock) --- Chastity cannot be preserved without his aid. (St. Augustine, Confessions vi. 11.) --- Yet this seems not to be the literal sense. Solomon prays for the acquisition of wisdom, (Calmet; [[SIR.6.28]]., and xv. 1.; Menochius) which includes continence, religion, and every virtue. (Haydock)
+
+@WIS.9
+  note: #chapter-intro
+    Solomon's prayer for wisdom.
+
+@WIS.9.1
+  note:
+    God. This prayer, which continues to the end of the book, is a paraphrase of 3 Kings iii. 6., &c., with several additional instructions, to remind people in authority of the love of justice. (Calmet)
+
+@WIS.9.7
+  note:
+    King. Hence it appears, that the sentiments of Solomon are expressed. (Worthington) --- Judge. This is the first duty of a king. --- Thy sons. He ought to govern his people, remembering that they are God's creatures and children.
+
+@WIS.9.8
+  note:
+    Beginning. In thy eternal decrees, or when thou madest choice of Israel. (Haydock) --- The temple was greater, but very like the tabernacle: only the court of the priests was divided from that of the people. In the desert, the whole camp was considered a the court of the latter. (Calmet)
+
+@WIS.9.9
+  note:
+    With thee. The uncreated wisdom is God himself: that which is communicated to man is his gift, ver. 10. (Worthington) --- World. [[PRO.8.22]]. This request shews what idea Solomon had of God's majesty, for which he was preparing a temple.
+
+@WIS.9.17
+  note:
+    Thought. How shall we govern as we ought, and act as thy vicegerents, without thy Spirit? ([[PRO.16.10]]., and [[2KI.14.17]].)
+
+@WIS.9.18
+  note:
+    Ver. 19. Whosoever, &c., is not in the Septuagint. But men includes as much. (Haydock) --- The saints have been preserved from the contagion and punishments of the world only by means of the divine benefit. (Calmet)
+
+@WIS.10
+  note: #chapter-intro
+    What wisdom did for Adam, Noe, Abraham, Lot, Jacob, Joseph, and the people of Israel.
+
+@WIS.10.2
+  note:
+    Sin. Hence it is clear, that our first parent repented, (Worthington) and was saved, [[GEN.5.5]]. (St. Irenaeus iii. 34.; St. Augustine, ep. xcix. ad Evod.; Cornelius a Lapide) (Calmet) --- Things. Before sin, he submitted willingly; but afterwards, he was forced to use all his ingenuity to preserve this dominion.
+
+@WIS.10.3
+  note:
+    The unjust. Cain. We have no proof of his repentance.
+
+@WIS.10.4
+  note:
+    Cause. The wickedness of the race of Cain. (Calmet) --- Just. Noe[Noah]. --- Wood. Who would have thought that such a vessel would save mankind, &c., amid the raging storms? Noe must have been an able mechanic: (Calmet) but God both directed him, and closed up the door, [[GEN.7.16]]. (Haydock)
+
+@WIS.10.5
+  note:
+    She knew the just. She found out and approved Abraham, (Calmet) Sem, or Heber, who took no part in building the tower. (St. Augustine, City of God) (Chap. xvi. 4.) --- To God. Many say that Abraham was at first addicted to idolatry. (Philo.) (St. Augustine, &c.) --- But not after he was directed by the light of heaven. (Calmet) --- Strong. Gave him strength to stand firm against the efforts of his natural tenderness, when he was ordered to sacrifice his son. (Challoner) --- Against. Literally, "in." To obey God was true compassion to his son, though it might have deprived him of this life. (Haydock) --- How many virtues did not Abraham manifest on this occasion! (St. Ambrose, Off. ii. 5.)
+
+@WIS.10.6
+  note:
+    The just man. Lot. --- Pentapolis. The land of the five cities, Sodom, Gomorrah, &c. (Challoner)
+
+@WIS.10.10
+  note:
+    The just. Jacob. --- Of God. Or heaven open, and angels ascending and descending, [[GEN.38.12]].
+
+@WIS.10.11
+  note:
+    Deceit. Laban's craft did not prevent Jacob from growing rich. (Haydock)
+
+@WIS.10.12
+  note:
+    Enemies. Laban and Esau. (Calmet) --- Conflict with the angel. (Challoner)
+
+@WIS.10.13
+  note:
+    Just. Joseph. (Challoner) --- Sinners. His brethren, &c. Septuagint, "from sin" of adultery. (Menochius) --- Pit. Or prison, to which he was confined at the instigation of Potiphar's wife, always preserving his virtue. (Calmet) --- He had also been let down into an old pit by his brethren. (Haydock)
+
+@WIS.10.14
+  note:
+    Kingdom. Which he ruled under Pharao, [[GEN.41.40]]. (Calmet) --- The Hebrews styled all in high authority kings. (Grotius)
+
+@WIS.10.16
+  note:
+    God. Moses. (Challoner) --- [[NUM.12.7]]., and [[PSA.104.26]]., &c.
+
+@WIS.10.21
+  note:
+    Eloquent. They would, if possible, have sounded forth thy praise. (Dionysius) --- The Hebrews had been kept in ignorance, and afraid to speak. (Calmet) --- Infants, and dumb people, might also, by miracle, join in the song. (Haydock)
+
+@WIS.11
+  note: #chapter-intro
+    Other benefits of wisdom to the people of God.
+
+@WIS.11.1
+  note:
+    Prophet. Moses, (Challoner) by whose ministry the Hebrews were delivered, (Haydock) and governed with the utmost prudence, Numbers xii. 26. (Calmet)
+
+@WIS.11.3
+  note:
+    Their enemies. The Amalecites, (Challoner) and all others, who durst attack Moses, [[DEU.3.1]].
+
+@WIS.11.5
+  note:
+    By what things, &c. The meaning is, that God, who wrought a miracle to punish the Egyptians by thirst, when he turned all their waters into blood, (at which time the Israelites, who were exempt from those plagues, had plenty of water) wrought another miracle in favour of his own people in their thirst, by giving them water out of the rock. (Challoner) --- The Egyptians were thus tormented with thirst, though so near the Nile; and the Hebrews were refreshed in a barren desert, [[EXO.7.20]].
+
+@WIS.11.6
+  note:
+    Ver. 7. River. The Nile, to which the Egyptians gave divine honours. (Calmet) --- Thou. Septuagint, "disturbed with corrupted blood, in punishment of the infanticide decree, thou gavest," &c.
+
+@WIS.11.13
+  note:
+    Ver. 14. By their punishments, &c. That is, that the Israelites had been benefited and miraculously favoured in the same kind, in which they had been punished. (Challoner) --- Benefited. After war, peace is more agreeable. (Worthington)
+
+@WIS.11.15
+  note:
+    Ver. 16. Serpents. The Egyptians adored asps, and fed them at their tables, without receiving any harm. (Aelian. Hist. xvii. 5.) --- Dumb beasts. Viz., frogs, sciniphs, flies, and locusts. (Challoner)
+
+@WIS.11.23
+  note:
+    Ver. 24. Repentance. If people neglect to reform their conduct in this world, they must expect to be treated with all severity in the other.
+
+@WIS.11.24
+  note:
+    Ver. 25. It. Sin and disorder is the work of man, deserving hatred. (Calmet) --- God created nothing evil, nor is there any but one God, as the Manichees pretended. (Worthington)
+
+@WIS.11.25
+  note:
+    Ver. 26. Called. Into existence, or into its proper place, [[ROM.4.17]].
+
+@WIS.11.26
+  note:
+    Ver. 27. All. Awaiting their amendment, and unwilling to destroy thy creatures, chap. xii. 10. Hence thou didst not exterminate the Egyptians at once. (Calmet)
+
+@WIS.12
+  note: #chapter-intro
+    God's wisdom and mercy in his proceedings with the Chanaanites.
+
+@WIS.12.1
+  note:
+    O how. Septuagint, "for incorruptible is thy Spirit;" which St. Athanasius (ad Serap.) adduces as a proof of the Holy Ghost's divinity. (Calmet) --- God loves the soul of man. (Grotius)
+
+@WIS.12.5
+  note:
+    Consecration. Literally, sacrament, or land. That is, the land sacred to thee, in which thy temple was to be established, and man's redemption to be wrought. (Challoner)
+
+@WIS.12.8
+  note:
+    Wasps. These were the auxiliaries of the Hebrews, [[DEU.7.20]]. St. James saved Nisibis from the Persian army, by praying for gnats to descend. (Theod.[Theodoret?] Philot. i.) --- The inhabitants of Belgrade incensed bees, by fire and smoke, to attack the troops of Amurath. (Bonf. iv. dec. 3.)
+
+@WIS.12.10
+  note:
+    Natural. We are all by nature children of wrath, [[EPH.2.3]]. (Haydock) --- But the Chanaanites were accursed by Noe[Noah], ([[GEN.9.25]].) and were brought up in wickedness ([[PSA.57.4]].) by their parents. (St. Augustine, de Bapt. ii. 8.) --- Changed. Because they would not employ well the time allowed them. (Calmet) --- By custom, malice became as it were natural, after nature was corrupted. (Worthington)
+
+@WIS.12.11
+  note:
+    Pardon. Or impunity. (Calmet) --- "Thou art angry, and yet are tranquil.["] (St. Augustine, Confessions i. 4.)
+
+@WIS.12.12
+  note:
+    Done? Shall the clay say to the potter, why hast thou made me thus? (Isaias xlv. 9., and lxiv. 8.) We know, that under a just God, no one is miserable, unless he deserve it, ver. 15.
+
+@WIS.12.15
+  note:
+    Punished. (St. Augustine, ep. 106.) Some have read incorrectly: "Thou condemnest him who ought not to be punished, and deemest him a stranger to thy virtue," which St. Gregory (Mor. iii. 11.) explains of Jesus Christ, the victim of sinners; others, of people born in sin, (Lyranus) while some would hence prove the decree of reprobation. (Duran.) --- But it is needless to explain a text which the Greek shews to be inaccurate. (Calmet)
+
+@WIS.12.19
+  note:
+    Hope. Under a God of such clemency, none should despair.
+
+@WIS.12.27
+  note:
+    God. Who destroyed their idols: yet they did not serve him, (Worthington) which was true of all the pagans, [[ROM.1.21]]. (Calmet)
+
+@WIS.13
+  note: #chapter-intro
+    Idolaters are inexcusable: and those most of all that worship for gods the works of the hands of men.
+
+@WIS.13.1
+  note:
+    Vain. Septuagint, "foolish by nature, who are ignorant of God." (Haydock) --- In this and the three following chapters, the miseries of idolatry are described, to shew the value of wisdom and piety. (Calmet) --- Without the knowledge of God, all is darkness, [[1CO.2.2]]. (St. Justin Martyr, Dialogue with Trypho) --- Is. He who is, must be the most proper name of God, [[EXO.3.14]]. Philosophers could perceive that all creatures had a beginning, and that there must be some first cause or God, whom some confessed, but did not honour as they ought, Romans i. (Worthington) --- Could not. Inasmuch as they were vain. (Haydock)
+
+@WIS.13.2
+  note:
+    Fire. The chief god of the Persians. --- Wind. Zephyrus, &c. --- Air. Which is perhaps the wind. Socrates was accused of adoring nothing, but heaven and the clouds, (Aristot.[Aristotle?] nub.) as the Jews were. Nil praeter nubes et Coeli numen adorant. (Juvenal xiv. 97.) --- Stars. The zodiac, or pleiads. This species of idolatry was most ancient and general. --- Water. The ocean, Neptune, &c. The Egyptians adored water above all, as the origin of other things. Hence they were punished first by it. (Philo, vit. Mor. 1.) --- Moon. These were mostly the objects of worship, under the names of Baal, Astarte, (Calmet) the Phoebus, or Dianae of the Romans. (Haydock)
+
+@WIS.13.5
+  note:
+    Thereby. God is announced by the heavens, and by all creatures, [[PSA.18.1]]., and [[ROM.1.20]]. "Who can look up to heaven, and be so foolish as not to allow that there is a God?" (Cicero, Harusp.)
+
+@WIS.13.10
+  note:
+    Of men. The pagans in general took the material statue to be the residence of a god. (St. Augustine, City of God chap. vii. 6., and viii. 13.) --- The more learned regarded the figures of the sun, &c., as his representations, while others supposed that Jupiter meant the heavens, Juno the air, Vulcan, fire, &c. --- Hand. This is to abuse antiquity. The idol of the Arabs was a rough stone. In more polished nations, the workmanship of Praxiteles, Phidias, &c., was more regarded. (Calmet) --- As no creature deserves to be esteemed a god, much less do the works of men's hands. (Worthington)
+
+@WIS.13.14
+  note:
+    Vermilion. The ancients greatly esteemed this colour, (Calmet) and painted with it the statues of their gods on festival days, and the bodies of those who had the honour of a triumph. (Pliny, [Natural History?] xxxiii. 6.)
+
+@WIS.13.15
+  note:
+    Iron. Baruch (vi. 26.) ridicules the same custom, and the other prophets intimate that the pagans took these statues to be really gods, otherwise their practice was no more blameable than that of the Jews, who fastened the cherubim to the ark with gold, and carried them. But the latter did not believe that the Deity resided personally in those images; no more than we do, that Christ is attached to his image on the cross. This distinguishes the behaviour of the faithful from that of pagans. (Calmet)
+
+@WIS.14
+  note: #chapter-intro
+    The beginning of worshipping idols: and the effects thereof.
+
+@WIS.14.1
+  note:
+    Him. The folly of exposing one's life, without necessity, to such imminent danger at sea, is great; though much less than to confide in idols, (Calmet) which are commonly made of more corruptible wood than ships. (Worthington)
+
+@WIS.14.3
+  note:
+    Waves. Of the Red sea, (Vatable) through which the Israelites passed, (Worthington) or rather hast taught navigation to Noe[Noah], (ver. 6.) and enabled him to build the finest vessel that ever appeared.
+
+@WIS.14.5
+  note:
+    Saved. Before the invention of the compass, long voyages were deemed the effects of rashness, or of great confidence in Providence. (Calmet)
+
+@WIS.14.7
+  note:
+    Cometh. By which Noe[Noah] was preserved, (Cornelius a Lapide) or criminals are executed. (Jansenius) --- The author foretells the redemption of mankind on the cross. (Worthington) ([[GAL.3.13]].) (St. Augustine, City of God chap. xv. 26; St. Ambrose, Psalm cxviii. ser. 8.)
+
+@WIS.14.12
+  note:
+    Fornication. Invention of idols brought people to give way to spiritual fornication, and corruption of manners. (Worthington) --- They freely practised what was sanctioned by the example of their gods. (St. Augustine, City of God ii. 7., and 3 Kings xiv. 24., and 4 Kings xxiii. 7, 3.) (Calmet)
+
+@WIS.14.13
+  note:
+    Beginning. Truth is always prior to falsehood. (Haydock) --- Josephus (Jewish Antiquities i. 4.) says, idolatry commenced in the 8th generation, and the Jews assert, under Enos. "Then began the name of God to be profaned," as the Chaldean, &c., translate, [[GEN.4.26]]. (St. Jerome, q. Heb.) --- The corruption of morals was the natural consequence, ver. 12. --- Ever. Christ shall destroy them. (Calmet)
+
+@WIS.14.15
+  note:
+    Servants. This was at first done privately, and made the way for public idolatry. Calvin attempts to refute this assertion, maintaining that Laban's idols were more ancient, and not images. But this argument is nugatory, as theraphim may be rendered either images, (Protestants, 1552.) or idols. (Protestants, 1603.) The latter version is preferable, as Laban called them his gods, and the Greek and Latin have idols. It is also certain, that Ninus set up the image of his father, Jupiter Belus, to be honoured by the people, before Abraham's time; and the fathers agree, that the making of images in memory of the dead, was the first occasion of idolatry. (St. Chrysostom, hom. 87. in Matthew; St. Jerome in Osee ii., &c.) (Worthington) --- Nimrod ordered divine honours to be paid to his deceased son. (Gul. Paris. Leg.) --- Yet this fact is not certain. Diophante, the Lacedemonian, assigns the same origin to idolatry as is here given. (Grotius)
+
+@WIS.14.18
+  note:
+    Ignorant. The arts of sculpture and painting may be prejudicial, (Calmet) and were therefore banished by Moses from his republic, (Philo) as the Jews were so prone to idolatry, chap. xv. 4. The case is different with us. (Haydock)
+
+@WIS.14.21
+  note:
+    Name. It cannot with propriety be given to any but God. (Worthington) --- The Jews explain this of the name Jehovah, which they will never pronounce. (Calmet)
+
+@WIS.14.23
+  note:
+    Children. This was done by the Chanaanites, Hebrews, &c., chap. xii. 23., and Isaias lvii. 5. --- Hidden. The sacrifices of Ceres, Bacchus, &c., were performed in the dark, and horrible impurities were committed, [[EPH.5.12]]. --- Madness. Before they be initiated in the mysteries of Ceres, or prostitute themselves in honour of the deities of impurity, (Josephus, Jewish Antiquities xviii. 4.) in the very temples. Quo non prostrat femina templo? (Juvenal ix.) (Calmet) --- Many crimes proceed from idolatry. (Worthington)
+
+@WIS.14.28
+  note:
+    Mad. Like the Bacchanalian women, running crowned with serpents, and eating raw flesh. --- Lies. The delusions of the devil, or the fraud of priests. --- Easily. Those who believe not in religion, or in the power of him by whom they swear, can give no security by an oath. They fear no harm, ver. 29. Yet they are perjured if they believe Jupiter, for example, to be a god, (St. Augustine, ep. 54. ad Pub.) and if they do not, they are impious; abusing an oath, which is in itself sacred. (Calmet)
+
+@WIS.14.31
+  note:
+    Just. Literally, "the punishment of sinners always walketh about," &c. (Haydock) --- "The stone does not hear thee speaking, but God punishes the deceiver." (St. Augustine) --- The pagans supposed that their idols sometimes punished perjury. (Juvenal, Sat. viii.) --- It is God who does it. (Calmet)
+
+@WIS.15
+  note: #chapter-intro
+    The servants of God praise him who hath delivered them from idolatry; condemning both the makers and the worshippers of idols.
+
+@WIS.15.1
+  note:
+    Mercy. The pagans have no real respect for their gods: they fear them not. (Calmet) --- But we know that Thou governest all, (Haydock) and will punish us, if we transgress. (Calmet)
+
+@WIS.15.4
+  note:
+    Us. He wrote after the captivity, when the Jews abhorred idolatry, (Calmet) as they might also do at the beginning of Solomon's reign. (Haydock) --- Picture. It is not certain that the art was known in the days of Moses, or that he expressly forbade it. Pliny says it was discovered at Corinth, by making the outlines of a man's shadow on the wall. Afterwards one colour was used, till a variety was found to represent things more perfectly, (L. xxxv. 3, 4.) so as to deceive the senses, for which reason it is styled a fruitless labour. (Calmet)
+
+@WIS.15.10
+  note:
+    Clay. In death, those who have trusted in creatures, shall be abandoned by all.
+
+@WIS.15.11
+  note:
+    Worketh. God gives life, and also the rational soul, [[GEN.2.7]].
+
+@WIS.15.12
+  note:
+    Evil. This is the maxim of worldlings. (Calmet) --- Virtus post nummos. (Horace, i. ep. 1.) --- Our occupations are like those of children. They presently perish, or we must quit them. (St. Chrysostom, hom. xlvii. ad Pop.) --- We must strive to act our part well. Libertines deem this life a comedy, and represent religion as an imposition. (Calmet) --- They are like atheists, as they leave the true God, who seek gain by idols. (Worthington)
+
+@WIS.15.14
+  note:
+    In their pride, they threaten more than they can perform, (Isaias xvi. 6.) or they take images to be gods, which infants only imagine are men, as Lactantius observes, quoting Lucilius,--- Ut pueri infantes credunt signa omnia ahena Vivere et esse homines. ----- (Haydock) --- Measure. They become insolent, and despise and persecute the servants of God. (Worthington)
+
+@WIS.15.19
+  note:
+    Beasts. They are deformed, (Haydock) and seem to have been cursed by God, like the serpent, [[GEN.3.14]]. (Calmet) --- Fled from. Or "have banished" (Lorin.) God's praise, claiming it for themselves. (Menochius)
+
+@WIS.16
+  note: #chapter-intro
+    God's different dealings with the Egyptians, and with his own people.
+
+@WIS.16.1
+  note:
+    Things. Septuagint, "therefore by similar things they," &c. (Haydock) --- The Egyptians were punished for their idolatry by beasts, though they worshipped them, (Haydock) being infested with insects, frogs, locusts, &c., (chap. xii. 23., and Exodus viii., and x.; Calmet) and seeing their first-born perish for their cruelty. (Worthington)
+
+@WIS.16.2
+  note:
+    Meat. The second time, God gave them in his anger: but still he dealt favourably with his people, ([[EXO.16.13]]., and [[NUM.11.7]].; Calmet) punishing them as a father, for their amendment. (Worthington)
+
+@WIS.16.3
+  note:
+    They indeed desiring food, &c. He means the Egyptians; who were restrained even from that food which was necessary, by the frogs and the flies that were sent amongst them, and spoiled all their meats. (Challoner) --- [[EXO.8.3]]. (Calmet) --- These. The Israelites. (Challoner) --- New meat. Quails. (Menochius)
+
+@WIS.16.6
+  note:
+    Sign of salvation. The brazen serpent, an emblem of Christ our Saviour; (Challoner) and of the obedience which they should shew to God's commands. (Calmet) --- The sign could have no inherent value; but, as a token of God's favour, was the means of curing the people. (Worthington)
+
+@WIS.16.12
+  note:
+    Plaster, malagma. The remedy ordained by God was not naturally efficacious. (Calmet) --- "Every wound of the soul has its medicine in the Scriptures." (St. Augustine, Psalm xxxvi.)
+
+@WIS.16.17
+  note:
+    The fire had more force. Viz., When the fire and hail mingled together laid waste the land of Egypt, Exodus ix. (Challoner) --- This destroyed the useful cattle, but not such as infested the Egyptians. (Worthington) --- The water seemed to nourish the flames, 3 Kings xviii. 39.
+
+@WIS.16.18
+  note:
+    Mitigated. The Egyptians could not banish the insects with fire and smoke, (Jansenius) or the storm sent by God, did not exterminate the sciniphs, which had caused the magicians to acknowledge a miracle, [[EXO.8.18]]. The frogs and flies were already gone, Ibid.[Exodus viii.?] 11., and 31. (Calmet)
+
+@WIS.16.20
+  note:
+    Angels. See Exodus xvi. (Worthington) --- If angels stood in need of food, they could have nothing more delicious. So water is styled honey, to denote its excellence, Psalm lxxvii. 25., [[LEV.20.24]]., and [[JOL.3.18]]. --- Taste. These expressions are figurative. (Calmet)
+
+@WIS.16.21
+  note:
+    Sustenance. Literally, "substance," which some explain (Calmet) of God himself preparing this delicious food. (Naz. or. xlix.) --- Liked. So that if a person wished to eat an egg, &c., the manna became one, without altering its appearance, which is the case in the blessed Eucharist. (Valentia, 4 disp. 6., &c.) --- But this opinion supposes a continued miracle, which seems not necessary, and it is generally believed that the taste alone was changed, which St. Augustine and others restrain to God's faithful servants, otherwise the Hebrews could not have been disgusted with manna, [[NUM.11.6]]., and xxi. 5. To these it was therefore simply manna. But the others found in it whatever they could desire. (St. Gregory, Mor. vi. 9.) --- Yet according to others, (Haydock) both enjoyed the same privilege. (Menochius) --- We cannot account for men's fancies.
+
+@WIS.16.26
+  note:
+    Word. [[DEU.8.3]]., and [[MAT.4.4]]. Fruits, of themselves, could not support man. (Calmet)
+
+@WIS.16.28
+  note:
+    Light. Those who desire to receive any favour must seek it with diligence, as the manna was to be gathered before sun-rise. (Clarius.) (Calmet)
+
+@WIS.16.29
+  note:
+    Water. The ungrateful and negligent shall find their hopes frustrated, (Calmet) as well as the wicked, who expect salvation (Worthington) without a change of manners. (Haydock) --- Ingratitude stops the fountain of grace. (Menochius)
+
+@WIS.17
+  note: #chapter-intro
+    The Egyptian darkness.
+
+@WIS.17.1
+  note:
+    Souls. The Egyptians, who were punished with horrible darkness, as they had followed an unjust, dark, and cruel policy against the Hebrews.
+
+@WIS.17.2
+  note:
+    Providence, and day-light, like incorrigible slaves, in prison. (Calmet) --- The Egyptians were three days in darkness, ([[EXO.10.22]].) and the Gentiles continued without faith in God, till after Christ's resurrection. (Worthington) --- Only few served him, before that glorious event.
+
+@WIS.17.3
+  note:
+    Sins. This interior darkness was punished with the exterior one. (Calmet) --- Forgetfulness. Of each other, being concerned only for themselves, (Haydock) or they seemed to be forgotten by Providence, or buried in Lethean, most dismal obscurity. The interpreter thus mentions Cocytus, without sanctioning poetical fables, [[JOB.21.33]]. (Menochius) --- Exceeding. Greek, "spectres." (Calmet)
+
+@WIS.17.6
+  note:
+    Fire. Like lightning, which would not allow them leisure to distinguish objects. (Calmet)
+
+@WIS.17.7
+  note:
+    Rebuked. Or chastised. (Haydock) --- The magicians could not imitate this miracle, nor secure themselves from its horrors. (Calmet)
+
+@WIS.17.9-10
+  note:
+    Fear. the Egyptians kept serpents in their houses, and fed them. But now, neglecting to shew this attention, they were affrighted with their hissing. --- Air. Or could live. They seemed to wish for death, (Calmet) like the damned, but it fled from them. (Haydock)
+
+@WIS.17.11
+  note:
+    Ver. 10. Things. The wicked are most cowardly. (Calmet) --- "Crimes may be safe; they cannot be secure." (Seneca, ep. xcvii.)
+
+@WIS.17.12
+  note:
+    Ver. 11. Thought. And giving way to despair, when it is extreme.
+
+@WIS.17.13
+  note:
+    Ver. 12. Expectation. Or fear. Such an one is filled with a mortal anxiety.
+
+@WIS.17.15
+  note:
+    Ver. 14. Them. From the sight of spectres, and remorse of conscience.
+
+@WIS.17.16
+  note:
+    Ver. 15. Irons. Darkness forced them to stay where they were. (Calmet)
+
+@WIS.17.18
+  note:
+    Ver. 17. Birds. Nothing can afford comfort to the affrighted. (Menochius)
+
+@WIS.18
+  note: #chapter-intro
+    The slaughter of the first-born in Egypt: the efficacy of Aaron's intercession, in the sedition on occasion of Core.
+
+@WIS.18.1
+  note:
+    Their. The Hebrews' (Menochius) or rather the Egyptians' voice. The land of Gossen was preserved from these horrors, (Calmet) though such Egyptians as might be found there, were exposed to them; and their dismal lamentations made the people of God appreciate their own happiness. They are styled saints, (Haydock) as the Church is holy, and has always some saints in her society. Out of it there is no sanctity. (Worthington)
+
+@WIS.18.3
+  note:
+    Therefore. "Instead of those things, " (Greek) darkness and complaints, (Haydock) God led away his people in triumph. (Habacuc iii. 3.) --- A harmless sun. A light that should not hurt or molest them; but that should be an agreeable guest to them; (Challoner) or the desert should receive them, where they should be provided with food. (Menochius)
+
+@WIS.18.4
+  note:
+    Was. Literally, "began." (Haydock) --- In Egypt, the Hebrews themselves were unacquainted with the law, which was given at their arrival at Sinai, and by means of the Greek version, and the propagation of the gospel, it was more divulged. (Calmet) --- The unwritten law was, however, better preserved in that nation, than in any other: and the Jews were selected, in order that they might communicate the treasure to all. (Haydock)
+
+@WIS.18.5
+  note:
+    One child. Viz., Moses. (Challoner) --- He was preserved to be the leader of the Hebrews, when the Egyptians were drowned (Worthington) in the Red Sea. (Menochius)
+
+@WIS.18.6
+  note:
+    Fathers. God had assured the patriarchs, that he would visit his people, and Moses had told them what would take place, during the night of their deliverance, [[EXO.4.22]]., and xi. 4. (Calmet)
+
+@WIS.18.9
+  note:
+    Men. The patriarchs. Their children, the Israelites, offered in private the sacrifice of the paschal lamb; and were regulating what they were to do in their journey, when that last and most dreadful plague was coming upon their enemies. (Challoner) --- Alike. The feast was a bond of union with God and their neighbour, (Calmet) and the Hebrews resolved to be always true to one another both in prosperity and adversity. (Haydock) --- Fathers. Abraham, &c. Songs usually accompanied feasts, and the promises made to the patriarchs filled the Hebrews with confidence that they would shortly take possession of Chanaan. (Calmet)
+
+@WIS.18.12
+  note:
+    Noblest. The first-born (Challoner) of Pharao, and those of slaves and cattle, were slain, Exodus xii. (Calmet)
+
+@WIS.18.14
+  note:
+    Course. This description of the decree, or angel of the Lord, is most magnificent. The Church applies it to Christ's nativity, who is thought to have been born at midnight. (Calmet) --- It insinuated his coming, when the world should enjoy a profound peace, though buried in the darkness of ignorance. (Worthington)
+
+@WIS.18.17
+  note:
+    Visions. These informed the Egyptians, that their miseries were not to be attributed to any natural cause. The dying proclaimed the same, as Moses had done, [[EXO.11.4]].
+
+@WIS.18.23
+  note:
+    Living. Whom the angel was prevented from attacking, [[NUM.16.47]]. (Calmet)
+
+@WIS.18.24
+  note:
+    Priestly. Literally, robe of the poderis, (Haydock) "reaching down to the feet," and made of sky-blue linen, with pomegranates and bells at the bottom. (Calmet) --- The colours represented the four elements. (Haydock) --- See St. Jerome, ep. cxxviii.; Josephus, [Jewish Antiquities?] iii. 8. --- Fathers. The twelve descendants of Jacob, whose names appeared in the stones of the breast-plate, [[EXO.28.17]]. --- Majesty. On a golden plate worn by the high priest on his forehead, was inscribed "Holiness to the Lord." (Ibid.[Exodus?] xxxvi.) (Calmet) --- Sanctitas Jehova. (Menochius)
+
+@WIS.18.25
+  note:
+    Afraid. Or shewed a regard for them. (Haydock) --- Great is the power of a saint, of holy vestments, and of prayer. (Menochius) --- Enough. God did not intend to exterminate his people, as he had done the first-born of Egypt. (Calmet)
+
+@WIS.19
+  note: #chapter-intro
+    Why God shewed no mercy to the Egyptians. His favour to the Israelites. All creatures obey God's orders for the service of the good, and the punishment of the wicked.
+
+@WIS.19.1
+  note:
+    Knew. God foresaw the malice of the Egyptians against his people, but as not the author of it. (Worthington)
+
+@WIS.19.2
+  note:
+    Care. Literally, "solicitude," (Haydock) so that they would not allow them time to prepare victuals.
+
+@WIS.19.4
+  note:
+    Necessity. God permitted them to be blinded by their own obstinacy. (Calmet) --- They rushed headlong into the channel of the Red Sea. (Haydock)
+
+@WIS.19.6
+  note:
+    Beginning. It seemed susceptible of any form; and the elements appeared to be of another nature. The fire burnt in water, the sea retired, &c., chap. v. 21., and xvi. 24.
+
+@WIS.19.7
+  note:
+    Field. Like a meadow, (Calmet) germinans, "growing grass." (Septuagint) (Haydock) --- Pliny ([Natural History?] xiii. 25.) attests, that "the Red Sea, and all the eastern ocean, are full of wood." The Hebrews passed with as much ease as in a desert, ([[PSA.105.9]]., and Isaias lxiii. 13.) or place of pasture, while the sea seemed to be in quest of other channels. (Calmet) ([[GEN.1.9]].) (Haydock)
+
+@WIS.19.12-13
+  note:
+    Thunders. Which took place at the destruction of Sodom, for their warning. (Calmet)
+
+@WIS.19.15
+  note:
+    Ver. 14. In another. Literally, "but there was another respect (or punishment) of them, because unwillingly they received strangers," [[GEN.19.1]]. (Haydock) --- The Amorrhites would not admit the Israelites, [[NUM.21.21]]. (Worthington)
+
+@WIS.19.16
+  note:
+    Ver. 15. Laws. Or "rights," justitiis. The Hebrews acknowledged the civil authority (Menochius) of Pharao, though they adopted not his religion, chap. xviii. 4. (Haydock)
+
+@WIS.19.18
+  note:
+    Ver. 17. Changed. The meaning is, that whatever changes God wrought in the elements by miracles in favour of his people, they still kept their harmony by obeying his will. (Challoner) --- He answers the objection of philosophers, who argued against the possibility of miracles, as being against the established laws of nature. But they induce no more confusion than the various strings of a harp, when they are touched with skill, though they have each their respective name and sound. The ancients frequently compared the harmony of the universe to a musical instrument. See plut.[Plutarch?] Macrobius, som. ii. --- Sight. Septuagint add, "of what happened" (Haydock) in those miraculous changes.
+
+@WIS.19.19
+  note:
+    Ver. 18. Water. Men, &c., passed through the Red Sea, while frogs got into houses.
+
+@WIS.19.21-22
+  note:
+    Ver. 20. Therein. For the punishment of the Egyptians, chap. xvi. 18. (Calmet) --- Food. Manna. (Challoner) --- Septuagint, "immortal food," ambrosia. (Haydock) --- Place. This conclusion agrees very well with the preceding observations. But it seems some thing should be said respecting the original petition for wisdom; whence we conclude, with Grotius, that the work is imperfect: (Calmet) though this is by no means clear, as the prayer is sufficiently expressed in the nine first chapters, if not in the whole book, and God answers it, 3 Kings ix. (Haydock)

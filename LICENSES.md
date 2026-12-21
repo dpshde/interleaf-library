@@ -1,15 +1,21 @@
 # Data Licenses & Attribution
 
-All original metadata, catalog files, and documentation in this repository (`README.md`, `catalog.json`, `LICENSES.md`, `SHA256SUMS.txt`) are released under the **MIT License**.
+All original metadata, catalog files, and documentation in this repository (`README.md`, `catalog.json`, `LICENSES.md`, `CITATION.cff`, `SHA256SUMS.txt`) are released under the **MIT License**.
 
-The `.leaf` commentary, study note, patristic, creed, and cross-reference files under `leaf/` retain their respective upstream licenses and are **not** relicensed under MIT. Each `.leaf` file also carries its `# Source:`, `# Upstream:`, and `# License:` headers at the top of the file.
+The `.leaf` commentary, study note, patristic, hymn, creed, catechism, and cross-reference files under `leaf/` retain their respective upstream licenses and are **not** relicensed under MIT. Each `.leaf` file also carries its `# Source:`, `# Upstream:`, and `# License:` headers at the top of the file.
 
-## Public Domain Packs (14 packs, 359 files)
+## Public Domain & CC0 Packs (20 packs, 542 files)
 
-No share-alike requirements. Bundled separately in the GitHub Release as `interleaf-library-v2026.12.1-public-domain.tar.gz`.
+No share-alike requirements. Bundled separately in the GitHub Release as `interleaf-library-v2026.12.2-public-domain.tar.gz`.
 
 | Pack | Title | Upstream | License |
 | --- | --- | --- | --- |
+| `treasury-of-david` | Spurgeon's The Treasury of David (150 Psalms) | [andcross-studio/open-library](https://github.com/andcross-studio/open-library) (`book:treasury-of-david`) | [Public Domain / CC0 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `haydock` | Haydock's Catholic Bible Commentary (1859, 77 books incl. 11 Deuterocanonical) | [andcross-studio/open-library](https://github.com/andcross-studio/open-library) (`book:haydock-bible-commentary`) | [Public Domain / CC0 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `barnes-nt` | Albert Barnes' Notes on the New Testament (27 books) | [andcross-studio/open-library](https://github.com/andcross-studio/open-library) (`book:barnes-notes-nt`) | [Public Domain / CC0 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `ante-nicene-citations` | Early Church Fathers Scripture Citations (59 Fathers, 76 books) | [andcross-studio/open-library](https://github.com/andcross-studio/open-library) (`fathers:citations-by-verse`) | [Public Domain / CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `hymns` | Classic Christian Hymns by Verse (3,496 hymn refs) | [andcross-studio/open-library](https://github.com/andcross-studio/open-library) (`crossrefs:hymns`) | [CC0 1.0 / Public Domain](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `catechism-refs` | Catechism & CCC Scripture References (CCC paragraph numbers + 8 PD catechisms) | [andcross-studio/open-library](https://github.com/andcross-studio/open-library) (`crossrefs:ccc`) | [CC0 1.0 / Public Domain](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `matthew-henry` | Matthew Henry's Complete Commentary (66 books) | [CCEL ThML XML](https://ccel.org/ccel/henry/mhc1) (`mhc1`–`mhc6`) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | `john-calvin` | John Calvin's Commentaries (48 books) | [CCEL ThML XML](https://ccel.org/ccel/calvin/commentaries) (Calvin Translation Society) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | `john-wesley` | John Wesley's Explanatory Notes (66 books) | [CCEL ThML XML](https://ccel.org/ccel/wesley/notes.xml) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |

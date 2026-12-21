@@ -1,0 +1,408 @@
+# Source: Haydock's Catholic Bible Commentary (1859) (Song of Solomon)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain (via andcross-studio/open-library CC0-1.0) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Haydock's Catholic Bible Commentary (1859) — Song of Solomon"
+v11n eng
+by source:george-leo-haydock
+
+@SNG
+  note: #introduction
+    This book is called the Canticle of Canticles, that is to say, the most excellent of all canticles: because it is full of high mysteries, relating to the happy union of Christ and his spouse; which is here begun by love; and is to be eternal in heaven. The spouse of Christ is the Church: more especially as to the happiest part of it, viz., perfect souls, every one of which is his beloved; but above all others, the immaculate and ever blessed Virgin mother [Mary]. (Challoner) --- The bridegroom is Christ, as God and man. His praises and those of his spouse are recorded by various speakers. Solomon has given us three works; for beginners, the more advanced, and the perfect; as the philosophers teach ethics, physics, and metaphysics. All the holy Scriptures contain spiritual food, but they are not all fit for every person, [[HEB.5.13]]. With what humility ought we not, therefore, to read this most perfect and mystical canticle, as the sentiments of spiritual love are expressed in the same words as that of worldlings, and we are more inclined to follow our own judgment and carnal notions! (Worthington) --- None, therefore, should dare to peruse this work, who has not mastered his passions, having his conversation in heaven. (Haydock) --- The Jews would not allow any to read it before the age of thirty. (Origen and St. Jerome) --- Some of the fathers and commentators have even asserted that the mystical sense is the only one which pertains to this book, (Theodoret; Durham; Tirinus) and it is certainly the true and principal one, though allusion may be made to the marriage of Solomon with Pharao's daughter, (Calmet; Bossuet; Du Hamel) or with a Tyrian princess, (chap. iv. 8., and 3 Kings xiii. 5.) or with Abisag. (Rabbins) --- Grotius shews the corruption of his own heart in his impure comments, as Theodorus, of Mopsuesta, is blamed by the second Council of Const.[Constantinople?] iv. a. 68. The name of God never, indeed, occurs; as he is represented under the idea of the bridegroom, &c., and the piece is allegorical. It might be divided into seven scenes, or nights, as the marriage feast lasted so long, [[GEN.29.22]]. During this time the bridegroom saw his spouse seldom, and with great reserve, (Calmet) as was the custom with the Lacedemonians. (Plut.[Plutarch?] in Lyc.) --- We might also refer all to six nights, or to the six ages of the Church, conformably to the system of De la Chetardie and Bishop Walmesley on the Apocalypse. --- I. Age. Chap i. 2., marks the ascension of Christ, and the propagation of Christianity; ver. 4, 5., persecutions; ver. 6, 7., vocation of the Gentiles; ver. 12., protection granted by Christ. II. Chap. ii. 3., peace under Constantine; ver. 11, 17., troubles excited by Arius. III. Chap. iii. 1., irruption of barbarians; ver. 4., does not overturn the Church; ver. 6., they are converted; ver. 11., and Christ is more glorified, as [in] Apocalypse xix. IV. Chap. iv. 5., the Latin and Greek Churches; ver. 8., the Chaldeans, lions, and Greeks, leopards, (Daniel) are converted; the Turks obtain dominion; ver. 12., the Greek schismatics cut off: ver. 16., the Church is persecuted, but protected. V. Chap. v. 2., Dew marks the cooling of charity, (St. Augustine) when Luther appeared; chap. vi. 3., yet the Church triumphs, particularly after the Council of Trent. VI. Chap. vi. 9., after the sounding of the sixth trumpet, the Jews are converted, and adorn the Church, in spite of antichrist's power; ver. 11., she addresses the synagogue, ver. 12. Chap. viii. 2., obtains leave to go into the house of her mother, as the apostles were of Jewish extraction; ver. 7., the constancy of the martyrs appears; (see Rondet.) ver. 8-14., the Church pants for her speedy union with her beloved. We may justly admire her authority, in preserving this and the former work in the canon, notwithstanding the internal and external evidence, and the ill use made of them by infidels, which seemed to militate against them. The Protestant Chateillon styles this "a wicked book." Several passages may, no doubt, be abused by a corrupt heart: but what is there so holy, which may not be perverted? When we meditate on this canticle, we ought to remember the admonition given by the Church in the Mass: "Let hearts be on high;" and Oh! that all might answer with truth: "We have them to the Lord!"
+
+@SNG.1
+  note: #chapter-intro
+    The spouse aspires to an union with Christ; their mutual love for one another.
+
+@SNG.1.2
+  note:
+    Ver. 1. Let. Hebrew yishakeni, (Haydock) "kiss or instruct me," as if to insinuate that we must raise our thoughts from carnal to spiritual things. --- The. Hebrew, "kisses." --- His mouth. Others I reject. (Menochius) --- The synagogue prays for Christ's coming, as the Church does for his glorious appearance. (Worthington) --- The figures of the law and predictions afford not satisfaction; only the Messias can bring it to mankind. (Origen) --- They shall all be taught by God, [[JHN.6.45]]., and [[HEB.1.2]]. (Haydock) --- Breasts. Hebrew also, "loves." But the former is the primary signification of (Menochius) dodec. Christ, in his divine and human nature, is the source of all our good. His graces are manifested. He instructs and feeds us with the truths contained in Scripture, and in tradition, (Haydock) or in the Old and New Testament. (Ven. Bede, &c.) --- Spiritual delights are to be preferred before all terrestrial ones. From the incarnation of Christ, and sanctification of man, all other graces proceed. (Tirinus) --- At first the spouse speaks to the bridegroom in the third person, to show her respect, though he was certainly present. Her companions attend her. (Calmet) --- Wine. All seem to agree that these words are addressed to the bridegroom: which shews that they must be understood in the mystical sense. (Haydock)
+
+@SNG.1.3
+  note:
+    Ver. 2. Ointments. The bosom used to be perfumed. (Athen. xv. 5., and xv. 14.) --- Thy name. Thou thyself. The preaching of the gospel produced a wonderful change in the world, [[2CO.2.15]]. (Calmet) --- The Church honours the name of Jesus on the second Sunday after the Epiphany. (A. Butler, p. 130.) (Haydock) --- Thee. The martyrs and Christian virgins are inflamed with divine love.
+
+@SNG.1.4-5
+  note:
+    Ver. 3.-4. To, &c., is in the Septuagint; but not in Hebrew or Complutensian. (Calmet) --- Grace must draw, and then people will run, [[JHN.6.44]]., and xii. 32., and [[PHP.3.12]]. (St. Ambrose) (Bossuet) --- Rooms. Where there is abundance of wine and ointments. The extraordinary favours of heaven are not granted to all, [[MAT.13.11]]. (Calmet) --- Righteous. The apostles, and faithful souls, (Haydock) and all who form a right judgment of things, (Menochius) having their thoughts, works, and actions composed. (Tirinus) --- Black. Or brown, ver. 5. (Haydock) --- The Egyptians were of a less fair complexion, and she had been exposed to the sun, ver. 5. (Calmet) --- The synagogue gloried in her advantages; but the Gentiles being chosen by Christ, obtain the palm. (Theodoret) --- Though outwardly afflicted, the Church is inwardly fair. (Worthington) --- Cedar. Or of the Arabs, who dwelt in tents, made of black goat's hair. (Calmet) --- The tents of the eastern kings were equal in magnificence to our palaces. (Bernier, Valle, &c.)
+
+@SNG.1.6
+  note:
+    Ver. 5. Altered. Hebrew, "looked upon me," (Protestants) or "darted his rays at me." (Montanus) (Haydock) --- The Church of the Gentiles was quite disfigured before Christ chose it. Persecutors afterwards strove to tarnish its beauty, but in vain. --- Vineyard. My face (Calmet) and person I have not regarded, while I was attentive to serve others. (Haydock) --- Pastors, who are chosen against their will, sometimes pay so much attention to the welfare of their flock, that they neglect their own interior, and fall into small faults, which Christ will know how to excuse and pardon, Ezechiel xxxiii. 2. (St. Bernard, ser. xxx.) (Calmet)
+
+@SNG.1.7
+  note:
+    Ver. 6. Liest. Hebrew, "makest thy flock to rest." (Protestants) (Haydock) --- Mid-day. She represents herself and her beloved as guarding flocks, which were usually driven into some shady place during the heat of the day, when the shepherds took their innocent recreations. --- Wander. (Septuagint; Protestants) But marginal note has, "as one that is veiled," which was the mark of a common woman, [[GEN.38.14]]. The Gentile Church is eager to be guided by the one true Shepherd, and adheres to him with the greatest fervour, (Calmet) during the heat of persecution. (Cassiodorus) --- We ought to imitate the solicitude of the spouse, and hide ourselves under the shadow of the cross when we are tempted, Isaias xxv. 4. (Calmet)
+
+@SNG.1.8
+  note:
+    Ver. 7. If. Christ comforts his Church. (Worthington) --- He doubts not of her fidelity. (Menochius) --- But the very insinuation, which she had made, causes him to give her this sort of rebuke. God is jealous, [[EXO.34.14]]. He punishes the smallest faults. The spouse perceives this, and runs towards him. --- Thyself. He who is ignorant of himself, must be so likewise of God, (Calmet) and will be sentenced to feed goats. (St. Jerome, ep. xxii. ad Eustoc.) --- Kids. Which had been detained at home. They will naturally seek their mothers. All creatures will raise the soul to God, Job xii. --- Shepherds. Though in the midst of a perverse generation of idolaters and philosophers, the Church will continue steadfast. (Menochius)
+
+@SNG.1.9
+  note:
+    Ver. 8. Company. Hebrew, "mare." Such were preferred, as more gentle and swift. Pharao had probably made his son-in-law a present of a magnificent chariot. Theocritus (xviii.) compares the beautiful Helena to a Thessalian horse in a chariot, so that this idea is not low, [[GEN.49.14]]., and Osee x. 11. (Calmet) --- Horsemen. Protestants, "horses." (Haydock) --- Hebrew susa. Septuagint e ippos means also "cavalry," as well as a mare. The Church has nothing to fear. (Menochius)
+
+@SNG.1.10
+  note:
+    Ver. 9. As, &c. Hebrew, "with rows of jewels, thy neck with chains of gold." (Protestants) --- Septuagint here read like the Vulgate c instead of b before thurim, which signifies chains, (ver. 10.; Haydock) as well as turtles. We cannot say that this bird has cheeks. (Calmet) --- It is an emblem of the Church mourning, and ever true to her beloved, (Origen, &c.) who bestows a variety of graces on different people, [[1CO.12.4]]. (Calmet)
+
+@SNG.1.12
+  note:
+    Ver. 11. While. The Church meditates on his passion and resurrection. (Worthington) --- Repose. Or bed. Thus our Saviour was treated, [[MAT.26.7]]., and [[LUK.7.37]]. (Calmet) --- Odour. The virtues of the Church please him. (Menochius) --- The saints, before and since his coming, pray with all earnestness, Apocalypse v. 8.
+
+@SNG.1.13
+  note:
+    Ver. 12. Abide. Hebrew adds, "all night." Christ remained nine months in the virgin's womb. (Calmet) --- The faithful discover him in both the Testaments, (Haydock) and meditate on his sufferings. Myrrh is a bitter but odoriferous liquor.
+
+@SNG.1.14
+  note:
+    Ver. 13. Cyprus. A shrub with leaves like the olive-tree, and fruit growing in clusters, of a very agreeable smell. See Pliny, [Natural History?] xii. 24. Christ has given us his sacred blood on the cross, and in the blessed Eucharist. (Menochius)
+
+@SNG.1.15
+  note:
+    Ver. 14. Behold. Christ praiseth his spouse. (Worthington) --- Doves. Sharp-sighted, and reddish, [[GEN.49.12]]. The Holy Ghost came upon Christ in the form of a dove, [[MAT.3.16]]. We must imitate his simplicity, ([[MAT.10.16]].) and have a pure and single eye, or intention, ([[MAT.6.22]].; Calmet) inviolably to please God. (Origen) --- The Church decides matters of controversy, without any mistakes. (Menochius)
+
+@SNG.1.16
+  note:
+    Ver. 15. Behold. The spouse makes a return of praise, and thanksgiving for her repose, to Christ. (Worthington) --- The corporal beauty of Solomon or of our Saviour is not fully ascertained; but their inward perfections are often proclaimed. --- Flourishing. Hebrew, "green." Septuagint, "shaded." ([[EST.1.5]].) --- This bed was the womb of the blessed Virgin [Mary], the cross, or any faithful soul. St. Bernard says it is a monastery, retired and adorned with all virtues. (Calmet)
+
+@SNG.1.17
+  note:
+    Ver. 16. Beams. Prelates. --- Rafters. Virtuous subjects. (Menochius) --- Cypress. The are both odoriferous and incorruptible. The cypress has leaves from top to bottom, and grows not so large as the cedar. (Pliny, [Natural History?] xii. 17.)
+
+@SNG.2
+  note: #chapter-intro
+    Christ caresses his spouse; he invites her to him.
+
+@SNG.2.1
+  note:
+    I am. The spouse compares herself to a lily, as she is the fairest flower on the bed, (Calmet) or Christ may here speak. (Worthington) (Isaias xi. 1.) (Origen) --- He praises himself first, that his spouse may hear her own eulogy. (Menochius)
+
+@SNG.2.2
+  note:
+    Thorns. The bridegroom enhances the praise of his spouse. The Church, surrounded by infidels and persecutors, maintains her beauty and station. Heretics, &c., are no better than thorns. (Origen) (Calmet) --- The Church excels all other societies. In her communion the innocent are preferred before sinners, and among the former, the blessed Virgin [Mary] surpasses all.
+
+@SNG.2.3
+  note:
+    As. The Church praises Christ, resting secure under his protection. (Worthington)
+
+@SNG.2.4
+  note:
+    Cellar. This was not under ground. Homer (Odyssey b. 237.) places the wine near the nuptial bed. (Calmet) --- In me. Hebrew, "he brought me to the banquetting-house, and his banner over me was love." (Protestants) (Haydock) --- He has shewn me the greatest tenderness. Only the religion of Christ lays before us our duties to God, to ourselves, and neighbours. (Calmet) (St. Thomas Aquinas, ii. 2. q. 26.) (Haydock) --- The holy Spirit came on the assembled disciples, who were deemed to be drunk, and Christ nourishes the pious soul with the wine of his own blood. (Menochius)
+
+@SNG.2.5
+  note:
+    Flowers. Hebrew, "bottles." --- Languish. Septuagint, "am wounded." (Haydock) --- Those who enter upon the paths of virtue, are often deprived of consolations. (Calmet) --- They must support themselves by reflecting on the words and sufferings of Christ. (St. Ambrose, psalm cxviii. ser. 5.) (Bossuet)
+
+@SNG.2.6
+  note:
+    Hand. After peace comes affliction: grace is followed by glory, [[PRO.3.16]]. (Calmet)
+
+@SNG.2.7
+  note:
+    I. Christ permits not his Church to be persecuted, till she be able to bear it. (Worthington) --- Roes. Septuagint, "armies and power;" the angels and apostles, who have spread the gospel through the world. It would seem that the Jewish women loved hunting, (Calmet) like those of Phoenicia and Lacedaemon. (Virgil, Aeneid i.) They were going to sing, (Calmet) the morning epithalamium, (Theocrit. xviii.) after the first night of the marriage. The second meeting takes place, ver. 8, 17. (Haydock)
+
+@SNG.2.8
+  note:
+    The. Feeling the protection of Christ, the Church preacheth boldly the truth against pagans and heretics. (Worthington) --- She knows the voice of the shepherd, ([[JHN.8.47]]., and x. 2.) and keeps at a distance the wolves in sheep's clothing, or pretended reformers, who would scatter the flock. --- Hills. She sees him returning in the evening with the utmost speed of a stag, as the Hebrew implies, chap. ii. 9., and viii. 14.
+
+@SNG.2.9
+  note:
+    Hart, ([[PRO.5.18]].) which is swifter that the dogs. (Xenophon, Cuneg.) --- This animal is said to destroy serpents, as Christ did the power of the devil. (Theodoret) --- Wall. Under the old law, Christ was only seen in figure. He manifested himself in the new. Yet our sins separate him from us, Isaias lix. 2. He is concealed in the sacred mysteries, (Calmet) and his humanity keeps from our sight the glory of his divinity, which alone can impart full content. (St. Ambrose; St. Bernard) --- He shewed a glimpse of it at his transfiguration, and by his miracles. (Menochius)
+  note:
+    Ver. 10. Arise. He sings under the window, to ver. 16. --- My dove, is taken from the Septuagint. (Calmet) --- Christ invites his spouse to approach, though he shews not himself as yet; and orders his pastors to root out heresies, ver. 25. (Worthington) --- She is ever faithful, and rejoices in him, [[2CO.11.2]]., [[MAT.9.15]]., and [[EPH.5.26]]. (Calmet)
+
+@SNG.2.10
+  note:
+    Ver. 11. Winter. The rigour and darkness of the old law give place to that of light and love. (Origen) --- After persecution had ceased, pruning became more necessary. (Calmet) --- The Israelites and the world were redeemed in spring, and the ceremonies of the law were abolished at the same season. (Menochius)
+  note:
+    Ver. 12. Pruning. Protestants, "singing of birds." (Haydock) --- But the former version is better. (Septuagint, Symmachus, &c.) --- Turtle. Which returns in spring, Isaias viii. 9. (Calmet) --- It denotes the preaching of the gospel, (St. Cyril, ador. 15.) or rather the sighs of a holy soul in exile.
+
+@SNG.2.12
+  note:
+    Ver. 14. Rock. Wild pigeons retire thither. (Varro, iii. 7.) Koilen eiseptato petren. (Il. 20. Ser. xlviii. 28.) (Calmet) --- Holy souls seek protection in the wounds of their Saviour. (St. Gregory; St. Bernard, ser. lxi.) --- Wall. In the holy Scriptures, which defend the Church. She is brought to light for the edification of all. (Menochius)
+
+@SNG.2.13
+  note:
+    Ver. 15. Foxes. They hurt vines, (Theoc. 5.) and denote false prophets, Ezechiel xiii. 4. (St. Augustine) (Psalm lxxx.) --- For. Hebrew, "and our vines of Semadar," ver. 13. (Calmet) --- Foxes breed in spring, and greatly infested the country, [[JDG.15.4]].
+
+@SNG.2.14
+  note:
+    Ver. 16. Feedeth. "His flock." (Septuagint) He still retains the fragrancy of lilies. As married people are two in one flesh, ([[EPH.5.31]].) Christ and his Church are irrevocably united. (Calmet) --- She reposes in him. (Worthington)
+
+@SNG.2.15-17
+  note:
+    Ver. 17. Break. Or "yield a refreshing air," (aspiret) in the morning, (Haydock) and evening, when she begs he will return, (Theodoret) as she could not enjoy his company in the day-time, chap. i. 1., and iv. 6. --- Bether. Or the lower Bethoron, near Jerusalem. These short visits in the night, shew the vicissitudes of comfort and dryness in the most perfect. Those who are still addicted to their passions, and to the world, can have no pretensions to such favours, which amply repay any passing desolation. (St. Bernard, ser. lxxiv.) (Calmet)
+
+@SNG.3
+  note: #chapter-intro
+    The spouse seeks Christ. The glory of his humanity.
+
+@SNG.3.1
+  note:
+    Bed. The Church, finding Christ by his own revelation, and not by philosophy, holds him fast. (Worthington) --- He had delayed coming at the usual hour, to give us to understand, that he is not found amid delights, nor in a crowd, but that we must seek him diligently, like Magdalene, John xx. (St. Ambrose, de Isaac.) --- The apostles endeavoured to convert the synagogue, but their offers were rejected, and the guards, or princes, persecuted them. (Menochius) (Chap. v. 7.) (Haydock)
+
+@SNG.3.3
+  note:
+    City. To prevent fires, &c. God will require the souls of the flock at the hands of his pastors.
+
+@SNG.3.4
+  note:
+    Me. She was perhaps dead. Women had separate apartments, to which none but the husband could have access, [[GEN.24.28]]. At the end of the marriage-feast, the bride was conducted to her husband's house, [[MAT.25.1]]. (Calmet) --- The Jews shall in the end acknowledge Christ, (Worthington) as the Church desires. (Menochius)
+
+@SNG.3.5
+  note:
+    I. The bridegroom (Calmet) speaks as [in] chap. ii. 7., (Worthington) and chap. viii. 4. He retires early.
+
+@SNG.3.6
+  note:
+    Who. The female companions of the spouse, (Calmet) or the bridegroom's friends, (Menochius) admire her at a distance, chap. vi. 9., and viii. 5. (Calmet) --- The converted Gentiles change the desert of the world into a paradise, by their good works, which ascend like a perfume. (St. Gregory) They admire their own conversion, and proclaim that we must fight for heaven, (Worthington) and adore Christ, the God-man; imitating all his virtues, (Haydock) and preaching his gospel. (Menochius)
+
+@SNG.3.7
+  note:
+    Bed. Being stationed at the door to prevent any alarm, v. 8. (Calmet) --- In the Church Christ finds his repose, and daily produces the only heirs of heaven. (Ven. Bede) --- The angels, saints and pastors watch to defend it against the spirits of darkness. (Menochius)
+
+@SNG.3.9
+  note:
+    Litter. Septuagint, to conduct his spouse with solemnity; or a throne; though it most probably denotes the bridal bed. (Calmet) --- Hebrew apiron. Greek, phoreion.
+
+@SNG.3.10
+  note:
+    Going. Protestants, "covering of it of purple." (Haydock) --- Death must be endured, if necessary, for the sake of the faith, as this is the highest degree of charity. (Worthington) --- He, &c. Hebrew, "is prepared for the beloved above the," &c. See Homer, Odyssey v. 660. (Calmet) --- Protestants and Pagnin, "the midst thereof being paved (Montanus, set on fire) with love for (Montanus, by) the daughters." (Haydock) --- The most desirable things adorn the litter, or the Church, that all may come to her, who has God to guide her decisions. (Menochius)
+
+@SNG.3.11
+  note:
+    Go. All are invited to come to Christ, who, in his sacred humanity, which he took of his mother, was crowned in heaven, after his passion. (Worthington) (St. Gregory) (Alcuin) --- The synagogue crowned him with thorns, and gave him the hard bed of the cross. (St. Bernard; St. Anselm, &c.) --- Bethsabee might live to see the marriage of her son, who owed the crown to her, 3 Kings i. 18., and [[PRO.4.3]]. Both the parties were crowned, (Isaias lxi. 10.) and no doubt Solomon would display his usual magnificence. The diadem was a bandage, adorned with embroidery, and precious stones. (Calmet)
+
+@SNG.4
+  note: #chapter-intro
+    Christ calls his spouse: she languishes with love: and describes him by his graces.
+  note: #chapter-intro
+    Christ sets forth the graces of his spouse: and declares his love for her.
+
+@SNG.4.1
+  note:
+    How. Christ again praises the beauty of his Church. (Worthington) --- The dialogue takes place in the country. (Haydock) --- From corporal beauty, which is often dangerous, and the portion of the most dissolute, we must raise our minds to spiritual advantages, which the Holy Ghost has here in view. --- Within. St. Ambrose, "besides thy taciturnity." Septuagint, "silence." Rabbins, &c., "hair." Protestants, "within thy locks." But what renders this version of tsammathec (Haydock) suspicious is, that none of the ancients knew of it, and the hair is afterwards specified, chap. vi. 4. Moreover, Isaias, (xlvii. 2.) uses it for (Calmet) "turpitude," (St. Jerome) or the parts which are usually "covered." (Septuagint) (Haydock) --- Si qua latent, meliora putat. ([Ovid?] Met. 1500.) --- All the glory of the king's daughter is within, [[PSA.44.14]]. Modesty and silence are the best encomium. (Calmet) --- The Lord praises the intention, occupations and doctrine of the Church, the twins of faith and good works; the preaching of Christ's passion without shame, (ver. 3.) and the administration of the sacraments, which, like the neck, unite the members to their head; so that they become invincible, (ver. 4.) whether they be of Jewish or Gentile extraction, ver. 5. (Worthington) --- Up. Hebrew and Septuagint, "appear." Jerusalem was the highest part of the country; (Haydock) and coming up and down often means no more than coming or going, [[JDG.11.3]]., and xv. 11. (Calmet) --- The hair of goats in Lycia was beautifully curled. (Aelian xvi. 30.) --- Women used such false hair. (Martial xii. 45.) --- Though the hair be only an ornament, it is not to be neglected; so the pious Christian will always treat with respect the ceremonies established chiefly for the instruction of the ignorant. (Calmet) --- Those simple and fervent souls, by their numbers, adorn the Church, as hair does the body. (St. Gregory) --- The external and internal perfections of the spouse deserve commendation. (Menochius)
+
+@SNG.4.2
+  note:
+    Them. Those who lay aside the old man, and receive baptism, are filled with grace, to bring forth the fruits of virtue. (St. Augustine, Doct. ii. 6.) --- Pastors in particular, must lay aside worldly cares, and attend to their flocks. (Menochius)
+
+@SNG.4.3
+  note:
+    Scarlet. Preachers of the gospel (St. Gregory) must speak with elegance, and have their lips dyed with the blood of Christ, and purified with coals from the altar. (Calmet) --- So, if we may use the words of a living critic, who is sometimes accurate, "a commentator ought to study at the foot of his crucifix, and write with ink drawn from the heart of Jesus." (Haydock) --- Pomegranate. Plump and ruddy, representing the purity of the Church, and of virgins, who are its "flower," (St. Cyprian) and bring forth fruits of good works. (St. Augustine, de Virg.)
+
+@SNG.4.4
+  note:
+    Bulwarks. Hebrew Thalpiyoth, "at the height of the defiles," probably in Libanus, when David conquered Syria. Thalassar, Thelmela, &c., were such "heights." Bucklers, to be used in case of need, or for ornament. Thus the neck of the spouse was adorned with chains and pearls. The Church is this tower, the pillar of truth, 1 Timothy iii., and [[MAT.16.18]]. Apostles and prelates are her bucklers.
+
+@SNG.4.5
+  note:
+    Roes. This comparison does not seem happy: but exactitude is not required. (Calmet) --- Indeed if we were to take all in the literal sense, a very grotesque figure would arise, with a head like Carmel, a nose like a tower, &c., which shews that the tropological or allegorical sense must be adopted. (Du Hamel) --- The two Testaments given for our instruction, (chap. i. 2.) or the charity towards God and our neighbour, may be meant. (Theodoret)
+
+@SNG.4.6
+  note:
+    Retire. In the morning, (Sanctius) or rather the bridegroom takes his leave early, promising to return in the evening, chap. ii. 17. (Calmet) --- Myrrh. To Calvary, where the fervent will pour forth their prayers, and learn mortification. (Calmet) --- Christ dwells in mortified and devout minds.
+
+@SNG.4.7
+  note:
+    Thee. All must be pure before they enter heaven, as the blessed Virgin [Mary] was on earth, (Worthington) and the Church is still, [[EPH.5.27]]. (Calmet) --- Before his departure, Christ heaps praises on her.
+
+@SNG.4.8
+  note:
+    Thou. Hebrew, "look from." --- Libanus. So Jerusalem is called, Zacharias xi. 3. (Ribera) (Menochius) --- Amana. Septuagint, "faith." By it and charity, we must do good. (St. Augustine, Psalm lxvii.) Amanus separates Cilicia from Syria. --- Sanir is the name given by the Phenicians to Hermon, (Eusebius) beyond the Jordan, 1 Paralipomenon v. 23. --- Leopards. It is not fit for women to hunt such beasts. Ovid (Met. x. 10.) thus speaks of Venus: Nuda genu, vestemque ritu succincta Dianae, &c. The Church leaves Jerusalem to preach the gospel without fear. (Menochius)
+
+@SNG.4.9
+  note:
+    Wounded. Symmachus, "given." Septuagint, Protestants, "ravished." Mystic writers suppose, that the spouse had been guilty of some negligence; or, on the contrary, that her deportment was most enchanting, bent on God, and on good works. (Calmet) --- Sister. So Assuerus styles himself brother of Esther, xv. 12. Christ died for the unity of his Church. (Menochius)
+
+@SNG.4.10
+  note:
+    Spices. He returns her compliment, chap. i. 2.
+
+@SNG.4.11
+  note:
+    Lips. Teachers who accommodate their instructions to the capacity of their audience, (Calmet) giving milk to children, [[HEB.5.13]]., (Haydock) and [[1CO.3.2]]. --- In allusion, perhaps, to this passage, (Calmet) it was customary to give milk and honey to the new baptized. (Tertullian, coron.) --- Garments. Which were perfumed, ([[GEN.27.17]]., and [[PSA.44.9]].) and imply good works, ([[2CO.5.3]]., and [[ROM.13.14]].; Calmet) and the external service and prayers of the Church, which ascend like incense, [[PSA.140.2]]. (Menochius)
+
+@SNG.4.12
+  note:
+    Up. She is perfectly chaste, [[PRO.5.14]]. The Church excludes from her society all unbelievers and schismatics. The wicked serve to exercise the virtuous. Her pastors explain the Scriptures, the fountains of saving knowledge. (Calmet) --- Christ is also a fountain, Zacharias xiii. 1., and [[JHN.7.37]]. (Menochius)
+
+@SNG.4.13
+  note:
+    Plants. The various orders of clergy and laity. --- Cyprus, (chap. i. 13.; Calmet) whence a healing oil is extracted. (Theodoret) --- Protestants, "camphire." (Haydock) --- Spikenard is twice mentioned, as it may be well mixed with cyprus and saffron. (Menochius)
+
+@SNG.4.14
+  note:
+    Cinnamon. Very rare, [[EXO.30.23]]. --- Libanus, or "incense." (Hebrew)
+
+@SNG.4.15
+  note:
+    Libanus. The law of the gospel was proclaimed by the apostles, who were Jews. They explained the pure doctrine of the Scriptures, and converted many.
+
+@SNG.4.16
+  note:
+    Ver. 1. Apple-trees. The spouse, submitting to God's will, is content to suffer. (Worthington) --- She addresses her beloved, and as he had praised her, under the similitude of a delightful garden, she invites him into it. (Calmet) --- I, &c. Christ again approves of her patience, and invites the saints to congratulate with her. (Worthington) --- He always hears his Church, [[MAT.28.20]]., and [[MRK.11.24]]. (Calmet) --- The saints had prayed for Christ's coming; and accordingly, (Isaias lviii. 9.) he takes flesh of the most pure virgin. (St. Athanasius, Synop.) --- Comb. Septuagint, "bread." --- Milk. Chaldean, "white wine." But (Calmet) milk and wine may be taken together. (Clem. Paed. i. 6.) --- The chaste delights of retired and penitent souls are thus described: (Calmet) Dulciores sunt lacrymae orantium quam gaudia theatrorum. (St. Augustine, Psalm cxxviii." "The tears of penitents are the wine of angels, because in them is the odour of life." (St. Bernard, ser. 30.) --- Inebriated. Not so as to lose reason, [[GEN.43.34]]. (Calmet) --- Protestants marginal note, "be drunk with loves." (Haydock) ([[PRO.5.19]]., and vii. 18.) This wine of love, is the blessed Eucharist, which maketh virgins to spring forth, (Zacharias ix. 17.) and is a foretaste of heaven, [[PSA.35.9]]. It makes us forget the old man, (Calmet) and raises the mind to God. (St. Cyprian, ep. 63.) --- To this feast Christ invites his disciples, Matthew xxvi., and 1 Corinthians xi. (Menochius) --- Myrrh. Implies that they must be mortified. (Haydock)
+  note:
+    Wind. At different times. Let all nations be convinced of thy beauty. (Calmet) --- The holy Spirit enabled the apostles to convert the world. (Nys. Rupert.) --- All temptations, whether proceeding from cruelty or deceit, "make constant souls more grateful to God." (Worthington)
+
+@SNG.5.1
+  note:
+    Ver. 2. Knocking. The spouse had retired to rest, as her beloved delayed longer than usual. But love is ever on the watch. (Calmet) --- She wished to meditate, but is called upon to assist others, and excited by Christ's own example. (Worthington) --- Dew. Having been out in the evening, preceding this fourth night. This denotes imperfect Christians, who remain, indeed, attached to the head, but are a disgrace to it, by their scandalous lives. (St. Augustine, tr. 57 in John) (St. Gregory) (Calmet) --- Such was the state of many in the days of Luther, who accordingly joined the first reformers. See Philips's Life of Card. Pole. p. 364. (Haydock) --- Nights. Anacreon (ode 1.) has something similar. Christ knocks by his inspirations and chastisements, and he is better heard in the night of tribulation, Apocalypse iii. 20. (Calmet) --- Heretics began to blaspheme Christ, after the Church had only enjoyed a short peace, (Menochius) after the ten persecutions.
+
+@SNG.5.2
+  note:
+    Ver. 3. Garment. By this is designated the tunic, which was undermost. (Haydock) --- Feet. People in that climate had their feet bare in the house, and even on journies only wore sandals: so that frequent washing was requisite, [[GEN.18.4]]., and [[1TI.5.10]]. These excuses were vain, and Christ would not regard them, [[MAT.25.1]]., and [[LUK.12.35]]. (Theodoret) (Calmet) --- The care of souls brings on many external occupations, which contemplative men would decline. (St. Gregory) (Menochius)
+  note:
+    Ver. 4. Touch. Of me, (Cassiodorus) or rather of the door or window. I was grieved that I had made him wait so long. (Calmet) --- Hebrew, "were moved for him." Protestants' marginal note, "or (as some read) in me." Pagnin prefers this; Septuagint and Montanus the former explanation of halaiv. (Haydock) --- Grace moves us to begin and prosecute good works. (St. Gregory of Nyssa) (Theodoret) --- Christ gives it more abundantly, to make the champions of the Church contend with adversity. (Menochius)
+
+@SNG.5.3
+  note:
+    Ver. 5. Arose. The Church employs herself in active life, still retaining a desire to return to contemplation, ver. 8. (Worthington)
+
+@SNG.5.6
+  note:
+    Ver. 8. Love. She seems insensible to the insults received. (Calmet) --- The Church prays to the saints on earth, and in heaven. (Menochius)
+
+@SNG.5.8
+  note:
+    Ver. 10. Ruddy. Or shining. Et color in niveo corpore purpureus. The divine and human nature, or the conception and sufferings of Christ are thus described. (Calmet) --- The spouse gives this admirable description of her beloved. (Haydock)
+
+@SNG.5.9
+  note:
+    Ver. 11. Gold. God is the head of Christ, ([[1CO.11.3]].) and is most pure. (N.[Menochius?]) --- The guards of Solomon were powdered with gold dust. (Josephus, Jewish Antiquities) --- Branches. Elatae, or fruits of the male palm-tree. (Theodoret) (Pliny, [Natural History?] xiii. 4.)
+
+@SNG.5.11
+  note:
+    Ver. 13. Set by. Protestants, "as sweet flowers." --- Choice. Literally, "the first," ver. 5. (Haydock) --- The modesty and words of Christ excited admiration, [[1PE.2.21]]., and [[JHN.7.46]]. (Calmet) --- He exhorted sinners to repent, and rebuked the obstinate. (Menochius)
+
+@SNG.5.12
+  note:
+    Ver. 14. Hyacinths. Or purple veins. (Calmet) --- Protestants, "hands are as gold rings set with the beryl." Hebrew, "full of Tharsis," (Haydock) or precious stones, (Menochius) from that country, (Exodus xxviii.) with which his rings were ornamented. (Calmet) --- Sapphires. His belt or garment is thus ornamented. (Sanchez) --- The works of Christ proceeded from his infinite charity for mankind, whose salvation he greatly desired, ([[MRK.7.37]]., and [[1CO.15.22]]., and [[1TI.2.4]].) so that none can perish but by their own fault. (Calmet)
+
+@SNG.5.14
+  note:
+    Ver. 16. Lovely. Hebrew and Septuagint, "desires." (Menochius) --- The beauty of Christ is chiefly interior; and all must aim at this perfection, who would be his spouses, [[PSA.44.3]]. (Calmet)
+
+@SNG.5.15-6.1
+  note:
+    Ver. 17. Seek. The fervent resolve to seek Christ, wherever he may be. (Worthington) --- His praises excite many to love him. (Menochius)
+
+@SNG.6
+  note: #chapter-intro
+    A further description of the graces of the Church, the spouse of Christ.
+  note: #chapter-intro
+    The spouse of Christ is but one: she is fair and terrible.
+
+@SNG.6.2
+  note:
+    Ver. 1. Lilies. The church teaches, that God is delighted with the pious desires and works of the faithful. (Worthington) --- She answers the question which had been put to her. (Calmet) --- God associates lilies, or the perfect, to his angels. He "feeds his flock," and "is fed," on works of piety, as Hebrew and Septuagint imply both. (Menochius)
+
+@SNG.6.3
+  note:
+    Ver. 2. Beloved. She speaks thus, when she finds him, and runs to his embraces, having found what trouble her neglect had occasioned. (Calmet)
+
+@SNG.6.4
+  note:
+    Ver. 3. Thou. Christ again commends his Church, which is well composed of distinct orders, some governing, others retired from the world, and the rest exercising works of mercy, amid its troubles, who altogether form a complete army, terrible to all her enemies. (Worthington) --- Jerusalem. Which was then one of the finest cities in the east. (Calmet) The Catholic Church resembles the heavenly Jerusalem. (Theodoret) --- Terrible. So great is the power of love, ([[ROM.8.35]].) in the martyrs, and of the Church, against infidels! (Calmet) --- She is lovely to Christ, and terrible to the wicked. Even her spouse is wounded by her glance. (Menochius)
+
+@SNG.6.5
+  note:
+    Ver. 4. Turn. The more one contemplates God's majesty, the more he will be convinced that it is incomprehensible. (Worthington) --- To pry into mysteries, may cause Christ to retire. (Theodoret, &c.)
+
+@SNG.6.8
+  note:
+    Ver. 7. Number. The true pastors are numerous, but hirelings more so. The faithful are innumerable, and all are united in the same faith. (Worthington) --- The spouse and the queens represent the more prefect; the concubines, or wives of inferior degree, those who are led by fear; and the maidens, such as are languid and negligent. (Origen) --- The Roman Church is at the head of all metropolitan, episcopal, and parochial Churches. (Haydock)
+
+@SNG.6.10
+  note:
+    Ver. 9. Who. The companions of the spouse, (Calmet) or the synagogue, admire the Christian Church. (Worthington) --- Morning. Aurora. The Church dissipated the darkness of paganism; she appeared as the moon under persecution, and as the sun, after the conversion of Constantine. (Calmet) --- The like will happen in the days of antichrist. (Ven. Bede) --- The religion of the patriarchs may be compared to the morning-star: that of Moses, to the moon; and of Christ, to the sun. (Menochius)
+
+@SNG.6.12
+  note:
+    Ver. 11. Aminadab. The devil, (Theodoret) or probably some renowned general. Aquila explains it "of the people's leader," (Calmet) or "munificent one." (Montanus) --- I knew not what forced me to flee with such speed, as if I had been panic-struck, (Calmet) or the spouse professes that she knew not that he had retired into the garden of nuts, or she would not have been under apprehensions of his being ill-treated by Aminadab, as Christ was by Pilate. (Menochius)
+
+@SNG.6.13
+  note:
+    Ver. 1. What? Christ commends the Jews, who shall at last embrace the faith with great fervour. (Worthington) --- Thou. Hebrew and Septuagint, "ye." They join this sentence with the preceding chapter. (Haydock) --- Companies. Hebrew, "as it were the choir (or dance) of Mahanaim," (Calmet) where Jacob saw the camps of angels, near the Jaboc. (Haydock) (Genesis xxxii.) --- These dances might be proverbial.
+
+@SNG.7.3
+  note:
+    Ver. 4. Ivory. Preachers communicate the sentiments of the Church, (Calmet) which prevails against the gates of hell. [ [[MAT.16.18]].] (Cassiodorus)
+
+@SNG.7.4
+  note:
+    Ver. 5. Carmel. Shaded with trees. (Calmet) --- Hebrew, "purple," which colour was sometimes given to the hair. (Propertius ii. 18.) --- Channels. Of the dyers. Hebrew, "to beams." (Calmet) --- Protestants, "the king is held in the galleries" to view thee. (Haydock) --- Christ was all charity, and the faithful are twice dyed, with the love of God, and of their neighbour. (Menochius)
+
+@SNG.7.6
+  note:
+    Ver. 7. Grapes. The Church triumphs over her adversaries, and feeds her children. (Calmet)
+
+@SNG.7.7
+  note:
+    Ver. 8. Up. Christ shed his blood on the cross, and enabled his Church, composed of Jews and Gentiles, who were before barren, to produce a numerous progeny. (Calmet) --- Mouth. Hebrew and Septuagint, "nose."
+
+@SNG.7.8
+  note:
+    Ver. 9. Lips. Septuagint, "sufficient for my lips and teeth." (Haydock) --- The wine in that country was very thick, when kept a long time. It here denotes charity, or the gospel truths, [[LUK.5.37]]., and [[ACT.2.13]]. Hebrew, "causing the lips of them who sleep to speak," (Calmet) as the apostles did, in transports of zeal. (Theodoret) --- Yet the reading of the Septuagint, Aquila, &c., seems preferable. (Calmet)
+
+@SNG.7.9
+  note:
+    Ver. 10. Turning. The Church is submissive to Jesus Christ, and is entirely actuated by his Spirit. (Calmet) --- She takes the words, as it were out of his mouth, (ver. 9.) and answers, worthy, &c., acknowledging that all the praise belongs to him.
+
+@SNG.7.10
+  note:
+    Ver. 11. Villages. She begs that he would come and remain with her. (Worthington) --- She accompanies him into the country, on the morning after the fifth night. There Christ affords the purest delights, (ver. 12.; Calmet) and the Church (Menochius) becomes his mother, while she instructs and feeds others. (St. Gregory, hom.) (Menochius)
+
+@SNG.7.12-13
+  note:
+    Ver. 13. Mandrakes. Hebrew dodai comes from the same root as dodi, "my breasts or loves," ver. 12. (Haydock) --- It may denote oranges, as mandrakes are not spring-fruits, [[GEN.30.14]]. (Calmet) --- Yet (Haydock) married women eagerly sought after mandrakes. Here they may signify such as are fit to gain souls to Christ. (Menochius) --- And the old. Or great abundance, [[LEV.26.10]]., and [[MAT.13.52]]. (Calmet) --- She acknowledges Christ to be the Saviour of all, under the Old and the New Testament. (Worthington) --- A doctor of the Church shews Christ in the prophets, and figures of the law, as well as manifested in the gospel. (Aponius, &c.) (Calmet)
+
+@SNG.8
+  note: #chapter-intro
+    The love of the Church to Christ: his love to her.
+
+@SNG.8.1
+  note:
+    Mother. The synagogue continues to pray for Christ's coming. (Worthington) --- Her request has been heard, and He has assumed our nature; so that we may receive from him all the marks of tenderness, and none but the carnal will shew any signs of contempt. The spouse wishes to manifest her love without restraint, and to be delivered from the shame of sterility, (Calmet) or the Church desires to see Christ in heaven, and to praise him. (Menochius)
+
+@SNG.8.2
+  note:
+    Teach me economy, on which subject Xenophon represents the newly married entertaining themselves. --- Wine. [[MRK.15.23]]., and Osee xiv. 8. Nectar was of this description, (Calmet) being composed of wine, honey, and odoriferous flowers. The best was made at Babylon. (Athen. i. 25., and ii. 2.) --- These liquors intimate all the virtues, which Christ has taught; the practice of which affords him the greatest satisfaction, [[JHN.14.23]]. They are best learnt in retirement, (Calmet) and from our great teacher, Micheas iv. 2. (Menochius)
+
+@SNG.8.4
+  note:
+    Jerusalem. Septuagint add, "by the armies and powers of the field," as [in] chap. ii. 7., and iii. 5. (Haydock) --- The spouse presently awakes after the sixth night, and goes out. (Calmet) --- Christ admonishes all not to disturb those who would serve him. (Worthington)
+
+@SNG.8.5
+  note:
+    Flowing. Thus speak the companions of the spouse; and the bridegroom, turning to her alone, reminds her of an adventure. The Jews would put this in the mouth of the spouse. (Calmet) --- Corrupted. Hebrew and Septuagint, "fell in labour, there she was delivered who bore thee." (Haydock) --- Christ redeemed Eve, who had been seduced to eat the forbidden fruit, and by his sacred blood on the cross, awoke and healed our fallen nature. (Calmet) --- The court of heaven admires the Church of the Gentiles, and every pious soul ascending from this world, particularly the blessed Virgin [Mary]. The synagogue was corrupt, when she called for the death of the Son of God, and said, His blood be upon us, &c. [ [[MAT.27.25]].] We have no king but Caesar. [ [[JHN.19.15]].] (Worthington) --- Grace must go before, that our free-will may also walk forward. (Menochius)
+  note:
+    Ver. 6. Arm. Working by charity, [[GAL.5.6]]. (Haydock) --- Women in the east imprint what they like most on their bosom and arms, or carry bracelets and gems on those parts, with similar inscriptions, Osee ii. 2., and Isaias iii. 20. (St. Clement, Paed. ii. 11.) --- Christ must live in us. (Calmet) --- Tota ejus species exprimatur in nobis. (St. Ambrose, Isaac viii.) --- Jealousy. That is, zealous and burning love. (Challoner) --- Hell. Or the grave, which subdues all. Love is a violent passion. (Calmet) --- Nullus liber erit, si quis amare velit. (Prop. ii.) --- Christ gave his life to redeem mankind, and the martyrs have joyfully endured torments and death, to evince their love. (Calmet) --- Flames. Hebrew, "a flame of God," or most vehement. (Haydock)
+
+@SNG.8.6
+  note:
+    Ver. 7. Drown it. As other fires may be extinguished. He who sinks under persecution, has not real charity. Temptation does not weaken a person, but shews what he is, [[SIR.34.9]]. (Calmet) --- He shall. Worldlings will ridicule his parting with temporal delights, for those which do not appear: but the true lover will make no account of the former. (Calmet)
+
+@SNG.8.7
+  note:
+    Ver. 8. Our sister. Christ styles the Church his own and the synagogue's sister, promising her many benefits. (Worthington) --- The relations of the spouse wish to have her married, though she seemed young, Ezechiel xvi. 7. --- Spoken to, concerning marriage, or its consummation, [[GEN.34.6]]., and Daniel xiii. 57. (Calmet) --- The synagogue had but few to give her proper instructions. (Menochius) --- But Christ would provide for her, if she were not wanting to herself. (Haydock)
+
+@SNG.8.8
+  note:
+    Ver. 9. Cedar. Procuring for her a rich and steady husband to protect her. These are the words of the bridegroom. The Christian Church seemed weak at first. But her pastors and martyrs caused her to triumph over all the powers of hell. (Calmet) --- Those who correspond with the first grace, are furnished with others. (Menochius)
+
+@SNG.8.10
+  note:
+    Ver. 11. The. The bridegroom, in the character of a countryman, asserts that he would not give his vineyard or spouse (Calmet) for all the king's riches.
+
+@SNG.8.11
+  note:
+    Ver. 12. Before me. I am satisfied with my spouse. --- The peaceable. Hebrew and Septuagint, "Solomon." (Haydock) --- Retain them, and also pay the keepers their wages. I envy not all the treasures of the world; nor would put them in competition with my vineyard, or spouse. The synagogue of Moses and Solomon degenerated, while the Church of Christ has continued faithful, and has always some good workmen. (St. Gregory; Ven. Bede, &c.) (Calmet)
+
+@SNG.8.12
+  note:
+    Ver. 13. Hearken. The seventh morning is come, and I must depart to the mountains, chap. ii. 17., and iv. 6. Christ, before his ascension, exhorts his Church to present her petitions. He is always ready to hear her, and to grant her aid, in every emergency. See St. Ambrose, de Virg. xvi. 99. --- The virtuous pray that her requests may be granted, (Haydock) and are eager to know what they are. (Menochius)
+
+@SNG.8.13-14
+  note:
+    Ver. 14. Flee. The Church consents that her beloved should ascend to heaven, as he still remains with her. (Ven. Bede; St. Bernard, ser. ix.) Qui habitat. (Calmet) --- The whole Church militant requests that he would ascend thither, for the good of all his servants, begging for an abundant supply of grace, that we may ascend the high mountains of perfect charity, and zeal for God's honour; and that he would make our souls such hills and gardens, adorned with all the flowers and fruits of virtue, in which he may vouchsafe to dwell. Amen. (Worthington) --- Flee to heaven, and draw me with thee, chap. i. 4. (Menochius)

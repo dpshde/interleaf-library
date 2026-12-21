@@ -1,0 +1,800 @@
+# Source: Haydock's Catholic Bible Commentary (1859) (Ecclesiastes)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain (via andcross-studio/open-library CC0-1.0) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Haydock's Catholic Bible Commentary (1859) — Ecclesiastes"
+v11n eng
+by source:george-leo-haydock
+
+@ECC
+  note: #introduction
+    This Book is called Ecclesiastes, or the preacher, (in Hebrew, Coheleth) because in it Solomon, as an excellent preacher, setteth forth the vanity of the things of this world, to withdraw the hearts and affections of men from such empty toys. (Challoner) --- Coheleth is a feminine noun, to indicate the elegance of the discourse. It is very difficult to discriminate the objections of free-thinkers from the real sentiments of the author. It is most generally supposed that Solomon wrote this after his repentance; but this is very uncertain. St. Jerome (in chap. xii. 12.) informs us that the collectors of the sacred books had some scruple about admitting this; and Luther speaks of it with great disrespect: (Coll. conviv.) but the Church has always maintained its authority. See Conc. v. Act. 4. Philast. 132. (Calmet) --- It refutes the false notions of worldlings, concerning felicity; and shews that it consists in the service of God and fruition. (Worthington)
+
+@ECC.1
+  note: #chapter-intro
+    The vanity of all temporal things.
+
+@ECC.1.1
+  note:
+    Jerusalem. This clearly designates Solomon. See ver. 12., and chap. xii. 8.
+
+@ECC.1.2
+  note:
+    Vanities. Most vain and despicable, (Calmet) and frustrating the expectations of men. (Menochius) --- St. Augustine reads vanitantium, and infers that this vanity of sublunary things is an effect of man's sin. Yet he afterwards discovered that he had read incorrectly. (Retractions i. 7.)
+
+@ECC.1.3
+  note:
+    Labour. People fight for a mere point; for such is the earth compared with the universe. (Seneca, q. Nat.) Hoc est punctum, &c., [[MAT.16.26]].
+
+@ECC.1.4
+  note:
+    Ever. Its substance remains, though the form be changed. (Calmet) --- At the end of time, it will be purified to continue for ever. (Worthington)
+
+@ECC.1.5
+  note:
+    Place daily. Its annual motion is then mentioned. (Calmet)
+
+@ECC.1.6
+  note:
+    Spirit. The sun, (St. Jerome) which is like the soul of the world, and which some have falsely asserted to be animated; or rather (Calmet) the wind is meant, as one rises in different parts of the world when another falls. (Pliny, [Natural History?] ii. 27.) (Menochius)
+
+@ECC.1.7
+  note:
+    Again. The sea furnishes vapours, &c. Homer (Iliad Ph.) expresses himself in the same manner.
+
+@ECC.1.8
+  note:
+    Hearing. In all sciences there are many difficulties. If a man had arrived at perfect knowledge, his researches would cease.
+
+@ECC.1.10
+  note:
+    New. Such vicissitudes have occurred before, though we must not infer that the world is eternal; or that there have been many others before this, as Origen would suppose. (Prin. iii. 5., &c.) (Calmet) --- Men's souls, which are created daily, are nevertheless of the same sort as Adam's was; and creatures proceed from others of the same species, which have been from the beginning. (St. Thomas Aquinas p. 1. q. 73.) (Worthington) --- Natural and moral things continue much the same. (Menochius)
+
+@ECC.1.11
+  note:
+    Things. Otherwise we should read of similar events to those which we behold. The same cause naturally produces the same effect.
+
+@ECC.1.12
+  note:
+    Israel. This was the case with none of Solomon's descendants. (Calmet)
+
+@ECC.1.14
+  note:
+    Vexation. Hebrew also, "food of wind;" (Symmachus) or "choice of the spirit." (Septuagint) People are eager to become learned, and yet find no satisfaction. (Haydock) --- All natural things are insufficient to procure felicity. (Worthington) O Curas hominum! O quantum est in rebus inane! (Persius.)
+
+@ECC.1.15
+  note:
+    Perverse. Habitual and obstinate sinners. (Calmet) --- Fools, who follow the broad road. (Haydock) --- Hebrew and Septuagint, "the defect cannot be numbered." We know not to what a height the soul of man might have risen, if he had continued faithful.
+
+@ECC.1.16
+  note:
+    Learned. Solomon was blessed both with a natural genius, which he improved by study, and also he had the gift of supernatural wisdom. Yet he declares that all is vanity and pain.
+
+@ECC.1.17
+  note:
+    Errors. Septuagint, "parables and science." But to discern the mistakes of men is a part of wisdom, (Calmet) and Grabe substitutes "wanderings," instead of "parables," after Theodotion, as Hebrew ealluth (Haydock) means "errors," (Calmet) or "follies." (Montanus)
+
+@ECC.1.18
+  note:
+    Labour. He is bound to do more for heaven, as he is convinced of his own defects, and of the strict judgments of God. Wisdom is not true happiness, but the means to obtain it. (Worthington) --- The more a person knows, the more he is convinced of his own ignorance, (Calmet) and filled with grief, that wisdom should be so much concealed. (St. Jerome) --- Those who are learned, feel indignant that their disciples should be so dull. (Menochius)
+
+@ECC.2
+  note: #chapter-intro
+    The vanity of pleasures, riches, and worldly labours.
+
+@ECC.2.1
+  note:
+    Delights. He speaks in the name of libertines, (St. Gregory, Dial. iv. 4.) or after his conversion. (Calmet) --- The worldling might object that since wisdom affords not content, it is best to try pleasure. But this meets not with the approbation of the wise, as all terrestrial joy is short, and can yield no more than a passing consolation. (Worthington)
+
+@ECC.2.2
+  note:
+    Why. Hebrew, "What doth that?" Septuagint, "Why dost thou so?" Immoderate laughter is a sign of folly, [[SIR.21.23]]. (Calmet) --- "Even spiritual joy is a temptation." (St. Jerome)
+
+@ECC.2.3
+  note:
+    Wine, and to lead a temperate life. (Calmet) --- Protestants, "to give myself unto wine, (yet acquainting mine heart with wisdom) and to lay hold on folly," &c. (Haydock) --- I wished to indulge myself in pleasure, yet so as not to lose the reputation of wisdom, chap. v. 9. (Haydock)
+
+@ECC.2.4
+  note:
+    Works; palaces, towns, and particularly the temple. Many, like Solomon, will refrain from wine, and still yield to other excesses.
+
+@ECC.2.5
+  note:
+    Orchards. Hebrew, "paradises," in which fruit-trees were planted. (Calmet)
+
+@ECC.2.7
+  note:
+    Family of slaves, "born in my house," (Protestants) distinct from those whom I got for money. (Haydock) --- There were generally procured from foreign nations, as the Hebrews obtained their liberty on the sabbatic year. --- Sheep. David had the like; but Solomon had also horses, 3 Kings x. 21.
+
+@ECC.2.8
+  note:
+    Silver, which became, in consequence, of little value. --- Singing. At the court of Persia, people sung all night, and during the feasts. (Athen. xii., and 14.) --- Cups and vessels; (Aquila and Symmachus) or, "men and women to," &c., (Septuagint) or "a field and fields;" (Calmet) or, Protestants, "as musical instruments, and that of all sorts." Hebrew shidda beshiddoth. (Haydock)
+
+@ECC.2.9
+  note:
+    Wisdom, not that which was supernatural, and could not be found amid such delights, ver. 3., and [[JAS.3.17]]. I knew that all this was vanity. (Calmet) Video meliora proboque, Deteriora sequor. (Ovid) (Haydock)
+
+@ECC.2.10
+  note:
+    Labour. Hebrew, "and this was my portion of all my labour." I perceived that I could not thus obtain content. (Calmet) --- "Thou (O God) hast made us for thyself, and our hearts are restless till they repose in thee." (St. Augustine, Confessions i. 1.) (Menochius) --- Aurelius makes the same confession as Solomon, respecting the insatiable nature of his own heart, and the emptiness of pleasure, &c.
+
+@ECC.2.12
+  note:
+    What. Hebrew, "For what man shall come after the king?" Septuagint, "after counsel?" Many other versions may be given of this obscure text. Solomon stopt at human wisdom, without consulting the divine; or he asks who shall have greater facility to acquire knowledge than himself, or equal his works? (Calmet) --- Man's wisdom compared with God's is contemptible; though it be preferable to folly. (Menochius)
+
+@ECC.2.14
+  note:
+    Darkness and ignorance. He knows not whither he is going, [[PRO.4.19]]., and xvii. 24. Wisdom is to be preferred before wealth, &c. (Calmet) --- Consideration directs a person to do good. --- Alike. Thus worldlings speak, who reflect not on the life to come. (Worthington) --- In many respects all resemble one another, though their sentence be very different. (Menochius)
+
+@ECC.2.15
+  note:
+    Vanity. This inference was false, (ver. 16.) or my labouring for wisdom was to no purpose. (Calmet) --- Septuagint, "I then spoke more in my heart, (for the fool speaks out of his abundance) since this also is vanity." (Haydock)
+
+@ECC.2.16
+  note:
+    Unlearned. He answers, (Jansenius) or rather continues the objections. (Geier) (Calmet)
+
+@ECC.2.17
+  note:
+    Life. Hebrew, "I hated life," as all is attended with anxiety, [[ROM.7.24]].
+
+@ECC.2.19
+  note:
+    Solicitous. We naturally desire to have our plans perfected. Solomon had, perhaps, a presentiment of Roboam's misconduct, Ecclesiasticus xlvii. 27.
+
+@ECC.2.20
+  note:
+    Off, in a sort of despair; suggested by worldly wisdom. Religion alone can impart steady principles. (Calmet) --- Protestants, "I went about, to cause my heart to despair of all the labour which I took under the sun;" in the transactions of the world. (Haydock)
+
+@ECC.2.21
+  note:
+    Wisdom. The writings of the wise are often perverted by perverse heretics. (St. Jerome) --- Idle heirs dissipate the possessions, which had been accumulated with such industry. (Calmet) --- Riches tend to encourage the profligacy of the heir. (Menochius)
+
+@ECC.2.24
+  note:
+    Drink, using with moderation the things which we have acquired, rather than to be solicitous for more, (Worthington) --- which may fall into the hands of an idle heir, who is appointed by God, ver. 26. This may also be the plea of libertines, (Calmet) who would use freely what he has given. (St. Augustine, contra Jul. iv. 3.)
+
+@ECC.2.26
+  note:
+    Pleased God, though he may not be his relation, [[PRO.26.16]]., and [[JOB.13.22]]. (Calmet)
+
+@ECC.3
+  note: #chapter-intro
+    All human things are liable to perpetual changes. We are to rest on God's providence, and cast away fruitless cares.
+
+@ECC.3.1
+  note:
+    Heaven, in this world, where alone things change. (St. Jerome) --- Nothing is here perpetual, but to be used in a proper manner. (Worthington) --- The heart must not be attached to any thing created. (Calmet) --- Pleasure had been condemned and approved, chap. 2. He shews that all must have its time. (Menochius)
+
+@ECC.3.5
+  note:
+    Stones, with a sling, or to render a field useless, 4 Kings iii. 25., and Isaias v. 2. --- Embraces. Continence was sometimes prescribed to married people, [[LEV.20.18]]., and 1 Corinthians vii. (St. Jerome) (St. Augustine, Enchiridion 78.) (Calmet) --- Hatred often succeeds love, ver. 8., and [[2KI.13.14]]. (Haydock)
+
+@ECC.3.9
+  note:
+    Labour? What advantage does he derive from any of these things? (Chap. i. 3.) (Calmet)
+
+@ECC.3.11
+  note:
+    Consideration. Literally, "dispute." Hebrew and Septuagint, "heart." (Haydock) --- Pagnin, "He has implanted the desire of immortality in their hearts." --- End. If we could discover the properties of each thing, we should be in raptures; (Calmet) but as we cannot, this increases our vexation. (Menochius)
+
+@ECC.3.12
+  note:
+    Well; virtuously: or, perhaps, as literally, to enjoy himself, ver. 13. (Calmet) --- Thus thinks the man of pleasure, Isaias xxii. 31. (St. Jerome)
+
+@ECC.3.13
+  note:
+    God. He gives peace and plenty; and still more, the grace to use these things, so as to obtain heaven. (Calmet)
+
+@ECC.3.14
+  note:
+    Feared. The order of the seasons, &c., teaches men to adore Providence. (St. Jerome) --- He has arranged every thing, how mutable soever. (St. Augustine, Confessions i. 6.)
+
+@ECC.3.15
+  note:
+    Past. He causes plants to spring forth afresh. Hebrew, Septuagint, &c., "But will God seek after the oppressed?" Here commences another objection. (Calmet)
+
+@ECC.3.17
+  note:
+    And then. Protestants, "for there is a time there (ver. 1.) for every purpose, and for every work." At the day of judgment all will receive their due. (Haydock)
+
+@ECC.3.18
+  note:
+    Beasts. Another doubt; or suggestion of infidels. (St. Gregory, Dial. iv. 4.)
+
+@ECC.3.19
+  note:
+    Man hath nothing more, &c., viz., as to the life of the body. (Challoner)
+
+@ECC.3.21
+  note:
+    Who knoweth, &c., viz., experimentally; since no one in this life can see a spirit. But as to the spirit of the beasts, which is merely animal, and becomes extinct by the death of the beast, who can tell the manner it acts so as to give life and motion, and by death to descend downward, that is, to be no more? (Challoner) --- Few are able to prove that the soul of man is immortal rather than that of beasts, since the bodies of both are subject to the like inconveniences. The objection is answered [in] chap. xii. 7. (Calmet) --- The difficulty of answering is intimated by "Who?" &c., [[PSA.14.1]]. (Menochius)
+
+@ECC.3.22
+  note:
+    After him. He knows not who shall be his heir, or how soon he may die. None returns from the other world to inform him of what is there transacted. Thus the libertine encourages himself. (Calmet)
+
+@ECC.4
+  note: #chapter-intro
+    Other instances of human miseries.
+
+@ECC.4.1
+  note:
+    Any. God suffereth the innocent to be oppressed for a time, that they may merit a greater reward, Psalm lxxii.
+
+@ECC.4.3
+  note:
+    Born. It is better to have no existence than to be in eternal misery, [[MAT.26.24]]. But the affliction of the just procureth glory for them. (Worthington) --- The pagan sages observed, that it was "best for mortals not to be born; and if they were, to die very soon." (Chalcid. and Theognis.) --- But they considered only temporal inconveniences. Religion has in view the danger of sin, and the desire of eternal happiness, [[ROM.7.24]].
+
+@ECC.4.4
+  note:
+    Industries, or Hebrew, "righteous actions." If one be poor, he is in distress; if rich, he is exposed to envy; so that all is vanity. (Calmet)
+
+@ECC.4.5
+  note:
+    Flesh, which he will not labour to sustain; (Haydock) or he repines at his own past misconduct, and at the affluence of others.
+
+@ECC.4.6
+  note:
+    Mind. These are the words of the slothful, (Calmet) or of truth. (Haydock) ([[PRO.17.1]].) --- The indolent will not observe moderation in the application of this sentence. (Menochius)
+
+@ECC.4.8
+  note:
+    Things? He acts as if he were to live for ever, or feared to be starved.
+
+@ECC.4.9
+  note:
+    Therefore is not in Hebrew, &c. The miser had better have some society. It is advantageous; though to refrain from its comforts, out of piety, is not blamed. The solitary must be "an angel or a devil." (Calmet) --- Society. Besides the advantages of friendship, this implies that a person must have Jesus Christ with him, that he may rise from sin and death by his assistance. (St. Jerome) (Worthington)
+
+@ECC.4.10
+  note:
+    Fall into sickness, poverty, or sin. The saints have withdrawn people from the dangers of the world into monasteries, where they may fight together against the devil.
+
+@ECC.4.12
+  note:
+    Cord. True charity increaseth in strength as it does in number, (St. Jerome; Worthington) though friendship may not admit of more than two persons. (Haydock) --- Some explain this triple cord of the blessed Trinity, or of the three monastic vows [poverty, chastity, and obedience], the theological virtues [faith, hope, and charity], or the parts of penance, &c.
+
+@ECC.4.13
+  note:
+    Foolish. Great wisdom and prudence is required of kings; who, like others, are exposed to many vicissitudes.
+
+@ECC.4.14
+  note:
+    Prison. The exaltation of Joseph, Mardochai, and Daniel, was remarkable. (Calmet) --- Si fortuna volet, fies de Rhetore Consul. (Juvenal, Sat. vii.)
+
+@ECC.4.15
+  note:
+    Second heir. (Menochius) --- "They adore the rising (Papinius) more than the setting sun;["] (Plut.[Plutarch?] Pomp.) and a person is no sooner on the throne than his successor begins to be courted: (ver. 16.) so inconstant are mortals! (Calmet)
+
+@ECC.4.16
+  note:
+    In him. Many are perfectly unacquainted with the king, who finds so many admirers about his person, and even of these the greatest part begin to be presently disgusted, and wish for another change.
+
+@ECC.5
+  note: #chapter-intro
+    Caution in words. Vows are to be paid. Riches are often pernicious: the moderate use of them is the gift of God.
+
+@ECC.5.1
+  note:
+    Ver. 17. Keep. Here many begin the fifth chap., as Solomon alters his style, and gives many important instructions. (Calmet) --- For. Hebrew, "rather than that fools should offer sacrifice, since they know not that they are doing wrong." (Montanus) --- Do not imitate hypocrites, (Haydock) who have the appearance of sanctity, while they despise God's orders, Jeremias vii. 2. (Calmet)
+
+@ECC.5.2
+  note:
+    Ver. 1. Few. As none can arrive at the perfect knowledge of God, they should be reserved in speaking of Him. (Worthington) --- De Deo etiam vera loqui periculosum. (Cicero, de Nat.) --- In prayer, (Calmet) we must not pretend to give him any information, like the heathens, [[MAT.6.7]]. (Haydock)
+
+@ECC.5.3
+  note:
+    Ver. 2. Folly. Under anxiety a person is naturally disturbed with dreams, in which some true ideas may present themselves; in like manner, as a great talker will say some things respecting God, which may not be reprehensible, though the greatest part of his discourse will be nothing to the purpose. This is another abuse. All must speak of God and religion, though few are able to do it, with propriety! (Calmet)
+
+@ECC.5.4
+  note:
+    Ver. 3. Pay it. Deuteronomy xxiii. Vows must be fulfilled. (Worthington) --- God requires that we should keep the commandments; ([[LUK.10.28]].) and if we engage ourselves to perform some work of supererogation, he expects that we should be faithful. To vow is of counsel; but to comply with it is of precept. An abuse too common among the Jews is here condemned. (Calmet)
+
+@ECC.5.6
+  note:
+    Ver. 5. Sin by making a vow, above thy strength, (Chaldean; Pineda) or by speaking what may excite the passions. (Thaumat.; Bossuet) --- Angel guardian assigned to each one, (Worthington) or the priest, who took cognizance of vows. (Calmet) --- Providence, or "foresight" in me to avoid the evil. Hebrew and Septuagint, "it is an error," (Haydock) or sin of ignorance, for which certain victims were specified, [[LEV.5.4]]. The neglect of vows could not be thus expiated. (Calmet) --- Use no allurements to lust. (Menochius)
+
+@ECC.5.7
+  note:
+    Ver. 6. Number. Those who observe dreams, are filled with apprehension. The Jews were very subject to this superstition. (Calmet) --- As dreams are vain, so are many words or excuses to evade a vow. (Junius; Grotius) --- Such pretences must not be made. (St. Jerome) (Menochius)
+
+@ECC.5.8
+  note:
+    Ver. 7. These. God will bring the wicked to judgment, (Calmet) and shew for what design he left them in power. (Haydock)
+
+@ECC.5.9
+  note:
+    Ver. 8. Him. An appeal may be made to the king or to God. Reges in ipsos imperium est Jovis. (Horace, iii. ode 1.) --- Hebrew, "the king serves, (Montanus) or is served by the field." (Protestants) (Haydock) --- All have a mutual dependence on each other, and thus the vanity of men and the order of Providence appear. (Calmet)
+
+@ECC.5.10
+  note:
+    Ver. 9. Money. Avarice is like a dropsy, (Calmet) or poison, infecting all the person. (Sallust.) --- The miser is the slave, and not the possessor, of his riches, (St. Chrysostom) like Tantalus, who could not drink, though in the midst of waters. (Horace, i. Sat. 1.) --- Nescis quo valeat nummus, quem praebeat usum.
+
+@ECC.5.11
+  note:
+    Ver. 10. Them. He shews the vanity of the great.
+
+@ECC.5.12
+  note:
+    Ver. 11. Sleep. Is not the health and content of the poor to be preferred?
+
+@ECC.5.13
+  note:
+    Ver. 12. Owner. When they are taken away, they bring greater sorrow, (Calmet) and even when present, they fill the mind with anxiety. (Haydock)
+
+@ECC.5.14
+  note:
+    Ver. 13. Affliction. Hebrew, "by an evil affair," or accident. (Calmet) --- Who. Hebrew, "and there is nothing in his hand." (Haydock) --- As temporal riches prove detrimental to their owners, so do false philosophy and heresy to those who follow them. (St. Jerome) (Worthington)
+
+@ECC.5.15
+  note:
+    Ver. 14. Labour. All must die in this manner. But it is most afflicting that he was formerly rich, and must leave his son indigent. (Calmet)
+
+@ECC.5.17
+  note:
+    Ver. 16. Sorrow. The person whose riches have been taken away, had made a bad use of them, (Calmet) living like a miser. It would be more rational to indulge in the pleasures which they afford, though this is also vain, chap. iii. 14.
+
+@ECC.5.20
+  note:
+    Ver. 19. Delight, while he observes due moderation. His life passes away sweetly. (Calmet)
+
+@ECC.6
+  note: #chapter-intro
+    Prescriptions against worldly vanities: mortification, patience, and seeking wisdom.
+  note: #chapter-intro
+    The misery of the covetous man.
+
+@ECC.6.2
+  note:
+    Thereof. "Di tibi divitias dederunt artemque fruendi." (Horace, i. Ep. 4.) --- The proper use of riches is rare. (Calmet) --- Misery. Riches do not make people happy. (Worthington)
+
+@ECC.6.3
+  note:
+    Than he, since the latter has injured no one, nor experienced any evil in the world, (Calmet) by his own fault; (Menochius) whereas the miser has both hurt himself and others, and has neglected to make himself friends of the mammon of iniquity.
+
+@ECC.6.4
+  note:
+    He. The infant, though some explain it of the miser. (Calmet)
+
+@ECC.6.7
+  note:
+    Mouth. We are always providing food. (St. Jerome) --- The rich are wholly bent on pleasure; or the poor cannot get a sufficiency.
+
+@ECC.6.8
+  note:
+    Life. The wise poor shall be blessed. Hebrew, "the poor knowing how to walk before the living," (Haydock) in society (Calmet) among the saints. (Haydock)
+
+@ECC.6.9
+  note:
+    Know. Enjoyment has the advantage over hope. Hebrew, "better is the sight of the eyes than the going of the soul," which denotes her desires. (Calmet) --- Presumption. Hebrew, "vexation." (Haydock)
+
+@ECC.6.10
+  note:
+    He, &c. This is plainly spoken of Christ, whose name was given before he was born; (St. Jerome; Worthington) or men resemble each other in all ages, (chap. i. 9.; Calmet) being proud, fragile, &c.
+
+@ECC.6.11
+  note:
+    Disputing. Are we better acquainted with nature than former ages? This is another subject of confusion. (Calmet)
+
+@ECC.6.12
+  note:
+    Ver. 1. Above him. We are intent on things which regard us not, while we neglect the important concerns of heaven. Hebrew may be joined with the preceding. (Calmet) --- Protestants, (11.) "seeing there are many things which increase vanity, what is man the better? (12.) for who knoweth?" &c. (Haydock) --- Some strive to obtain riches or honours, which will prove fatal to them. (Calmet) --- None can perfectly know the nature of things either present or future. (Worthington)
+
+@ECC.7.1
+  note:
+    Ver. 2. Name. "It is necessary for the sake of others," (St. Augustine, de B. Vid. xxii.) particularly for those who have to direct souls. (St. Gregory in Ezechial) (Calmet) --- In this second part is shewn that felicity is procured by a good life. (Worthington) --- Death. Speaking of the just, for death is the beginning of sorrows to the wicked. (Calmet) --- Some nations mourned on the birth-day of their children. (Val. Max. ii. 6.; Eurip[Euripides?] in Ctes.)
+
+@ECC.7.2
+  note:
+    Ver. 3. Come. While at birth-day feasts ([[GEN.40.20]]., and [[MAT.14.6]].) people give themselves up to joy, and cherish the idea of living long. (Calmet)
+
+@ECC.7.3
+  note:
+    Ver. 4. Anger. That is, correction, or just wrath and zeal against evil, (Challoner) is preferable to a misguided complaisance, [[PRO.27.6]]. (Calmet) --- Anger, when rightly used, helps us to correct our faults. (Worthington)
+
+@ECC.7.4
+  note:
+    Ver. 5. Mourning. They submit willingly to correction, (St. Jerome) or think seriously on the dangers of sin and God's judgments.
+
+@ECC.7.5
+  note:
+    Ver. 6. Wise man. Much prudence is requisite to correct with fruit, and to persuade the sinner that he is under a mistake. (Calmet)
+
+@ECC.7.6
+  note:
+    Ver. 7. Laughter. It is loud and soon over, [[SIR.21.23]]., and Luke xxvi. 5. (Calmet)
+
+@ECC.7.7
+  note:
+    Ver. 8. Oppression. Literally, "calumny." The most perfect can hardly bear it. Hebrew, "oppression (or calumny of others. Calmet) will make the wise insane, and a present will ruin the heart." (Montanus) --- Avarice blinds us. (Haydock) --- [[DEU.16.19]]., "a corrupt judge examines ill the truth."
+
+@ECC.7.8
+  note:
+    Ver. 9. Speech. Hebrew, "thing." The best projects often are seen to fail. --- Beginning, as the auditor is on longer kept in suspense. --- Presumptuous. Rashness must not be confounded with courage. (Calmet) --- Hasty and immoderate anger is hurtful. (Worthington)
+
+@ECC.7.9
+  note:
+    Ver. 10. Bosom, as in its proper place. The wise may feel its impressions, but he immediately makes resistance.
+
+@ECC.7.10
+  note:
+    Ver. 11. Foolish. Men endeavour to excuse themselves by the manners of the age. But there have always been both good and evil, chap. i. 10. (Calmet) --- Corruption was prevalent in former times as well as now. (Menochius)
+
+@ECC.7.11
+  note:
+    Ver. 12. With. Hebrew also, "above, or much as riches." (Calmet) --- These are impediments in the hands of the reprobate, while they promote virtue in the good." (St. Ambrose, Luke viii. n. 85.) --- The man who has only wisdom, cannot do as much good as those who are also rich. (Calmet) --- The moderate use of riches helps the servants of God, while they do not set their hearts upon them. (Worthington) --- The sun, to men on earth.
+
+@ECC.7.12
+  note:
+    Ver. 13. Them. Money may procure necessaries for the body; (Haydock) but wisdom gives a long and happy life, [[PRO.4.10]]., and [[BAR.3.28]]. (Calmet)
+
+@ECC.7.13
+  note:
+    Ver. 14. Despised. God never neglects first. (Council of Trent, Session vi. 11.) --- He detests sin, and at last abandons the obstinate, though he never fails to offer sufficient graces. A person who is of an unhealthy constitution, or involved in sin, cannot be cured by man alone. Yet we must not cease to preach, &c., while we expect all from God, who gives the increase, [[1CO.3.7]].
+
+@ECC.7.14
+  note:
+    Ver. 15. Complaint. Prosperity and adversity succeed each other, that we may be neither elated nor dejected too much. (St. Bernard, ep. xxxvi.) --- If we enjoy the advantages of nature, we must be thankful; if we feel pain, we must cheerfully submit to God's will. (Haydock)
+
+@ECC.7.15
+  note:
+    Ver. 16. Vanity, during this miserable life. --- Wickedness. This seemed more incongruous under the old law, when long life was promised to the just, (Calmet; [[PSA.72.3]]., and [[EXO.20.12]].) though it chiefly regarded heaven. (Haydock)
+
+@ECC.7.16
+  note:
+    Ver. 17. Over just, viz., By an excessive rigour in censuring the ways of God in bearing with the wicked. (Challoner) --- Give not way to scruples, (St. Bernard) nor to self-conceit. (Alcuin.) --- Become. Hebrew, "perish," being oppressed with majesty. (Lorin.) (Tirinus) (Calmet)
+
+@ECC.7.17
+  note:
+    Ver. 18. Overmuch. No sin can be tolerated. (Calmet) --- But as all offend in many things, (ver. 21.; Haydock) they are encouraged to rise again with diligence and sorrow.
+
+@ECC.7.18
+  note:
+    Ver. 19. From him. Who is otherwise withdrawn, &c. Hebrew, "take hold of this, and not neglect that: for he who feareth God, will walk with all them." He will avoid all extremes both of virtue and vice. (Calmet) --- Protestants and Montanus, "he shall come forth of them all," and advance towards heaven. (Haydock)
+
+@ECC.7.19
+  note:
+    Ver. 20. City. It has the advantage over more strength, chap. ix. 16.
+
+@ECC.7.20
+  note:
+    Ver. 21. Not. [[1JN.1.8]]. Crates said it was "impossible to find one who falls not." (Laert. vi.) (Haydock) --- We must not flatter ourselves with impeccability, ver. 18. (Calmet) --- See Seneca. Clem. i. 6. Peccavimus omnes, &c., and de Ira. i. 28. (Menochius)
+
+@ECC.7.22
+  note:
+    Ver. 23. Thy. We must be satisfied with a good conscience, as we cannot control the thoughts and words of all. (St. Ambrose, Of. i. 1.)
+
+@ECC.7.23
+  note:
+    Ver. 24. Me. This is a proof of having made great progress in wisdom, since the half-learned are the most presumptuous. (Calmet)
+
+@ECC.7.24
+  note:
+    Ver. 25. Much. Protestants, "that which is far off, and exceeding deep, who can find it out?" (Haydock)
+
+@ECC.7.25
+  note:
+    Ver. 26. Reason. Of all things. In this natural wisdom consists. Septuagint, "and number." He examined the pretensions of philosophy, which attempted thus to predict future events; but found that it was all deceit, like a harlot. (Olympiod.) --- He explored the qualities of different things, as an arithmetician counts numbers. (Menochius)
+
+@ECC.7.26
+  note:
+    Ver. 27. Her. He speaks by experience, (St. Jerome) as none perhaps ever fell more terribly victims of impure love. (Calmet) --- Though a plurality of wives was then permitted, Solomon did wrong in marrying strangers; and in suffering himself to be deluded by them, so as to erect temples to their respective idols. (Haydock) --- All the attractions of women are replete with danger, and can only be overcome by God's grace, and by flight, [[1CO.4.8]]., and [[PRO.7.22]]., and xxii. 14. (Calmet)
+
+@ECC.7.28
+  note:
+    Ver. 29. Man. The superior part of the soul rarely thinks of good; but the sensual part always inclines to evil. (Worthington) --- Solomon found danger from all women, (St. Jerome) and there is none who may not prove fatal to those who are off their guard. (Calmet) --- Yet some are doubtless innocent, like the blessed Virgin [Mary]. (Haydock)
+
+@ECC.7.29
+  note:
+    Ver. 30. Right. He fell by his own free-will. (St. Augustine, City of God xiv. 11.) (Worthington) --- The great corruption of the world is not, therefore, to be attributed to God, [[EPH.4.23]]. Our first parents were led by curiosity to examine whether the fruit was good, &c., (St. Cyril, Cat. ii.; Chaldean; Bossuet) or mankind, in general, make useless enquiries. --- And he. Hebrew and Septuagint, "they," &c. (Calmet) --- Of the word. That is, of this obscure and difficult matter (Challoner) if this sentence have any connection with the preceding. It is placed at the head of the next chapter in Hebrew. (Calmet)
+
+@ECC.8
+  note: #chapter-intro
+    True wisdom is to observe God's commandments. The ways of God are unsearchable.
+
+@ECC.8.1
+  note:
+    Most. Septuagint, "he whose face is impudent, shall be hated." The truly wise and virtuous man is always polite and affable. (Calmet) --- As we may form a probable conjecture of a person's disposition from his countenance, so we may judge of men's virtue by their actions. They are right and meritorious when the intention is good, (Worthington) and the works themselves blameless.
+
+@ECC.8.2
+  note:
+    I. Protestants add, counsel thee, to keep, &c. "Obey the king and God." (Haydock) ([[1PE.2.17]].) --- Solomon proposes his own example, or speaks in the name of the just. --- God. The law of Moses, confirmed with an oath, or the engagement to be faithful to the king, [[2KI.6.3]]., and 1 Paralipomenon xxix. 24.
+
+@ECC.8.3
+  note:
+    Face. This courtiers observe, while many Christians neglect God. --- Work. Defend not what has been said or done amiss.
+
+@ECC.8.4
+  note:
+    So? The eastern kings rule with absolute sway, [[PRO.16.14]].
+
+@ECC.8.5
+  note:
+    Answer. Hebrew, "judgment." He knows when to reprove even kings with effect; like Nathan, Elias, or St. Ambrose, [[2KI.12.1]]., and 3 Kings xviii. 17.
+
+@ECC.8.6
+  note:
+    Man. Solomon often reminds him of his misery. Septuagint and Theodotion, "man is possessed of much knowledge," as they read dahth for rahth. (Calmet)
+
+@ECC.8.7
+  note:
+    Past. Protestants and Septuagint, "that shall be." (Haydock)
+
+@ECC.8.8
+  note:
+    Spirit from leaving the body, or the wind from blowing. There is no quarter given by death; so the wicked cannot escape vengeance.
+
+@ECC.8.9
+  note:
+    Hurt. Those who are despised in elevated situations, might have been happy in obscurity.
+
+@ECC.8.10
+  note:
+    Works. In life and death hypocrites are mixed with the unjust; and this excites indignation.
+
+@ECC.8.11
+  note:
+    Fear. Thus they abuse the patience of God, and grow worse, because he is good. His time will come, Apocalypse xvi. 15., [[SIR.5.4]]., and [[2PE.3.10]].
+
+@ECC.8.12
+  note:
+    Face. If God shew such clemency to the wicked, will he disregard his servants? Greek interpreters have read in a different meaning. (Calmet) --- Septuagint, "the sinner has done evil from that time, and for a long while," (Tirinus) &c. See St. Jerome. (Haydock)
+
+@ECC.8.13
+  note:
+    Let. Or, Hebrew, "it shall not," &c. (Protestants) (Haydock) --- Faith evinces that the wicked will be punished. --- But. Hebrew, "like a shadow." Septuagint, "under the shade," in prosperity.
+
+@ECC.8.14
+  note:
+    Vain, or afflicting. Hence some have denied Providence, Jeremias xii. 1. (Calmet)
+
+@ECC.8.15
+  note:
+    No good for a man, &c. Some commentators think the wise man here speaks in the person of the libertine, representing the objections of these men against divine Providence, and the inferences they draw from thence, which he takes care afterwards to refute. But it may also be said, that his meaning is to commend the moderate use of the goods of this world, preferably to the cares and solicitudes of worldlings, their attachment to vanity and curiosity, and presumptuously diving into the unsearchable ways of divine providence. (Challoner) (Chap. ii. 24., and iii. 12., and Ecclesiasticus xv.) (Calmet) --- Felicity is not attached to temporal prosperity, nor are the afflicted always miserable. (Worthington)
+
+@ECC.8.16
+  note:
+    Distraction of politicians, (Grotius) and of all human affairs.
+
+@ECC.8.17
+  note:
+    Reason. We know in general that God does all for his own glory, and for the welfare of his elect. But we cannot account for his treatment of mankind in particular cases, [[ROM.11.33]]. (St. Jerome) (Calmet) --- Say. Septuagint, "speak what thing soever, that he may know he," &c. (Haydock)
+
+@ECC.9
+  note: #chapter-intro
+    Man knows not certainly that he is in God's grace. After death, no more work or merit.
+
+@ECC.9.1
+  note:
+    Of God. He seems to treat both alike, so that the just themselves cannot say whether their sufferings be a punishment or a trial. (St. Jerome) (Calmet) --- Knoweth not certainly, and in an ordinary manner. (Worthington) --- Hatred. Hebrew and Septuagint, "yet love and hatred man knoweth not." (Haydock) --- Prosperity or adversity proves nothing. (Calmet) --- Mortals cannot tell whether their afflictions tend to their greater improvement, like Job's, or they are in punishment of sin, like those of Pharao, and of the Egyptians. This they shall know after death. (Worthington) --- Yet the wicked know already that they are displeasing to God. (Salmeron in 2 Corinthians xii.) "The just and....their works are in the hand of God, even love and hatred; men know not," &c. (De Dieu; Amama)
+
+@ECC.9.2
+  note:
+    But. Hebrew joins this with the preceding not, "by all that is before them. All things come alike to all, there is one event to," &c. (Protestants) (Haydock) --- The pagans distinguished real goods and evils from those which were only apparent, like prosperity and adversity, which are determined only by the good or bad use. (St. Jerome) --- Thus religion looks upon virtue and vice in the former light; and riches, poverty, &c., in the latter. It may be difficult to decide, whether, under adversity, the just have supported themselves better by virtue, or the wicked by vanity. God will manifest the truth. (Calmet) --- Perjured. Hebrew and Septuagint, "swearer, so he that fears an oath." (Haydock)
+
+@ECC.9.3
+  note:
+    Evil. People hence take occasion to indulge in vice, (chap. viii. 14.) though the conduct of God be irreproachable. (Calmet) --- Shall. Hebrew, "they go to the dead." (Haydock) --- Many think that these are the sentiments of the impious.
+
+@ECC.9.4
+  note:
+    There. Even those who have had the vanity to claim divine honours, never could persuade themselves that they would escape death. But the just forms a different conclusion from the wicked. He looks upon his life only as a preparation for the other, ([[HEB.11.13]]., and [[EPH.2.19]].) while libertines make haste to enjoy the fleeting pleasure, Isaias xxii. 13. To the former death seems desirable, (chap. iv. 2., and vi. 3.) to the latter it is a subject of consternation; and he prefers the vilest creature living, to the most noble when dead. (Calmet) --- Hebrew, "for whosoever is chosen (yebuchar. Marginal note yechubar, "is united") to all the living, has hope; for a," &c. (Haydock) --- Moderns generally follow the marginal reading of the Masorets. (Calmet) --- "For who shall live for ever?" (Symmachus) "Who partakes with all the living? There is hope." (Septuagint) (Haydock) --- During life alone the sinner may amend, chap. ii. 3. The Gentiles are preferred before the Jews. (Worthington)
+
+@ECC.9.5
+  note:
+    Know nothing more, viz., As to the transactions of this world, in which they have now no part, unless it be revealed to them; neither have they any knowledge or power now of doing any thing to secure their eternal state, (if they have not taken care of it in their lifetime) nor can they now procure themselves any good, as the living always may do, by the grace of God. (Challoner)
+
+@ECC.9.7
+  note:
+    God. Be grateful to him, and make a good use of his benefits, (St. Jerome, exp. 2.) or these are the words of libertines. (Bossuet) (St. Jerome, 1. explicat.) (Calmet)
+
+@ECC.9.8
+  note:
+    White. As in times of joy, and among people of quality, chap. x. 17., and [[PRO.31.23]]. --- Head. Our Saviour reproaches the Pharisees for neglecting this, [[LUK.7.45]].
+
+@ECC.9.9
+  note:
+    Wife. Some translate, "the woman," or harlot; as if the wicked still spoke.
+
+@ECC.9.10
+  note:
+    Earnestly. Live in delights, or perform many good works, chap. ii. 5. Our Lord seems to allude to this passage. What thou dost, do quickly, [[JHN.13.27]].
+
+@ECC.9.11
+  note:
+    All. Thus it appears to the inattentive, and to the wicked. For Solomon frequently inculcates that Providence directs all wisely. Human industry is not always attended with success, [[DEU.29.19]]. This is a fresh proof of the vanity of all things. (Calmet)
+
+@ECC.9.12
+  note:
+    With. Hebrew adds, "evil." Net, (Montanus) or hook. (Haydock) --- Them. They may use precautions; but, without God's aid, they will not succeed, [[PSA.126.1]]. (Calmet)
+
+@ECC.9.14
+  note:
+    And the siege, &c. Hebrew has only "great bulwarks over or against it." (Haydock)
+
+@ECC.9.15
+  note:
+    Afterward, is not in Hebrew. The poor man was unnoticed before. (Calmet) --- Vulgate insinuates that he met with no return of gratitude, which is but too common; (Haydock) and this shews the vanity of the world.
+
+@ECC.9.16
+  note:
+    Heard? Ecclesiasticus xiii. 28. Men are so unjust as to despise wisdom, if it be in a poor man. The prudence of an individual has often saved cities, as was the case at Abela, and Bethulia; (2 Kings xx. 22.; Calmet) and Syracuse was defended a long time by Archimedes against the whole Roman army. (Plut.[Plutarch?] in Marcel.)
+
+@ECC.9.17
+  note:
+    Fools. Though the wise often meet with contempt, it is only among fools, who form the majority. (Calmet) --- Vain declaimers in the Church shew their own folly, as well as that of their hearers. (St. Jerome)
+
+@ECC.9.18
+  note:
+    Things. A woman saved Abela; and Achan almost ruined Israel. Want of prudence in a general is often fatal. Virtues are connected, as well as vices. (Calmet) --- For one transgression, many acts of virtue are lost. (St. Jerome)
+
+@ECC.10
+  note: #chapter-intro
+    Observations on wisdom and folly; ambition and detraction.
+
+@ECC.10.1
+  note:
+    Ointment. A fly cannot live in it. (Pliny, [Natural History?] xi. 19.) --- Hence the smallest faults must be avoided, (Calmet) and superfluous cares, (St. Gregory) as well as the conversation of the wicked, (Thaumat.) particularly of heretics. (St. Augustine, contra Fulg. 14.) --- Detractors may be compared to flies: they seek corruption, &c. A little leaven corrupteth the whole lump, [[1CO.5.6]]. (Calmet) --- The wicked infect their companions, and vice destroys all former virtues. (Worthington) --- Wisdom, or "a small....folly is more precious than wisdom," &c., of the world, [[1CO.1.25]]., and iii. 18. Dulce est desipere in loco. (Horace, iv. ode 12.) --- Hebrew, "folly spoils things more precious than wisdom." A small fault is often attended with the worst consequences, (chap. ix. 18.) as David and Roboam experienced, 2 Kings xxiv., and 3 Kings xii. 14. (Calmet) --- Septuagint, "a little wisdom is to be honoured above the great glory of foolishness." Protestants, "dead flies cause the ointment of the apothecary to send forth a stinking flavour; so doth a little folly him that is in reputation for wisdom and honour." (Haydock)
+
+@ECC.10.2
+  note:
+    Hand, to do well or ill, [[DEU.1.39]]., and Jonas iv. 11. (Chaldean)
+
+@ECC.10.3
+  note:
+    Fools. People judge others by themselves. (Calmet) --- Thus Nero could not believe that any were chaste. (Suetonius)
+
+@ECC.10.4
+  note:
+    Place. If the devil tempt or persuade thee to sin, repent and humble thyself; or if thou hast offended the great, shew submission.
+
+@ECC.10.5
+  note:
+    Prince, who seems to have been guilty of any indiscretion.
+
+@ECC.10.6
+  note:
+    Rich. Such were chosen magistrates, [[EXO.18.21]]., and [[PRO.28.16]]., and xxx. 21.
+
+@ECC.10.8
+  note:
+    Him. Those who disturb the state or the Church, shall be in danger.
+
+@ECC.10.9
+  note:
+    Stones. Landmarks or walls, [[PRO.22.18]]. --- Them. God will punish his injustice, in meddling with another's property.
+
+@ECC.10.10
+  note:
+    Made blunt. After being repeatedly sharpened, (Calmet) it will be more difficult to cut with it, and will expose the person to hurt himself, ver. 9. (Haydock) --- Man, since original sin, is in a similar condition. --- Wisdom. The wise perform great things even with bad tools. Hebrew, "wisdom is the best directress." (Calmet)
+
+@ECC.10.11
+  note:
+    Silence. Protestants, "without enchantment, and a babbler is no better." (Haydock) --- But he compares the detractor to a serpent, (Calmet) as he infuses the poison into all who pay attention to him. (St. Jerome; St. Bernard)
+
+@ECC.10.12
+  note:
+    Grace. Pleasing and instructive. (Calmet)
+
+@ECC.10.14
+  note:
+    Tell him. How foolish, therefore, is it to speak about every thing!
+
+@ECC.10.15
+  note:
+    City. Being so stupid, that they know not, or will not take the pains to find what is most obvious. (Calmet) --- Thus the pagan philosophers knew all but what they ought to have known; (St. Jerome) and many such wise worldlings never strive to discover the paths which lead to the city of eternal peace: like him who contemplated the stars, and fell into a ditch. (Calmet)
+
+@ECC.10.16
+  note:
+    When thy. Hebrew literally, "whose," cujus, as [in] ver. 17. (Haydock) --- St. Jerome give two senses to this passage, the literal and the mystical, according to his usual custom. The dominion of young men and of luxurious judges is reproved, as well as innovations in matters of religion, Isaias iii. 4. Those are blessed who have Christ for their head, descending from the patriarchs and saints, (over whom sin ruled not, and who of course were free) and from the blessed Virgin [Mary], who was "more free." They have the apostles for princes, who sought not the pleasures of this world, but will be rewarded, in due time, and eat without confusion. (T. 7.) (Worthington) --- Child. Minorities often prove dangerous to the state, while regents cannot agree. --- Morning, as children eat at all times. This may relate to the ruler who is a child in age, or in knowledge, though it seems rather to refer to his counsellors, Isaias v. 11.
+
+@ECC.10.17
+  note:
+    Noble. Royal extraction, (Esthlon genesthai. Euripides, Hec.) and education, afford many advantages which others, who raise themselves to the throne, do not enjoy. Hebrew, "the son of those in white," (Calmet) or "of heroes." (Montanus) --- Eurim, (Haydock) or Chorim seems to have given rise to the word Hero. The advantages of birth only make the defects of degenerate children more observable. (Calmet) --- Heroum filii noxae. "The sons of heroes are a nuisance," (Haydock) was an ancient proverb. --- Season. The time was not fixed; but it was deemed a mark of intemperance to eat before noon, when judges ought to have decided causes, Daniel xiii. 7., and [[ACT.2.15]].
+
+@ECC.10.18
+  note:
+    Through. If we neglect our own, or other's soul, (Haydock) in the administration of Church, (St. Jerome) or state, all will go to ruin.
+
+@ECC.10.19
+  note:
+    Feast. As if they were born for this purpose, ([[PHP.3.19]].; Calmet) fruges consumere nati. (Horace, i. ep. 2.) --- Money. --- Scilicet uxorem cum dote fidemque et amicos, Et genus, et formam regina pecunia donet. (Horace, i. ep. 6.) --- Hebrew, "money answers all purposes," (Haydock) to procure meat, drink, &c. (Calmet)
+
+@ECC.10.20
+  note:
+    Said. Pigeons are taught to carry letters in the east, and Solomon alludes to this custom, or he makes use of this hyperbole to shew, that kings will discover the most secret inclinations by means of spies. We must not speak ill even of those who are worthy of blame, ver. 16. (Calmet)
+
+@ECC.11
+  note: #chapter-intro
+    Exhortation to works of mercy, while we have time, to diligence in good, and to the remembrance of death and judgment.
+
+@ECC.11.1
+  note:
+    Waters. Sow thy seed where it may produce a good crop. (Calmet) --- Be charitable to all, [[LUK.6.30]]. Indiscrete faciendum bene. (St. Jerome) --- Assist those in distress, (Calmet) even though they may be ungrateful, or unable to make a return, [[LUK.14.12]]. (Tirinus) --- In this third part we are exhorted to serve God with perseverance. Of all virtues, the works of mercy avail most, Matthew xxv. (Worthington)
+
+@ECC.11.2
+  note:
+    Eight. To as many as thou art able, (Calmet) especially to those who are of the household of faith, ([[GAL.6.10]].; Haydock) whether under the old or the new Testament, signified by the numbers, seven and eight. (Worthington) (St. Jerome) --- Mandatum accipis octo illis partem dare, fortasse benedictionibus, (St. Ambrose in Luke vi. n. 49.) which intimates, that we must apply ourselves to the pursuit of all virtues, as the number eight denotes perfection. (Calmet)
+
+@ECC.11.3
+  note:
+    If the tree fall, &c. The state of the soul is unchangeable, when once she comes to heaven or hell: and the soul that departs this life in the state of grace, shall never fall from grace; as on the other side, a soul that dies out of the state of grace, shall never come to it. But this does not exclude a place of temporal punishments for such souls as die in the state of grace: yet not so as to be entirely pure; and therefore they shall be saved, indeed, yet so as by fire, [[1CO.3.13]], 14, 15. (Challoner) --- After death, none can merit. (Worthington) --- "He who shall not have cultivated his field, (the soul) shall after this life experience the fire of purgation, or eternal punishment." (St. Augustine, de Gen. contra Man. ii. 20.) (Haydock) --- The souls in purgatory have their names inscribed in heaven, like the ancient saints, who were detained in the bosom of Abraham. (Calmet) --- They fall, therefore, to the south. Let people dispense their alms to all, as the clouds rain upon the just and unjust, (Haydock) upon the cultivated and the barren land, and let them do it before death. They know not how soon it may lay them low. (Calmet) --- By looking at the branches of a tree, we may conclude which way it will fall; so we may form a judgment of our future state, by reflecting on our present dispositions. "Our branches are our desires, by which we stretch ourselves to the south, if they be spiritual," &c. (St. Bernard, ser. xlix.) The liberal are not concerned where they bestow charity. People will gather up the fruit both on the north and south, and they who have given alms will find them (Abenezra; Mercer.) laid up in the heavenly tabernacles. (Haydock) --- This agrees with the sequel. (Calmet)
+
+@ECC.11.4
+  note:
+    Reap. Those who are too circumspect in their alms-deeds, will often pass over such as stand in need, (St. Jerome) and people who reflect on the difficulties of a virtuous life, will never begin. (St. Gregory iii. Past. xvi., and Mor. xxvii. 5.)
+
+@ECC.11.5
+  note:
+    Spirit. In a man, or of the wind. Why then wouldst thou judge of the merit of thy petitioner? or pretend to determine why God has made thee rich and him poor?
+
+@ECC.11.6
+  note:
+    Better. Be kind to all during life, [[GAL.6.10]]. (Calmet) --- Do good, both in youth and in old age, (Worthington) lest, if thou shouldst grow remiss, all would be lost. (St. Jerome)
+
+@ECC.11.8
+  note:
+    And the. Hebrew, "for they are many. What comes to pass is vanity." (Montanus) --- Nothing can more effectually repress the love of this world, Ecclesiasticus vii. 40. After Solomon has presented the objections of the wicked, he comes to this conclusion.
+
+@ECC.11.9
+  note:
+    Eyes. He speaks ironically, (Calmet) or exhorts to spiritual joy and moderation. (St. Gregory, Mor. xxiv.)
+
+@ECC.11.10
+  note:
+    Anger. All turbulent passions, and evil or carnal pleasures. (St. Jerome)
+
+@ECC.12
+  note: #chapter-intro
+    The Creator is to be remembered in the days of our youth: all worldly things are vain: we should fear God, and keep his commandments.
+
+@ECC.12.1
+  note:
+    Not. Prevent old age, to procure a stock of virtues. (Haydock) --- Solomon refutes the former sentiments of the wicked, which he had perhaps once entertained. (Calmet)
+
+@ECC.12.2
+  note:
+    Before the sun, &c. That is, before old age: the effects of which upon all the senses and faculties are described in the following verses, under a variety of figures. (Challoner) --- All are exhorted to live well, before death come to deprive them of their senses and all helps: and to continue in expectation of judgment, the signs of which are given, as [in] Matthew xxiv. (Worthington) (St. Jerome) --- Rain. One misery succeeds another, the understanding is darkened, and the senses become dull. (Calmet) --- The Jews explain ver. 2, 7., of the future distress of their nation under captivity. (St. Jerome) (Haydock)
+
+@ECC.12.3
+  note:
+    House. The sides, (St. Jerome) or rather the arms. (Calmet) --- Some understand prelates, or angels. (Thaumat.) --- And the powers that are in heaven shall be moved. ([[MRK.13.25]].) (Haydock) --- Men. The arms, (Chaldean) or thighs, (Smith) or those who were formerly the most robust. --- Number. The rest have been lost, and what remain are of little service for chewing meat. (Calmet) --- Holes. Spectacles, (Geier) as if they had been already in use. (Calmet) --- Hebrew, "windows." (Haydock)
+
+@ECC.12.4
+  note:
+    Doors. The lips, (Calmet) feet, (Chaldean) nostrils, (Vatable) or the trachea and pulmonary arteries. --- Bird. The cock-crowing; or at the least sound their slumbers are broken. --- Deaf. Hebrew, "be low." The ears cannot enjoy music, nor can the voice of the old people please, [[2KI.19.25]].
+
+@ECC.12.5
+  note:
+    Way. They shall walk bent down, and afraid of rough ground. --- Flourish. Their head shall become white, like the almond-flower, Jeremias i. 11. --- Fat. Septuagint, "heavy." --- Destroyed. The hair shall fall off. (Calmet) --- Concupiscence shall be extinct. (Vatable) (Tirinus) --- Eternity. The body being consigned to the grave, and the soul to the region of spirits, to have no farther concern with the transactions of the world. (Haydock) ([[JOB.7.9]].) --- Street. This custom is often mentioned. (Herodotus ii. 85.) ([[LUK.7.32]].) --- The women dance, having one (Calmet) or two old people disfigured in the midst of them, to recount the actions of the deceased. (Brun.)
+
+@ECC.12.6
+  note:
+    Cord. The nerves. --- Fillet. Veins, or the spermatic vessels, (Calmet) and the soul. (St. Jerome) --- Cistern. When the bladder, &c., become disordered, [[NUM.24.7]]. (Calmet)
+
+@ECC.12.7
+  note:
+    It. Man is composed of two distinct parts; the destination of which we ought never to forget. Thus the objection of infidels (chap. iii. 19.) is refuted. Plato and some of the ancients had the same idea of the soul's spiritual nature; though some took it to be an aerial body. (Calmet)
+
+@ECC.12.8
+  note:
+    Ecclesiastes. "The preacher." (Worthington) --- He returns to his first proposition, and having pushed the objection of free-thinkers as far as possible, shews us what we ought to believe and practise. He establishes the distinction of soul and body, the advantage of instruction, (ver. 11.) without meddling with things too high, (ver. 12.) the obligation of fearing God, (ver. 13.) and future retribution, ver. 14. This is the sum of all sound morality. (Calmet)
+
+@ECC.12.10
+  note:
+    Profitable. Hebrew, "pleasing." Utile dulci. (Haydock) --- Perhaps he condemns his attempt to know all things, chap. i. 13. (Calmet)
+
+@ECC.12.11
+  note:
+    In. The ground, (Haydock) to keep a tent in its proper place. He seemed before to have placed the wise on the same level with fools, chap. vi. 8, 11., and vii. 1. (Calmet) --- Shepherd. God, or Solomon. The Jews explain it of Moses, and his successors, who taught the people.
+
+@ECC.12.12
+  note:
+    Not. I have had experience of all. --- End. They can teach nothing farther. (Calmet) --- -----Tenet insanabile multos Scribendi cacoethes.---- (Juvenal, Sat. vii.) --- Impious productions abound, while those which promote piety are too scarce. When the same truths are enforced, as those which the Scriptures contain, we cannot be accused of writing many books. (Origen, Philoc. v.) (St. Jerome) --- Flesh. It ruins the health.
+
+@ECC.12.13
+  note:
+    All man. The whole business and duty of man. (Challoner) --- This is the sum of all profitable doctrine. (Worthington) --- He who does not fear God, deserves not the title of man. He is nothing but vanity. (Calmet)
+
+@ECC.12.14
+  note:
+    Error. Or hidden and secret things. (Challoner) --- Hebrew, "with every secret thing," (Protestants; Haydock) "every inadvertency." (Septuagint; Symmachus) (Calmet)

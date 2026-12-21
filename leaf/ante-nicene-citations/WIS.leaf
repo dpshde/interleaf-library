@@ -1,0 +1,424 @@
+# Source: Early Church Fathers Scripture Citations (Wisdom of Solomon)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Wisdom of Solomon"
+v11n eng
+by source:early-church-fathers
+
+@WIS.1
+  note: #patristic #quote [by source:the-decretals]
+    Anterus to the Bishops of Bœtica — And ungodly men with their hands and words called it to them; and when they thought to have it their friend, they consumed to nought, and made a covenant with it; because they are worthy of death who take part with it.”
+
+@WIS.1.1
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (53) — Also in Solomon, in Wisdom: “And in simplicity of heart seek Him.”
+  note: #patristic #quote [by source:tertullian]
+    Against the Valentinians (Chapter II) — Besides, the face of the Lord is patiently waited for by those who “seek Him in simplicity of heart,” as says the very Wisdom—not of Valentinus, but—of Solomon.
+  note: #patristic #quote [by source:tertullian]
+    The Prescription Against Heretics (Chapter VII) — Our instruction comes from “the porch of Solomon,” who had himself taught that “the Lord should be sought in simplicity of heart.”
+
+@WIS.1.4
+  note: #patristic #quote [by source:origen]
+    Against Celsus III (Chapter LX) — And as we teach, moreover, that “wisdom will not enter into the soul of a base man, nor dwell in a body that is involved in sin,” we say, Whoever has clean hands, and therefore lifts up holy hands to God, and by reason of being occupied with elevated and heavenly things, can say, “The lifting up of my hands is as the evening sacrifice,” let him come to us;
+  note: #allusion #patristic [by source:origen]
+    Against Celsus V (Chapter XXIX) — For such a procedure would be impious, being equivalent to a betrayal of the mysterious declarations of God’s wisdom, of which it has been well said: “Into a malicious soul wisdom shall not enter, nor dwell in a body subject to sin.”
+  note: #patristic #quote [by source:pseudo-clementine-literature]
+    The Recognitions of Clement VIII (Chapter LIX) — For He is present with those who desire Him in the innocency of their spirits, who bear patiently, and draw sighs from the bottom of their hearts through love of the truth; but He deserts malevolent minds, because as a prophet He knows the thoughts of every one.
+
+@WIS.1.5
+  note: #patristic #quote [by source:origen]
+    Against Celsus VII (Chapter VIII) — “For the holy Spirit of discipline will flee deceit, and remove from thoughts that are without understanding.”
+
+@WIS.1.6
+  note: #patristic #quote [by source:tertullian]
+    A Treatise on the Soul (Chapter XV) — For, when one reads of God as being “the searcher and witness of the heart;” when His prophet is reproved by His discovering to him the secrets of the heart; when God Himself anticipates in His people the thoughts of their heart, “Why think ye evil in your hearts?” when David prays “Create in me a clean heart, O God,” and Paul declares, “With the heart man believeth unto righteousness,” and John
+
+@WIS.1.7
+  note: #patristic #quote [by source:origen]
+    Against Celsus IV (Chapter V) — He imagines also that it follows from this, that “He has left His own abode;” for he does not know the power of God, and that “the Spirit of the Lord filleth the world, and that which upholdeth all things hath knowledge of the voice.”
+
+@WIS.1.13
+  note: #patristic #quote [by source:archelaus]
+    The Disputation with Manes — “For God made not death; neither hath He pleasure in the destruction of the living.”
+  note: #patristic #quote [by source:cyprian]
+    Cyprian’s Epistles (To Antonianus About Cornelius and Novatian) — For since it is written, “God did not make death, neither hath He pleasure in the destruction of the living,” assuredly He who wills that none should perish, desires that sinners should repent, and by repentance should return again to life.
+
+@WIS.1.14
+  note: #patristic #quote [by source:methodius]
+    On the Resurrection (Part I) — God therefore ordered the creation with a view to its existence and continuance, as also the Book of Wisdom confirms, saying, “For God created all things that they might have their being; and the generations of the world were healthful, and there is no poison of destruction in them.”
+
+@WIS.2.1
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — for the prophet says, “The ungodly said, reasoning with themselves, but not aright,” that is, about Christ, “Let us lie in wait for the righteous, because he is not for our turn, and he is clean contrary to our doings and words, and upbraideth us with our offending the law, and professeth to have knowledge of God; and he calleth himself the Child of God.”
+  note: #patristic #quote [by source:the-decretals]
+    Anterus to the Bishops of Bœtica — For our time is a very shadow that passeth away, and after our end there is no returning; for it is fast sealed, and no man shall come again.”
+
+@WIS.2.12
+  note: #patristic #quote [by source:barnabas]
+    Barnabas (Chapter VI) — For the prophet speaks against Israel, “Woe to their soul, because they have counselled an evil counsel against themselves, saying, Let us bind the just one, because he is displeasing to us.”
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies V (Chapter XIV) — Is it not similar to Scripture when it says, “Let us remove the righteous man from us, because he is troublesome to us?” when Plato, all but predicting the economy of salvation, says in the second book of the Republic as follows: “Thus he who is constituted just shall be scourged, shall be stretched on the rack, shall be bound, have his eyes put out; and at last, having suffered all evils, shall
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (14) — For their maliciousness hath blinded them, and they knew not the sacraments of God.”
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — for the prophet says, “The ungodly said, reasoning with themselves, but not aright,” that is, about Christ, “Let us lie in wait for the righteous, because he is not for our turn, and he is clean contrary to our doings and words, and upbraideth us with our offending the law, and professeth to have knowledge of God; and he calleth himself the Child of God.”
+  note: #patristic #quote [by source:lactantius]
+    Divine Institutes IV (Chapter XVI) — For both David, in the beginning of his Psalms, foreseeing in spirit what a crime they were about to commit, says, “Blessed is the man who hath not walked in the way of the ungodly; “and Solomon in the book of Wisdom used these words: “Let us defraud the righteous, for he is unpleasant to us, and upbraideth us with our offences against the law.
+  note: #patristic #quote [by source:lactantius]
+    The Epitome of the Divine Institutes (Chapter XL) — of the Jews, filled with envy, and at the same time excited with anger, because He reproved their sins and injustice, conspired to put Him to death; and that this would happen, Solomon had foretold a little more than a thousand years before, in the book of Wisdom, using these words: “Let us defraud the righteous, for he is unpleasant to us, and upbraideth us with our offences against the law.
+  note: #patristic #quote [by source:tertullian]
+    Against Marcion III (Chapter XXII) — “Come, say they, let us take away the righteous, because He is not for our turn, (and He is clean contrary to our doings).”
+
+@WIS.2.13
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — for the prophet says, “The ungodly said, reasoning with themselves, but not aright,” that is, about Christ, “Let us lie in wait for the righteous, because he is not for our turn, and he is clean contrary to our doings and words, and upbraideth us with our offending the law, and professeth to have knowledge of God; and he calleth himself the Child of God.”
+
+@WIS.2.14
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — Let us condemn him with a shameful death, for by his own saying he shall be respected.”
+
+@WIS.2.15
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — We are esteemed of him as counterfeits, and he abstaineth from our ways as from filthiness, and pronounceth the end of the just to be blessed.”
+
+@WIS.2.16
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XV) — Presently he adds: “And in every thought she meets them,” being variously contemplated, that is, by all discipline.
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — Let us condemn him with a shameful death, for by his own saying he shall be respected.”
+
+@WIS.2.17
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — Let us condemn him with a shameful death, for by his own saying he shall be respected.”
+
+@WIS.2.20
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — Let us condemn him with a shameful death, for by his own saying he shall be respected.”
+
+@WIS.2.22
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XII) — For God created man for immortality, and made him an image of His own nature;” according to which nature of Him who knows all, he who is a Gnostic, and righteous, and holy with prudence, hastes to reach the measure of perfect manhood.
+
+@WIS.2.23
+  note: #patristic #quote [by source:methodius]
+    On the Resurrection (Part I) — “For,” says the Book of Wisdom, “God created man to be immortal, and made him to be an image of His own eternity.”
+
+@WIS.2.24
+  note: #patristic #quote [by source:clement-of-rome]
+    1 Clement (Chapter III) — For this reason righteousness and peace are now far departed from you, inasmuch as every one abandons the fear of God, and is become blind in His faith, neither walks in the ordinances of His appointment, nor acts a part becoming a Christian, but walks after his own wicked lusts, resuming the practice of an unrighteous and ungodly envy, by which death itself entered into the world.
+  note: #patristic #quote [by source:cyprian]
+    The Treatises of Cyprian (On Jealousy and Envy) — Thenceforth envy rages on the earth, in that he who is about to perish by jealousy obeys the author of his ruin, imitating the devil in his jealousy; as it is written, “But through envy of the devil death entered into the world.”
+
+@WIS.3.1
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies IV (Chapter XI) — “For the souls of the righteous are in the hand of the Lord, and no plague shall touch them.”
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VI (Section VI) — And, “The souls of the righteous are in the hands of God.”
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VIII (Section IV) — for the souls of all men live with Thee, and the spirits of the righteous are in Thy hand, which no torment can touch;” for they are all sanctified under Thy hand:
+
+@WIS.3.2
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies IV (Chapter XVI) — For though in the sight of men they were punished, their hope was full of immortality.”
+
+@WIS.3.4
+  note: #patristic #quote [by source:cyprian]
+    Cyprian’s Epistles (Cyprian to Sergius) — They shall judge the nations, and have dominion over the people; and their Lord shall reign for ever.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (12) — They shall judge the nations, and have dominion over the peoples; and their Lord shall reign for ever.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (15) — And in their time there shall be respect of them; they shall judge the nations, and shall rule over the people; and their Lord shall reign for ever.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (On the Glory of Martyrdom) — to suffer all things, that we may be free from all wickedness, as He has said by His prophet: “And though in the sight of men they have suffered torments, yet is their hope full of immortality; and being vexed in a few things, they shall be well rewarded in many things, because God has tried them, and has found them worthy of Himself, and has received them as a sacrifice of burnt-offering.”
+
+@WIS.3.5
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies IV (Chapter XVI) — They shall judge the nations, and rule over the peoples, and the Lord shall reign over them forever.”
+
+@WIS.3.7
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (On the Glory of Martyrdom) — To this are added, by way of an enhancement of glory, the adornments of virtue; for He says, “The righteous shall shine as sparks that run to and fro among the stubble; they shall judge the nations, and shall have dominion over the peoples.”
+  note: #patristic #quote [by source:selections-from-the-prophetic-scriptures]
+    Selections from the Prophetic Scriptures — For the just shines: forth as a spark in a reed, and will judge the nations.
+
+@WIS.3.8
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies IV (Chapter XVI) — They shall judge the nations, and rule over the peoples, and the Lord shall reign over them forever.”
+
+@WIS.3.9
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XIV) — Rightly then is it said, “And they who trust in Him shall understand the truth, and those faithful in love shall abide by Him.”
+
+@WIS.3.11
+  note: #patristic #quote [by source:cyprian]
+    Cyprian’s Epistles (To Pomponius, Concerning Some Virgins) — And again it is written, “Whoso despiseth discipline is miserable; and in the Psalms also the Holy Spirit admonishes and instructs us, saying, “Keep discipline, lest haply the Lord be angry, and ye perish from the right way, when His anger shall quickly burn against you.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (66) — Also in the Wisdom of Solomon: “He who casteth away discipline is miserable.”
+  note: #patristic #quote [by source:cyprian]
+    The Treatises of Cyprian (On the Dress of Virgins) — And again we read: “He that casteth away discipline is miserable.”
+
+@WIS.3.14
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XIV) — To the point Solomon says, “For there shall be given to him the choice grace of faith, and a more pleasant lot in the temple of the Lord.”
+
+@WIS.3.16
+  note: #patristic #quote [by source:methodius]
+    Theophila (Chapter III) — And that you may not take refuge behind a safe wall, bringing forward the Scripture which says, ‘As for the children of the adulterers, they shall not come to their perfection,’ he will answer you easily, that we often see those who are unlawfully begotten coming to perfection like ripe fruit.
+
+@WIS.4.1
+  note: #patristic #quote [by source:methodius]
+    Marcella (Chapter III) — When it is present men take example at it; and when it is gone they desire it: it weareth a crown and triumpheth for ever, having gotten the victory, striving for undefiled rewards.”
+
+@WIS.4.2
+  note: #patristic #quote [by source:methodius]
+    Agathe (Chapter V) — These, O fair virgins, are the orgies of our mysteries; these the mystic rites of those who are initiated in virginity; these the “undefiled rewards” of the conflict of virginity.
+  note: #patristic #quote [by source:methodius]
+    Theopatra (Chapter V) — cleave to the roof of my mouth; if I prefer not Jerusalem above my chief joy;” meaning by Jerusalem, as I said, these very undefiled and incorrupt souls, which, having with self-denial drawn in the pure draught of virginity with unpolluted lips, are “espoused to one husband,” to be presented “as a chaste virgin to Christ” in heaven, “having gotten the victory, striving for undefiled rewards.”
+
+@WIS.4.3
+  note: #patristic #quote [by source:methodius]
+    Marcella (Chapter III) — And Jeremiah clearly gives the name of “fed horses” to those who lust after other women; and we read, “The multiplying brood of the ungodly shall not thrive, nor take deep rooting from bastard slips, nor lay any fast foundation.”
+
+@WIS.4.6
+  note: #patristic #quote [by source:methodius]
+    Theophila (Chapter VI) — “For,” He says, “children begotten of unlawful beds are witnesses of wickedness against their parents at their trial.”
+
+@WIS.4.11
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (58) — Also in the Wisdom of Solomon: “He was taken away, lest wickedness should change his understanding; for his soul was pleasing to God.”
+  note: #patristic #quote [by source:cyprian]
+    The Treatises of Cyprian (On the Mortality) — For his soul was pleasing to God; wherefore hasted He to take him away from the midst of wickedness.”
+
+@WIS.4.14
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (58) — Also in the Wisdom of Solomon: “He was taken away, lest wickedness should change his understanding; for his soul was pleasing to God.”
+
+@WIS.4.17
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XIV) — For instance, Solomon, calling the Gnostic, wise, speaks thus of those who admire the dignity of his mansion: “For they shall see the end of the wise, and to what a degree the Lord has established him.”
+
+@WIS.5.1
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (16) — All these things have passed away as a shadow.”
+  note: #patristic #quote [by source:cyprian]
+    The Treatises of Cyprian (An Address to Demetrianus) — All those things are passed away like a shadow.”
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Expository Treatise Against the Jews) — What hath our pride profited us? all those things are passed away like a shadow.”
+
+@WIS.5.3
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XIV) — How is he reckoned among the sons of God, and his inheritance among the saints?”
+
+@WIS.5.8
+  note: #patristic #quote [by source:cyprian]
+    The Treatises of Cyprian (On the Dress of Virgins) — And all these things have passed away like a shadow.”
+
+@WIS.5.13
+  note: #patristic #quote [by source:cyprian]
+    The Treatises of Cyprian (An Address to Demetrianus) — Thus, even at its very commencement, birth hastens to its close; thus, whatever is now born degenerates with the old age of the world itself; so that no one ought to wonder that everything begins to fail in the world, when the whole world itself is already in process of failing, and in its end.
+
+@WIS.5.14
+  note: #patristic #quote [by source:the-decretals]
+    Fabian to the Church Catholic (To All the Ministers of the Church Catholic) — and like a thin froth that is driven away with the storm; and like as the smoke which is dispersed here and there with a tempest, and as the remembrance of a guest of a single day that passeth away.
+
+@WIS.6.6
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (112) — For to a mean man mercy is granted; but the powerful shall suffer torments mightily.”
+
+@WIS.6.7
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter VI) — “For the Lord dreads not the face of any one, nor will He regard greatness; for He hath made small and great, and cares alike for all.”
+
+@WIS.6.10
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XI) — “For they,” it is said, “who keep holy holy things, shall be made holy; and those who have been taught will find an answer.”
+
+@WIS.6.12
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XV) — For she goes about, herself seeking those worthy of her (for knowledge belongs not to all); and in all ways she benignly shows herself to them.”
+
+@WIS.6.17
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Instructor II (Chapter I) — “And the care of discipline is love,” as Wisdom says; “and love is the keeping of the law.”
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XV) — The desire of wisdom leads, then, to the kingdom.”
+
+@WIS.7.9
+  note: #patristic #quote [by source:methodius]
+    Arete (Chapter I) — For all riches and gold “in respect of it are as a little sand.”
+
+@WIS.7.10
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Instructor II (Chapter X) — The thoughts of good men Scripture has named “sleepless lamps;” although for one to attempt even to practice concealment, with reference to what he does, is confessedly to sin.
+
+@WIS.7.16
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XI) — Again, on the other hand, we may hear: “For in His hand, that is, in His power and wisdom, are both we and our words, and all wisdom and skill in works; for God loves nothing but the man that dwells with wisdom.”
+  note: #patristic #quote [by source:origen]
+    De Principiis III (Chapter I) — By this drowning, however, it is not to be supposed that God’s providence as regards Pharaoh was terminated; for we must not imagine, because he was drowned, that therefore he had forthwith completely perished: “for in the hand of God are both we and our words; all wisdom, also, and knowledge of workmanship,” as Scripture declares.
+  note: #allusion #patristic [by source:origen]
+    De Principiis III (Chapter I) — For he was not annihilated when drowned: “For in the hand of God are both we and our words; all wisdom also, and knowledge of workmanship.”
+
+@WIS.7.17
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies II (Chapter II) — And in continuation, he alludes also to intellectual objects in what he subjoins: “And what is hidden or manifest I know; for Wisdom, the artificer of all things, taught me.”
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter VIII) — The disciple of wisdom foreknows signs and omens, and the issues of seasons and of times.”
+
+@WIS.7.20
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies II (Chapter II) — And in continuation, he alludes also to intellectual objects in what he subjoins: “And what is hidden or manifest I know; for Wisdom, the artificer of all things, taught me.”
+
+@WIS.7.21
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies II (Chapter II) — And in continuation, he alludes also to intellectual objects in what he subjoins: “And what is hidden or manifest I know; for Wisdom, the artificer of all things, taught me.”
+
+@WIS.7.22
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies II (Chapter II) — And in continuation, he alludes also to intellectual objects in what he subjoins: “And what is hidden or manifest I know; for Wisdom, the artificer of all things, taught me.”
+  note: #patristic #quote [by source:methodius]
+    Procilla (Chapter I) — Now, in the same way, the “understanding Spirit, holy, one only,” gently breathing down from the treasures of the Father above, giving us all the clear fair wind of knowledge, will suffice to guide the course of our words without offence.
+
+@WIS.7.24
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies V (Chapter XIV) — They were misled by what is said in the book of Wisdom: “He pervades and passes through all by reason of His purity;” since they did not understand that this was said of Wisdom, which was the first of the creation of God.
+
+@WIS.7.25
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    The Works of Dionysius (From the First Book) — And since He is a Spirit—for says He, “God is a Spirit”—fittingly again is Christ called Breath; for “He,” saith He, “is the breath of God’s power.”
+  note: #allusion #patristic [by source:origen]
+    Against Celsus III (Chapter LXXII) — by the word of God, “the breath of the power of God, and a pure influence flowing from the glory of the Almighty; and the brightness of the everlasting light, and the unspotted mirror of the power of God, and the image of His goodness,” no one who was really wise would reject what is said by a Christian acquainted with the principles of Christianity, or would be led into error, or ensnared by it.
+  note: #patristic #quote [by source:origen]
+    Against Celsus VIII (Chapter XIV) — We, however, have learned who the Son of God is, and know that He is “the brightness of His glory, and the express image of His person,” and “the breath of the power of God, and a pure influence flowing from the glory of the Almighty;” moreover, “the brightness of the everlasting light, the unspotted mirror of the power of God, and the image of His goodness.”
+  note: #patristic #quote [by source:origen]
+    De Principiis I (Chapter II) — Let us see now what is the meaning of the expression which is found in the Wisdom of Solomon, where it is said of Wisdom that “it is a kind of breath of the power of God, and the purest efflux of the glory of the Omnipotent, and the splendour of eternal light, and the spotless mirror of the working or power of God, and the image of His goodness.”
+  note: #patristic #quote [by source:origen]
+    De Principiis I (Chapter II) — Now, we find in the treatise called the Wisdom of Solomon the following description of the wisdom of God: “For she is the breath of the power of God, and the purest efflux of the glory of the Almighty.”
+
+@WIS.9.6
+  note: #allusion #patristic [by source:origen]
+    Against Celsus VI (Chapter XIII) — from the “human,” because it is “divine”—comes, through the grace of God who bestows it, to those who have evinced their capacity for receiving it, and especially to those who, from knowing the difference between either kind of wisdom, say, in their prayers to God, “Even if one among the sons of men be perfect, while the wisdom is wanting that comes from Thee, he shall be accounted as nothing.”
+  note: #patristic #quote [by source:origen]
+    On Matthew X (19) — ” or, “If any one be perfect in self-control, so far as is possible for the sons of men, and the control that is from Thee be wanting, he will be reckoned as nothing;
+
+@WIS.9.13
+  note: #patristic #quote [by source:irenaeus]
+    Against Heresies II (Chapter XXVIII) — But if those who are perfect do not yet understand the very things in their hands, and at their feet, and before their eyes, and on the earth, and especially the rule followed with respect to the hairs of their head, how can we believe them regarding things spiritual, and super-celestial, and those which, with a vain confidence, they assert to be above God?
+
+@WIS.9.17
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XI) — And the Truth says by the Lord, “For who had known Thy counsel, hadst Thou not given wisdom, and sent Thy Holy Spirit from the Highest; and so the ways of those on earth were corrected, and men learned Thy decrees, and were saved by wisdom?”
+  note: #patristic #quote [by source:irenaeus]
+    Against Heresies II (Chapter XXVIII) — But if those who are perfect do not yet understand the very things in their hands, and at their feet, and before their eyes, and on the earth, and especially the rule followed with respect to the hairs of their head, how can we believe them regarding things spiritual, and super-celestial, and those which, with a vain confidence, they assert to be above God?
+
+@WIS.10.5
+  note: #allusion #patristic [by source:origen]
+    Against Celsus V (Chapter XXIX) — In the treatise of Solomon, moreover, on “Wisdom,” and on the events at the time of the confusion of languages, when the division of the earth took place, we find the following regarding Wisdom: “Moreover, the nations in their wicked conspiracy being confounded, she found out the righteous, and preserved him blameless unto God, and kept him strong in his tender compassion towards his son.”
+
+@WIS.10.6
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VIII (Section II) — who didst kindle a fearful fire against the five cities of Sodom, and “didst turn a fruitful land into a salt lake for the wickedness of them that dwelt therein,” but didst snatch holy Lot out of the conflagration.
+
+@WIS.11.16
+  note: #patristic #quote [by source:the-testaments-of-the-twelve-patriarchs]
+    Testament of Gad — For by what things a man transgresseth, by the same also is he punished.
+
+@WIS.11.17
+  note: #patristic #quote [by source:origen]
+    De Principiis IV — In that book, however, we find written as follows: “For thy almighty hand, that made the world out of shapeless matter, wanted not means to send among them a multitude of bears and fierce lions.”
+
+@WIS.11.20
+  note: #patristic #quote [by source:anatolius-and-minor-writers]
+    Paschal Canon of Anatolius (Fragments of the Books on Arithmetic) — That Pythagoras was not the only one who duly honoured arithmetic, but that his best known disciples did so too, being wont to say that “all things fit number.”
+  note: #patristic #quote [by source:lactantius]
+    On the Workmanship of God (Chapter VI) — For if a skilful architect, when he designs to construct some great building, first of all considers what will be the effect of the complete building, and previously ascertains by measurement what situation is suitable for a light weight, in what place a massive part of the structure will stand, what will be the intervals between the columns, what or where will be the descents and outlets of the
+  note: #patristic #quote [by source:origen]
+    De Principiis II (Chapter IX) — Moreover, as Scripture says, “God has arranged all things in number and measure;” and therefore number will be correctly applied to rational creatures or understandings, that they may be so numerous as to admit of being arranged, governed, and controlled by God.
+  note: #patristic #quote [by source:the-testaments-of-the-twelve-patriarchs]
+    Testament of Naphtali — For as the potter knoweth the vessel, what it containeth, and bringeth clay thereto, so also doth the Lord make the body in accordance with the spirit, and according to the capacity of the body doth He implant the spirit, and the one is not deficient from the other by a third part of a hair; for by weight, and measure, and rule is every creature of the Most High.
+
+@WIS.11.21
+  note: #patristic #quote [by source:clement-of-rome]
+    1 Clement (Chapter XXVII) — “Who shall say unto Him, What hast thou done? or, Who shall resist the power of His strength?”
+
+@WIS.11.22
+  note: #patristic #quote [by source:clement-of-rome]
+    1 Clement (Chapter XXVII) — “Who shall say unto Him, What hast thou done? or, Who shall resist the power of His strength?”
+
+@WIS.11.24
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Instructor I (Chapter VIII) — “For there is nothing which the Lord hates.”
+
+@WIS.11.26
+  note: #allusion #patristic [by source:origen]
+    Against Celsus IV (Chapter XXVIII) — And therefore those also who have fallen away for a little time Thou rebukest, and admonishest, reminding them of their sins.”
+
+@WIS.12.1
+  note: #patristic #quote [by source:methodius]
+    Other Fragments (Chapter V) — But Methodius: The Holy Spirit, who of God is given to all men, and of whom Solomon said, “For Thine incorruptible Spirit is in all things,” He receives for the conscience, which condemns the offending soul.
+  note: #allusion #patristic [by source:origen]
+    Against Celsus IV (Chapter XXVIII) — And therefore those also who have fallen away for a little time Thou rebukest, and admonishest, reminding them of their sins.”
+  note: #patristic #quote [by source:origen]
+    Against Celsus IV (Chapter XXXVII) — blown into him,” in order that, taking the word “inflated” to be used in a similar way to the inflation of skins, he might ridicule the statement, “He breathed into his face the breath of life,”—terms which are used figuratively, and require to be explained in order to show that God communicated to man of His incorruptible Spirit; as it is said, “For Thine incorruptible Spirit is in all things.”
+  note: #patristic #quote [by source:origen]
+    Against Celsus VII (Chapter LI) — between those things and the clear and certain teaching of those who say to us, “Thine incorruptible spirit is in all things, wherefore God chasteneth them by little and little that offend;” and of those who, among their other instructions, teach us that words, “Receive ye the Holy Ghost,” refer to a degree of spiritual influence higher than that in the passage, “Ye shall be baptized
+  note: #patristic #quote [by source:the-decretals]
+    Anterus to the Bishops of Bœtica — “O how good and pleasant is Thy Spirit, O Lord, in all things!”
+
+@WIS.12.2
+  note: #patristic #quote [by source:the-decretals]
+    Anterus to the Bishops of Bœtica — Therefore chastenest Thou them by little and little that offend, and warnest them of those things wherein they offend, and dost address them, that leaving their wickedness, they may believe on Thee, O Lord.”
+
+@WIS.12.12
+  note: #patristic #quote [by source:clement-of-rome]
+    1 Clement (Chapter XXVII) — “Who shall say unto Him, What hast thou done? or, Who shall resist the power of His strength?”
+
+@WIS.13.1
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (1) — Or if they admired their powers and operations, let them understand by them, that He that made these mighty things is mightier than they.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (59) — circle of the stars, or the abundant water, or the sun and moon, were the gods that rule over the world; and if, on account of the beauty of these, they have thought thus, let them know how much more beautiful than these is the Lord; or if they have admired their powers and operations, let them perceive from these very things that He who has established these mighty things is stronger than they.”
+
+@WIS.14.2
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VI (Chapter XI) — And again, they have not read what is said by Solomon; for, treating of the construction of the temple, he says expressly, “And it was Wisdom as artificer that framed it; and Thy providence, O Father, governs throughout.”
+
+@WIS.15.1
+  note: #patristic #quote [by source:the-decretals]
+    Anterus to the Bishops of Bœtica — And if we sin not, we know that we are counted Thine.”
+
+@WIS.15.3
+  note: #patristic #quote [by source:methodius]
+    On Simeon and Anna — And to know Thee is perfect righteousness, and to know Thy power is the root of immortality.
+
+@WIS.15.10
+  note: #patristic #quote [by source:methodius]
+    Theophila (Chapter VII) — a book full of all virtue, “his heart is ashes, his hope is more vile than earth, and his life of less value than clay; forasmuch as he knew not his Maker, and Him that inspired into him an active soul, and breathed in a living spirit;” that is, God, the Maker of all men; therefore, also, according to the apostle, He “will have all men to be saved, and to come unto the knowledge of the truth.”
+
+@WIS.15.15
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (1) — For, since he is mortal, he worketh a dead thing with wicked hands; for he himself is better than the things which he worshippeth, since he indeed lived once, but they never.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (59) — But he himself is better than they whom he worships, since he indeed lived, but they never.”
+
+@WIS.16.24
+  note: #patristic #quote [by source:methodius]
+    On the Resurrection (Part I) — “the creature that serveth Thee, who art the Maker, increaseth his strength against the unrighteous for their punishment, and abateth his strength for the benefit of such as put their trust in Thee;” and at Thy pleasure fire cools, and injures nothing that Thou determinest to be preserved; and again, water burns more fiercely than fire, and nothing opposes Thine unconquerable power and might.
+
+@WIS.16.26
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Instructor II (Chapter I) — For it is said, “Let the children whom Thou hast loved, O Lord, learn that it is not the products of fruits that nourish man; but it is Thy word which preserves those who believe on Thee.”
+
+@WIS.17.1
+  note: #patristic #quote [by source:origen]
+    Against Celsus VIII (Chapter XXXII) — “For the judgments of God are so great,” that a soul which is still clothed with a mortal body cannot comprehend them; “and they cannot be expressed: therefore by unnurtured souls” they are not in any measure to be understood.
+  note: #patristic #quote [by source:origen]
+    On John VI (36) — Then we shall say, “Great are the judgments of God, and hard to be described; for this cause untutored souls have gone astray.”
+
+@WIS.18.24
+  note: #patristic #quote [by source:origen]
+    De Principiis II (Chapter III) — For the plan of the world is said to be contained in the clothing of the high priest, as we find in the Wisdom of Solomon, where he says, “For in the long garment was the whole world.”
+
+@WIS.19.17
+  note: #patristic #quote [by source:apocrypha-of-the-new-testament]
+    The Passing of Mary — And when he had done so, he found much people blinded, lamenting thus: Woe unto us, because we have been made like the Sodomites struck with blindness.

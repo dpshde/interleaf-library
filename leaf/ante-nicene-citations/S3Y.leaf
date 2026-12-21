@@ -1,0 +1,22 @@
+# Source: Early Church Fathers Scripture Citations (Song of the Three Young Men)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Song of the Three Young Men"
+v11n eng
+by source:early-church-fathers
+
+@S3Y.1.1
+  note: #patristic #quote [by source:origen]
+    A Letter from Origen to Africanus — Praise Him, and say that His mercy endureth to all generations.”
+
+@S3Y.1.14
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (20) — Give us not over unto reproach, but do with us according to Thy tranquillity, and according to the multitude of Thy mercy deliver us.”
+
+@S3Y.1.28
+  note: #patristic #quote [by source:cyprian]
+    The Treatises of Cyprian (On the Lord’s Prayer) — up in the fiery furnace, speaking together in prayer, and being of one heart in the agreement of the spirit; and this the faith of the sacred Scripture assures us, and in telling us how such as these prayed, gives an example which we ought to follow in our prayers, in order that we may be such as they were: “Then these three,” it says, “as if from one mouth sang an hymn, and blessed the Lord.”
+
+@S3Y.1.64
+  note: #patristic #quote [by source:origen]
+    On Matthew XIII (2) — Scripture well knows the distinction between spirit and soul, as, “May God sanctify you wholly, and may your spirit and soul and body be preserved entire, without blame at the coming of our Lord Jesus Christ;” and the passage, “Bless the Lord, ye spirits and souls of the righteous” as it stands in the book of Daniel, according to the Septuagint, represents the difference between spirit and soul.

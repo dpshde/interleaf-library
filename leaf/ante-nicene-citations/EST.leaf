@@ -1,0 +1,26 @@
+# Source: Early Church Fathers Scripture Citations (Esther)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Esther"
+v11n eng
+by source:early-church-fathers
+
+@EST.1.1
+  note: #allusion #patristic [by source:tertullian]
+    An Answer to the Jews (Chapter VII) — if Pharaoh, or whoever succeeded him in his hereditary kingdom, over the Egyptians, in that country merely did he possess his kingdom’s dominion; if Nebuchadnezzar with his petty kings, “from India unto Ethiopia” he had his kingdom’s boundaries;
+
+@EST.4.16
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions V (Section III) — And Esther, and Mordecai, and Judith, by fasting, escaped the insurrection of the ungodly Holofernes and Haman.
+
+@EST.7
+  note: #patristic #quote [by source:clement-of-rome]
+    1 Clement (Chapter LV) — For with fasting and humiliation she entreated the everlasting God, who seeth all things; and He, perceiving the humility of her spirit, delivered the people for whose sake she had encountered peril.
+
+@EST.8
+  note: #patristic #quote [by source:clement-of-rome]
+    1 Clement (Chapter LV) — For with fasting and humiliation she entreated the everlasting God, who seeth all things; and He, perceiving the humility of her spirit, delivered the people for whose sake she had encountered peril.
+
+@EST.8.9
+  note: #allusion #patristic [by source:tertullian]
+    An Answer to the Jews (Chapter VII) — if Pharaoh, or whoever succeeded him in his hereditary kingdom, over the Egyptians, in that country merely did he possess his kingdom’s dominion; if Nebuchadnezzar with his petty kings, “from India unto Ethiopia” he had his kingdom’s boundaries;

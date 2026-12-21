@@ -1,0 +1,32 @@
+# Source: Early Church Fathers Scripture Citations (Nehemiah)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Nehemiah"
+v11n eng
+by source:early-church-fathers
+
+@NEH.3
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VII (Section II) — of the three children in the fiery furnace; of Hannah in the tabernacle before the ark; of Nehemiah at the rebuilding of the walls; of Zerubbabel; of Mattathias and his sons in their zeal;
+
+@NEH.8
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VIII (Section III) — Thou who didst instruct Esdras Thy servant to read Thy laws to the people, do Thou now also at our prayers instruct Thy servant, and grant that he may without blame perfect the work committed to him, and thereby be declared worthy of an higher degree, through Christ, with whom glory and worship be to Thee and to the Holy Ghost for ever.
+
+@NEH.8.10
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VII (Section II) — Wise Ezra does also admonish thee and say: “Go your way, and eat the fat, and drink the sweet, and be not sorrowful.”
+
+@NEH.9.17
+  note: #patristic #quote [by source:hermas]
+    Pastor of Hermas, Visions (Chapter I) — But now the mercy of the Lord has taken pity on you and your house, and will strengthen you, and establish you in his glory.
+
+@NEH.9.21
+  note: #patristic #quote [by source:tertullian]
+    An Answer to the Jews (Chapter III) — and was transported through the Red Sea, and who in the desert, fed forty years with manna, was wrought to the semblance of eternity, and not contaminated with human passions, or fed on this world’s meats, but fed on “angel’s loaves”—the manna—and sufficiently bound to God by His benefits—forgot his Lord and God, saying to Aaron: “Make us gods, to go before us: for that Moses, who ejected us
+
+@NEH.9.26
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (2) — In Ezra also: “They have fallen away from Thee, and have cast Thy law behind their backs, and have killed Thy prophets which testified against them that they should return to Thee.”
+  note: #patristic #quote [by source:lactantius]
+    Divine Institutes IV (Chapter XI) — The prophet Ezra also, who was in the times of the same Cyrus by whom the Jews were restored, thus speaks: “They rebelled against Thee, and cast Thy law behind their backs, and slew Thy prophets which testified against them, that they might turn unto Thee.”

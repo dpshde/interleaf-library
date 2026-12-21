@@ -1,0 +1,326 @@
+# Source: Early Church Fathers Scripture Citations (Ecclesiastes)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Ecclesiastes"
+v11n eng
+by source:early-church-fathers
+
+@ECC.1.1
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter I) — “The words of the son of David, king of Israel in Jerusalem.”
+  note: #patristic #quote [by source:origen]
+    De Principiis I (Chapter VII) — I have looked, and seen all the works that are done under the sun; and, behold, all is vanity.”
+
+@ECC.1.2
+  note: #patristic #quote [by source:origen]
+    Against Celsus VII (Chapter L) — Besides, our wise men have such a contempt for all sensible objects, that sometimes they speak of all material things as vanity: thus, “For the creature was made subject to vanity, not willingly, but by reason of him that subjected the same in hope;” at other times as vanity of vanities, “Vanity of vanities, saith the Preacher, all is vanity.”
+
+@ECC.1.3
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter I) — 3. “What profit hath a man of all his labour which he taketh under the sun?”
+
+@ECC.1.4
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter I) — 4. “One generation passeth away, and another generation cometh: but the earth abideth for ever” (unto the age).
+
+@ECC.1.6
+  note: #patristic #quote [by source:origen]
+    Against Celsus VI (Chapter XXXV) — But when Celsus speaks of “circles upon circles,” (he perhaps borrowed the expression) from the aforementioned heresy, which includes in one circle (which they call the soul of all things, and Leviathan) the seven circles of archontic demons, or perhaps it arises from misunderstanding the preacher, when he says: “The wind goeth in a circle of circles, and returneth again upon its circles.”
+
+@ECC.1.9
+  note: #allusion #patristic [by source:origen]
+    Against Celsus IV (Chapter XII) — Even that which shall be done,” etc., etc., belongs not to the present occasion to discuss.
+  note: #allusion #patristic [by source:origen]
+    De Principiis III (Chapter V) — It hath already been in the ages which have been before us.”
+
+@ECC.1.14
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (11) — Of this same thing in Solomon: “I have seen all the works which are done under the sun; and, lo, all are vanity.”
+  note: #patristic #quote [by source:origen]
+    De Principiis I (Chapter VII) — I have looked, and seen all the works that are done under the sun; and, behold, all is vanity.”
+
+@ECC.1.15
+  note: #patristic #quote [by source:peter-of-alexandria]
+    The Canonical Epistle (Canon IV) — For in them is fulfilled what was spoken by the Preacher: “That which is crooked cannot be made straight; and that which is wanting cannot be numbered.”
+  note: #allusion #patristic [by source:tertullian]
+    On Baptism (Chapter XV) — And therefore their baptism is not one with ours either, because it is not the same; a baptism which, since they have it not duly, doubtless they have not at all; nor is that capable of being counted which is not had.
+
+@ECC.1.16
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies I (Chapter XIII) — And this also is the choice of the spirit, because in abundance of wisdom is abundance of knowledge.”
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter I) — 16. “I communed with mine own heart, saying, Lo, I am come to great estate, and have gotten more wisdom than all they that have been before me in Jerusalem; yea, my heart had great experience of wisdom and knowledge.
+
+@ECC.1.17
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter I) — 17.
+
+@ECC.1.18
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter I) — 18. For in multitude of wisdom is multitude of knowledge: and he that increaseth knowledge increaseth grief.”
+
+@ECC.2.1
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — Ver. 1. “I said in mine heart, Go to now, make trial as in mirth, and behold in good.
+
+@ECC.2.2
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 2. “I said of laughter, It is mad; and of mirth, What doest thou?”
+
+@ECC.2.3
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 3. “And my heart directed me in wisdom, and to overcome in mirth, until I should know what is that good thing to the sons of men which they shall do under the sun for the number of the days of their life.”
+
+@ECC.2.4
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 4. “I made me great works; I builded me houses; I planted me vineyards.
+
+@ECC.2.5
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 5. I made me gardens and orchards.
+
+@ECC.2.6
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 6. I made me pools of water, that by these I might rear woods producing trees.
+
+@ECC.2.7
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 7. I got me servants and maidens, and had servants born in my house; also I had large possessions of great and small cattle above all that were in Jerusalem before me.
+
+@ECC.2.8
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 8. I gathered me also silver and gold, and the peculiar treasure of kings and of the provinces.
+  note: #patristic #quote [by source:the-testaments-of-the-twelve-patriarchs]
+    Testament of Judah — Now I have much grief, my children, because of your lewdness, and witchcrafts, and idolatries, which ye will work against the kingdom, following them that have familiar spirits; ye will make your daughters singing girls and harlots for divinations and demons of error, and ye will be mingled in the pollutions of the Gentiles:
+
+@ECC.2.9
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 9. And I was great, and increased more than all that were before me in Jerusalem: also my wisdom remained with me.
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — Being minded, therefore, to show what kinds of possessions remain with the possessor, and continue steadily and maintain themselves for him, he adds: “Also my wisdom remained with me.”
+
+@ECC.2.10
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 10. And whatsoever mine eyes desired, I kept not from them; I withheld not my heart from any pleasure.”
+
+@ECC.2.12
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 12. “And I turned myself to behold wisdom, and madness, and folly: for what man is there that shall come after counsel in all those things which it has done?”
+
+@ECC.2.13
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 13. “Then I saw that wisdom excelleth folly, as much as light excelleth darkness.”
+
+@ECC.2.14
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 14. “And I perceived myself also that one event happeneth to them all.
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 14. “The wise man’s eyes are in his head, but the fool walketh in darkness.”
+
+@ECC.2.15
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 15. Then said I in my heart, As it happeneth to the fool, so it happeneth even to me; and why was I then more wise?”
+
+@ECC.2.16
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 16. “For there is no remembrance of the wise equally with the fool forever.”
+
+@ECC.2.24
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 24. “And there is nothing good for a man, but what he eats and drinks, and what will show to his soul good in his labour.
+
+@ECC.2.25
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — 25.
+  note: #patristic #quote [by source:ignatius]
+    Ignatius to Hero (Chapter I) — For if anything be beautiful, it is His; and if anything be good, it is His.”
+
+@ECC.3.1
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — “There is a time to kill, and a time to heal.”
+  note: #patristic #quote [by source:origen]
+    On Matthew X (10) — “To everything then is its season, and a time for everything under heaven,” a time to gather the goodly pearls, and a time after their gathering to find the one precious pearl, when it is fitting for a man to go away and sell all that he has in order that he may buy that pearl.
+  note: #patristic #quote [by source:pseudo-clementine-literature]
+    Homily II (Chapter III) — For I know that all things have their proper season.
+  note: #patristic #quote [by source:tertullian]
+    On Monogamy (Chapter III) — is granted, or the preference of continence which is imposed, why, after the apostles, could not the same Spirit, supervening for the purpose of conducting disciplehood into “all truth” through the gradations of the times (according to what the preacher says, “A time to everything”), impose by this time a final bridle upon the flesh, no longer obliquely calling us away from marriage, but openly;
+  note: #patristic #quote [by source:tertullian]
+    On the Veiling of Virgins (Chapter I) — In short, the preacher says, “A time to everything.”
+
+@ECC.3.2
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — “A time to mourn, and a time to dance.”
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — “A time to weep, and a time to laugh.”
+  note: #patristic #quote [by source:pseudo-clementine-literature]
+    Homily XIX (Chapter XXII) — For they ought to reflect, that as a season has been fixed suitable for planting and sowing, so days have been appointed as appropriate for cohabitation, which are carefully to be observed.
+
+@ECC.3.3
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — Ver. 3. “There is a time to kill, and a time to heal.”
+
+@ECC.3.4
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — 4. “A time to mourn, and a time to dance.”
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — 4. “A time to weep, and a time to laugh.”
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — “A time to keep, and a time to cast away.”
+
+@ECC.3.5
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — “A time to keep silence, and a time to speak.”
+  note: #patristic #quote [by source:the-testaments-of-the-twelve-patriarchs]
+    Testament of Naphtali — For there is a season for a man to embrace his wife, and a season to abstain therefrom for his prayer.
+
+@ECC.3.6
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — 6. “A time to keep, and a time to cast away.”
+
+@ECC.3.7
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — 7. “A time to keep silence, and a time to speak.”
+  note: #patristic #quote [by source:two-epistles-concerning-virginity]
+    First Epistle Concerning Virginity (Chapter XI) — For, “at one time it is proper to keep silence, and at another thee to speak.”
+
+@ECC.3.10
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — 10. “I have seen, then, the travail which God hath given to the sons of men to be exercised in it.
+
+@ECC.3.11
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter III) — 11. Everything that He hath made is beautiful in its time: and He hath set the whole world in their heart; so that no man can find out the work that God maketh from the beginning and to the end.”
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    The Works of Dionysius (Chapter IV) — For Providence cares not only for the useful, but also for the seasonable and beautiful.
+
+@ECC.3.17
+  note: #patristic #quote [by source:tertullian]
+    Against Marcion V (Chapter IV) — But “in due time we shall reap;” because in Ecclesiastes it is said, “For everything there will be a time.”
+
+@ECC.3.18
+  note: #patristic #quote [by source:lactantius]
+    Divine Institutes II (Chapter XII) — This does not extend to the dumb cattle, whose spirits, not being composed of God, but of the common air, are dissolved by death.
+
+@ECC.3.20
+  note: #patristic #quote [by source:pseudo-clementine-literature]
+    Homily XX (Chapter VI) — Yea, even man, who is dust, He changed by the inbreathing of His breath into flesh, and changed him back again into dust.
+
+@ECC.3.21
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (53) — Also in the same: “Seek not things higher than thyself, and look not into things stronger than thyself.”
+
+@ECC.4.5
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions II (Section II) — And again: “The sluggard folds up his hands, and eats his own flesh.”
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions II (Section VIII) — And elsewhere he says: “The slothful has folded his own hands together, and has eaten his own flesh.”
+
+@ECC.5.4
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (30) — In Solomon: “According as thou hast vowed a vow to God, delay not to pay it.”
+
+@ECC.5.5
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions III (Section I) — Wherefore such a promise ought not to be rashly made, but with great caution: “for it is better for her not to vow, than to vow and not to pay.”
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions IV (Section II) — Concerning virginity we have received no commandment; but we leave it to the power of those that are willing, as a vow: exhorting them so far in this matter that they do not promise anything rashly; since Solomon says, “It is better not to vow, than to vow and not pay.”
+
+@ECC.5.6
+  note: #patristic #quote [by source:novatian]
+    Novatian on the Trinity (Chapter XIX) — Whence if so great an authority cannot here be regarded as belonging to any other angel, that He should also avow Himself to be God, and should bear witness that a vow was made to Him, except to Christ alone, to whom not as angel only, but as to God, a vow can be vowed; it is manifest that it is not to be received as the Father, but as the Son, God and Angel.
+  note: #patristic #quote [by source:tertullian]
+    On Baptism (Chapter VI) — Thus, too, does the angel, the witness of baptism, “make the paths straight” for the Holy Spirit, who is about to come upon us, by the washing away of sins, which faith, sealed in (the name of) the Father, and the Son, and the Holy Spirit, obtains.
+
+@ECC.5.10
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (61) — In Solomon, in Ecclesiasticus: “He that loveth silver shall not be satisfied with silver.”
+
+@ECC.6.7
+  note: #allusion #patristic [by source:tertullian]
+    On Fasting (Chapter VI) — To the corrupting power of riches He made the enormity of edacity antecedent, for which riches themselves are the procuring agents.
+
+@ECC.7.2
+  note: #patristic #quote [by source:dionysius-of-alexandria]
+    Commentary on Ecclesiastes (Chapter II) — That the discourse does not deal now with material meats, he will show by what follows; namely, “It is better to go to the house of mourning than to go to the house of feasting.”
+
+@ECC.7.13
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies I (Chapter XIII) — Now it is written, “Abundance of the knowledge of wisdom will give life to him who is of it.”
+
+@ECC.7.14
+  note: #patristic #quote [by source:hermas]
+    Pastor of Hermas, Commandments (Chapter VIII) — “I told you,” said he, “that the creatures of God are double, for restraint also is double; for in some cases restraint has to be exercised, in others there is no need of restraint.”
+
+@ECC.7.23
+  note: #patristic #quote [by source:origen]
+    De Principiis IV — And on this account, therefore, Solomon, the wisest of men, beholding by his wisdom the nature of things, says, “I said, I will become wise; and wisdom herself was made far from me, far further than it was; and a profound depth, who shall find?”
+
+@ECC.7.26
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions I (Section III) — Let us learn, therefore, how the divine word triumphs over such women, saying: “I hated a woman who is a snare and net to the heart of men worse than death; her hands are fetters.”
+  note: #patristic #quote [by source:two-epistles-concerning-virginity]
+    The Second Epistle of the Same Clement (Chapter X) — Not thus, my brethren, not thus let us conduct ourselves; but let us be mindful of that word which is spoken concerning a woman: “Her hands lay snares, and her heart spreadeth nets; but the just shall escape from her, whilst the wicked falleth into her hands.”
+
+@ECC.8.11
+  note: #patristic #quote [by source:origen]
+    Against Celsus VIII (Chapter LII) — and let them rest assured that punishment shall be inflicted on the wicked, and rewards shall be bestowed upon the righteous, by Him who deals with every one as he deserves, and who will proportion His rewards to the good that each has done, and to the account of himself that he is able to give.
+
+@ECC.10.1
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions II (Section III) — there are, the greater is the mischief that is done by them: for sin which passes without correction grows worse and worse, and spreads to others; since “a little leaven infects the whole lump,” and one thief spreads the abomination over a whole nation and “dead flies spoil the whole pot of sweet ointment;” and “when a king hearkens to unrighteous counsel, all the servants under him are wicked.”
+
+@ECC.10.4
+  note: #patristic #quote [by source:origen]
+    De Principiis III (Chapter II) — In the book of Ecclesiastes, too, Solomon says, “If the spirit of the ruler rise up against thee, leave not thy place; for soundness will restrain many transgressions.”
+  note: #patristic #quote [by source:origen]
+    De Principiis III (Chapter II) — That this, however, is also brought about by the opposing powers, is shown by Solomon in the book of Ecclesiastes in the following manner: “If the spirit of the ruler rise up against thee, leave not thy place; for soundness restrains great offences.”
+
+@ECC.10.9
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (86) — In Ecclesiasticus, in Solomon: “He that cleaveth firewood shall be endangered by it if the iron shall fall off.”
+
+@ECC.10.18
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions II (Section VIII) — And again: “By slothfulness of the hands a floor will be brought low.”
+
+@ECC.11.3
+  note: #patristic #quote [by source:hippolytus]
+    Dogmatical and Historical (Against Plato, on the Cause of the Universe) — And whatever manner of persons they (were when they) lived without faith, as such they shall be faithfully judged.
+
+@ECC.11.5
+  note: #patristic #quote [by source:hippolytus]
+    Exegetical (Chapter XII) — And the Scripture also, in Ecclesiastes, adduces this, saying, “As thou knowest not the bones in the womb of her that is with child, so thou shalt not know the works of God.”
+
+@ECC.12.4
+  note: #patristic #quote [by source:apocrypha-of-the-new-testament]
+    Revelation of John — And the voice of the trumpet shall be heard from the one quarter of the world to the other; and from the voice of that trumpet all the earth shall be shaken, as the prophet foretold, And at the voice of the bird every plant shall arise; that is, at the voice of the archangel all the human race shall arise.
+
+@ECC.12.7
+  note: #patristic #quote [by source:apocrypha-of-the-new-testament]
+    Revelation of Esdras — Do not therefore be afraid of death: for that which is from me—that is to say, the soul—goes to heaven; and that which is from the earth—that is to say, the body—goes to the earth, from which it was taken.
+  note: #patristic #quote [by source:lactantius]
+    Divine Institutes II (Chapter XII) — This does not extend to the dumb cattle, whose spirits, not being composed of God, but of the common air, are dissolved by death.
+
+@ECC.12.10
+  note: #patristic #quote [by source:lactantius]
+    Divine Institutes III (Chapter I) — the error and ignorance of the common people, who are the slaves of various and foolish superstitions, or through the philosophers, who by the perverseness of their minds confuse rather than throw light upon it—I could wish that the power of eloquence had fallen to my lot, though not such as it was in Marcus Tullius, for that was extraordinary and admirable, but in some degree approaching it;
+
+@ECC.12.11
+  note: #patristic #quote [by source:origen]
+    On Matthew I–II (From Book II) — For, also, according to the Preacher, all the Scriptures are “words of the wise like goads, and as nails firmly fixed which were given by agreement from one shepherd;” and there is nothing superfluous in them.
+  note: #patristic #quote [by source:origen]
+    On Matthew XIV (4) — And if also you desire the third that unites the two, do not hesitate to say that it is the Holy Spirit, since “the words of the wise,” whether they be of those before the advent, or at the time of the advent, or after it, “are as goads, and as nails firmly fixed, which were given by agreement from one shepherd.”
+
+@ECC.12.12
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VIII (Chapter VII) — And there are libraries full of books, and compilations and treatises of those who differ in dogmas, and are confident that they themselves know the truth that there is in things.
+  note: #patristic #quote [by source:origen]
+    On John V (From the Preface) — For Solomon says in Ecclesiastes, “My son, beware of making many books; there is no end of it, and much study is a weariness of the flesh.”
+
+@ECC.12.13
+  note: #patristic #quote [by source:hermas]
+    Pastor of Hermas, Commandments (Chapter VII) — “Fear,” said he, “the Lord, and keep His commandments.
+
+@ECC.12.14
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions V (Section I) — For God, says the Scripture, “will bring every work into judgment, with every secret thing, whether it be good or whether it be evil.”

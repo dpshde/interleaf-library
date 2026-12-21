@@ -1,0 +1,20 @@
+# Source: Early Church Fathers Scripture Citations (3 John)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — 3 John"
+v11n eng
+by source:early-church-fathers
+
+@3JN.1.1
+  note: #patristic #quote [by source:eusebius]
+    Church History III (Chapter XXIV) — But the other two are disputed.
+  note: #allusion #patristic [by source:eusebius]
+    Church History VII (Chapter XXV) — But neither in the reputed second or third epistle of John, though they are very short, does the name John appear; but there is written the anonymous phrase, ‘the elder.’
+
+@3JN.1.8
+  note: #patristic #quote [by source:tertullian]
+    The Prescription Against Heretics (Chapter XX) — In this way all are primitive, and all are apostolic, whilst they are all proved to be one, in (unbroken) unity, by their peaceful communion, and title of brotherhood, and bond of hospitality,—privileges which no other rule directs than the one tradition of the selfsame mystery.
+
+@3JN.1.11
+  note: #allusion #patristic [by source:tertullian]
+    On Monogamy (Chapter VI) — at their examples—(examples) of some David heaping up marriages for himself even through sanguinary means, of some Solomon rich in wives as well as in other riches—you are bidden to “follow the better things;” and you have withal Joseph but once wedded, and on this score I venture to say better than his father; you have Moses, the intimate eye-witness of God; you have Aaron the chief priest.

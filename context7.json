@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "projectTitle": "Open .leaf Library (Bible Commentaries & TSK Cross-References)",
-  "description": "18 open-licensed Bible commentaries, Church Fathers, study notes, historic creeds, and 341,488 TSK cross-references in validated plain-text .leaf format (223,812 notes, 346,406 xrefs, 0 errors).",
+  "projectTitle": "Open .leaf Library (Bible Commentaries, Church Fathers & TSK Cross-References)",
+  "description": "24 open-licensed Bible commentaries, Church Fathers, study notes, hymns, historic creeds & catechisms, and 341,488 TSK cross-references in validated plain-text .leaf format (301,454 notes, 346,406 xrefs, 1,550 chains, 0 errors).",
   "branch": "main",
   "excludeFolders": [
     "leaf"
@@ -9,7 +9,7 @@
   "rules": [
     "Parse .leaf files with zero external dependencies using interleaf-core (pip install interleaf-core / cargo add interleaf-core), interleaf (npm i interleaf), or the offline leaf CLI.",
     "For Python/ML/RAG pipelines, load pre-built Parquet tables via datasets.load_dataset('dpshade22/open-bible-commentaries', 'notes' | 'xrefs' | 'chains') and filter public_domain == True for zero share-alike terms.",
-    "For commercial or closed-source apps avoiding CC BY-SA, use the 14 Public Domain packs (92,384 notes, 4,918 xrefs, 1,550 chains) via the public-domain release tarball.",
-    "Every anchor uses canonical 85-book Paratext v11n: eng USFM coordinates (e.g. ROM.8.1-4, ISA.52.13-53.12) and explicit provenance (by source:matthew-henry, by source:john-calvin, by source:bede, by source:tsk)."
+    "For commercial or closed-source apps avoiding CC BY-SA, use the 20 Public Domain / CC0 packs (170,026 notes, 4,918 xrefs, 1,550 chains) via the public-domain release tarball.",
+    "Every anchor uses canonical 85-book Paratext v11n: eng USFM coordinates (including Deuterocanonical books in Haydock, Early Church Fathers Citations, and Catechism & CCC Index) and explicit provenance (by source:charles-spurgeon, by source:george-leo-haydock, by source:irenaeus, by source:matthew-henry, by source:tsk)."
   ]
 }

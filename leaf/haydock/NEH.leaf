@@ -1,0 +1,926 @@
+# Source: Haydock's Catholic Bible Commentary (1859) (Nehemiah)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain (via andcross-studio/open-library CC0-1.0) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Haydock's Catholic Bible Commentary (1859) — Nehemiah"
+v11n eng
+by source:george-leo-haydock
+
+@NEH
+  note: #introduction
+    commonly called the This Book takes its name from the writer, who was cup-bearer to Artaxerxes, (surnamed Longimanus) king of Persia, and was sent by him with a commission to rebuild the walls of Jerusalem. It is also called the Second Book of Esdras, because it is a continuation of the history begun by Esdras, of the state of the people of God after their return from captivity. (Challoner) --- Genebrard believes that the latter wrote the work. But how long must he thus have lived? and how come the lists to vary so much? (Calmet) --- We may allow that these variations are owing to the mistakes of transcribers, ([[1ES.2.1]].) for the writer of both works was certainly inspired. Esdras lived a long time along with Nehemias; (chap. xii. 35.) and he may have left memorials, as well as the latter, from which the present work seems to be compiled. (Haydock) --- Some additions have been made since the days of Nehemias, particularly chap. xii. to ver. 26, or at least (Calmet) the five last of these verses. (Capel.) (Chronicles) --- The passage cited from the commentaries of Nehemias, (2 Machabees ii. 13.) is not to be found here; which shews that we have not his entire work, but only an abridgment, in which the author has adopted his words, with some few alterations. The fifth chapter seems to be out of its place, and also the dedication of the walls, chap. xii. 27. Nehemias was a person in great favour at the court of Persia; and of high birth, probably of the royal family, (Eusebius; Isidore; Genebrard in Chron.) as most of the ancients believe that all who governed, till the time of the Asmoneans, were of the tribe of Juda. Hence he styles Hanani his brother, (chap. i. 2.) and declines entering into the temple, chap. vi. 11. His name never occurs among the priests; and though we read [in] 2 Machabees i. 18, 21, jussit sacerdos Nehemias, (Tirinus) the Greek has, "Nehemias ordered the priests;" iereis: (Calmet; Huet; Du Hamel) and the title of priest sometimes is given to laymen at the head of affairs. (Haydock) --- In this character Nehemias appeared, by order of Artaxerxes: and notwithstanding the obstructions of the enemies of Juda, rebuilt the walls of Jerusalem, and returned after twelve years to court, making a second visit to his own country, a little before the death of the king, whom he probably survived only one year, dying the year of the world 3580, about thirty years after he had been appointed governor. (Calmet) --- In the two first chapters, we behold his solicitude for the welfare of his country, in the ten following his success, and in the last what abuses he corrected. (Worthington) --- He renewed the covenant with God, (chap. ix., and x.) sent for the sacred fire, and established a library at Jerusalem, 2 Machabees i. 19, 34., and ii. 13. (Haydock)
+
+@NEH.1
+  note: #chapter-intro
+    Nehemias, hearing of the miserable state of his countrymen in Judea, lamenteth, fasteth, and prayeth to God for their relief.
+
+@NEH.1.1
+  note:
+    Words, or transactions written by Nehemias. (Menochius) --- Helcias, or Hebrew and Septaugint, "Chelcias." --- Casleu, the third of the civil year, 1 Esdras x. 9. --- Year of Artaxerxes, (Calmet) after he was associated with his father on the throne; (Tirinus) or rather the death of Xerxes. From this period the seventy weeks of Daniel are dated, (Du Hamel) or from the 23rd of Artaxerxes, and the 28th of Xerxes, (Tirinus) as above three years must have been consumed in making preparations for the walls, &c. (Josephus, [Antiquities?] xi. 5.) --- The name of Nehemias, "comforter of God," as well as his being sent by a king to build, &c., prefigured Jesus Christ, sent by God to comfort and establish his Church. (Ven. Bede) (Worthington) (Haydock) --- Susa. Hebrew, "in Susa, the palace," where the kings of Persia resided in the months of winter, (Athen. xii. 1.) and of spring. (Xenophon) (Cyr. viii.) (Curt. v. 8.) --- Here Darius probably kept his court at other times, [[EST.1.2]]. (Calmet) --- Susa was situated on the river Coaspes, between the provinces of Babylon and Persia. (Du Hamel)
+
+@NEH.1.2
+  note:
+    Hanani, a relation, whom Nehemias brought back, chap. vii. 2. --- Came. Some Latin copies add, "to me," (Lyranus) as if a deputation had been sent; but of this the text is silent. (Calmet)
+
+@NEH.1.3
+  note:
+    Province of Judea, subject to the Persians, as it was afterwards to the Romans; though, at present, they were allowed to have governors of their own nation. (Menochius) --- Reproach, on account of the surrounding enemies. (Haydock) --- Fire, recently; (Menochius. See [[1ES.4.12]]., and ix. 9.) or rather by Nabuchodonosor; as the kings of Persia would not suffer the city to be fortified, for fear of a fresh rebellion. (Lyranus) (Tirinus) --- We find that little progress (chap. iii., and iv.; Calmet) had at least been made in the work, though the blame must rather be laid on the enemies of Israel, than on several of the kings of Persia, who seem to have authorized the undertaking, which Cambyses, or Smerdis, had for a time interrupted. They only specify, indeed, that leave was granted to build the temple. But they allowed them to erect houses for themselves, which could not have been done to any purpose, among so many enemies, unless they had been defended by some sort of fortifications. (Haydock)
+
+@NEH.1.4
+  note:
+    Days; about four months, till Nisan. (Calmet)
+
+@NEH.1.6
+  note:
+    They. Hebrew and Septuagint, "we have sinned." (Menochius)
+
+@NEH.1.7
+  note:
+    Vanity. Hebrew, "we have been corrupted." (Vatable) "we have dealt very corruptly." (Protestants) (Haydock) --- The author of the Vulgate has read e for é. (Calmet) --- Septuagint, "we have been very dissolute, or weak."
+
+@NEH.1.9
+  note:
+    World. Literally, "of heaven, or the sky," (Haydock) which seems to the vulgar (Calmet) to rest upon the horizon. (Tirinus) See [[DEU.30.4]].
+
+@NEH.1.10
+  note:
+    Redeemed, or liberated from great evils. (Menochius)
+
+@NEH.1.11
+  note:
+    Man; (virum) the great king, (Haydock) Artaxerxes. (Calmet) --- Cup-bearer; Athersatha, 1 Esdras ii. 63., and [[2ES.7.65]].
+
+@NEH.2
+  note: #chapter-intro
+    Nehemias, with commission from king Artaxerxes, cometh to Jerusalem: and exhorteth the Jews to rebuild the walls.
+
+@NEH.2.1
+  note:
+    Year. It seems the Persians began the year with Tizri, since both Casleu (the third) and Nisan (the seventh month of the civil year) fall on the twentieth of the king. --- Wine. These kings drunk only that of Syria. (Strabo xv.) --- People of distinction were appointed cup-bearers; and even the children of kings did not esteem the office beneath them. (Herodotus iii. 34.) (Athen. x. 6.) (Homer, &c.) (Calmet) --- I was. Protestants, "I had not been before-time sad in his presence." (Haydock) --- Hebrew literally, "I was not evil." Septuagint, "an enemy, or stranger." Arabic, "disagreeable." Syriac, "sorrowful." Septuagint also, "there was not another (ouk en eteros) present," chap. v. 6. St. Jerome seems not to have read the negation. (Haydock)
+
+@NEH.2.2
+  note:
+    Is not. Hebrew, "nothing but sorrow of heart;" (Syriac; Calmet; Protestants) or rather, thou art meditating only treason. Septuagint, "This is nothing but wickedness of heart," (Haydock) which often shews itself on the countenance. The king might suspect that he was giving him poison. (Menochius) --- Hence Nehemias feared, (Calmet) dreading such suspicions, (Haydock) and aware lest the company might frustrate his good design, as contrary to the interests of the crown. (Tirinus)
+
+@NEH.2.3
+  note:
+    Live; an usual salutation, [[DAN.3.9]]., and v. 10. So Aelian (var. i. 32.) says, "O king Artaxerxes, mayst thou reign for ever." --- Father, ver. 5. He knew that the Persians shewed great regard to the dead, (Calmet; Tirinus) whose bodies they sometimes cover with wax, and keep in their house, (Cic.[Cicero?] Tusc. i.; Alex. Genial iii. 2.) or inter. (Herodotus i. 140.)
+
+@NEH.2.4
+  note:
+    Heaven, a fervent ejaculation, in secret, (Tirinus) to touch the king's heart, (Calmet) and to enable me to speak in a proper manner. (Menochius)
+
+@NEH.2.6
+  note:
+    And, &c. In private the queen might dine with her husband, but not in public, Esther i. (Calmet) --- Queen; probably Esther, if she were married to this king. (Menochius) --- But this is uncertain. (Haydock) --- Usher thinks it was Damaspia, mentioned by Ctesias. (Calmet) --- Time, when I should return. Some say a year (Tirinus) or two afterwards; but it is generally believed that he begged to be absent twelve years. He then waited on the king eight or ten years, and returned into Judea towards the end of the reign of Artaxerxes, chap. xiii. 6. (Calmet) --- He perhaps asked permission to visit Jerusalem for only a short period, at first, but his presence being deemed necessary, he was permitted to continue there as governor full twelve years. (Menochius)
+
+@NEH.2.7
+  note:
+    Over; give me a guard, (Haydock) or accompany me to Jerusalem. (Menochius)
+
+@NEH.2.8
+  note:
+    Forest. Hebrew pordes, "paradise," or garden planted with trees. Pliny ([Natural History?] v. 23.) mentions a "paradise," in Coelosyria. (Grotius) --- But Nehemias might petition to be supplied with cedars from Libanus, (Tirinus) as they had been given for the temple, [[1ES.3.7]]. (Haydock) --- Tower. Hebrew bira, means also "a palace or temple." It may designate the porch of the temple, which was 120 cubits high; (2 Paralipomenon iii. 4.; Calmet) though that had been lately repaired by Esdras. (Menochius) --- Others think the doors of the courts are meant, as they were as strong as those of towers. (Vatable) --- They were not yet finished, chap. x. 9. Many believe that (Calmet) Nehemias speaks of the royal palace, which had been almost contiguous to the temple, (Menochius) where he intended to build one for himself, while he should reside in the city. (Tirinus) --- But this might give umbrage to the king. (Calmet) --- He could not, however, intend his favourite to remain without a suitable palace; and the latter seems to have designed not only to repair that which Solomon had founded, but also to erect another house for the governor. (Haydock) --- Good hand; favour, (Menochius) and powerful aid. (Haydock)
+
+@NEH.2.10
+  note:
+    Horonite, a native, not (Calmet) a petty king (Grotius) of Horonaim, in the country of Moab, Jeremias xlviii. 3. He must have been very old, if he lived till the temple was built at Garizim: (Josephus and Scaliger) but Petau supposes that there were two of the name. --- Servant; an officer appointed over the Samaritans, as well as Sanaballat. The Persian monarchs styled all their subjects servants or slaves. (Calmet) --- Grieved. Thus unbelievers repine when any one endeavours to propagate the truth, (Haydock) or to establish the Church. (Worthington)
+
+@NEH.2.12
+  note:
+    Any man, at Jerusalem, (ver. 16.) though he had informed the king, ver. 8. (Haydock) --- No beast; that none might be alarmed.
+
+@NEH.2.13
+  note:
+    Valley of Cedron, on the east, (Calmet) or west, near Calvary. (Menochius) (Tirinus) --- Dragon. Hebrew Tannin, or "great fish," which might be kept there, unless the fountain was famous for the appearance of some dragon, or the water proceeded from the mouth of a brazen one. Septuagint have read thanim, "figs." The fountain of Siloe might have many names. (Calmet) --- Viewed. Septuagint, "I walked upon the wall of Jerusalem, which these men are demolishing or clearing away," &c. (Haydock)
+
+@NEH.2.14
+  note:
+    Aqueduct, or reservoir, made by Ezechias, 2 Paralipomenon xxxii. 30.
+
+@NEH.2.15
+  note:
+    Torrent of Cedron, having gone round the city. (Calmet)
+
+@NEH.2.16
+  note:
+    Magistrates. Septuagint, "guards." Seganim denotes various officers. (Calmet) --- Work, or to any workmen. (Haydock) --- None were now employed. (Tirinus)
+
+@NEH.2.18
+  note:
+    Hand. God had manifested his goodness and power, at the court of Persia. (Worthington)
+
+@NEH.2.19
+  note:
+    Arabian governor. He afterwards accuses Nehemias, chap. vi. 6. (Calmet)
+
+@NEH.2.20
+  note:
+    Answered. Septuagint, "returned them an account (logon) ....we are his pure servants, and we will build." (Haydock) --- Part, or business, [[1ES.4.4]]. --- Justice, or right to the city. (Calmet) --- You may mind your own affairs. (Tirinus) --- Remembrance. It was esteemed a high honour to be a citizen of Jerusalem, [[PSA.86.5]].
+
+@NEH.3
+  note: #chapter-intro
+    They begin to build the walls: the name and order of the builders.
+
+@NEH.3.1
+  note:
+    Priest, the third since the captivity, son (Calmet) or brother of Joachim. (Lyranus) --- Flock-gate, near which was probably the miraculous pool, [[JHN.5.2]]. But the situation of these gates is not ascertained. --- Sanctified it, beginning the work (Calmet) with some religious ceremonies. (Junius) --- It was designed to protect God's temple; and therefore, when finished, they dedicated it (Worthington) with solemnity, as they did all the walls, chap. xii. 27. The like custom is observed on laying the foundation-stone of our temples. (Haydock) Sanctified may also mean, cleared away the rubbish. (Vatable) (Tirinus) --- Hundred. Hebrew Mea. --- Cubits is not in the original, Septuagint or Syriac, (Calmet) though it seems to be understood. The ancient Jerusalem had twelve principal gates, four east, north, and west. There were none on the south, where Mount Sion lay. (Tirinus) --- The priests and others undertook this work, considering their eternal as well as their temporal inheritance. (Du Hamel)
+
+@NEH.3.6
+  note:
+    Old gate, or of the judges, who there assembled. (Lyranus)
+
+@NEH.3.7
+  note:
+    For the. Hebrew, "for (Calmet; or) unto the throne of the governor on this side of the river." (Protestants) (Haydock) --- These people worked near the palace, which had been built for the Persian governor, who came to administer justice, till the time of Esdras, chap. v. 15., and 1 Esdras vii. 25. Perhaps the governor of Syria had (Haydock) assisted the Jews, unless Nehemias himself be meant. (Menochius)
+
+@NEH.3.8
+  note:
+    Goldsmith and perfumer, are plural in Hebrew. --- Left, 400 cubits, (Tirinus) as the wall was not demolished, (Menochius) having been repaired by Ozias just before the coming of the Chaldeans, 2 Paralipomenon xxvi. 9. (Tirinus) --- Hebrew, "they pushed forward, (repaired, Calmet; or) paved, (Du Dieu) or fortified Jerusalem unto the broad wall." (Protestants) --- The Septuagint copies vary: some read, they placed, (restored) etheka. (Complutensian) But the Roman edition has, "they left." (Du Hamel)
+
+@NEH.3.9
+  note:
+    Street. Protestants, "of the half part," (Haydock) belonging to Benjamin. Sellum was the inspector of that part which fell to the share of Juda, ver. 12., and chap. iv. 19. (Grotius) --- Jerusalem, like all great cities, was divided into parts. (Calmet)
+
+@NEH.3.10
+  note:
+    House. Thus he would be induced to do the work more perfectly. (Menochius)
+
+@NEH.3.11
+  note:
+    Built. Hebrew, "repaired the other piece," or the part of the wall which corresponded with half a division, as in the following ver. 12, 15, 24, &c.
+
+@NEH.3.12
+  note:
+    Alohes, "the enchanter," (Calmet) as he could perhaps enchant serpents. (Grotius) --- Daughters, who forwarded the work, as they had no brothers. (Menochius)
+
+@NEH.3.14
+  note:
+    Bethacharam, in the tribe of Benjamin, Jeremias vi. 1.
+
+@NEH.3.15
+  note:
+    King's garden. This fountain is mentioned, Isaias viii. 6., and [[JHN.9.7]]. --- Steps. The place was so steep, chap. xii. 36.
+
+@NEH.3.16
+  note:
+    Labour, by Ezechias, for a reservoir, 2 Paralipomenon xxxii. 4. --- Mighty men of David, (1 Paralipomenon xi. 10.) or the king's guards, (Calmet) or the garrison. (Menochius)
+
+@NEH.3.17
+  note:
+    Ceila, in the tribe of Juda. He inspected the workmen from this place.
+
+@NEH.3.19
+  note:
+    Strong corner, noted for some fortress, tower, (Calmet) or arsenal. (Vatable) (Du Hamel) --- Septuagint, "the ascent connecting the corner." (Haydock)
+
+@NEH.3.20
+  note:
+    Mount Sion. (Menochius) --- Hebrew and Septuagint, "earnestly repaired;" (Haydock) being indignant at the negligence of his neighbour, or undertaking his work with zeal. (Calmet)
+
+@NEH.3.22
+  note:
+    Plains. Septuagint, "from Chechar," retaining the original term cucar, which means "a plain." It lay in the environs of Jerusalem, chap. xii. 28. --- Of the Jordan, is not in Hebrew, &c. (Calmet) --- They might be natives of that place. (Sa) (Vatable) (Menochius)
+
+@NEH.3.26
+  note:
+    Ophel. A very strong tower. See 2 Paralipomenon xxvii. 3., and xxxiii. 14. --- East of the great court of the temple, from which it was not remote, as Esdras here harangued the people, chap. xii. 36., and 3 Esdras viii. 1. Out of the gate was a pond of water, (Calmet) for the service of the temple. (Menochius)
+
+@NEH.3.28
+  note:
+    Horse-gate, by which the king's horses were led to water, at the torrent Cedron. It was near the temple and palace, 4 Kings xi. 16. (Calmet) --- Some Rabbins assert that people were obliged to alight here, and to go on foot to the temple. (Lyranus)
+
+@NEH.3.29-31
+  note:
+    Ver. 29.-30. After him, Semaia; as the Septuagint, &c., intimate; and not (Calmet) "after me," as if Nehemias spoke of himself, as some Hebrew copies require. (Junius) (Grotius) --- Treasury, or "room." (Pagnin) --- Judgment. Septuagint, "Maphekad." Hebrew mopkod. Protestants, "miphkad," (Haydock) may signify "command, review," &c. We can only guess at the reason of this appellation. (Calmet) --- Perhaps the causes of the Nathinites were here decided, (Menochius) as well as those of others. It seems to be the same with the watch-gate, (chap. xii. 38.) and led not out of the city, but into the street of the Nathinites. (Tirinus)
+
+@NEH.4
+  note: #chapter-intro
+    The building is carried on notwithstanding the opposition of their enemies.
+
+@NEH.4.2
+  note:
+    Multitude. Hebrew and Septuagint, "army." (Calmet) --- Silly. Literally, "feeble." (Haydock) --- Sacrifice, at the dedication. (Tirinus) --- Day, in so short a time, as their present vigorous proceedings seem to promise, notwithstanding their feeble condition, and the paucity of their numbers. (Haydock) --- But no: we shall have time enough to hinder them, (Menochius) if the nature of their materials do it not for us. (Haydock) --- Raise. Hebrew, "revive;" a word used for reparations of walls, &c. (Calmet) (Delrio, adag. 221.) --- Septuagint, "heal." God's providence did not permit the enemy to rage, till the work was greatly advanced; so infidels laugh at the attempts of poor priests to restore religion, which nevertheless flourishes. (Worthington)
+
+@NEH.4.3
+  note:
+    Leap over. Hebrew, Septuagint, &c., "break down." (Calmet) --- Bitter sarcasm, which excites the indignation of Nehemias! (Tirinus)
+
+@NEH.4.4
+  note:
+    Captivity. Since they have not learnt to commiserate others. (Calmet)
+
+@NEH.4.5
+  note:
+    Face. Punish the obstinate. (Tirinus) --- He does not wish that they may continue impenitent. (Calmet) --- But, on that supposition, he approves of the divine justice, and foretells what will happen. (Estius) --- Revenge was equally criminal under the old law, as it is at present. But the servants of God express their approbation (Calmet) of his inscrutable counsels. The imperative in Hebrew is often used for the future tense. (Haydock) --- Mocked. Protestants, "provoked thee....before the builders." Septuagint omit most of this and the following verses; having only, "Do not hide thyself, with respect to wickedness." (Haydock)
+
+@NEH.4.6
+  note:
+    Thereof, all round; as masons were stationed in different parts, (ver. 19.) and not barely on one side of the city. (Calmet) --- Tobias alludes to the present lowness of the walls, ver. 3. (Haydock)
+
+@NEH.4.8
+  note:
+    Together, to the number of 180,000, according to the Jews; who say that they were terrified at the excommunication pronounced by 300 priests against them, while 300 young men sounded trumpets; and they fled, leaving Nehemias at liberty to continue the work. It is a pity that we have no foundation for this in Scripture. (Calmet) See [[1ES.4.3]]. (Haydock) --- The Samaritans durst not openly attack the Jews, who were under the protection of the Persian monarch. But they endeavoured clandestinely to injure them, (Tirinus) and to prepare ambushes. (Haydock)
+
+@NEH.4.10
+  note:
+    Juda. Some of the Jews, (Menochius) who were dispirited at the greatness of the work and the threats of the enemy. --- Burdens. Septuagint, "of the enemies." Arabic, "the Jews were strengthened, there were many porters, but they could not finish the work." (Calmet) --- Rubbish to be removed. (Tirinus)
+
+@NEH.4.12
+  note:
+    Ten times, frequently. (Menochius) --- Places, among the Cuthites. --- Whence they. Protestants, "ye return unto us, they will be upon you." Hebrew, the second person is put for the third, which occurs in the Septuagint, &c., though they refer it to the enemy. "They come up from all places against us." (Haydock) --- De Dieu would translate, "return to us," cultivate the friendship of Sanaballat; or "return home," and leave off this work. The sense of the Vulgate is the most easy, and the best. (Calmet)
+
+@NEH.4.13
+  note:
+    Place. Hebrew adds, "below." --- Round. Hebrew, "on the hills." (Haydock) --- To remove the apparent contradiction, (Calmet) Protestants supply, "and on the higher places." Septuagint, "in lurking holes," skepeinois.
+
+@NEH.4.14
+  note:
+    Remember. These are the most powerful arguments to encourage an army. (Haydock)
+
+@NEH.4.16
+  note:
+    Their. Hebrew, "my servants," (Menochius) half of whom only wrought, while the rest stood guard. If we adhere to the Vulgate, we must suppose that Nehemias altered his first plan, and ordered almost all to be ready to fight or to labour, as occasion might require, ver. 17. (Calmet) --- In. "Over, (Haydock) or behind all the family of Juda," (Vatable) encouraging the people by word, and sometimes by example. (Tirinus) (Menochius)
+
+@NEH.4.17
+  note:
+    Sword. Hebrew, "dart." (Calmet) --- The expression seems to be proverbial. So Ovid makes Canacea speak, "My right hand holds the pen, my left the sword;" (Haydock) while I write, I am on the point of killing myself. (Calmet) Dextra tenet calamum, strictum tenet altera ferrum. (Ep. Her.)
+
+@NEH.4.18
+  note:
+    By me, when the enemy appeared. (Menochius)
+
+@NEH.4.20
+  note:
+    For us. Yet we must act with prudence and courage. (Haydock)
+
+@NEH.4.22
+  note:
+    Midst. Before they had gone home. (Calmet) --- Let us. Protestants, "that in the night they may be a guard to us, and labour on the day." (Haydock)
+
+@NEH.4.23
+  note:
+    Clothes, even to sleep. --- Only. Septuagint Complutensian, "man and his arms to the water." (Haydock) --- They went armed to fetch water; (Malvenda) or they had their armour and water always at hand. (Junius, &c.) --- Hebrew, "each kept his dart at the water." It may have various senses. (Calmet) --- Protestants agree with the Vulgate, "saving that every one put them off for washing" (Haydock) them, or themselves. (Tirinus)
+
+@NEH.5
+  note: #chapter-intro
+    Nehemias blameth the rich for their oppressing the poor. His exhortation, and bounty to his countrymen.
+
+@NEH.5.1
+  note:
+    Cry. Ven. Bede (iii. 21.) complains of some pastors who neglect the flock, but exacted revenues. May not the same complaint still be made? (Worthington)
+
+@NEH.5.2
+  note:
+    Very. Syriac, "and our brethren are too numerous" to find meat. --- For, &c. Hebrew, Septuagint, &c., "by force." (Abenezra, &c.) --- Yet most people explain it in the sense of the Vulgate. It was permitted to sell children in extreme distress, [[EXO.21.7]]. (Grotius) (Calmet)
+
+@NEH.5.3
+  note:
+    Let us. Protestants, "We have mortgaged." --- Famine, or "hunger." (Haydock)
+
+@NEH.5.4
+  note:
+    Let us. Septuagint Mont.[Montanus?], "We have borrowed" on usury, contrary to [[EXO.22.25]]. The Jews were still obliged to pay tribute.
+
+@NEH.5.5
+  note:
+    Brethren, who are still in captivity, or we are of the same nature as the rich, (Calmet) who so cruelly oppress us. (Menochius)
+
+@NEH.5.7
+  note:
+    Against them, as a private rebuke would not suffice. (Tirinus)
+
+@NEH.5.8
+  note:
+    Redeemed, by paying the ransom to the Babylonians, or by using all our endeavours to procure the releasement of our brethren. (Calmet) --- For us. Protestants, "or shall they be sold unto us?" (Haydock) --- A true pastor practises what he preaches to others. (Worthington)
+
+@NEH.5.11
+  note:
+    For them, to the Persian governors, ver. 14. (Haydock) --- Nehemias remits this pension, which was before paid by the people, and exacted by the rich. (Wolphius) --- Du Moulin asserts that there is no question of usury, which the Jews always abhorred, much less of that which the Romans called the 100th, (Calmet) consisting in the payment of 12 per cent, (Tirinus) or one every month. (Menochius) --- Hebrew, "Give back to them, " (Haydock) that they may enjoy those things.
+
+@NEH.5.12
+  note:
+    Oath of them. Priests, in private, (Menochius) who were not innocent; (Tirinus) or these were witnesses of the oath taken by the rich. (Piscator)
+
+@NEH.5.13
+  note:
+    Lap, or skirt of my robes. (Tirinus) --- Such figurative actions were very common. Thus a Roman ambassador at Carthage, folding up his garment, said he brought peace or war. (Livy xxi. 18.) (Calmet) --- Said. Behold how easily was that effected at Jerusalem, which the Romans could never perfectly bring about, after the most violent riots! (Tirinus)
+
+@NEH.5.14
+  note:
+    Not eat, out of pity for the poor. (Menochius) --- He was supported by the king, (Calmet) or by his own patrimony. (Haydock) (Ver. 11.)
+
+@NEH.5.16
+  note:
+    Wall, pleading no exemption, but making my servants work. (Calmet) --- Though no particular portion was assigned to him, he helped all. (Tirinus) --- No land, as I might have done, on advantageous terms. (Haydock) --- Rare example of disinterestedness! He praises himself without vanity, only to induce others to follow the same course. So Moses, David, St. Paul, and others acted, [[NUM.12.3]]., &c.
+
+@NEH.5.17
+  note:
+    Men, my brethren, not (Calmet) Persians. (Grotius) --- Them; ambassadors. (Menochius) --- If Nehemias behaved with such generosity for twelve years, he must have been very rich; or he received a great pension from the king, or voluntary and abundant contributions from the rich.
+
+@NEH.5.18
+  note:
+    Wines. This was only produced, in abundance, on extraordinary occasions; for the people of the East do not drink wine at every feast, [[SIR.31.17]]. (Calmet) --- Yearly. Septuagint, "Moreover, loaves of extortion I did not seek, because a hard servitude lay upon this people." (Haydock)
+
+@NEH.5.19
+  note:
+    Good. A good conscience confidently hopeth for a reward. (Worthington)
+
+@NEH.6
+  note: #chapter-intro
+    The enemies seek to terrify Nehemias. He proceedeth and finisheth the wall.
+
+@NEH.6.2
+  note:
+    Make. Protestants, "meet together." (Haydock) --- When the adversaries of faith find themselves unable to suppress it, they offer peace: so when Protestants began, and where they are still weak, they would have none persecuted for any opinions in religious matters; "but where they are strong they hardly grant toleration to Catholics." (Worthington) --- This has been no where more observable than in these [British] islands, where the spirit of persecution has not yet subsided, though banished from most other countries. See Dr. Milner's 4th let. to a Preb.; Debates in Parl. 1810, &c. (Haydock) --- Villages. Most of the Latin editions, before Sixtus V read, in vitulis in campo uno, (Calmet) "with sacrifices of calves in some one field." (Haydock) --- Perhaps Cephirim, (Tirinus) or copirim, "villages," (Haydock) may be the name of a place in the plain of Ono, (Tirinus) which is styled the valley of craftsmen, (chap. xi. 35.; Calmet) in the tribe of Benjamin, near the Jordan. (Adrichomius) --- Mischief, by taking or killing. (Menochius)
+
+@NEH.6.3
+  note:
+    You. This was one, (Haydock) though not the principal reason which hindered him. It is often adviseable not to seem to suspect any evil.
+
+@NEH.6.5-6
+  note:
+    Ver. 5.-6. Letter. Hebrew, Septuagint, and Arabic add, "open:" but this word is not in Syriac. The letter might be an order to appear, or might be left open to signify that the bearer was a man of confidence, from whom Nehemias might receive any farther information; unless it was sent in this manner out of contempt. --- Gossem, the Arabian governor, chap. ii. 19. (Calmet)
+
+@NEH.6.7
+  note:
+    Prophets. This was false; though, no doubt, the true prophets who lived at that time, would promote the laudable undertakings of Nehemias. (Haydock) --- To counteract their influence, the enemies hired Semaia and Noadias, ver. 10., and 14. --- Together, that thou mayst clear thyself; (Vatable) or that we may repress these rumors, lest the king should suspect us of any connivance. The first sense appears to be preferable. Nehemias did not take the information as a piece of civility. (Calmet) --- The enemies left it ambiguous, whether they would not join their forces with his, in case he meant to revolt. (Menochius)
+
+@NEH.6.9
+  note:
+    I. Hebrew, "Now, O Lord, strengthen my hands; (Junius, &c.) or, "now strengthening my hands, (Calmet) I went," &c. Septuagint, &c., agree with the Vulgate. (Haydock)
+
+@NEH.6.10
+  note:
+    Went, being invited. (Tirinus) --- Semaia, of the twenty-third course of priests, 1 Paralipomenon xxiv. 18. (Menochius) --- Privately. Hebrew, "who was shut up," like a recluse, (Haydock) to deceive the people, by the appearance of superior sanctity, and by an imitation of the true prophets. (Calmet) --- Some translate hatsur, "bound by vow," ([[1KI.21.7]].) to protect the governor; (Malvenda) but this seems too far-fetched. (Calmet)
+
+@NEH.6.11
+  note:
+    Should. Literally, "Does one like me retire from his post? And who like me shall enter the temple and live?" (Haydock) --- It is unlawful for a layman to flee into the part of the temple assigned to the priests. Yet into this he had been invited, as the court of Israel was not perhaps yet secured. Those who suppose that Nehemias was a priest, say (Calmet) that he refused to flee, lest he should intimidate the people by his cowardly departure. (Tirinus) (Menochius) --- Semaia might also have a design upon his life, when they should be alone.
+
+@NEH.6.12
+  note:
+    Understood, by the nature of the suggestion, and the manner in which he heard the refusal. Aggeus, or some of the true prophets, might also inform him, (Calmet) or a supernatural light irradiated his mind, unless human sagacity sufficed. (Tirinus) (Menochius)
+
+@NEH.6.13
+  note:
+    Sin, by taking any false step, so as to offend the people.
+
+@NEH.6.14
+  note:
+    Prophet. Hebrew, "the prophetess." (Calmet) --- Protestants, "My God, think thou upon Tobiah,...and on the prophetess Noadiah."
+
+@NEH.6.15
+  note:
+    Elul, the last of the civil year, corresponding with our August and September, when the walls were dedicated, chap. xii. 27. --- Days. Josephus ([Antiquities?] xi. 5.) says, "two years and three (Greek four) months" (Haydock) had been spent in perfecting the work. (Cajetan) --- Others date from the reception of the letter, ver. 5. (Vatable) --- But the work only lasted the time here specified, as the materials were at hand, and some of the walls were standing, while the rocks defended other parts; and the city was not then so large as it was afterwards. (Calmet) --- The whole people wrought almost day and night, and Nehemias encouraged them with all his power. (Tirinus) --- Thus Alexander the Great built the walls of New Alexandria, on the Tanais, 60 stadia, or near 6000 paces (Calmet) long, in less than twenty days; (Tirinus) and Caesar perfected other works, before Alise, &c., with equal expedition. (Bel. Gal. i., and vii.) --- The Romans, at the last siege of Jerusalem, surrounded the city with a wall 5000 paces long, and with thirteen towers, in three days. (Josephus, Jewish Wars vi. 13.) (Calmet)
+
+@NEH.6.18
+  note:
+    Mosollam, one of the builders, chap. iii. 4. (Menochius) --- These two powerful men had consequently acted contrary to the laws of God, and the covenant of Esdras, with respect to marriages. They might fear the resentment of the zealous governor. Dangers from false brethren, ([[2CO.11.26]].) wars without, and fears within, generally assail the servants of God. (Haydock)
+
+@NEH.7
+  note: #chapter-intro
+    Nehemias appointeth watchmen in Jerusalem. The list of those who came first from Babylon.
+
+@NEH.7.2
+  note:
+    House: "the citadel;" (Tigurin) "palace." (Vatable) --- The Septuagint retain the original, Beira, (Haydock) which signifies a palace, (Pagnin) concerning which Nehemias had spoken, chap. ii. 8. (Menochius) --- But as it was not yet built, the house, being placed alone, more properly signifies the temple. We read of Zacharias and Jehiel, who occupied the same post (Calmet) as Hananias, 2 Paralipomenon xxxv. 8. (Haydock) He was next to Eliasib, the high priest. (Calmet)
+
+@NEH.7.3
+  note:
+    Sun. Literally, "the heat of the sun," or perfect daylight. (Haydock) --- They. Syriac and Arabic, "while it was still day," (Calmet) or the sun shone. Before dusk the gates were shut, to prevent any improper person from entering. (Haydock) --- House, on the walls. (Calmet) --- These things protect a city; as grace a guard over the senses, and watchfulness do the soul. (Worthington)
+
+@NEH.7.4
+  note:
+    Not built, sufficient for so great a multitude. (Calmet) --- They lodged under tents, or in huts. (Haydock)
+
+@NEH.7.5
+  note:
+    Heart, inspired me to provide inhabitants for the city, as was afterwards done by lot, chap. xi. (Tirinus) --- Written. Hence it seems evident that Nehemias here only transcribes this ancient record, of those who came under Zorobabel, and consequently this chapter ought to agree with 1 Esdras ii., as well as with 3 Esdras v. 9., (Haydock) which is now strangely corrupted; so that it can throw no light upon the matter. (Calmet) --- Some think that various catalogues were taken, at Babylon, at the first coming to Jerusalem, (Menochius) and at the dedication of the temple; (Tirinus) and that Nehemias refer to a different one from that of Esdras. (Sa) (Lucas) (Tirinus) --- Others suppose that changes were introduced, as the families were increased or diminished, in the time of Nehemias; (Tirinus) who, therefore, judged it necessary to write a fresh catalogue, but only adjusted the old one to the present circumstances, including probably the names of those who had returned with Esdras, or with himself. (Calmet) --- This seems contrary to the text, a book of, &c., and it would perhaps be as well to allow that the variations arise from transcribers, as all allow that many of the names and numbers are corrupted. (Haydock) --- The similarity of Hebrew letters for different numbers might easily occasion this; as we cannot suppose but Esdras would be able to give the total of sixty particular sums. (Watson, let. 5.)
+
+@NEH.7.33
+  note:
+    Other Nebo. We find no first mentioned; but in the ancient Latin edition, Nebo occurred instead of Geba, ver. 30. See [[1ES.2.29]]. Septuagint and Arabic omit, "the other." This Nebo may be Nob, or Nobe, in the tribe of Benjamin. (Calmet)
+
+@NEH.7.43
+  note:
+    The sons; or, "who were the sons (filiorum) of Oduia." (Haydock)
+
+@NEH.7.65
+  note:
+    Athersatha; Nehemias, (Calmet) as he is called in Chaldean, 1 Esdras ii. 63. (Menochius)
+
+@NEH.7.68
+  note:
+    Their. Hebrew, Roman Septuagint, Syriac and Arabic omit this verse; but it is found in the Alexandrian Septuagint and even in the Rab. Bible, printed at Venice, 1564, as well as in the 1st and 3rd Esdras, (Calmet) and it is inserted by Protestants. (Haydock)
+
+@NEH.7.69
+  note:
+    Hitherto. This is not in the original, or in the other versions. It is inserted in the margin of some Latin manuscripts, and entirely omitted in others of great authority. The gloss might have been placed after ver. 64. (Calmet) --- Yet some of the following verses seem also to be copied from 1 Esdras. (Haydock) --- St. Jerome informs us from what sources the work was compiled, which is all declared canonical by the Church, (Worthington) whether written by Esdras or by Nehemias. (Haydock)
+
+@NEH.7.70
+  note:
+    Athersatha; that is, Nehemias, as appears from chap. viii. 9. Either that he was so called at the court of the king of Persia, where he was cup-bearer, or that, as some think, this name signifies governor; and he was at that time governor of Judea. (Challoner) --- Roman Septuagint insinuates that the princes gave these things "to Nehemias." (Calmet) --- Alexandrian Septuagint, "They gave for the work, unto Athersatha." --- Protestants, "The Tirshatha gave," &c. (Haydock) --- Thersa means, "he fed," and satha, "he caused to drink." (Tirinus) --- The A, at the beginning, is only the article. (Haydock)
+
+@NEH.8
+  note: #chapter-intro
+    Esdras readeth the law before the people. Nehemias comforteth them. They celebrate the feast of tabernacles.
+
+@NEH.8.1
+  note:
+    Were in, or had been at home, (Haydock) after the dedication of the walls, (Calmet) till they assembled (Haydock) at the beginning of the civil year, on the feast of trumpets, which was a day of rejoicing, (ver. 9., and [[NUM.29.1]].) the festival of the new moon. (Ribera) (Menochius) --- Gate, near the temple, chap. iii. 26. (Calmet) --- Moses; the pentateuch. (Menochius) --- He is not desired to restore what was lost. (Tirinus) --- As many copies had been preserved by the prophets, which Esdras revised. (Worthington)
+
+@NEH.8.2
+  note:
+    Women, who were in a separate place. --- Understand, being come to the use of reason. (Calmet)
+
+@NEH.8.3
+  note:
+    It plainly. Protestants, "therein, before the street." (Haydock) --- Esdras probably read select pieces from Leviticus, &c., but principally from Deuteronomy. (Menochius)
+
+@NEH.8.4
+  note:
+    Step. Hebrew, "wooden tower." (Calmet) --- Protestants, "pulpit," (Haydock) made in the form of a cup," (Calmet) like the cior, or tribune of Solomon, 2 Paralipomenon vi. 13. --- Mosollam. We should imagine that this was not the person who had given his daughter in marriage to the son of Tobias, chap. vi. 18. (Haydock)
+
+@NEH.8.5
+  note:
+    Stood, out of respect, as we do while the gospel is read. See [[NUM.23.18]]. (Calmet)
+
+@NEH.8.8
+  note:
+    Understood, by those who were near enough, and were skilled in Hebrew, (Haydock) though many began to forget that language; (chap. xiii. 24.) and for their benefit, an explanation was given in Chaldean, (ver. 9.; Calmet) or Syriac, the vulgar tongue after the captivity. Pure Hebrew was still retained in the public liturgy. (Tirinus) --- Thus the Catholic Church retains the use of the language first use in the conversion of the respective people, whether Greek, Latin, &c., while she takes care to explain to the people what is necessary, in their own language. Any change might be attended with more serious inconveniences than benefit. Our Saviour never blamed this practice, which subsisted among the Jews in his time, no more than that which obliged the people to keep without, while the priest offered incense, &c., [[LUK.1.10]], 21. --- And plainly. Protestants, "and gave the sense, and caused them to understand the reading," as much as they were able, though many would, no doubt, still find difficulties, as we do at present. (Haydock)
+
+@NEH.8.9
+  note:
+    Interpreted. St. Jerome renders the same term, made silence, (ver. 7.) as it was the office of the Levites to keep the people in awe, ver. 11. (Calmet) --- Protestants, "taught." They had also (Haydock) to instruct, [[1ES.8.16]]. (Menochius) --- Weep. The Jews had only one feast for mourning, the day of expiation. On all the rest, a holy joy was commended. For the same reason, the Church does not fast on such days. (Calmet) --- Law, reflecting on the threats denounced against transgressors, which they had so lately witnessed. (Tirinus)
+
+@NEH.8.10
+  note:
+    Wine. Hebrew and Septuagint, "things." Syriac and Arabic have simply, "drink." --- Portions. The Greeks styled them, merides; and the Latins, sportulae. The custom prevailed not only among the Jews, ([[EST.9.19]].) but also among Christians and pagans. Moses frequently exhorts the people to invite the poor; ([[DEU.16.14]].) and St. Paul blames the rich Corinthians, for giving no part of their feast to them, [[1CO.11.21]]. --- Strength. By this holy joy, we shall be encouraged to perform all our duties. (Calmet) --- Septuagint, "Be not downcast, because he (the Lord) is our strength." (Haydock)
+
+@NEH.8.13
+  note:
+    Law, concerning some difficulties, particularly the manner of keeping the ensuing festival. (Tirinus) --- Thus Christ explained to his disciples what he had spoken to the people. (Haydock)
+
+@NEH.8.15
+  note:
+    And that. This is not expressed in the law, though it was probably practised. (Calmet) --- Some translate, "And they proclaimed," &c. (Vatable) --- Beautiful. Literally, "very or most beautiful." (Haydock) --- Hebrew, "of oily wood." Septuagint, "cypress." Syriac, "nut-tree." Others understand the pine, (Pagnin) balm, (Mariana) citron, (Haydock) or any other species of branches, which might then be used. (Calmet) (Tirinus)
+
+@NEH.8.16
+  note:
+    House, which was flat. (Haydock) --- The tents might be erected in any place; in the open air. (Tirinus)
+
+@NEH.8.17
+  note:
+    Done so, with such alacrity, though they had displayed more magnificence. See the meaning of similar expressions, 4 Kings xxiii. 22. (Calmet)
+
+@NEH.8.18
+  note:
+    Assembly. Literally, "the collect." (Haydock) --- Hebrew, "the day of retention;" the people being kept at the temple. (Calmet) --- Septuagint, "the dismission;" as they were afterwards permitted to depart. (Haydock) See [[LEV.23.26]]. --- It was probably on this occasion, that the sacred fire was found again; (2 Machabees i. 18.; Calmet) and also the ark, the tabernacle, and the altar of incense, which had been hidden by Jeremias, 2 Machabees ii. 4. (Torniel, the year of the world 3610.) (Cano, &c.) --- But this is not so certain. (Haydock) (Calmet, Diss.)
+
+@NEH.9
+  note: #chapter-intro
+    The people repent with fasting and sack-cloth. The Levites confess God's benefits, and the people's ingratitude: they pray for them, and make a coventant with God.
+
+@NEH.9.1
+  note:
+    Month; Tizri, the day after they had sent away those women, (Calmet) whose company now covered them with confusion. (Haydock) --- They were moved to compunction, by the hearing of the law, read by Esdras. (Menochius)
+
+@NEH.9.2
+  note:
+    Stranger; idolatrous woman. (Haydock) --- True repentance requires the works of mortification, and particularly the removal of all occasions of sin and disorderly pleasures. (Worthington) --- The reformation had been commenced under Esdras, but some had relapsed, 1 Esdras x. 3. (Calmet) --- The true born Israelites would have no society with the sons of infidels. (Tirinus) --- Fathers, that they might not be punished for them, [[EXO.20.5]]. (Calmet)
+
+@NEH.9.3
+  note:
+    Stand, to hear the law, out of reverence; (Menochius) or the Levites ascended the pulpit to read, four times in the day. (Tirinus) --- After each lecture psalms were sung, (Calmet) to praise God, and to declare the sins of the people, and their sincere repentance. (Haydock) --- On days of mourning, the Jews assembled four times to pray, and thrice on other days, by the institution of Esdras. (Maimonides) See [[ACT.3.1]]. --- On their fasts, they refrained from all meat, as well as from work, spending their time in prayer. They began at the first hour, and continued their exercises of devotion till the third, when they recommenced for other three hours. They did the like at the sixth and ninth hours; hearing the law, then prostrating themselves to confess their sins. Afterwards they rose to join with the Levites in praising the Lord. (Calmet)
+
+@NEH.9.4
+  note:
+    Step, erected by Esdras, chap. viii. 4. --- Josue, &c. These Levites are mentioned again, (ver. 5.) with some variation. Bani is called Bonni; Sebania, is Hasebnia. (Calmet) --- Perhaps some of them might be different, as there seems to be no reason for thus changing their names so soon. There are eight persons in both places. Septuagint have, "Jesus and the sons (Bani) of Kadmiel, Sachania, son of Sarabaia, the sons of Chanani, &c.; (5.) and the Levites, Jesus and Kadmiel said, Arise, &c. (6.) and Esdras said, Thou," &c. (Haydock)
+
+@NEH.9.5
+  note:
+    To eternity. Existing. (Sa) --- Bless him continually. (Menochius) --- Let one generation after another praise his holy name. (Haydock)
+
+@NEH.9.6
+  note:
+    Of heavens. The highest, (Calmet) and most glorious (Haydock) residence of the Eternal. --- Host. Stars (Calmet) and angels, (Menochius) which are like his guards. --- Life, or being. If the Levites had adopted the sentiments of the Persians, that the stars were animated, this does not prove the truth of that opinion, which has nevertheless been maintained by many, [[GEN.1.18]]. (Calmet) --- The expression is used for preserving, ([[PSA.40.3]].; Menochius) re-establishing, &c., chap. iv. 2. (Calmet)
+
+@NEH.9.7
+  note:
+    The fire of the Chaldeans. The city of Ur, in Chaldea, the name of which signifies fire. Or out of the fire of the tribulations and temptations, to which he was there exposed. The ancient Rabbins understood this literally, affirming that Abraham was cast into the fire by the idolaters, and brought out by a miracle without any hurt. (Challoner) --- The Chaldeans adored fire, (St. Jerome, q. Heb. in [[GEN.11.31]].) and the Persians probably imitated them. (Strabo xv.) --- The emperor Heraclius destroyed their Pyreia. (Suidas.) --- St. Jerome translates Ur of the Chaldeans, in all other places. (Amama) --- Septuagint, "the country of," &c. (Calmet) --- It is supposed that the sacred fire preserved in this city, gave name to it, (Ur, "fire,") as Heliopolis was so called, from the particular worship of "the sun." (Haydock) --- Abraham, to imply some mystery, Genesis xvii. (Worthington) --- See Isaias xliii. 27.
+
+@NEH.9.10
+  note:
+    A name, Glorious, (Menochius) and to be feared by all, Exodus xiv.
+
+@NEH.9.14
+  note:
+    Sabbath. Which it seems had not been observed by them before, ([[EXO.16.23]].; Calmet) at least not with such exactitude. (Haydock)
+
+@NEH.9.15
+  note:
+    Hand. Promising with an oath, ([[GEN.14.22]].; Menochius; and xxii. 16.; Calmet) or displaying thy power. (Haydock)
+
+@NEH.9.17
+  note:
+    Their head. Or appointed a leader instead of Moses, ([[NUM.14.4]].; Menochius) or an idol, [[EXO.32.1]]. Septuagint, "they gave a beginning, or a chief to return." Syriac, "their heart returned to their crimes." (Calmet) --- Protestants, "and in their rebellion appointed a captain to," &c. They turned their back upon the promised land, and set their faces to return into Egypt. (Haydock) --- Sinners are not deprived of free-will. (Worthington)
+
+@NEH.9.18
+  note:
+    Blasphemies. By attributing the perfections of God to a senseless idol. Protestants follow the Septuagint, "provocations." Neatsoth (Haydock) properly implies words of an insulting nature. (Calmet)
+
+@NEH.9.20
+  note:
+    Spirit. The conducting angel. (Menochius) --- God enlightened and moved the hearts of the people, by his grace; which he gave in abundance to Moses. (Calmet)
+
+@NEH.9.21
+  note:
+    Worn. So as to be sore, (Haydock) or without shoes. (Menochius) See [[DEU.8.4]]. (Calmet) --- Protestants, "their feet swelled not."
+
+@NEH.9.22
+  note:
+    Lots. Hebrew, "them (the Chanaanites, or as it is more commonly understood, the Israelites,) into corners." (Calmet) --- Septuagint, "by lot they possessed," &c. (Haydock) --- Sehon was king of Hesebon, [[NUM.21.26]]. (Calmet)
+
+@NEH.9.24
+  note:
+    Land. From which most of their fathers were excluded by death.
+
+@NEH.9.25
+  note:
+    Goodness. Prosperity was their ruin, (Haydock) as Moses had foretold, [[DEU.32.15]]. (Calmet) --- "Empire is easily retained by the same arts by which it was procured: but when idleness takes the place of industry, when lust and pride banish continence and equity, fortune is changed with manners." (Sallust; Grotius)
+
+@NEH.9.26
+  note:
+    Earnestly. Literally, called to witness" (Haydock) themselves, (Josue xxiv. 21.) or heaven and earth, [[DEU.4.26]]., and xxx. 19. (Calmet) --- Blasphemies. See ver. 18. (Menochius)
+
+@NEH.9.27
+  note:
+    Saviours. Josue, (Calmet) and more particularly the judges, (Menochius) David, &c. (Calmet)
+
+@NEH.9.28
+  note:
+    Rest from their enemies. (Haydock) --- The interval between their relapses was very short. (Calmet)
+
+@NEH.9.29
+  note:
+    Shoulder. Slipping from under the burden of the law. (Haydock) --- It seems this and the following verses chiefly regard the ten tribes, which proudly rebelled against Juda, (Calmet) and against the Lord. (Haydock)
+
+@NEH.9.30
+  note:
+    Years, 254; during which time God had not ceased to recall his people to a sense of their duty, but all in vain.
+
+@NEH.9.32
+  note:
+    Labour. Receive it in satisfaction. (Calmet) --- Hebrew, "let not all the trouble seem little before thee;" as if it were not enough to appease thy anger, when borne with proper dispositions and faith. (Haydock) --- Assur. Theglathphalassar, who led some of the tribes into captivity, as Salmanasar did the rest. During this period, the whole nation was involved in misery, (Calmet) from which they had not been liberated even when the author wrote, ver. 36. (Haydock) (1 Paralipomenon v. 26.) (Menochius)
+
+@NEH.9.33
+  note:
+    Truth, fulfilled thy promises. We have broken the covenant.
+
+@NEH.9.36
+  note:
+    In it. Tributary to Persia, chap. v. 4., and 1 Esdras vii. 24., and ix. 9. (Calmet)
+
+@NEH.9.37
+  note:
+    Tribulation. As we cannot enjoy the fruits, being so heavily taxed, and obliged to work in person for the king of a foreign country. (Calmet)
+
+@NEH.9.38
+  note:
+    Because. Or "considering all these things," as chastisements due to our transgressions, we are resolved now to reform our conduct, (Haydock) and to comply more exactly with the covenant, which we will now solemnly renew. A copy was probably deposited in the temple, signed by the princes, (Calmet) in the name of all. (Haydock) --- Malachy (Malachias i. 4.) seems to allude to this covenant. (Calmet)
+
+@NEH.10
+  note: #chapter-intro
+    The names of the subscribers to the covenant, and the contents of it.
+
+@NEH.10.1
+  note:
+    Athersatha. Hebrew hatirshatha. Protestants, "the tirshatha," cup-bearer, or governor, highly (Haydock) "privileged" and honoured by Artaxerxes. (Worthington) --- Hebrew, "And over those who were sealed, (Calmet; Septuagint; or who sealed the deed. Haydock) Nehemias, the cup-bearer." Esdras, Eliasib, &c., were also princes. (Calmet) --- It is not easy to account for the omission of their names. (Menochius) --- They may be designated by different titles. An aristocracy, mixed with oligarchy, was the present form of government. The advice of the ancients, and of the people, was taken. (Calmet) --- Hachelai, is less properly styled Helchias; (chap. i. 1.) where the Septuagint read Chelchias, or Achalia, (Hebrew chacala) as well as here.
+
+@NEH.10.8
+  note:
+    Priests. All, at least after Nehemias. (Haydock)
+
+@NEH.10.14
+  note:
+    Pharos. Many of these are mentioned as returning from Babylon, chap. vii. 8, 11, &c.
+
+@NEH.10.28
+  note:
+    Lands. Idolaters, (Haydock) namely, the proselytes. (Menochius) --- Daughters. These did not all subscribe in person, but by the hands of the intelligent, and chief men, (ver. 29.) or, (Calmet) as the Septuagint seem to understand, these went through the different ranks of the people, and received their oaths. (Estius) (Menochius)
+
+@NEH.10.29
+  note:
+    Understand. Hebrew mebin, "the teachers," or Levites, [[1ES.8.16]]. (Menochius) --- Promising. Hebrew, "clave to their brethren;" and they promised with a curse to transgressors, and with an oath to walk, &c. (Haydock)
+
+@NEH.10.30
+  note:
+    And. In all covenants, the articles which have been chiefly broken, are specified. (Worthington)
+
+@NEH.10.31
+  note:
+    Holy day. The contrary practice is therefore sinful. (Haydock) --- Year. Not cultivating the land, [[LEV.25.4]]. --- Hand. No debts were to be demanded, [[DEU.15.1]]. (Menochius)
+
+@NEH.10.32
+  note:
+    Third part. About 9d., (Haydock) on account of the poverty of the people. (Calmet) --- They afterwards paid half a sicle, or 1s. 2d., conformably to the law, [[EXO.30.13]]., and [[MAT.17.23]]. (Haydock) --- Before the captivity, the kings of Juda provided sacrifices, (2 Paralipomenon xxxi. 3.) and after, the Persian monarchs supplied what was requisite, in favour of Zorababel and Esdras, chap. vi. 8., and vii. 21. But these grants had been recalled, or were not well executed.
+
+@NEH.10.34
+  note:
+    Wood. The Nathinites had performed this office till the captivity. But not their numbers were too small. (Calmet) --- The people therefore brought the wood. The Levites, with the Nathinites, carried it into the temple, and the priests laid it upon the altars; all being regulated by lots. (Lyranus) --- Hence the feast called Xylophoria, was instituted about the month of August, as we may gather from Josephus. The Rabbins say that the priests cut the wood, from March till the 15th of July.
+
+@NEH.10.35
+  note:
+    Every tree, of seven species; the pear, apple, fig, apricot, olive, palm, and vine trees; besides wheat, legumes, &c. (Calmet) --- For three years the fruit was deemed unclean, [[LEV.19.23]]. (Menochius)
+
+@NEH.10.37
+  note:
+    Meats. Hebrew, "paste," [[NUM.15.20]]., (Calmet) and xxiii. 17. --- Ground, or the produce. (Menochius)
+
+@NEH.10.38
+  note:
+    With. To observe that all is done according to the law, [[NUM.18.26]]. (Calmet)
+
+@NEH.11
+  note: #chapter-intro
+    Who were the inhabitants of Jerusalem, and the other cities.
+
+@NEH.11.1
+  note:
+    Lots. Those who had a mind to fix their abode at Jerusalem, received every encouragement. But some were compelled, that the city might regain its ancient splendour, and become the bulwark of the nation. Josephus ([Antiquities?] xi. 5.) says, that Nehemias built at his own expense houses for the priest and Levites, who chose to reside there.
+
+@NEH.11.2
+  note:
+    Blessed. Applauding their zeal and disinterestedness, as the city was yet only a heap of ruins. (Calmet) --- Some from the other ten tribes returned; but the transactions of three tribes are more particularly noticed. (Ven. Bede) (Worthington)
+
+@NEH.11.3
+  note:
+    Solomon. See 1 Esdras ii. 55., and 1 Paralipomenon ix. 2.
+
+@NEH.11.4
+  note:
+    Benjamin, as well as of Ephraim and Manasses, 1 Paralipomenon ix. 3. The difference between this last record and the present, arises from Nehemias including many who returned with Esdras and with himself. (Calmet)
+
+@NEH.11.5
+  note:
+    Silonite. Or the son of Sela, 1 Paralipomenon ix. 5. (Tirinus)
+
+@NEH.11.9
+  note:
+    Second. Vicegerent of Joel, (Calmet) or commander of a second part of the city. (Syriac)
+
+@NEH.11.11
+  note:
+    Achitob had the inspection over the Levites and treasures. Eliasib was then pontiff. (Calmet)
+
+@NEH.11.13
+  note:
+    Amassai. Or (1 Paralipomenon ix. 12.) Maasai, the son of Adiel, the son of Jezra, the son of Mosollam, the son of Mosollamoth, the son of Emmer.
+
+@NEH.11.14
+  note:
+    The mighty, for riches and power; on which account this family was conspicuous.
+
+@NEH.11.15
+  note:
+    Semeia. The ancient Latin manuscripts read Sebenia. (Martinay.)
+
+@NEH.11.16
+  note:
+    Outward. For repairs of the temple, cultivation of the lands given by vow; also to buy provisions, sacred vestments, &c.
+
+@NEH.11.17
+  note:
+    Praise. Master of music. (Calmet) --- Hebrew, "chief to begin the thanksgiving in prayer." Syriac, "leader of the Jews in prayer." (Haydock)
+
+@NEH.11.21
+  note:
+    Gaspha, were chiefs of the Nathinites. (Calmet) --- Hebrew, "over the," &c. Ophel was their place of residence, chap. iii. 26.
+
+@NEH.11.22
+  note:
+    Overseer. Literally, "bishop." Hebrew pekid, which has the same meaning. (Haydock) --- Christians styled him who was at the head, bishop; as the Athenians did their chief justice. (Grotius) (Estius) (Calmet)
+
+@NEH.11.23
+  note:
+    King's. David's, (chap. xii. 24,) or perhaps the Persian monarch, who had appointed a maintenance for the priests, &c., 1 Esdras vi., and vii. (Calmet) --- Order. Hebrew, "that a certain portion should be for the singers, due for every day." (Protestants)
+
+@NEH.11.24
+  note:
+    People. They addressed themselves to him, (Haydock) and he gave an exact account to the king (Calmet) of Persia. (Menochius)
+
+@NEH.11.25
+  note:
+    The houses. Hebrew, "and for the dwellings, (Calmet) or villages." (Pagnin) (Menochius) --- Villages. Literally, "daughters," which is often used in this sense. (Haydock)
+
+@NEH.11.26
+  note:
+    Jesue. This, and many of the other cities, had changed names, or were not built in the time of Josue. (Calmet)
+
+@NEH.11.30
+  note:
+    Bersabee. The southern extremity of Juda, (Menochius) unto the valley on the east of Jerusalem. (Adrichomius 186.)
+
+@NEH.11.34-35
+  note:
+    Ver. 34.-35. Lod. Built by Samad, 1 Paralipomenon viii. 12. It is called Lod-Hadid, chap. vii. 37. --- Ono had the same founder, and stood in the valley of craftsmen, chap. vi. 2., and 1 Paralipomenon iv. 14.
+
+@NEH.11.36
+  note:
+    Portions. The Levites dwelt in the cities assigned to these two tribes. (Calmet)
+
+@NEH.12
+  note: #chapter-intro
+    The priests, and Levites, that came up with Zorobabel. The succession of high priests: the solemnity of the dedication of the wall.
+
+@NEH.12.1
+  note:
+    Priests. But not all, as some are omitted. See ver. 7, 22, &c. --- Josue, or Jesus, the high priest. --- Esdras, the famous scribe, who is supposed to have returned to Babylon, and to have been living under Nehemias, who came to Jerusalem 81 years after Zorobabel. If, therefore, Esdras was only 20 years old at the former period, he must have lived above 100 years, (Calmet) which is not improbable. (Lyranus; Tirinus, &c.) --- He returned again with many of his countrymen, by the king's leave. (Worthington)
+
+@NEH.12.7
+  note:
+    Chief. Heads of the 24 great families, 1 Paralipomenon xxiv. 18.
+
+@NEH.12.8
+  note:
+    Hymns. To preside over the bands, chap. xi. 17. (Calmet)
+
+@NEH.12.9
+  note:
+    Office. Hebrew, "in the watches," each in his turn, (Vatable) "daily." (Septuagint) (Menochius)
+
+@NEH.12.10
+  note:
+    Joacim. These are some of the successors of Josue, (Menochius) who were high priests till the time of Jeddoa, or Jaddus. (Worthington)
+
+@NEH.12.11
+  note:
+    Jonathan, is called Johanan by St. Jerome, (in Daniel) Josephus, &c. --- Jeddoa. The Jaddus, who went to meet Alexander, in his pontifical attire, and was graciously received by him; as the monarch revered in his person the God of the Hebrews, who had formerly appeared to him in this manner, to encourage him to undertake the conquests of Asia. (Josephus, [Antiquities?] xi. 8.) --- Some think that the names of Jonathan and Jeddoa, and the ver. 22, 23, and 24, have been inserted since the time of Nehemias; as he must have lived 140 years, to see the conquests of Alexander. (Tirinus; Petau; N. Alex. T. 2 Dis. 7.) --- He could not be less than 20, when he returned in [the year of the world] 3550. Jaddus met Alexander in 3672; consequently, at that time, Nehemias was 142 years old. But if he died at the commencement of the reign of Darius Codomannus 3668, he would still be 138. (Calmet) --- Yet this longevity is by no means incredible, ver. 1., and chap. xiii. 28. (Haydock) --- Usher (the year of the world 3602) maintains that Johanan was pontiff under Memnon.
+
+@NEH.12.12
+  note:
+    Saraia had given his name to one of the principal families, at the head of which was Maraia, at this time. The Latin manuscripts, Septuagint, and Syriac style him Amaria.
+
+@NEH.12.17
+  note:
+    Phelti was chief of two families, (Calmet) or perhaps the name of the head of Miamin (Haydock) is lost. (Vatable) --- And, is not in Hebrew, "of Miniamin, of Moadiah, Pittai," (Protestants) (Haydock)
+
+@NEH.12.19
+  note:
+    Jodaia. The same name is written Idaia, ver. 6, and 21.
+
+@NEH.12.22
+  note:
+    Persian. Surnamed Codomannus, (Haydock) Condomanus, (Grotius; Calmet) or Natus, under whom Jaddus was born, though he was pontiff under the former. (Usher, the year of the world 3553.)
+
+@NEH.12.23
+  note:
+    Chronicles. Not those which are now extant: but some records which regarded the families of the priests. See 1 Esdras ii. 61. --- The son, or grandson of Eliasib. The author refers to others records, ver. 26. (Calmet)
+
+@NEH.12.24
+  note:
+    Order. Hebrew, "ward over-against ward." One company kept guard while another retired. (Menochius)
+
+@NEH.12.25
+  note:
+    Entrances. These are not distinctly mentioned before. See 1 Paralipomenon xxvi. 15, 17., and Ezechiel xl. 8. (Calmet) --- Septuagint have only, after order, or him, ver. 25. "When I assembled the door-keepers, (ver. 26,) in the days of Joakeim." (Haydock)
+
+@NEH.12.26
+  note:
+    Scribe. Could these records have any greater authority than Nehemias himself? It seems, therefore, that this had been added by a later hand, whose testimony is perfectly authentic and inspired. (Calmet) --- Nehemias might also refer to some records which he, or some other, had drawn up. (Haydock)
+
+@NEH.12.27
+  note:
+    Wall. Some time before, (Usher; Calmet) or now, when the houses were completed. (Ven. Bede) (Tirinus) --- Places, for greater solemnity. The ancients deemed "the walls and gates sacred things, the property of no man." (Justinian, l. sacra loca.) --- Ovid describes the superstitious rites, with which the Romans laid the foundations of their cities, on some lucky day. Fossa fit ad solidum, fruges jaciuntur in ima, &c. (Fast. iv.)
+
+@NEH.12.30
+  note:
+    Were purified first, that they might purify the rest. (Haydock) --- Priests were obliged to abstain from wine, and from their wives, while they were on duty. See 2 Paralipomenon xxix. 34., and xxxv. 2., &c. Levites were to wash their garments, [[LEV.8.21]]. All lepers, &c., required a certain purification, ibid. v. 2. 6.[ [[LEV.8.2]], 6.?] and [[NUM.19.16]]. Care was taken that no dead body was found on the walls. These were probably sprinkled with water, &c., like the tabernacle, [[LEV.8.11]].
+
+@NEH.12.31
+  note:
+    Choirs. This is not expressed in Hebrew and Septuagint, but must be understood. Protestants, "great companies of them that gave thanks. Whereof one went." (Haydock) --- The princes led the way, then the priests sounded the trumpets, ([[NUM.10.8]].) the Levites sung, and were followed by the people. All were divided into two equal parts, and went round half the city. (Calmet) --- They set out from the dunghill-gate, on the west, and proceeded to the watch-gate, on the east, ver. 38. (Menochius)
+
+@NEH.12.36
+  note:
+    Ver. 35. Esdras, mentioned [in] ver. 33, was the chief personage, at the head of this company. (Haydock)
+
+@NEH.12.38
+  note:
+    Ver. 37. And, &c. Protestants, "And the other company of them that gave thanks." --- And upon. Hebrew, "beyond." This company (Haydock) proceeded northward. (Calmet)
+
+@NEH.12.39
+  note:
+    Ver. 38. Watch-gate. Syriac and Arabic, "great gate," by which they came down.
+
+@NEH.12.43
+  note:
+    Ver. 42. Great. Numerous, or victims of a large size, oxen, &c.
+
+@NEH.12.44
+  note:
+    Ver. 43. Thanksgiving. St. Jerome, Septuagint, and Syriac have read in a different manner from the present Hebrew, (Calmet which has, "for the tithes to gather into them, out of the fields of the cities, the portions of (or by) the law assigned to the priests, &c. Tora, "law," has been read, toda, "thanksgiving," by St. Jerome; and sarim, "princes," has been substituted for sadim, "fields." (Haydock) --- The Syriac admits the second reading. (Calmet) --- Septuagint omit the first entirely. "For the tithes, and for the collections in them, brought to the princes of the cities, being the portions for the priests," &c. (Haydock)
+
+@NEH.12.45
+  note:
+    Ver. 44. Expiation. Or the legal purifications, (Menochius) when necessary. (Haydock)
+
+@NEH.12.46
+  note:
+    Ver. 45. Asaph was master of music in the reign of David. (Menochius)
+
+@NEH.12.47
+  note:
+    Ver. 46. Sanctified. That is, they gave them that which by the law was set aside, and sanctified for their use. (Challoner) --- The Levites paid a tithe to the priests, (chap. x. 38., and [[NUM.18.26]].; Calmet) as the people did to them. (Worthington)
+
+@NEH.13
+  note: #chapter-intro
+    Divers abuses are reformed.
+
+@NEH.13.1
+  note:
+    That day, is often used for an indefinite time. (Haydock) --- It is not probable that all this happened when the walls were dedicated. After that event, Nehemias rather went to court, and remained there about ten years. During his absence, many abuses crept in, which he endeavoured to remedy, (ver. 7.) perhaps on the solemn day of tabernacles, when the law had been read. --- Ever, ([[DEU.23.3]].) so as to marry. (Calmet)
+
+@NEH.13.3
+  note:
+    Stranger. Hebrew hereb, "mixture," (Haydock) infidel women and their offspring.
+
+@NEH.13.4
+  note:
+    Over this thing, &c. Or, he was faulty in this thing, or in this kind. (Challoner) --- He was the source of all this evil. Hebrew, "and before this Eliasib," &c. It is probable that he was a different person from the high priest, (Usher) who had married his grandson to the daughter of Sanaballat, the intimate friend of Tobias. (Calmet) --- The latter was a persecutor, and prefigured heretics, as Nehemias did our Saviour, who drove traffickers out of the temple. (Ven. Bede in Esdras, L. iii. 19.) (Worthington)
+
+@NEH.13.5
+  note:
+    He. Eliasib, or Tobias. The original is also ambiguous. Eliasib probably permitted Tobias to furnish himself apartments in the temple, where, by law, he was not allowed to enter. Hence the priests, being deprived of their support, were forced to retire. (Calmet) --- Tobias rented the apartments, and was steward of the priests' revenues. (Tirinus)
+
+@NEH.13.6
+  note:
+    Days. Prefixed (chap. ii. 6.) I asked. Hebrew, "was required to attend by the king," for about ten years. After which period, I returned and found such disorders. Some believe that Nehemias had been at Babylon, a long while before the 32d year of the king.
+
+@NEH.13.8
+  note:
+    And I. Nehemias acted as governor, and performed the duty which the high priest neglected. (Calmet)
+
+@NEH.13.9
+  note:
+    Storehouses, which had been profaned by the presence of a pagan. (Menochius) --- Sacrifice. Hebrew mincha, "offerings of flour, fruits, and liquors," which were kept in the storehouses, as well as frankincense. Eliasib had caused these things to be removed, to make place for Tobias. (Calmet)
+
+@NEH.13.10
+  note:
+    Country. Hebrew, "field," that he might cultivate it, (Haydock) and get food. (Menochius)
+
+@NEH.13.11
+  note:
+    Pleaded. Accusing them of treachery, in not opposing the wicked attempt. --- Have we. He placed himself in the number of the guilty, in order to soften the reproach. (Septuagint, &c.) (Calmet) --- "Why is the house of God forsaken?" (Protestants)
+
+@NEH.13.14
+  note:
+    And his. Hebrew, "its offices," and for the good of the sacred ministers. (Haydock)
+
+@NEH.13.15
+  note:
+    Treading. Syriac and Arabic, "travelling."
+
+@NEH.13.16
+  note:
+    Tyrians. Who had established themselves there, for the sake of commerce, though the chosen people ought to have kept them at a great distance, for fear of seduction. (Calmet)
+
+@NEH.13.18
+  note:
+    Fathers. Though warned by Jeremias, xvii. 21. (Menochius)
+
+@NEH.13.19
+  note:
+    At rest. People travelling no longer. (Calmet) --- Hebrew, "shaded, or in the dark." Before Friday night on, the sabbath commenced, and then the gates were shut. (Haydock) --- On the. Hebrew, "before the sabbath." (Menochius)
+
+@NEH.13.21
+  note:
+    On you. To punish you, (Calmet) for thus endeavouring to tempt the people. (Haydock)
+
+@NEH.13.22
+  note:
+    Gates. The Levites would more conscientiously discharge their duty, (Menochius) and restrain the people, so that they might keep the day holy. (Haydock)
+
+@NEH.13.23
+  note:
+    Azotus. In the country of the Philistines.
+
+@NEH.13.24
+  note:
+    Half. In the same family, some spoke the Philistine (Vatable) or Phenician language: others the Hebrew; which, though it resembled the other very much, was still sufficiently distinct to be noticed. The children might also speak a jargon, composed of both languages. It is probable that, at this time, many of the common people spoke the Chaldean language, so that it was necessary to interpret pure Hebrew to them, chap. viii. 8.
+
+@NEH.13.25
+  note:
+    Curse, or excommunicated them, (Calmet) the guilty parents. (Haydock) --- Shaved. Hebrew and Septuagint, "plucked off their hair," by the roots, for greater torment. Sometimes quicklime was then sprinkled on the head, (Calmet) as adulterers were treated at Athens. Schol. Aristoph.[Aristophanes?] --- King Artaxerxes changed this punishment, and ordered that his officers should be forbidden to wear the tiara instead. Domitian caused the hair and beard of Apollonius to be shaven. (Philost. iii. 14.) (Calmet) --- That they. Hebrew, "Ye shall not," &c.
+
+@NEH.13.27
+  note:
+    Also be. Hebrew, "hearken unto you;" (Protestants; Haydock) or "Have ye not heard the evils which fell upon our fathers (Calmet) for doing all?" &c. (Haydock)
+
+@NEH.13.28
+  note:
+    One. Manasses, brother of Jaddus. (Josephus, [Antiquities?] xi. 8.) --- Sanaballet, noted for his enmity towards the Jews, chap. vi. 1. He obtained leave of Alexander to build the famous temple on Garizim, for his son-in-law. He must have been 150 yeas old when Alexander laid siege to Tyre, the year of the world 3672. Esdras and Nehemias were noted for their great age. Yet some would suppose that there were two of the name of Sanaballet; and Josephus says that the one in question was appointed governor of Samaria by Darius, the last king of the Persians. This opinion is adopted by Usher, the year of the world 3972. (Tirinus, &c.) --- But there is still a difficulty to know whether it be necessary. (Calmet) --- From me. In revenge he set up an opposition altar. (Haydock) --- He had contracted a marriage, which was unlawful for all, and entailed degradation upon priests.
+
+@NEH.13.31
+  note:
+    Wood. Conformably to the regulations mentioned, chap. x. 34. (Calmet) --- Good. A just man may confidently beg for a reward. (Worthington) --- Amen, is not found in Hebrew, &c. The Holy Spirit records the praises of Nehemias, [[SIR.49.15]]. His political and moral virtues must ever assign him an exalted rank among the true Israelites. Like Jesus Christ, he rebuilt Jerusalem, reformed the nation, was the mediator of a new covenant, defended the rights of the priesthood and of all the people. (Calmet)

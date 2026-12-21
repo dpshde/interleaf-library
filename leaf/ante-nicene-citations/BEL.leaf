@@ -1,0 +1,20 @@
+# Source: Early Church Fathers Scripture Citations (Bel and the Dragon)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Bel and the Dragon"
+v11n eng
+by source:early-church-fathers
+
+@BEL.1.5
+  note: #patristic #quote [by source:cyprian]
+    Cyprian’s Epistles (To the People of Thibaris) — So Daniel, too, when he was required to worship the idol Bel, which the people and the king then worshipped, in asserting the honour of his God, broke forth with full faith and freedom, saying, “I worship nothing but the Lord my God, who created the heaven and the earth.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (11) — And Daniel, devoted to God, and filled with the Holy Spirit, exclaims and says: “I worship nothing but the Lord my God, who founded the heaven and the earth.”
+
+@BEL.1.31
+  note: #allusion #patristic [by source:tertullian]
+    On Fasting (Chapter VII) — If to God he was “pitiable,” to the lions in the den he was formidable, where, six days fasting, he had breakfast provided him by an angel.
+
+@BEL.1.33
+  note: #patristic #quote [by source:apocrypha-of-the-new-testament]
+    The Passing of Mary — And the same cloud by which they had been brought carried them back each to his own place, just like Philip when he baptized the eunuch, as is read in the Acts of the Apostles; and as Habakkuk the prophet carried food to Daniel, who was in the lions’ den, and quickly returned to Judæa.

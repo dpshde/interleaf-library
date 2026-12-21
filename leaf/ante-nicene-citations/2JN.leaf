@@ -1,0 +1,44 @@
+# Source: Early Church Fathers Scripture Citations (2 John)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — 2 John"
+v11n eng
+by source:early-church-fathers
+
+@2JN.1.1
+  note: #patristic #quote [by source:eusebius]
+    Church History III (Chapter XXIV) — But the other two are disputed.
+  note: #allusion #patristic [by source:eusebius]
+    Church History VII (Chapter XXV) — But neither in the reputed second or third epistle of John, though they are very short, does the name John appear; but there is written the anonymous phrase, ‘the elder.’
+
+@2JN.1.7
+  note: #patristic #quote [by source:eusebius]
+    Church History VI (Chapter XII) — For having obtained this Gospel from others who had studied it diligently, namely, from the successors of those who first used it, whom we call Docetæ (for most of their opinions are connected with the teaching of that school) we have been able to read it through, and we find many things in accordance with the true doctrine of the Saviour, but some things added to that doctrine, which we have
+  note: #allusion #patristic [by source:ignatius]
+    Ignatius to the Antiochians (Chapter V) — And he that rejects the incarnation, and is ashamed of the cross for which I am in bonds, this man is antichrist.
+  note: #patristic #quote [by source:irenaeus]
+    Against Heresies III (Chapter XVI) — Take heed to them, that ye lose not what ye have wrought.”
+  note: #allusion #patristic [by source:tertullian]
+    On Fasting (Chapter XI) — But you affirm it is “a human Antichrist:” for by this name heretics are called in John.
+
+@2JN.1.8
+  note: #patristic #quote [by source:irenaeus]
+    Against Heresies III (Chapter XVI) — Take heed to them, that ye lose not what ye have wrought.”
+
+@2JN.1.10
+  note: #patristic #quote [by source:alexander-of-alexandria]
+    Alexander on the Arian Heresy (Deacons) — For it becomes us as Christians to turn with aversion from all who speak or think against Christ, as the adversaries of God and the destroyers of souls, and “not even to wish them Godspeed, lest at any time we become partakers of their evil deeds,” as the blessed John enjoins.
+  note: #patristic #quote [by source:clement-of-alexandria]
+    The Stromata, or Miscellanies VIII (Fragments of Clemens Alexandrinus) — Ver. 10. He says, “If any come unto you and bring not this doctrine, receive him not into your house, neither bid him God speed; for he that biddeth him God speed is partaker of his evil deeds.”
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (The Seventh Council of Carthage) — For he that saith to him, Hail, partakes with his evil deeds.”
+  note: #patristic #quote [by source:irenaeus]
+    Against Heresies I (Chapter XVI) — And John, the disciple of the Lord, has intensified their condemnation, when he desires us not even to address to them the salutation of “good-speed;” for, says he, “He that bids them be of good-speed is a partaker with their evil deeds;” and that with reason, “for there is no good-speed to the ungodly,” saith the Lord.
+
+@2JN.1.11
+  note: #patristic #quote [by source:cyprian]
+    Exhortation to Martyrdom (The Seventh Council of Carthage) — For he that saith to him, Hail, partakes with his evil deeds.”
+  note: #patristic #quote [by source:hermas]
+    Pastor of Hermas, Commandments (Chapter IV) — Wherefore if any one persists in such deeds, and repents not, withdraw from him, and cease to live with him, otherwise you are a sharer in his sin.
+  note: #patristic #quote [by source:irenaeus]
+    Against Heresies I (Chapter XVI) — And John, the disciple of the Lord, has intensified their condemnation, when he desires us not even to address to them the salutation of “good-speed;” for, says he, “He that bids them be of good-speed is a partaker with their evil deeds;” and that with reason, “for there is no good-speed to the ungodly,” saith the Lord.

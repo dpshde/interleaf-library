@@ -1,0 +1,18 @@
+# Source: Early Church Fathers Scripture Citations (Ezra)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Ezra"
+v11n eng
+by source:early-church-fathers
+
+@EZR.1.2
+  note: #patristic #quote [by source:lactantius]
+    The Epitome of the Divine Institutes (Elucidations) — How memorable the histories, moreover, of Nebuchadnezzar and his decrees; of Darius and his also; but especially of Cyrus and his great monumental edict!
+
+@EZR.6.1
+  note: #patristic #quote [by source:origen]
+    On John X (22) — But some one else will say that the temple spoken of was not that built by Solomon, for that it was destroyed at the period of the captivity, but the temple built at the time of Ezra, with regard to which the forty-six years can be shown to be quite accurate.
+
+@EZR.8
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VII (Section II) — of Manasseh in the land of the Chaldeans, after his transgression; of Josiah in Phassa; of Ezra at the return; of Daniel in the den of lions; of Jonah in the whale’s belly;

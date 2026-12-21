@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Open .leaf Library: Validated Bible Commentaries, Church Fathers, Creeds, Hymns & Cross-References"
+message: "If you use this dataset in research, applications, or benchmarks, please cite it as below."
+type: dataset
+authors:
+  - family-names: Shade
+    given-names: Dylan
+    affiliation: DPS Labs
+repository-code: "https://github.com/dpshde/interleaf-library"
+url: "https://interleaf.bible/library/catalog.json"
+version: "2026.12.2"
+date-released: "2026-12-21"
+license: MIT
+keywords:
+  - bible
+  - bible-commentary
+  - church-fathers
+  - cross-references
+  - theology
+  - creeds
+  - hymns
+  - interleaf
+  - leaf
+  - plain-text
+abstract: >-
+  24 open-licensed Bible commentaries, Early Church Fathers citations, study notes,
+  classic hymns, historic creeds and catechisms, and the 66-book Treasury of Scripture
+  Knowledge cross-reference graph (301,454 notes, 346,406 cross-references, 1,550
+  doctrinal chains across 749 validated UTF-8 .leaf files) normalized to 85-book
+  Paratext v11n: eng coordinates with explicit per-author provenance. Includes 20
+  Public Domain / CC0 packs with upstream texts from CCEL, HelloAO, Creeds.json,
+  and andcross-studio/open-library.

@@ -1,0 +1,262 @@
+# Source: Haydock's Catholic Bible Commentary (1859) (Philippians)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain (via andcross-studio/open-library CC0-1.0) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Haydock's Catholic Bible Commentary (1859) — Philippians"
+v11n eng
+by source:george-leo-haydock
+
+@PHP
+  note: #introduction
+    Philippi, a considerable city in Macedonia, so called from Philip, father of Alexander the Great. St. Paul had preached there. (Acts xvi.) Those people had a great veneration for him, and supplied his wants when he was at Corinth, and again when he was a prisoner at Rome, sending to him by Epaphroditus, who is thought to have been the bishop of Philippi. St. Paul sent this letter by him to the Philippians, (written during his imprisonment) from Rome; but whether during his first or second imprisonment, is uncertain. (Witham) --- It is generally believed that St. Paul wrote it about the year 62, in his first confinement. In it he testifies to the faithful his most tender gratitude and acknowledgement for the assistance they had sent him, and a zeal the most ardent for their salvation. He felicitates them on their courage under sufferings for the cause of Jesus Christ, on their good works also, and forcibly excites them to confidence and joy. --- The Philippians were the first among the Macedonians converted to the faith. St. Paul, in this epistle, recommends charity, unity, and humility; and warns them against false teachers, whom he calls dogs, and enemies of the cross of Christ. He also returns thanks for their benefactions. It was written about twenty-nine years after our Lord's ascension. (Challoner)
+
+@PHP.1
+  note: #chapter-intro
+    The apostle's affection for the Philippians.
+
+@PHP.1.1
+  note:
+    With the bishops and deacons.[1] By bishops many understand those who were only priests; for the name of priests, at that time, was common to those who were by their ordination priests or bishops, though the order as well as the functions were different. St. Chrysostom also takes notice, that the name of deacon then signified any minister of Christ. St. Paul also might mean the bishops, or priests and deacons, not only of Philippi, but also of the adjacent places. (Witham)
+  note:
+    [1] Ver. 1. Cum episcopis et diaconis, sun episkopois kai diakonois. St. Jerome, St. Chrysostom, &c. take notice, that though the office of bishop and priest was different, yet both these different orders were sometimes expressed by the word bishop, episkopos; sometimes by the word priest, presbuteros. St. Jerome, tom. 4. in Titum. p. 413.: Quia eosdem episcopos illo tempore, quos et presbyteros appellabant, propterea indifferenter de episcopis quasi de presbyteris est locutus. See again, tom. 4, part 2, Epist. ad Oceanum, p. 648. and Ep. ad Evangelium, p. 802. St. Chrysostom on this place: Tunc nomina erant communia; atque etiam ipse episcopus vocabatur diaconus. (tom. 4. log. a. p. 5. Ed. Savil.) Tous presbuterous outos ekal[]. Tote gar ekoinonoun tois onomasi, kai diakonos o episkopos elegeto.
+
+@PHP.1.5
+  note:
+    For your fellowship. This word is divers times used by St. Paul for a contribution of charitable alms, which it may also signify in this place; though others expound it of their being made partakers of the graces of Christ, by the gospel. (Witham)
+
+@PHP.1.7
+  note:
+    In the defence, &c. being then a prisoner, waiting for his trial; and the defence he could make for himself, and the sentence of the judge. (Witham)
+
+@PHP.1.9
+  note:
+    That your charity, &c. It is worthy of remark, that St. Paul does not beg that the Philippians may enjoy temporal blessings, but that they may be rewarded with an increase of spiritual favours; (Calmet) and as he remarks in the succeeding verses, that they may be filled with the fruits of justice.
+
+@PHP.1.12
+  note:
+    Now I desire, &c. From hence it appears, that what was intended as the greatest hindrance to the propagation of the Christian religion, eventually proved the most direct method of extending it. St. Paul was not less zealous in prison, and in chains, than when he laboured under no obstacles to his designs: how much the reverse is the conduct of our late reformers!
+
+@PHP.1.13
+  note:
+    In all the court,[2] or in the whole palace of the emperor, and to all others, or in all other places at and near Rome. (Witham)
+  note:
+    [2] Ver. 13. In omni Praetorio, en olo to praitorio.
+
+@PHP.1.14
+  note:
+    And many of, &c. encouraged by the intrepidity and perseverance of the apostle. (Calmet) --- Knowing that sufferings undergone for the cause of Jesus Christ were most honourable, and the portion truly enviable of all the saints, as by sufferings they were known to be his disciples, and by sufferings they were to purchase that eternal weight of glory prepared for all that suffer patiently and joyfully for God's sake.
+
+@PHP.1.15
+  note:
+    Some...out of envy and contention publish and preach Christ, thinking perhaps that this would displease me, or exasperate my persecutors against me; but whatever their motive be, if they preach the true doctrine of Christ, I rejoice. (Witham)
+
+@PHP.1.19
+  note:
+    I know that this shall turn to my salvation, &c. It may either signify to his spiritual good and the salvation of his soul, or to his safety and deliverance out of prison: if this was his first imprisonment. (Witham)
+
+@PHP.1.20
+  note:
+    Whether it be by life, or by death. To live longer, if God pleaseth, or to suffer death at this time, he shews himself resigned to either. (Witham)
+
+@PHP.1.21
+  note:
+    To live is Christ. If it be his will that I live, my life shall be spent in his service. --- To die, and suffer martyrdom, will be my gain, by coming to the enjoyment of Christ sooner. (Witham)
+
+@PHP.1.22
+  note:
+    This is to me, &c. His meaning is, that although his dying immediately for Christ, would be his gain, by putting him presently in possession of heaven; yet he is doubtful what he should choose, because by staying longer in the flesh, he should be more beneficial to the souls of his neighbours. (Challoner) --- What I shall choose I know not: though my earnest desire is to be dissolved from this mortal body, and to be with Christ, as my greater happiness, yet if it be the will of God that I labour longer, as necessary for your good, and that I again come to you, let God dispose of me according to his holy will. (Witham)
+
+@PHP.1.25-26
+  note:
+    Ver. 25.-26. And having this confidence. In effect St. Paul escaped this first danger, for after having remained two years at Rome, he was taken from his confinement. (Calmet) --- I know (or am persuaded, as in the Greek) that I shall remain....by my coming to you again. This is one argument that this epistle was written during his first imprisonment at Rome: yet this is not agreed upon by the interpreters, and especially whether he ever returned again to Philippi. (Witham)
+
+@PHP.1.27
+  note:
+    , &c. Whether when I come, and see you, &c. This implies a doubt of his seeing them again. At least endeavour you to lead a life worthy of the gospel, according to the principles of your faith; and be not terrified by your adversaries and persecutors: God permits this for your salvation, though an occasion of perdition to your persecutors: you having the like to combat as you have seen in me, when whipped at Philippi. See Acts xvi. (Witham)
+
+@PHP.1.28
+  note:
+    The adversaries. Either by the persecutions of the Jews and Gentiles, or by the doctrine of false brethren.
+
+@PHP.2
+  note: #chapter-intro
+    He recommends to them unity and humility; and to work out their salvation with fear and trembling.
+
+@PHP.2.1
+  note:
+    If there be, therefore, any consolation. If you have any desire to comfort me in Christ, or for Christ's sake. (Witham)
+
+@PHP.2.3
+  note:
+    Esteem others better than themselves. St. Thomas Aquinas (22. q. 162. a. 3.) puts the question, how an innocent man can with truth think himself worse than the most wicked of men? He answers, that a man who has received very extraordinary gifts from God, cannot think these gifts less than what any other has received; but he may reflect that he has nothing, and is nothing of himself. And a man truly humble considers only his own sins and failings, and is persuaded that any other person would have made better use of the same graces; which agrees with what follows, (ver. 4) not considering the things that are his own. (Witham)
+
+@PHP.2.4
+  note:
+    The things that are his. Self-love and self-interest are the two great sources of divisions. The Christian religion teaches a contrary doctrine. (Calmet)
+
+@PHP.2.6
+  note:
+    Who being in the form[1] of God, (that is truly, properly, and essentially God from eternity, as the ancient Fathers here observed against the Arians) taking the form of a servant, (i.e. taking upon him our human nature) became truly a man, and as man the servant of God, but remaining always God as before, thought it not robbery, no injury to his eternal Father, to be equal, to be esteemed, and to declare himself equal to God, to be one thing with him: as on divers occasions he taught the people, as we have observed in the notes on St. John's gospel, &c. (Witham)
+  note:
+    [1] Ver. 6. In forma Dei, en morphe Theou. See St. Chrysostom (tom. iv. p. 31. 32. log. 5.) where he shews how many heresies are confuted by these words: and says, e morphe tou doulou, e phusis doulou....kai e morphe tou Theou, Theou phusis. See St. Gregory of Nyssa...3. contra Eunom.; St. Augustine, lib. 1. de Trin. chap. 1. &c.
+
+@PHP.2.7
+  note:
+    But debased himself: divested himself of all the marks of greatness, for the love of mankind. The Greek text signifies, he made himself void;[2] on which account Dr. Wells, instead of made himself of no reputation, as in the Protestant translation, has changed it into emptied himself; not but that the true Son of God must always remain truly God, as well as by his incarnation truly man, but that in him as man appeared no marks of his divine power and greatness. --- Made to the likeness[3] of men, not only as to an exterior likeness and appearance, but at the same time truly man by uniting his divine person to the nature of man. --- In shape[4] (or habit) found as a man: not clothed exteriorly only, as a man is clothed with a garment or coat, but found both as to shape and nature a man; and, as St. Chrysostom says, with the appearance of a sinful man, if we consider him persecuted by the Jews, and nailed to an infamous cross. (Witham)
+  note:
+    [2] Ver. 7. Exinanivit Semetipsum, ekenose, evacuavit, a kenos, vacuus. See St. Chrysostom, hom. vii.
+  note:
+    [3] Ver. 7. In similitudinem hominum factus, en omoiomati. St. Chrysostom, p. 40. log. x. See Romans viii. in similitudine carnis peccati.
+  note:
+    [4] Ver. 7. Et habitu inventus ut homo, schemati euretheis os anthropos. See St. Chrysostom, ibid. i.e. habitu factus est.
+
+@PHP.2.9
+  note:
+    God....hath given him a name, &c. The name or word Jesus represents the dignity of him who is signified by the name, and who is exalted even as man, above all creatures in heaven, earth, and hell; all which creatures either piously reverence him, or are made subject to him against their will, that every tongue may confess our Lord Jesus to be now, and to have been always, in the glory of his Father, equal to him in substance and in all perfections. (Witham)
+
+@PHP.2.10
+  note:
+    If we shew respect when the name of our sovereign is mentioned, may we not express our respect also at the name of Jesus; and if to his name, why not to his cross as well as to the throne of the king?
+
+@PHP.2.12
+  note:
+    With fear and trembling. That is, be equally upon your guard against presumption and despair. St. Paul is anxious to inspire a just confidence in Jesus Christ, but he is not less solicitous to root out all self-confidence arising from our supposed merits or excellence.
+
+@PHP.2.13
+  note:
+    It is God who worketh in you both to will and to accomplish. We can neither have a will, nor begin, nor fulfil any thing of ourselves, in order to a reward in heaven. (Witham) --- Our free-will is not taken away, or we should not be commanded to work; but it is added, with fear and trembling, says St. Augustine, that we might not be proud of our good works. (De grat. et de lib. ab. chap. ix.)
+
+@PHP.2.16
+  note:
+    To my glory, &c. That is, I beseech you to continue in faith, and comply with the word and doctrine of the gospel, that I may have glory, and rejoice together with you in the day of Christ, when he shall come to judgment. (Witham)
+
+@PHP.2.17
+  note:
+    And if I be made a victim upon the sacrifice[5] and service of your faith, I rejoice, &c. The sense of these obscure words seems to be: that I shall rejoice, and you also may rejoice and congratulate with me, if after having first offered up your faith and obedience to the gospel, as an acceptable sacrifice to God, I myself (or my blood, by martyrdom) be also added, and poured out as a second sacrifice upon the other. It is to be understood with an allusion to those sacrifices of the old law called libations, consisting of liquid things, as wine, oil, blood, which were poured out, or at least sprinkled, upon other victims and things sacrificed: so that he compares the shedding of his blood to these libations, and their submission to the faith of Christ to the sacrifice before offered to God. (Witham)
+  note:
+    [5] Ver. 17. Sed etsi immolor super sacrificium, et obsequium fidei vestrae, alla ei kai spendoma: epi to thusia, kai leitourgia tes pisteos umon: spendesthai, est libari, eo modo quo sanguis effunditur super sacrificia.
+
+@PHP.2.19
+  note:
+    To send Timothy. It appears that St. Paul could not send Timothy to Philippi till some time after his deliverance from prison, about the year 63 of Jesus Christ[A.D. 63]. (Tillemont) --- In the succeeding verse, we see the high esteem in which Timothy was held by this apostle.
+
+@PHP.2.21
+  note:
+    All seek the things that are their own; i.e. many do so. (Witham)
+
+@PHP.2.24
+  note:
+    That I also. This did not take place till full two years were expired, in the year 64: (Tillemont) and others are of opinion, that he was in Macedon when he wrote his first epistle to Timothy. (Theo. Atha. Tille.)
+
+@PHP.2.25
+  note:
+    Epaphroditus....your apostle, and the minister to my wants. Epaphroditus had also laboured after St. Paul, and is thought to have been the bishop of the Philippians; thus he might be called their apostle; though, as others conjecture, the word apostle may be here applied to him as one sent by the Philippians to St. Paul with contributions to supply his wants. (Witham)
+
+@PHP.2.26
+  note:
+    And was sad. Nothing is a stronger proof of the union that existed between the ancient Christians, than this description of St. Paul: Paul is in prison, and Epaphroditus is dismissed from the extremity of Macedon to come and attend him; Epaphroditus falls sick, and the whole Church at Philippi is in mourning. (Calmet)
+
+@PHP.2.28
+  note:
+    And I may be without sorrow; without the great concern and trouble that I am now in for you. (Witham)
+
+@PHP.2.30
+  note:
+    Delivering up his life to persecutions, and to this danger that he was in by a sickness which was mortal, had not God restored him his health. He came with your charities, to supply that which was wanting on your part, or which I stood in need of; and I am persuaded you desired to do it sooner, if you had met with an opportunity. (Witham)
+
+@PHP.3
+  note: #chapter-intro
+    He warneth them against false teachers: he counts all other things loss, that he may gain Christ.
+
+@PHP.3.1
+  note:
+    To write. From hence it would appear, says Grotius, that St. Paul had intended to have finished his letter at the end of the preceding chapter; but something new occurring to him, he added the two following chapters.
+
+@PHP.3.2
+  note:
+    Beware of dogs.[1] The Jews called so the Gentiles; and St. Paul now applies it to those among the Jews who spread false doctrine, who privately snarled and publicly barked against the true apostles. None deserve sharp reprehension more than heretical preachers. --- Beware of the concision, or as some French translations, of false circumcision. St. Paul by derision makes use of this word, which signifies a cutting to pieces, or destruction. (Witham)
+  note:
+    [1] Ver. 2. Videte canes....Videte Concisionem, blepete tous kunas....ton katatomen. The Jewish circumcision at this time, says St. Chrysostom (log. 1.) was merely a cutting off of the flesh: ouden allo e sarkos tome esti, kai katatome.
+
+@PHP.3.3
+  note:
+    For we are the circumcision. We Christians now use the only profitable and commendable spiritual circumcision; which, to the Colossians (ii. 11.) he calls the circumcision of Christ, and to the Romans (ii. 29.) circumcision of the heart in the spirit. --- Not having confidence in the flesh; i.e. in such carnal ceremonies. (Witham)
+
+@PHP.3.4-7
+  note:
+    Ver. 4.-7. If any other thinketh he may have confidence in the flesh, in being of the Jewish race and of their religion, I more; i.e. I have greater reasons to glory than they have, being circumcised of the stock of Israel, &c. --- But what things, &c. as soon as I was miraculously called to the knowledge and faith of Christ. (Witham)
+
+@PHP.3.9
+  note:
+    I may be found in him not having my justice, which is of the law; i.e. not pretending to be justified either by my own works or by the works of the Jewish law, but by that which proceedeth from faith in Christ, and by his merits. (Witham) --- St. Augustine expounds the sense thus: not that justice which is in God, or by which God is just, but that which is in man from God, and by his gifts. (lib. 3. cont. 2. ep. Pelag.)
+
+@PHP.3.10
+  note:
+    That I may know him. This knowledge of Christ the apostle prefers to all honours and advantages accruing from his adherence to the synagogue.
+
+@PHP.3.11
+  note:
+    If by any means I may attain to the resurrection, which is from the dead; i.e. may attain to a happy resurrection, when the dead shall rise again. (Witham) --- This manner of expression does not betray any distrust or fear, but merely insinuates the difficulty of the enterprise, the uncertainty of success, and the ardent desire of the apostle, who sought by every means to arrive at this happiness, either by sufferings and labours, or even by martyrdom. (St. Chrysostom; Estius)
+
+@PHP.3.12
+  note:
+    Not as though I had already attained the happiness I hope for, or am now become perfect as to that perfection in virtue, which I must always endeavour to increase in; but, like a person still running a race for a prize, I pursue and run as well as I can, I stretch myself with perseverance towards[2] the mark, forgetting that part of the course which I had made. Let all of us, though perfect as to the knowledge of the mysteries we are to believe, be of this mind, that we are still to advance in the way of Christian perfection; and if any of you be of another mind, and think otherwise, God will reveal to you and teach you this truth, that we may all continue in the same rule of doctrine and discipline. We may here take notice with St. Chrysostom that it is not enough to believe, or have the true faith, but that we must strive and labour to the end in the way of perfection; secondly that St. Paul did not look upon himself absolutely certain of his salvation: and how much greater presumption would this be in us? (Witham)
+
+@PHP.3.13
+  note:
+    I do not count myself. That is, I do not suppose that vain security is sufficient to put my salvation out of doubt, and that Christ having died, nothing remains for me to do. No; I consider myself as a wrestler at the games, uncertain of success. (Calmet)
+
+@PHP.3.14
+  note:
+    [2] Ver. 14. Ad destinatum, kata skopon dioko. See St. Chrysostom of the necessity of good works, (log. is. p. 65) and of the uncertainty a man is always in of his salvation. p. 67.
+
+@PHP.3.17
+  note:
+    Be followers of me, always in distrust of your own merits, and always eager to advance in perfection, as I am. It is a happy thing when a pastor can thus in all sincerity and simplicity address his flock. --- He exhorts them to follow him in what he had taught them, and in the model of a good life, which he had set before them. He repeats to them, with tears, what he had formerly told them, that many walk and conduct themselves as enemies to the cross of Christ, to Christ crucified, by abandoning themselves to the pleasures of a sensual life, who glory in things they ought to be ashamed of. He hints at the disciples of Simon Magus, or of the Jewish doctors. (Witham)
+
+@PHP.4
+  note: #chapter-intro
+    He exhorts them to perseverance in all good; and acknowledges their charitable contributions to him.
+
+@PHP.4.2
+  note:
+    I beg of. St. Chrysostom, Theodoret, and many others, think that these were two ladies particularly famous in the Church at Philippi, for their virtue and good works. Some critics are of opinion that Syntyche was a man. It is certain, at least, that this name agrees amongst the Greeks better with a man than a woman; and perhaps the latter of these two may be the husband of Evodia.
+
+@PHP.4.3
+  note:
+    I entreat thee, my sincere [1] companion. St. Chrysostom expounds it of his fellow labourer or fellow soldier, and says that some pretended that by it was meant St. Paul's wife; but this he absolutely rejects, as do all the ancient interpreters, who teach us that St. Paul was never married, if we except the particular opinion of Clement of Alexandria, (lib. 3. strom. p. 448. Edit. Heinsii) who at the same time tells us, that St. Paul and those ministers of the gospel who had wives, lived with them as if they had been their sisters. The pretended reformers, who bring this place to shew that bishops and priests may marry, will they be for living after this manner? See [[1CO.7.7]], 8. But even Calvin, Beza, and Dr. Hammond, expound this of some man that laboured with St. Paul. (Witham) --- It seems probable that St. Paul is here speaking to one of the persons mentioned in the preceding verse. Others think that he is speaking to the gaoler[jailer] whom he had converted at Philippi. It seems most probable, however, that St. Paul is here speaking to the bishop of the Church, at Philippi. As to the opinion that he is speaking to his wife, we have elsewhere refuted that sentiment. (Calmet) --- St. Paul says of himself that he had no wife, ([[1CO.7.8]].) and all the Greek Fathers are very positive on this point. --- With Clement. St. Jerome, Estius, and some others, believe that this Clement was the fourth pope that governed the Church, after Sts. Linus and Cletus: this at least is the common opinion. --- Those women who have laboured with me in the gospel, not by preaching, but by assisting other ways to promote the gospel. (Witham)
+  note:
+    [1] Ver. 3. Germane compar. suzuge gnesie. St. Chrysostom (log. ig. p. 76.) expounds it by sunergos and sustratiotes. He tells us some fancied it was St. Paul's wife; but, says he, alla ouk estin, &c.
+
+@PHP.4.6
+  note:
+    But in every [2] thing by prayer, &c. By the Greek, the sense and construction cannot be in every prayer; but in every thing, in all circumstances, have recourse to prayer. (Witham)
+  note:
+    [2] Ver. 6. Sed in omni oratione, &c. all en panti, te proseuche; no copies, pase.
+
+@PHP.4.8
+  note:
+    For the rest, brethren, whatsoever things are true, &c. Here the apostle enumerates general precepts of morality, which they ought to practise. --- Whatsoever things are true. In words, in promises, in lawful oaths, &c. he commands rectitude of mind and sincerity of heart. --- Whatsoever things are modest. By these words he prescribes gravity in manners, modesty in dress, and decency in conversation. --- Whatsoever things are just. That is, in dealing with others, in buying or selling, in trade or business, to be fair and honest. --- Whatsoever things are holy. By these words may be understood, that those who are in a religious state professed, or in holy orders, should lead a life of sanctity and chastity, according to the vows they make; but these words being also applied to those in the world, indicate the virtuous life they are bound by the divine commandments to follow. --- Whatsoever things are amiable. That is to practise those good offices in society that procure us the esteem and good will of our neighbours. --- Whatsoever things are of good repute. That is, that by our conduct and behaviour we should edify our neighbours, and give them good example by our actions. --- If there be any virtue, if there be any praise of discipline: that those in error, by seeing the morality and good discipline of the true religion, may be converted. And finally, the apostle commands not only the Philippians, but all Christians, to think on these things: that is, to make it their study and concern, that the peace of God might be with them. (Challoner)
+
+@PHP.4.10
+  note:
+    Hath flourished again. Literally, that you have flourished again, to think or care for me, which appears by your sending me a supply of money. (Witham) --- From hence it would appear, that the Philippians had in some respect been wanting in attention to this apostle: that their former liberality, which for a time had been slack and dead, had again revived.
+
+@PHP.4.11
+  note:
+    I have learned....to be content therewith. Literally, to be sufficient. I know how to be in a low condition. (Witham)
+
+@PHP.4.14
+  note:
+    In communicating;[3] i.e. contributing to relieve my wants. (Witham)
+  note:
+    [3] Ver. 14. Communicantes, sugkoinonesantes. See Chap. i. 5. &c.
+
+@PHP.4.15
+  note:
+    Giving and receiving; by my giving you spiritual instructions, and you returning me temporal assistance; and know that these, your charities, are an odour of sweetness, an acceptable sacrifice to God. (ver. 18.) (Witham)
+
+@PHP.4.19
+  note:
+    May God supply all your want.[4] See the Greek, which determines the signification of the Latin. (Witham)
+  note:
+    [4] Ver. 19. Omne desiderium vestrum; the common Greek copies, chreian; though some epithumian; some charan, gaudium; and some pharin, gratiam.

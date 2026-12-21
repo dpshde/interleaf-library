@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "release": "v2026.12.1",
-  "sourceSnapshot": "2026-12-21T19:42:15.757Z",
+  "release": "v2026.12.2",
+  "sourceSnapshot": "2026-12-21T21:14:05.499Z",
   "format": "interleaf (.leaf) Part I v1.0-rc1",
   "specUrl": "https://github.com/dpshde/interleaf/blob/main/SPEC.md",
   "totals": {
-    "packs": 18,
-    "publicDomainPacks": 14,
-    "files": 566,
-    "notes": 223812,
+    "packs": 24,
+    "publicDomainPacks": 20,
+    "files": 749,
+    "notes": 301454,
     "xrefs": 346406,
     "chains": 1550,
-    "rawBytes": 183004137
+    "rawBytes": 231680804
   },
   "packs": [
     {
@@ -27,12 +27,12 @@
       "publicDomain": false,
       "upstreamUrl": "https://a.openbible.info/data/cross-references.zip",
       "kind": "sharded",
-      "bookCount": 66,
-      "r2FullPath": "tsk/openbible.leaf",
       "notes": 0,
       "xrefs": 341488,
       "chains": 0,
       "rawBytes": 4353330,
+      "bookCount": 66,
+      "r2FullPath": "tsk/openbible.leaf",
       "books": {
         "GEN": {
           "path": "leaf/tsk/GEN.leaf",
@@ -643,12 +643,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://bible.helloao.org/api/c/quotingpassages/complete.simple.json",
       "kind": "single",
-      "path": "leaf/quotingpassages.leaf",
-      "r2Path": "helloao/quotingpassages.leaf",
       "notes": 0,
       "xrefs": 1376,
       "chains": 0,
       "rawBytes": 43882,
+      "path": "leaf/quotingpassages.leaf",
+      "r2Path": "helloao/quotingpassages.leaf",
       "sha256": "812bb2b2470caf2fa6a1c3945e8b0c7f7a1b01d77976a9a05a5a8f0ee2c44efc"
     },
     {
@@ -664,12 +664,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://bible.helloao.org/api/c/spurious/complete.simple.json",
       "kind": "single",
-      "path": "leaf/spurious.leaf",
-      "r2Path": "helloao/spurious.leaf",
       "notes": 118,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 8954,
+      "path": "leaf/spurious.leaf",
+      "r2Path": "helloao/spurious.leaf",
       "sha256": "660711d88ea6768668c14b2cafabbc8c4cb6b1eee8b946a19cdfc4b4ff22078b"
     },
     {
@@ -685,12 +685,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/westminster_confession_of_faith.json",
       "kind": "single",
-      "path": "leaf/westminster_confession_of_faith.leaf",
-      "r2Path": "creeds/westminster_confession_of_faith.leaf",
       "notes": 1850,
       "xrefs": 1268,
       "chains": 442,
       "rawBytes": 1033524,
+      "path": "leaf/westminster_confession_of_faith.leaf",
+      "r2Path": "creeds/westminster_confession_of_faith.leaf",
       "sha256": "472c9dc462886981c3abd2c40328e8b1256a4663c2a37d7a42879def80b53a62"
     },
     {
@@ -706,12 +706,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/heidelberg_catechism.json",
       "kind": "single",
-      "path": "leaf/heidelberg_catechism.leaf",
-      "r2Path": "creeds/heidelberg_catechism.leaf",
       "notes": 1054,
       "xrefs": 697,
       "chains": 298,
       "rawBytes": 401699,
+      "path": "leaf/heidelberg_catechism.leaf",
+      "r2Path": "creeds/heidelberg_catechism.leaf",
       "sha256": "dda27cb61952e9c8d89179a615b98bbd8909c5f982849a92b40e84fca1be4743"
     },
     {
@@ -727,12 +727,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/westminster_larger_catechism.json",
       "kind": "single",
-      "path": "leaf/westminster_larger_catechism.leaf",
-      "r2Path": "creeds/westminster_larger_catechism.leaf",
       "notes": 2636,
       "xrefs": 1333,
       "chains": 691,
       "rawBytes": 2073751,
+      "path": "leaf/westminster_larger_catechism.leaf",
+      "r2Path": "creeds/westminster_larger_catechism.leaf",
       "sha256": "a4e3b9d477c87a7e012f59ffb1e3839413b2ee694a790f8cf1e02d559fd13220"
     },
     {
@@ -748,13 +748,34 @@
       "publicDomain": true,
       "upstreamUrl": "https://raw.githubusercontent.com/NonlinearFruit/Creeds.json/master/creeds/1695_baptist_catechism.json",
       "kind": "single",
-      "path": "leaf/1695_baptist_catechism.leaf",
-      "r2Path": "creeds/1695_baptist_catechism.leaf",
       "notes": 489,
       "xrefs": 244,
       "chains": 119,
       "rawBytes": 173622,
+      "path": "leaf/1695_baptist_catechism.leaf",
+      "r2Path": "creeds/1695_baptist_catechism.leaf",
       "sha256": "a1da2cf725d2b1f4fabe0a91bb69821f1ab4c60363ff3d067061e543c2aae766"
+    },
+    {
+      "id": "catechism-refs",
+      "category": "creeds",
+      "title": "Catechism & CCC Scripture References",
+      "shortTitle": "Catechism & CCC Index",
+      "author": "Catholic, Orthodox, Lutheran & Reformed Catechisms",
+      "by": "source:catechisms",
+      "description": "Catechism of the Catholic Church paragraph refs plus Roman, Philaret, Luther & Westminster proof-texts.",
+      "license": "CC0 1.0 / Public Domain (via andcross-studio/open-library)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://github.com/andcross-studio/open-library",
+      "kind": "single",
+      "notes": 9422,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 2826557,
+      "path": "leaf/catechism-refs.leaf",
+      "r2Path": "andcross/catechism-refs.leaf",
+      "sha256": "3eb90b40020d17b4ed4a47fd08796d433c6b26c2dcb462670b43a00432f87a0e"
     },
     {
       "id": "tyndale",
@@ -769,12 +790,12 @@
       "publicDomain": false,
       "upstreamUrl": "https://bible.helloao.org/api/c/tyndale/complete.simple.json",
       "kind": "sharded",
-      "bookCount": 65,
-      "r2FullPath": "helloao/tyndale.leaf",
       "notes": 14955,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 5378985,
+      "bookCount": 65,
+      "r2FullPath": "helloao/tyndale.leaf",
       "books": {
         "GEN": {
           "path": "leaf/tyndale/GEN.leaf",
@@ -1376,12 +1397,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://bible.helloao.org/api/c/geneva/complete.simple.json",
       "kind": "sharded",
-      "bookCount": 63,
-      "r2FullPath": "helloao/geneva.leaf",
       "notes": 14695,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 2635533,
+      "bookCount": 63,
+      "r2FullPath": "helloao/geneva.leaf",
       "books": {
         "GEN": {
           "path": "leaf/geneva/GEN.leaf",
@@ -1965,12 +1986,12 @@
       "publicDomain": false,
       "upstreamUrl": "https://git.door43.org/unfoldingWord/en_tn",
       "kind": "sharded",
-      "bookCount": 66,
-      "r2FullPath": "unfoldingword/en_tn.leaf",
       "notes": 111206,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 45185514,
+      "bookCount": 66,
+      "r2FullPath": "unfoldingword/en_tn.leaf",
       "books": {
         "GEN": {
           "path": "leaf/unfoldingword/GEN.leaf",
@@ -2581,12 +2602,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://ccel.org/ccel/wesley/notes.xml",
       "kind": "sharded",
-      "bookCount": 66,
-      "r2FullPath": "ccel/john-wesley.leaf",
       "notes": 17866,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 5605073,
+      "bookCount": 66,
+      "r2FullPath": "ccel/john-wesley.leaf",
       "books": {
         "GEN": {
           "path": "leaf/john-wesley/GEN.leaf",
@@ -3185,6 +3206,1028 @@
       }
     },
     {
+      "id": "hymns",
+      "category": "study-notes",
+      "title": "Classic Christian Hymns by Verse",
+      "shortTitle": "Classic Hymns by Verse",
+      "author": "Historic Hymnals (CC0 Index)",
+      "by": "source:hymns",
+      "description": "3,496 classic Christian hymns and metrical psalms anchored to the verses they paraphrase or quote.",
+      "license": "CC0 1.0 / Public Domain (via andcross-studio/open-library)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://github.com/andcross-studio/open-library",
+      "kind": "single",
+      "notes": 3496,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 467484,
+      "path": "leaf/hymns.leaf",
+      "r2Path": "andcross/hymns.leaf",
+      "sha256": "19ab0f6711fd4e16b9f43cfefa3c8e8cfa28f906a87ac8d73d2ba7128f0ba4f7"
+    },
+    {
+      "id": "treasury-of-david",
+      "category": "commentaries",
+      "title": "Spurgeon's The Treasury of David",
+      "shortTitle": "Spurgeon: Treasury of David",
+      "author": "C. H. Spurgeon",
+      "by": "source:charles-spurgeon",
+      "description": "Complete verse-by-verse exposition, quaint sayings, and preaching hints across all 150 Psalms.",
+      "license": "Public Domain (via andcross-studio/open-library CC0-1.0)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://github.com/andcross-studio/open-library",
+      "kind": "single",
+      "notes": 7093,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 11963112,
+      "path": "leaf/treasury-of-david.leaf",
+      "r2Path": "andcross/treasury-of-david.leaf",
+      "sha256": "80455734ca52338ee49c2a1dc7dee72d1456e97d9ef523ec3ccfa8ba217ac2b8"
+    },
+    {
+      "id": "haydock",
+      "category": "commentaries",
+      "title": "Haydock's Catholic Bible Commentary (1859)",
+      "shortTitle": "Haydock Catholic Commentary",
+      "author": "George Leo Haydock (1859)",
+      "by": "source:george-leo-haydock",
+      "description": "Verse-by-verse Catholic commentary across 77 books including 11 Deuterocanonical books.",
+      "license": "Public Domain (via andcross-studio/open-library CC0-1.0)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://github.com/andcross-studio/open-library",
+      "kind": "sharded",
+      "notes": 22557,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 9657023,
+      "bookCount": 77,
+      "r2FullPath": "andcross/haydock.leaf",
+      "books": {
+        "GEN": {
+          "path": "leaf/haydock/GEN.leaf",
+          "r2Path": "andcross/haydock/GEN.leaf",
+          "notes": 779,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 323040,
+          "sha256": "165c0273b3154bf4437b9d90cdc109a89dbfd9595bc8bddcd03ee923ead1dff3"
+        },
+        "EXO": {
+          "path": "leaf/haydock/EXO.leaf",
+          "r2Path": "andcross/haydock/EXO.leaf",
+          "notes": 627,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 226685,
+          "sha256": "24bd49275cee29497be47c3472bb9ac403679f82a1af012b7d3d683e8b06d4f7"
+        },
+        "LEV": {
+          "path": "leaf/haydock/LEV.leaf",
+          "r2Path": "andcross/haydock/LEV.leaf",
+          "notes": 476,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 187797,
+          "sha256": "766c7d17a77a697e1950adead256e3d88b254c740e54a871408b8ebf7b11f4d5"
+        },
+        "NUM": {
+          "path": "leaf/haydock/NUM.leaf",
+          "r2Path": "andcross/haydock/NUM.leaf",
+          "notes": 570,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 279135,
+          "sha256": "c54a5549798eb2bea2e42ebf6a7042f3698443eab2d69da960af5a55ca1b7986"
+        },
+        "DEU": {
+          "path": "leaf/haydock/DEU.leaf",
+          "r2Path": "andcross/haydock/DEU.leaf",
+          "notes": 638,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 395235,
+          "sha256": "3f880e78907f8b36c140480881a2f7ebe947866d5005fc40840dd03ec56bc6a7"
+        },
+        "JOS": {
+          "path": "leaf/haydock/JOS.leaf",
+          "r2Path": "andcross/haydock/JOS.leaf",
+          "notes": 406,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 220471,
+          "sha256": "185cb1a7f474f2fc57823fff7aa39435b27ba69e43df2f0de22dfd3fc7188e7c"
+        },
+        "JDG": {
+          "path": "leaf/haydock/JDG.leaf",
+          "r2Path": "andcross/haydock/JDG.leaf",
+          "notes": 460,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 299501,
+          "sha256": "0a5f4f10d91e32acd555b6be9e5b2e1f7bbc46aff494e0c7e03350edb52543f0"
+        },
+        "RUT": {
+          "path": "leaf/haydock/RUT.leaf",
+          "r2Path": "andcross/haydock/RUT.leaf",
+          "notes": 66,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 32332,
+          "sha256": "aa98e6c3e877cc258db561833a4407183513e963dcf4a6ecc6a6d0e747a30adb"
+        },
+        "1SA": {
+          "path": "leaf/haydock/1SA.leaf",
+          "r2Path": "andcross/haydock/1SA.leaf",
+          "notes": 507,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 245617,
+          "sha256": "0d0d09b674647fbbd4dc53b1269f80af5df816ad61e56dab5a2db4f8087fd012"
+        },
+        "2SA": {
+          "path": "leaf/haydock/2SA.leaf",
+          "r2Path": "andcross/haydock/2SA.leaf",
+          "notes": 491,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 215717,
+          "sha256": "97110feff350311666060f477b48752f8ebcf96b81b537edad7894ed108238f6"
+        },
+        "1KI": {
+          "path": "leaf/haydock/1KI.leaf",
+          "r2Path": "andcross/haydock/1KI.leaf",
+          "notes": 530,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 243215,
+          "sha256": "305053e523777d264e59cb3957a22cd39b3230b3d3decd97a17d216e9b9e7d8b"
+        },
+        "2KI": {
+          "path": "leaf/haydock/2KI.leaf",
+          "r2Path": "andcross/haydock/2KI.leaf",
+          "notes": 493,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 231663,
+          "sha256": "f4654fc910e9c8ca2918fccc3e6cd17012d8ee2c04a855df94a949f0a9c69346"
+        },
+        "1CH": {
+          "path": "leaf/haydock/1CH.leaf",
+          "r2Path": "andcross/haydock/1CH.leaf",
+          "notes": 551,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 175593,
+          "sha256": "6a1d8b2b0cfacd10c4bf5932531fbe904fa9915f7f5fb13073e62b6f16d24a94"
+        },
+        "2CH": {
+          "path": "leaf/haydock/2CH.leaf",
+          "r2Path": "andcross/haydock/2CH.leaf",
+          "notes": 490,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 140298,
+          "sha256": "4181adcc103fd25055fd83a901bb8996890244cb166e28b3433dfb6ccf04adf9"
+        },
+        "EZR": {
+          "path": "leaf/haydock/EZR.leaf",
+          "r2Path": "andcross/haydock/EZR.leaf",
+          "notes": 155,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 58187,
+          "sha256": "f4c25b72ad909a9999dbf13f5ff8995c3c51f19b88dd43a109229dc4e5d1c8b7"
+        },
+        "NEH": {
+          "path": "leaf/haydock/NEH.leaf",
+          "r2Path": "andcross/haydock/NEH.leaf",
+          "notes": 230,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 71332,
+          "sha256": "309352aad3b8116fd715ca7809e9602e019d9019d13603ac1461f800d00df20f"
+        },
+        "EST": {
+          "path": "leaf/haydock/EST.leaf",
+          "r2Path": "andcross/haydock/EST.leaf",
+          "notes": 122,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 55510,
+          "sha256": "7db343e2c4e871cf737a8934edc417bc9dfbcdce7fb4779ca367a8506a641a83"
+        },
+        "JOB": {
+          "path": "leaf/haydock/JOB.leaf",
+          "r2Path": "andcross/haydock/JOB.leaf",
+          "notes": 806,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 287664,
+          "sha256": "431dcb5dfb985765da946d6693b6ea53e6d624419b70a255bb369fe12e1b6c3b"
+        },
+        "PSA": {
+          "path": "leaf/haydock/PSA.leaf",
+          "r2Path": "andcross/haydock/PSA.leaf",
+          "notes": 2182,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1018345,
+          "sha256": "1cc2a6cc30f9e410b0077b55b957343dcbb085d7c9a620f826589b7376c6cc99"
+        },
+        "PRO": {
+          "path": "leaf/haydock/PRO.leaf",
+          "r2Path": "andcross/haydock/PRO.leaf",
+          "notes": 600,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 128038,
+          "sha256": "91ec13b918f10902fad91adcb2b2cbf64a05808d1bd1f178ba0a3baecbfbc33c"
+        },
+        "ECC": {
+          "path": "leaf/haydock/ECC.leaf",
+          "r2Path": "andcross/haydock/ECC.leaf",
+          "notes": 199,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 54716,
+          "sha256": "2797e711b3f35ee5e344a27142fce1eead2d36a505e39760fbd7f6fd97a32c17"
+        },
+        "SNG": {
+          "path": "leaf/haydock/SNG.leaf",
+          "r2Path": "andcross/haydock/SNG.leaf",
+          "notes": 104,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 47605,
+          "sha256": "a8b1507ef88feb613f05007f67222fad20784062375ee357adcd865a7c4b88b7"
+        },
+        "ISA": {
+          "path": "leaf/haydock/ISA.leaf",
+          "r2Path": "andcross/haydock/ISA.leaf",
+          "notes": 911,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 207911,
+          "sha256": "7a7f1401aa4c1d1e6e5bceb7352db3df8f0d7712b1c69488e581376eefe9872f"
+        },
+        "JER": {
+          "path": "leaf/haydock/JER.leaf",
+          "r2Path": "andcross/haydock/JER.leaf",
+          "notes": 899,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 212038,
+          "sha256": "034cfb5ac9a0b1b75514be80c601443c91a690b87c459300b4df9e36e2fc8f47"
+        },
+        "LAM": {
+          "path": "leaf/haydock/LAM.leaf",
+          "r2Path": "andcross/haydock/LAM.leaf",
+          "notes": 110,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 25631,
+          "sha256": "b84c941fd224f8280f89f0e352ec8243f5e9790a6daf72b96520d23d1451c320"
+        },
+        "EZK": {
+          "path": "leaf/haydock/EZK.leaf",
+          "r2Path": "andcross/haydock/EZK.leaf",
+          "notes": 735,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 215437,
+          "sha256": "25b2e7543005f2bc8a59eb276432795b50523d9074134e52e8725f23b2514ede"
+        },
+        "DAN": {
+          "path": "leaf/haydock/DAN.leaf",
+          "r2Path": "andcross/haydock/DAN.leaf",
+          "notes": 241,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 102893,
+          "sha256": "91181c8660ef7aa532125c549fe3772832ad628c5dbe7f8bfc269293af77f775"
+        },
+        "HOS": {
+          "path": "leaf/haydock/HOS.leaf",
+          "r2Path": "andcross/haydock/HOS.leaf",
+          "notes": 198,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 66617,
+          "sha256": "884e2ded36baa661a0ef3723f98b8e4d821f444d37108f31443e09e2c5a2b517"
+        },
+        "JOL": {
+          "path": "leaf/haydock/JOL.leaf",
+          "r2Path": "andcross/haydock/JOL.leaf",
+          "notes": 67,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 19790,
+          "sha256": "c96c14d188cd3711ce84e68bf226cbb4c27c25fbe43226d020ee0aa45c72f181"
+        },
+        "AMO": {
+          "path": "leaf/haydock/AMO.leaf",
+          "r2Path": "andcross/haydock/AMO.leaf",
+          "notes": 133,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 45022,
+          "sha256": "d78ff41010ada8c88dc2c1308ba43862142f724f4f4b0cc9220dd14759d0ed99"
+        },
+        "OBA": {
+          "path": "leaf/haydock/OBA.leaf",
+          "r2Path": "andcross/haydock/OBA.leaf",
+          "notes": 22,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 6548,
+          "sha256": "4cea8dc30158fcf2817b09e0fa3f0a55e42bffb9ccc2f29d28c9ffd7158fd290"
+        },
+        "JON": {
+          "path": "leaf/haydock/JON.leaf",
+          "r2Path": "andcross/haydock/JON.leaf",
+          "notes": 35,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 16438,
+          "sha256": "b6cb845d45770e76e100a91978c9cfa363676ef649d8a832db1a88fb14b7a19d"
+        },
+        "MIC": {
+          "path": "leaf/haydock/MIC.leaf",
+          "r2Path": "andcross/haydock/MIC.leaf",
+          "notes": 95,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 34462,
+          "sha256": "04672a59ac2cc200d945ef40fbaf6d3d42d9708220752418c8764e496b3669ce"
+        },
+        "NAM": {
+          "path": "leaf/haydock/NAM.leaf",
+          "r2Path": "andcross/haydock/NAM.leaf",
+          "notes": 5,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 7004,
+          "sha256": "812a232d3683c670d049dde2382438841755714516667e35d974a283170b130f"
+        },
+        "HAB": {
+          "path": "leaf/haydock/HAB.leaf",
+          "r2Path": "andcross/haydock/HAB.leaf",
+          "notes": 55,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 28098,
+          "sha256": "1dbe3ee3e43676057bffdb681579e05384705d1796930290bb1f4b8cedaacd6a"
+        },
+        "ZEP": {
+          "path": "leaf/haydock/ZEP.leaf",
+          "r2Path": "andcross/haydock/ZEP.leaf",
+          "notes": 52,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 20821,
+          "sha256": "54d13c05d746f547739651d9d56985fcf47e2a529627b15e3661d667f535d453"
+        },
+        "HAG": {
+          "path": "leaf/haydock/HAG.leaf",
+          "r2Path": "andcross/haydock/HAG.leaf",
+          "notes": 26,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 14622,
+          "sha256": "9f87ca21e4477bf69bd9522be717512e0363025631f64fa1648f38c6b8d24dab"
+        },
+        "ZEC": {
+          "path": "leaf/haydock/ZEC.leaf",
+          "r2Path": "andcross/haydock/ZEC.leaf",
+          "notes": 183,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 73862,
+          "sha256": "50e538bab7dee8391fa2be7d90b6edce57b1fcc7ffd73dffadb3902a57d115bd"
+        },
+        "MAL": {
+          "path": "leaf/haydock/MAL.leaf",
+          "r2Path": "andcross/haydock/MAL.leaf",
+          "notes": 51,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 22708,
+          "sha256": "b527d0e2021468bdff52c912befa1a057a0a6877afbf2f93e51f3c30ea6f5ca2"
+        },
+        "MAT": {
+          "path": "leaf/haydock/MAT.leaf",
+          "r2Path": "andcross/haydock/MAT.leaf",
+          "notes": 798,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 634804,
+          "sha256": "fe09ea6b1b3246d6e812f0e9f6d7862b906cb343c90832629c0e67ade62327f5"
+        },
+        "MRK": {
+          "path": "leaf/haydock/MRK.leaf",
+          "r2Path": "andcross/haydock/MRK.leaf",
+          "notes": 262,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 121021,
+          "sha256": "0a418970918a56f92fb61722889b60efc37923d99c3b8dbfa1af3a85a0d27b84"
+        },
+        "LUK": {
+          "path": "leaf/haydock/LUK.leaf",
+          "r2Path": "andcross/haydock/LUK.leaf",
+          "notes": 495,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 282773,
+          "sha256": "0ed3ba35fdf27128b74a9c7b001d493350a58131641e2da4a1e59ce0353a040b"
+        },
+        "JHN": {
+          "path": "leaf/haydock/JHN.leaf",
+          "r2Path": "andcross/haydock/JHN.leaf",
+          "notes": 480,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 301705,
+          "sha256": "bb4ca1d1437c6ca9d1963dc8af20dbf55733231bb0453778d58412a1090e0b3a"
+        },
+        "ACT": {
+          "path": "leaf/haydock/ACT.leaf",
+          "r2Path": "andcross/haydock/ACT.leaf",
+          "notes": 543,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 256027,
+          "sha256": "511c534f81ff76690433fa450b5dfdb2cfb954fbbd19ec54d8beec426c9e8074"
+        },
+        "ROM": {
+          "path": "leaf/haydock/ROM.leaf",
+          "r2Path": "andcross/haydock/ROM.leaf",
+          "notes": 246,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 160676,
+          "sha256": "a39e5904a96754396dbbb0cd8d37cf6ba6fa8da61356d7784ecc34ce992a3ca5"
+        },
+        "1CO": {
+          "path": "leaf/haydock/1CO.leaf",
+          "r2Path": "andcross/haydock/1CO.leaf",
+          "notes": 222,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 155702,
+          "sha256": "0e801245e1a656115fa8b2e72a9a5e087dbd66103fadf551869d432b011b914f"
+        },
+        "2CO": {
+          "path": "leaf/haydock/2CO.leaf",
+          "r2Path": "andcross/haydock/2CO.leaf",
+          "notes": 190,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 95694,
+          "sha256": "24638bdfe99fb67abdb2b00cd441f3eb800f662bf8a9ad33d92c04191abb4606"
+        },
+        "GAL": {
+          "path": "leaf/haydock/GAL.leaf",
+          "r2Path": "andcross/haydock/GAL.leaf",
+          "notes": 78,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 51677,
+          "sha256": "bc7d6996f6b4b23b228743bdf75554144b988a3921c01baaad178e1f3fcd5cf3"
+        },
+        "EPH": {
+          "path": "leaf/haydock/EPH.leaf",
+          "r2Path": "andcross/haydock/EPH.leaf",
+          "notes": 107,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 51394,
+          "sha256": "2515c87b2aaf47663cd219ab9f3df73b0a1848db9dd45259aa5f64429dbe1179"
+        },
+        "PHP": {
+          "path": "leaf/haydock/PHP.leaf",
+          "r2Path": "andcross/haydock/PHP.leaf",
+          "notes": 70,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 26283,
+          "sha256": "1da36aba93bf1c602cb542f3ed3d5934081c64c93a13add8cd754070ce61e296"
+        },
+        "COL": {
+          "path": "leaf/haydock/COL.leaf",
+          "r2Path": "andcross/haydock/COL.leaf",
+          "notes": 64,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 27862,
+          "sha256": "3542d7d8e4c716bad0cd6118b811e2b8b2024ed95a366f806956a8b389132750"
+        },
+        "1TH": {
+          "path": "leaf/haydock/1TH.leaf",
+          "r2Path": "andcross/haydock/1TH.leaf",
+          "notes": 52,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 17617,
+          "sha256": "7ccc6d9ee9bc3965f2ac04fe6392ab2cbeb5ffb0ab0e920b7061360ae528c5c6"
+        },
+        "2TH": {
+          "path": "leaf/haydock/2TH.leaf",
+          "r2Path": "andcross/haydock/2TH.leaf",
+          "notes": 44,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 26107,
+          "sha256": "a06bf6033a36402c5a1d2fbd2d109a031d8acaced0898fe5553980ba25d70068"
+        },
+        "1TI": {
+          "path": "leaf/haydock/1TI.leaf",
+          "r2Path": "andcross/haydock/1TI.leaf",
+          "notes": 121,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 51638,
+          "sha256": "cb89baafecda2d47d6434349108183166c060a1ccc6c5d657088c475fe28ebc9"
+        },
+        "2TI": {
+          "path": "leaf/haydock/2TI.leaf",
+          "r2Path": "andcross/haydock/2TI.leaf",
+          "notes": 91,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 38543,
+          "sha256": "e2c0622fda7b745ca8dcb9e6b7d19606ff242f0bfab81464e2e3070beba07284"
+        },
+        "TIT": {
+          "path": "leaf/haydock/TIT.leaf",
+          "r2Path": "andcross/haydock/TIT.leaf",
+          "notes": 63,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 22752,
+          "sha256": "775723b27fa81ef3f7538903c3014254d85a0be71caa9a1abc46172ccd958cc1"
+        },
+        "PHM": {
+          "path": "leaf/haydock/PHM.leaf",
+          "r2Path": "andcross/haydock/PHM.leaf",
+          "notes": 23,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 9400,
+          "sha256": "c827e89e720988a3687a870ddad48e305f7bc04c2e5b44835f6925ad9e092672"
+        },
+        "HEB": {
+          "path": "leaf/haydock/HEB.leaf",
+          "r2Path": "andcross/haydock/HEB.leaf",
+          "notes": 234,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 162277,
+          "sha256": "e9332455009466ece5dcdcf6ecec7f6ed3bd3b71343ed2dbf83b5a36ae46b2c1"
+        },
+        "JAS": {
+          "path": "leaf/haydock/JAS.leaf",
+          "r2Path": "andcross/haydock/JAS.leaf",
+          "notes": 89,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 76381,
+          "sha256": "066342a1670940b9085200d98755c4c58f59aa8ec140a06e66275af0089b96d5"
+        },
+        "1PE": {
+          "path": "leaf/haydock/1PE.leaf",
+          "r2Path": "andcross/haydock/1PE.leaf",
+          "notes": 71,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 39561,
+          "sha256": "d153ca735b2eff8d4148156342cc71ee8fa414357f7e65130415a2b2859c4d01"
+        },
+        "2PE": {
+          "path": "leaf/haydock/2PE.leaf",
+          "r2Path": "andcross/haydock/2PE.leaf",
+          "notes": 48,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 21830,
+          "sha256": "49b42bbec7586aac4cc38a65ad1ea5813acfefc1cbd4ad0815fab912b6150065"
+        },
+        "1JN": {
+          "path": "leaf/haydock/1JN.leaf",
+          "r2Path": "andcross/haydock/1JN.leaf",
+          "notes": 75,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 42125,
+          "sha256": "d2af7d9affa59629c8752e83ca23b6dca1a93a96248e1810a2a564095a386632"
+        },
+        "2JN": {
+          "path": "leaf/haydock/2JN.leaf",
+          "r2Path": "andcross/haydock/2JN.leaf",
+          "notes": 7,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 4275,
+          "sha256": "9ce4a90dbcdb69d774031a005438d91572cec27ce29fc5bad15da1ef0394eea3"
+        },
+        "3JN": {
+          "path": "leaf/haydock/3JN.leaf",
+          "r2Path": "andcross/haydock/3JN.leaf",
+          "notes": 6,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 3860,
+          "sha256": "50ea324c180ca1dab3a4cc12b5870b3ae63b0f633aed651037319f7e79b23e51"
+        },
+        "JUD": {
+          "path": "leaf/haydock/JUD.leaf",
+          "r2Path": "andcross/haydock/JUD.leaf",
+          "notes": 29,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 16220,
+          "sha256": "a587e352ba9d5dcbdd1dfccaac549773b9279dfaf4c33e965cb34292f2acf2c4"
+        },
+        "REV": {
+          "path": "leaf/haydock/REV.leaf",
+          "r2Path": "andcross/haydock/REV.leaf",
+          "notes": 261,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 229701,
+          "sha256": "fae44fd83dc12257626de0bc0c0113b4904d1f1338b3f5042cfa6cf571b036e7"
+        },
+        "TOB": {
+          "path": "leaf/haydock/TOB.leaf",
+          "r2Path": "andcross/haydock/TOB.leaf",
+          "notes": 189,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 81145,
+          "sha256": "292471643f59b3881cf1b4cfb866363fc1e776fbede9ba6cc22d3516bbf80863"
+        },
+        "JDT": {
+          "path": "leaf/haydock/JDT.leaf",
+          "r2Path": "andcross/haydock/JDT.leaf",
+          "notes": 231,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 85968,
+          "sha256": "b0161a9c0d48a0d2cf39ca680763ea1649d556c6560e6c153b29bc4aa310f1d5"
+        },
+        "ESG": {
+          "path": "leaf/haydock/ESG.leaf",
+          "r2Path": "andcross/haydock/ESG.leaf",
+          "notes": 6,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2886,
+          "sha256": "40ad2a9750650fad646916c37fffa47cc8f8112b74ca3d82e915d6f9dd7cdab0"
+        },
+        "WIS": {
+          "path": "leaf/haydock/WIS.leaf",
+          "r2Path": "andcross/haydock/WIS.leaf",
+          "notes": 222,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 60677,
+          "sha256": "519d97cdfc54ffbe6943748245cb5dc7ffb60ee5c59385ed213497728b1dae8b"
+        },
+        "SIR": {
+          "path": "leaf/haydock/SIR.leaf",
+          "r2Path": "andcross/haydock/SIR.leaf",
+          "notes": 1000,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 209509,
+          "sha256": "b9253e55019b2b0c82ab69eeb475585db2cedb8e6a0266d094f09fc95027ee16"
+        },
+        "BAR": {
+          "path": "leaf/haydock/BAR.leaf",
+          "r2Path": "andcross/haydock/BAR.leaf",
+          "notes": 110,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 26350,
+          "sha256": "82c2bbeda0b9005470131e8c55c7f56b8040f0207f8b9213f87b95a994e952cc"
+        },
+        "S3Y": {
+          "path": "leaf/haydock/S3Y.leaf",
+          "r2Path": "andcross/haydock/S3Y.leaf",
+          "notes": 19,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 4713,
+          "sha256": "7881016480e3799e406a1f94e00a6f6f81141ad65de5e36149b7fed93cefb091"
+        },
+        "SUS": {
+          "path": "leaf/haydock/SUS.leaf",
+          "r2Path": "andcross/haydock/SUS.leaf",
+          "notes": 19,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 5278,
+          "sha256": "c2ba3e33ecc957e8195ab3dc7d50e713dba7a361c2f82a876cd0f12ea49eca2d"
+        },
+        "BEL": {
+          "path": "leaf/haydock/BEL.leaf",
+          "r2Path": "andcross/haydock/BEL.leaf",
+          "notes": 15,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 4356,
+          "sha256": "41d2a03f421451106136144857be989920830c342959c8756331f722ed7f61ae"
+        },
+        "1MA": {
+          "path": "leaf/haydock/1MA.leaf",
+          "r2Path": "andcross/haydock/1MA.leaf",
+          "notes": 403,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 109927,
+          "sha256": "71420bba7a484d571e6df9fc80fa588b6e2d64fc552e9729d108f89cb41a69af"
+        },
+        "2MA": {
+          "path": "leaf/haydock/2MA.leaf",
+          "r2Path": "andcross/haydock/2MA.leaf",
+          "notes": 274,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 80711,
+          "sha256": "9fc7c530ac6dcfd1630938c5e40de1d22278b26ef2e09e92710d95896bb99f93"
+        }
+      }
+    },
+    {
+      "id": "barnes-nt",
+      "category": "commentaries",
+      "title": "Albert Barnes' Notes on the New Testament",
+      "shortTitle": "Barnes' NT Notes",
+      "author": "Albert Barnes",
+      "by": "source:albert-barnes",
+      "description": "Plain, practical verse-by-verse commentary across all 27 New Testament books.",
+      "license": "Public Domain (via andcross-studio/open-library CC0-1.0)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://github.com/andcross-studio/open-library",
+      "kind": "sharded",
+      "notes": 7974,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 15253051,
+      "bookCount": 27,
+      "r2FullPath": "andcross/barnes-nt.leaf",
+      "books": {
+        "MAT": {
+          "path": "leaf/barnes-nt/MAT.leaf",
+          "r2Path": "andcross/barnes-nt/MAT.leaf",
+          "notes": 1072,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1275942,
+          "sha256": "aa29142db01876c6249b2ea133c8c0f918d765d3a8f87c722fccc25795d88334"
+        },
+        "MRK": {
+          "path": "leaf/barnes-nt/MRK.leaf",
+          "r2Path": "andcross/barnes-nt/MRK.leaf",
+          "notes": 679,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 199794,
+          "sha256": "22b8ad1c2a03ac2b8c574fe41edb17be4b7f8399ff3b53658069afadf30eb4bd"
+        },
+        "LUK": {
+          "path": "leaf/barnes-nt/LUK.leaf",
+          "r2Path": "andcross/barnes-nt/LUK.leaf",
+          "notes": 1147,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 612636,
+          "sha256": "fc4bd92b5d4e66fde42665e390f9992fb802a2df5a1b1e39dc14c13c0cbf25ea"
+        },
+        "JHN": {
+          "path": "leaf/barnes-nt/JHN.leaf",
+          "r2Path": "andcross/barnes-nt/JHN.leaf",
+          "notes": 879,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 859961,
+          "sha256": "5f8f1ebfcec3daaaceb642a2deb32d36d6dd50d4b916965f8e2145aa1d52c1a3"
+        },
+        "ACT": {
+          "path": "leaf/barnes-nt/ACT.leaf",
+          "r2Path": "andcross/barnes-nt/ACT.leaf",
+          "notes": 1005,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1557750,
+          "sha256": "95ec339b192f1cd830ecd60e843626091f2830c00f3fd6a2e62621d519c3c426"
+        },
+        "ROM": {
+          "path": "leaf/barnes-nt/ROM.leaf",
+          "r2Path": "andcross/barnes-nt/ROM.leaf",
+          "notes": 434,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1207963,
+          "sha256": "4f3a89a00821d94f8180c703c07b49db0e15e4c85755e3b45bba8eec2c5bbad3"
+        },
+        "1CO": {
+          "path": "leaf/barnes-nt/1CO.leaf",
+          "r2Path": "andcross/barnes-nt/1CO.leaf",
+          "notes": 438,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1331159,
+          "sha256": "a147f33aea0fff4c74a3048f7de3b46086c06f1597a590ff81c453ca7b8ea528"
+        },
+        "2CO": {
+          "path": "leaf/barnes-nt/2CO.leaf",
+          "r2Path": "andcross/barnes-nt/2CO.leaf",
+          "notes": 258,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1043939,
+          "sha256": "4a355f0838246fa737a55857fd641e54b0bb4423be3b8e2beeeff231bac319b1"
+        },
+        "GAL": {
+          "path": "leaf/barnes-nt/GAL.leaf",
+          "r2Path": "andcross/barnes-nt/GAL.leaf",
+          "notes": 150,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 466620,
+          "sha256": "98c309414263fa7d852d558da864ccdc598f2946c424a99e520eb9868f67c17f"
+        },
+        "EPH": {
+          "path": "leaf/barnes-nt/EPH.leaf",
+          "r2Path": "andcross/barnes-nt/EPH.leaf",
+          "notes": 155,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 493224,
+          "sha256": "60102d9f19468abdb1eff7150925650bef6fd2f8fe658cacb79499a1a3198337"
+        },
+        "PHP": {
+          "path": "leaf/barnes-nt/PHP.leaf",
+          "r2Path": "andcross/barnes-nt/PHP.leaf",
+          "notes": 105,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 352352,
+          "sha256": "d8c5b98c3362ab6de04bbad1858dcf0d75a193cae90bf3507dc94d13d3c0ba24"
+        },
+        "COL": {
+          "path": "leaf/barnes-nt/COL.leaf",
+          "r2Path": "andcross/barnes-nt/COL.leaf",
+          "notes": 96,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 215179,
+          "sha256": "4aca062715c4641f04eb5f341422296043d22a4540d63900b4987af453fd3e53"
+        },
+        "1TH": {
+          "path": "leaf/barnes-nt/1TH.leaf",
+          "r2Path": "andcross/barnes-nt/1TH.leaf",
+          "notes": 90,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 241367,
+          "sha256": "90b0194bf5f9d0e07ea77a02cd9a380d2c20a80582ae865ad2b07eda689495a8"
+        },
+        "2TH": {
+          "path": "leaf/barnes-nt/2TH.leaf",
+          "r2Path": "andcross/barnes-nt/2TH.leaf",
+          "notes": 48,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 135136,
+          "sha256": "145b720c72a64f7ebe91617c8e9af47e1521b33631ea5dc5bb0ae318451b8e97"
+        },
+        "1TI": {
+          "path": "leaf/barnes-nt/1TI.leaf",
+          "r2Path": "andcross/barnes-nt/1TI.leaf",
+          "notes": 114,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 384308,
+          "sha256": "a5353fdfbbb12ef2b031b134dfd96b28ba419da083e692d840c163335bd4f04b"
+        },
+        "2TI": {
+          "path": "leaf/barnes-nt/2TI.leaf",
+          "r2Path": "andcross/barnes-nt/2TI.leaf",
+          "notes": 84,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 183158,
+          "sha256": "c6e380c72593946b3d330aae725eca1544370f0c0bbea298f2447c310345633e"
+        },
+        "TIT": {
+          "path": "leaf/barnes-nt/TIT.leaf",
+          "r2Path": "andcross/barnes-nt/TIT.leaf",
+          "notes": 47,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 118985,
+          "sha256": "b01ddf93823220b82612117139325477686124b10dc786bfa99b469aa9d6d8ca"
+        },
+        "PHM": {
+          "path": "leaf/barnes-nt/PHM.leaf",
+          "r2Path": "andcross/barnes-nt/PHM.leaf",
+          "notes": 26,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 84526,
+          "sha256": "1760cd99d170ccc1d1a69e12a19e4494aee14bc887a3dbb6382f32cea82008be"
+        },
+        "HEB": {
+          "path": "leaf/barnes-nt/HEB.leaf",
+          "r2Path": "andcross/barnes-nt/HEB.leaf",
+          "notes": 304,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1142515,
+          "sha256": "b34cae286cecf02464b75f9eb741e4669ce09d5e79c5b562faa6362fdb5beec1"
+        },
+        "JAS": {
+          "path": "leaf/barnes-nt/JAS.leaf",
+          "r2Path": "andcross/barnes-nt/JAS.leaf",
+          "notes": 109,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 346678,
+          "sha256": "c546f4f58fc53779e12b82d1367afda8cef08ff54e18681b58af23a5e0e71b70"
+        },
+        "1PE": {
+          "path": "leaf/barnes-nt/1PE.leaf",
+          "r2Path": "andcross/barnes-nt/1PE.leaf",
+          "notes": 106,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 443215,
+          "sha256": "9284af7264ba6427e68cc70fe3391503f3e891ccc145902da5023db827f6f5e5"
+        },
+        "2PE": {
+          "path": "leaf/barnes-nt/2PE.leaf",
+          "r2Path": "andcross/barnes-nt/2PE.leaf",
+          "notes": 62,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 240545,
+          "sha256": "dbcf3cdc310e121a92067241b3f252e773ce7be8e547956ab93acc9a8b115bbd"
+        },
+        "1JN": {
+          "path": "leaf/barnes-nt/1JN.leaf",
+          "r2Path": "andcross/barnes-nt/1JN.leaf",
+          "notes": 106,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 338716,
+          "sha256": "0071eb8f61eb2d338726baa18109ecca30b49ac9c7c7bddd1a3b23f2762179aa"
+        },
+        "2JN": {
+          "path": "leaf/barnes-nt/2JN.leaf",
+          "r2Path": "andcross/barnes-nt/2JN.leaf",
+          "notes": 14,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 48120,
+          "sha256": "f02ede230fc7fb415959270edeb26e0cbbc7c6e8f387ee0f1e2444c7a52c8530"
+        },
+        "3JN": {
+          "path": "leaf/barnes-nt/3JN.leaf",
+          "r2Path": "andcross/barnes-nt/3JN.leaf",
+          "notes": 15,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 45657,
+          "sha256": "28b3a1acef4edf2235386d227a06076815444f9629048809845abe55709bdbe1"
+        },
+        "JUD": {
+          "path": "leaf/barnes-nt/JUD.leaf",
+          "r2Path": "andcross/barnes-nt/JUD.leaf",
+          "notes": 26,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 95295,
+          "sha256": "a7aec18ac09f82a96b413b472b4af4a740088a004d59db9568c053c1388d4065"
+        },
+        "REV": {
+          "path": "leaf/barnes-nt/REV.leaf",
+          "r2Path": "andcross/barnes-nt/REV.leaf",
+          "notes": 405,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1788311,
+          "sha256": "2da30a737a527cec4f04f24a8916f392baff073a53fd396ed00faf3f508fd5ff"
+        }
+      }
+    },
+    {
       "id": "matthew-henry",
       "category": "commentaries",
       "title": "Matthew Henry's Complete Commentary",
@@ -3197,12 +4240,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://ccel.org/ccel/henry/mhc1",
       "kind": "sharded",
-      "bookCount": 66,
-      "r2FullPath": "ccel/matthew-henry.leaf",
       "notes": 4257,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 34737825,
+      "bookCount": 66,
+      "r2FullPath": "ccel/matthew-henry.leaf",
       "books": {
         "GEN": {
           "path": "leaf/matthew-henry/GEN.leaf",
@@ -3813,12 +4856,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://ccel.org/ccel/calvin/commentaries",
       "kind": "sharded",
-      "bookCount": 48,
-      "r2FullPath": "helloao/john-calvin.leaf",
       "notes": 13460,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 35920160,
+      "bookCount": 48,
+      "r2FullPath": "helloao/john-calvin.leaf",
       "books": {
         "GEN": {
           "path": "leaf/john-calvin/GEN.leaf",
@@ -4267,12 +5310,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://bible.helloao.org/api/c/keil-delitzsch/complete.simple.json",
       "kind": "sharded",
-      "bookCount": 39,
-      "r2FullPath": "helloao/keil-delitzsch.leaf",
       "notes": 6551,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 23443641,
+      "bookCount": 39,
+      "r2FullPath": "helloao/keil-delitzsch.leaf",
       "books": {
         "GEN": {
           "path": "leaf/keil-delitzsch/GEN.leaf",
@@ -4640,12 +5683,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json",
       "kind": "sharded",
-      "bookCount": 66,
-      "r2FullPath": "helloao/jamieson-fausset-brown.leaf",
       "notes": 17109,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 10360225,
+      "bookCount": 66,
+      "r2FullPath": "helloao/jamieson-fausset-brown.leaf",
       "books": {
         "GEN": {
           "path": "leaf/jamieson-fausset-brown/GEN.leaf",
@@ -5256,13 +6299,719 @@
       "publicDomain": true,
       "upstreamUrl": "https://ccel.org/ccel/luther/galatians.xml",
       "kind": "single",
-      "path": "leaf/luther.leaf",
-      "r2Path": "helloao/luther.leaf",
       "notes": 229,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 458474,
+      "path": "leaf/luther.leaf",
+      "r2Path": "helloao/luther.leaf",
       "sha256": "5163ed9b9e8eb5c337282f3b291dffc6b0beea73ae96db14492b118415513d34"
+    },
+    {
+      "id": "ante-nicene-citations",
+      "category": "church-fathers",
+      "title": "Early Church Fathers Scripture Citations",
+      "shortTitle": "Early Church Fathers Citations",
+      "author": "59 Early Church Fathers",
+      "by": "source:early-church-fathers",
+      "description": "27,100 Ante-Nicene & Early Church Father Scripture quotations and allusions attributed per Father.",
+      "license": "Public Domain / CC0 1.0 (via andcross-studio/open-library)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://github.com/andcross-studio/open-library",
+      "kind": "sharded",
+      "notes": 27100,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 8509440,
+      "bookCount": 76,
+      "r2FullPath": "andcross/ante-nicene-citations.leaf",
+      "books": {
+        "GEN": {
+          "path": "leaf/ante-nicene-citations/GEN.leaf",
+          "r2Path": "andcross/ante-nicene-citations/GEN.leaf",
+          "notes": 1041,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 338987,
+          "sha256": "5bfbdf7dbefaf47ce893f1b020972bc989ec93b261ec45472f1726445b85ddbd"
+        },
+        "EXO": {
+          "path": "leaf/ante-nicene-citations/EXO.leaf",
+          "r2Path": "andcross/ante-nicene-citations/EXO.leaf",
+          "notes": 658,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 210433,
+          "sha256": "e9353934c399ac4f9ad7f75d21999617fad9242310fc0d98d953422030095d46"
+        },
+        "LEV": {
+          "path": "leaf/ante-nicene-citations/LEV.leaf",
+          "r2Path": "andcross/ante-nicene-citations/LEV.leaf",
+          "notes": 185,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 59868,
+          "sha256": "3747549bd61f5e815f03b7847134976ff8c52a339fd6e088a8d4d41d6c4acd9b"
+        },
+        "NUM": {
+          "path": "leaf/ante-nicene-citations/NUM.leaf",
+          "r2Path": "andcross/ante-nicene-citations/NUM.leaf",
+          "notes": 197,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 64119,
+          "sha256": "cf6f78ebda123a76452cae5a3682c90e539bd87952c9928a33a5f7fa4d5e9b50"
+        },
+        "DEU": {
+          "path": "leaf/ante-nicene-citations/DEU.leaf",
+          "r2Path": "andcross/ante-nicene-citations/DEU.leaf",
+          "notes": 535,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 165969,
+          "sha256": "c46e92370b9e22ea9bd4b9ecff173ff3843390008d4eebe80842ca4f50be99b6"
+        },
+        "JOS": {
+          "path": "leaf/ante-nicene-citations/JOS.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JOS.leaf",
+          "notes": 69,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 23466,
+          "sha256": "6e72ce12c3bb033074e5e7fb588b809e17567516593ad67b9833512952793212"
+        },
+        "JDG": {
+          "path": "leaf/ante-nicene-citations/JDG.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JDG.leaf",
+          "notes": 38,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 12064,
+          "sha256": "50f25a7b66c187ef10131ed3e22100e82800329215cd05125fb76af331a047b0"
+        },
+        "1SA": {
+          "path": "leaf/ante-nicene-citations/1SA.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1SA.leaf",
+          "notes": 123,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 39408,
+          "sha256": "83d8db4df3cd7e6f4b1e275d3c6142e8f88f91bda00076d3450271791d46e6b3"
+        },
+        "2SA": {
+          "path": "leaf/ante-nicene-citations/2SA.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2SA.leaf",
+          "notes": 58,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 19271,
+          "sha256": "0a48626a22c658445231ffd200aab735dbc9c159ba268846985f39260d475532"
+        },
+        "1KI": {
+          "path": "leaf/ante-nicene-citations/1KI.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1KI.leaf",
+          "notes": 131,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 44341,
+          "sha256": "6d9e90c7dc6e778b262e7afb7e8530ce4d5cb63ca0a785824ad185e23cc95529"
+        },
+        "2KI": {
+          "path": "leaf/ante-nicene-citations/2KI.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2KI.leaf",
+          "notes": 90,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 29614,
+          "sha256": "78686da69e9045c0c621fb7c4ef341848647f44e737f414d3687f624d81736a8"
+        },
+        "1CH": {
+          "path": "leaf/ante-nicene-citations/1CH.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1CH.leaf",
+          "notes": 27,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 9389,
+          "sha256": "e15f41bc3dc4e20d2a6e27e794cb8ec2c736a5ab117eecfc86f3b1d92a952b49"
+        },
+        "2CH": {
+          "path": "leaf/ante-nicene-citations/2CH.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2CH.leaf",
+          "notes": 34,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 10937,
+          "sha256": "7205aea30c081bd29feb4bc1c5b7fd3627446594f676ab4c526b0ed65217bed8"
+        },
+        "EZR": {
+          "path": "leaf/ante-nicene-citations/EZR.leaf",
+          "r2Path": "andcross/ante-nicene-citations/EZR.leaf",
+          "notes": 3,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1255,
+          "sha256": "fd075021d63d7bcc6d40899ca889f73fa7edffb67a6e03a0391b1cff705b9d16"
+        },
+        "NEH": {
+          "path": "leaf/ante-nicene-citations/NEH.leaf",
+          "r2Path": "andcross/ante-nicene-citations/NEH.leaf",
+          "notes": 7,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2767,
+          "sha256": "aedd6b476c39a96939c8fb29bbb6b067edd8ff6f4f4abaa41a69e8deff70a37b"
+        },
+        "EST": {
+          "path": "leaf/ante-nicene-citations/EST.leaf",
+          "r2Path": "andcross/ante-nicene-citations/EST.leaf",
+          "notes": 5,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1893,
+          "sha256": "5ccf5c1418c8a37f9539ba85be935719b683e19f13e8cc3b75b66e98904b43b2"
+        },
+        "JOB": {
+          "path": "leaf/ante-nicene-citations/JOB.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JOB.leaf",
+          "notes": 127,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 39014,
+          "sha256": "d19f24bc98fde18af38f747672c68a2fd9ec0fd7c4dd66d4de2e783ae0dcdaaa"
+        },
+        "PSA": {
+          "path": "leaf/ante-nicene-citations/PSA.leaf",
+          "r2Path": "andcross/ante-nicene-citations/PSA.leaf",
+          "notes": 1816,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 548790,
+          "sha256": "0eec55c8547310ccdb7d5cad575cbe6e989ff5ddd255445083bb77499ddc70f7"
+        },
+        "PRO": {
+          "path": "leaf/ante-nicene-citations/PRO.leaf",
+          "r2Path": "andcross/ante-nicene-citations/PRO.leaf",
+          "notes": 551,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 151541,
+          "sha256": "7645666beb918231bc49cabca712fb43079b1949238598250cc33b3fb6505c28"
+        },
+        "ECC": {
+          "path": "leaf/ante-nicene-citations/ECC.leaf",
+          "r2Path": "andcross/ante-nicene-citations/ECC.leaf",
+          "notes": 94,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 24314,
+          "sha256": "7f984897074c3f6557e91b043117f0c5ea20fcc564dfb416166b324610b9284f"
+        },
+        "SNG": {
+          "path": "leaf/ante-nicene-citations/SNG.leaf",
+          "r2Path": "andcross/ante-nicene-citations/SNG.leaf",
+          "notes": 34,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 11027,
+          "sha256": "969fba52a63b1cb802ce1e9150a8bf1c522d5999742887fd7e866e1cf33871f8"
+        },
+        "ISA": {
+          "path": "leaf/ante-nicene-citations/ISA.leaf",
+          "r2Path": "andcross/ante-nicene-citations/ISA.leaf",
+          "notes": 1648,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 511584,
+          "sha256": "6de3527435684e7fe9dea26dc20da4a1df5adcd94b200e829998d8df9e03e037"
+        },
+        "JER": {
+          "path": "leaf/ante-nicene-citations/JER.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JER.leaf",
+          "notes": 421,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 128145,
+          "sha256": "5dbaba3be1a716a4353117c45acc0a3d75887954adf4ad9f4c6772a4aa36f10a"
+        },
+        "LAM": {
+          "path": "leaf/ante-nicene-citations/LAM.leaf",
+          "r2Path": "andcross/ante-nicene-citations/LAM.leaf",
+          "notes": 32,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 9582,
+          "sha256": "415b39ef35286f7ad144ae631aabaae69fbcb9cdf3241029349cc9bf9b15dfbe"
+        },
+        "EZK": {
+          "path": "leaf/ante-nicene-citations/EZK.leaf",
+          "r2Path": "andcross/ante-nicene-citations/EZK.leaf",
+          "notes": 269,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 92582,
+          "sha256": "72b949cb15800e7792f36affe1985d45ff09954f172c428cea41bbad60eeb6c6"
+        },
+        "DAN": {
+          "path": "leaf/ante-nicene-citations/DAN.leaf",
+          "r2Path": "andcross/ante-nicene-citations/DAN.leaf",
+          "notes": 296,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 93393,
+          "sha256": "9a4a7276a48361d6bb71f810ae8d137ad39ea2872d268706e85879f91a6b5733"
+        },
+        "HOS": {
+          "path": "leaf/ante-nicene-citations/HOS.leaf",
+          "r2Path": "andcross/ante-nicene-citations/HOS.leaf",
+          "notes": 110,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 35181,
+          "sha256": "20bcabe10eb89b4a76cfab0301ad99619dc32bda929632b6643e401a01e242fa"
+        },
+        "JOL": {
+          "path": "leaf/ante-nicene-citations/JOL.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JOL.leaf",
+          "notes": 39,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 15213,
+          "sha256": "5c6a8e4a4c8de05b6b567526e72f5ab5bad88b00ffb7ac012b4e9d3cc8167b7b"
+        },
+        "AMO": {
+          "path": "leaf/ante-nicene-citations/AMO.leaf",
+          "r2Path": "andcross/ante-nicene-citations/AMO.leaf",
+          "notes": 50,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 16869,
+          "sha256": "57f10341c2dde590d0461350d3817139dfa56cfc3fd9858c5552bc329a3aadd3"
+        },
+        "JON": {
+          "path": "leaf/ante-nicene-citations/JON.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JON.leaf",
+          "notes": 28,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 9761,
+          "sha256": "2181007c19b2c409f6be01c3f51a741c143bdfde5b346db47c014fa80a139056"
+        },
+        "MIC": {
+          "path": "leaf/ante-nicene-citations/MIC.leaf",
+          "r2Path": "andcross/ante-nicene-citations/MIC.leaf",
+          "notes": 45,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 15040,
+          "sha256": "f983e6176076fbc1d96b25aa4cef5b989be19da7b081801a25e7ff6e1c2483e8"
+        },
+        "NAM": {
+          "path": "leaf/ante-nicene-citations/NAM.leaf",
+          "r2Path": "andcross/ante-nicene-citations/NAM.leaf",
+          "notes": 8,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2710,
+          "sha256": "75e809ed35117b252305608b92c4c3313820e5489227706524cc791a8259c6bc"
+        },
+        "HAB": {
+          "path": "leaf/ante-nicene-citations/HAB.leaf",
+          "r2Path": "andcross/ante-nicene-citations/HAB.leaf",
+          "notes": 36,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 10283,
+          "sha256": "2c659c7b936ccf9ad8c246a1f9ed271cf530a578b789f2657132e7945970920e"
+        },
+        "ZEP": {
+          "path": "leaf/ante-nicene-citations/ZEP.leaf",
+          "r2Path": "andcross/ante-nicene-citations/ZEP.leaf",
+          "notes": 11,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 4085,
+          "sha256": "0f109eb04903c15dd8f23aab2ddb97c3b9cd026dea26d3ae273ba3f82ca3f780"
+        },
+        "HAG": {
+          "path": "leaf/ante-nicene-citations/HAG.leaf",
+          "r2Path": "andcross/ante-nicene-citations/HAG.leaf",
+          "notes": 17,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 6112,
+          "sha256": "ef7d5ff01b8e5332ef19bf4f6551fab6b1512f1620cb15398bb61f286c9e920b"
+        },
+        "ZEC": {
+          "path": "leaf/ante-nicene-citations/ZEC.leaf",
+          "r2Path": "andcross/ante-nicene-citations/ZEC.leaf",
+          "notes": 118,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 36664,
+          "sha256": "07baf8a2134750d32b4b92a5be386b980348930f7110bd9fe0eb74865ed79a75"
+        },
+        "MAL": {
+          "path": "leaf/ante-nicene-citations/MAL.leaf",
+          "r2Path": "andcross/ante-nicene-citations/MAL.leaf",
+          "notes": 95,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 32327,
+          "sha256": "99f19bf127c525ceb0475956f5f892c7ee87e97e026b5651e605f35f0ea2695c"
+        },
+        "MAT": {
+          "path": "leaf/ante-nicene-citations/MAT.leaf",
+          "r2Path": "andcross/ante-nicene-citations/MAT.leaf",
+          "notes": 3984,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1247957,
+          "sha256": "ba21777ccfcc982b852ca34d48f9fa3f416cae84c8da0b0a4e6525fbaa2497c4"
+        },
+        "MRK": {
+          "path": "leaf/ante-nicene-citations/MRK.leaf",
+          "r2Path": "andcross/ante-nicene-citations/MRK.leaf",
+          "notes": 798,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 257755,
+          "sha256": "938b565fcc451d7a7efae83a24470614b92f88c143f364b1aaba2b27af2720aa"
+        },
+        "LUK": {
+          "path": "leaf/ante-nicene-citations/LUK.leaf",
+          "r2Path": "andcross/ante-nicene-citations/LUK.leaf",
+          "notes": 2704,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 842237,
+          "sha256": "e9190acc73b1997c53165cbe9dfbbca2bf3586c564b8591ea092c463556fc8bf"
+        },
+        "JHN": {
+          "path": "leaf/ante-nicene-citations/JHN.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JHN.leaf",
+          "notes": 2545,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 744902,
+          "sha256": "3736c3047988aeb0ef2af499be7525834523b1b4bd9d921d2c4983dc76b74229"
+        },
+        "ACT": {
+          "path": "leaf/ante-nicene-citations/ACT.leaf",
+          "r2Path": "andcross/ante-nicene-citations/ACT.leaf",
+          "notes": 703,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 228836,
+          "sha256": "01c2c40fcf2f0d6897bba036f63f43eef303fb7d3902e5d4cb5d26e1499fd729"
+        },
+        "ROM": {
+          "path": "leaf/ante-nicene-citations/ROM.leaf",
+          "r2Path": "andcross/ante-nicene-citations/ROM.leaf",
+          "notes": 995,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 328069,
+          "sha256": "087ee47cff1440e3627a46c411af29ddc931c9f92032cfa90f2dddf9e504aecd"
+        },
+        "1CO": {
+          "path": "leaf/ante-nicene-citations/1CO.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1CO.leaf",
+          "notes": 1591,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 503938,
+          "sha256": "caea1366d117573197387de0094a83c0bcf3c15c7049565a17b077b31895c467"
+        },
+        "2CO": {
+          "path": "leaf/ante-nicene-citations/2CO.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2CO.leaf",
+          "notes": 479,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 160684,
+          "sha256": "e32d3388e1dca10d6183608e4ccb98095fd45b36a5b361b75952004935bbf8ef"
+        },
+        "GAL": {
+          "path": "leaf/ante-nicene-citations/GAL.leaf",
+          "r2Path": "andcross/ante-nicene-citations/GAL.leaf",
+          "notes": 431,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 138470,
+          "sha256": "d8888392832019390d5c2fa052c56a10bff2348cc7911f5764760c4d67720889"
+        },
+        "EPH": {
+          "path": "leaf/ante-nicene-citations/EPH.leaf",
+          "r2Path": "andcross/ante-nicene-citations/EPH.leaf",
+          "notes": 461,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 155293,
+          "sha256": "e8587b12dfa278b388a0964d5404cc704aa658dc3343c0f289c4b08d274d5a64"
+        },
+        "PHP": {
+          "path": "leaf/ante-nicene-citations/PHP.leaf",
+          "r2Path": "andcross/ante-nicene-citations/PHP.leaf",
+          "notes": 248,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 83984,
+          "sha256": "88e2b5a4dec51be6bbafd928fcfc69131600379e7ec94a224936f58e1b3192d1"
+        },
+        "COL": {
+          "path": "leaf/ante-nicene-citations/COL.leaf",
+          "r2Path": "andcross/ante-nicene-citations/COL.leaf",
+          "notes": 266,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 89662,
+          "sha256": "bf5d550fe154b353ab78f6963ca480ab1e4890862440ca4cc91fb627d041ba9e"
+        },
+        "1TH": {
+          "path": "leaf/ante-nicene-citations/1TH.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1TH.leaf",
+          "notes": 112,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 34105,
+          "sha256": "121a60645b0fe46b1213a99b9aed9061b64ca11a555f37dcbe576bbcedcde640"
+        },
+        "2TH": {
+          "path": "leaf/ante-nicene-citations/2TH.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2TH.leaf",
+          "notes": 87,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 32330,
+          "sha256": "24dffa8e46568f36b796c89fd85c94c3ffebb868444936c10dde57836c461b6a"
+        },
+        "1TI": {
+          "path": "leaf/ante-nicene-citations/1TI.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1TI.leaf",
+          "notes": 307,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 102807,
+          "sha256": "a8420295751baabe8046cbd27f98bc72a2a54be6bf67dc9b47f7663249ea9fbf"
+        },
+        "2TI": {
+          "path": "leaf/ante-nicene-citations/2TI.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2TI.leaf",
+          "notes": 166,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 51814,
+          "sha256": "201edb265170623af5e20e5c3b39781874b87fa6c1731e396c7fcb3cdd1f5d46"
+        },
+        "TIT": {
+          "path": "leaf/ante-nicene-citations/TIT.leaf",
+          "r2Path": "andcross/ante-nicene-citations/TIT.leaf",
+          "notes": 70,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 23918,
+          "sha256": "bf28e877f58cf11164d96ab6cc03361696356cc62070875fa688f7a054e3dab2"
+        },
+        "PHM": {
+          "path": "leaf/ante-nicene-citations/PHM.leaf",
+          "r2Path": "andcross/ante-nicene-citations/PHM.leaf",
+          "notes": 11,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 3508,
+          "sha256": "9635c5ec8ed9e0a2e990bac02f24128cb18b88b2aeda7744bb6eab671e98f293"
+        },
+        "HEB": {
+          "path": "leaf/ante-nicene-citations/HEB.leaf",
+          "r2Path": "andcross/ante-nicene-citations/HEB.leaf",
+          "notes": 347,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 113988,
+          "sha256": "15df7e1338af5e16527668f448ad772851c012f70c0cfadb45f595f30c9b5107"
+        },
+        "JAS": {
+          "path": "leaf/ante-nicene-citations/JAS.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JAS.leaf",
+          "notes": 102,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 28480,
+          "sha256": "f6a913a44f5c9ba999c30388f1324ec5cd90494b354f23b808367306ffc0bfb4"
+        },
+        "1PE": {
+          "path": "leaf/ante-nicene-citations/1PE.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1PE.leaf",
+          "notes": 265,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 86709,
+          "sha256": "e6fe53e9c56f3edb5793a2b8fe84316d80e49b216fed80e3416724f19f1cce80"
+        },
+        "2PE": {
+          "path": "leaf/ante-nicene-citations/2PE.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2PE.leaf",
+          "notes": 90,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 29881,
+          "sha256": "6c97e8db9aa29fa868d45f3287bb316ce9a0dcd8445822a3a04c52a45cfd9686"
+        },
+        "1JN": {
+          "path": "leaf/ante-nicene-citations/1JN.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1JN.leaf",
+          "notes": 243,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 71004,
+          "sha256": "5bc73a0d5f75aa1ebddaee28812aeba83a75c4f1ddaaa9a848bae54ee97b75ef"
+        },
+        "2JN": {
+          "path": "leaf/ante-nicene-citations/2JN.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2JN.leaf",
+          "notes": 14,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 4132,
+          "sha256": "d525990a475d95feac59ea0d41aed359678e069ece5ab6745f2c85a72ef13471"
+        },
+        "3JN": {
+          "path": "leaf/ante-nicene-citations/3JN.leaf",
+          "r2Path": "andcross/ante-nicene-citations/3JN.leaf",
+          "notes": 4,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1635,
+          "sha256": "a5866b3c9cfea3bcacffaa6e99fa697127e03655346a0779eb281cde1724deb4"
+        },
+        "JUD": {
+          "path": "leaf/ante-nicene-citations/JUD.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JUD.leaf",
+          "notes": 57,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 20014,
+          "sha256": "837efff2252f63418de770b4c7cf047eb9e3170a871d44548432727055520a09"
+        },
+        "REV": {
+          "path": "leaf/ante-nicene-citations/REV.leaf",
+          "r2Path": "andcross/ante-nicene-citations/REV.leaf",
+          "notes": 505,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 156212,
+          "sha256": "3abe75e7895f1521217e9616222c689a14aaf02cc4bd8fd7333afc05a77538e0"
+        },
+        "TOB": {
+          "path": "leaf/ante-nicene-citations/TOB.leaf",
+          "r2Path": "andcross/ante-nicene-citations/TOB.leaf",
+          "notes": 41,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 12635,
+          "sha256": "ae7e2a7b5c90d3d49bdea4a477c56fba08eeba03b5b43694dfe599ce9592329f"
+        },
+        "JDT": {
+          "path": "leaf/ante-nicene-citations/JDT.leaf",
+          "r2Path": "andcross/ante-nicene-citations/JDT.leaf",
+          "notes": 12,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 3773,
+          "sha256": "ab45fd579195498681fd1ae5c8e09634e0b351cbfe88ef26b20379167d3d7fa8"
+        },
+        "WIS": {
+          "path": "leaf/ante-nicene-citations/WIS.leaf",
+          "r2Path": "andcross/ante-nicene-citations/WIS.leaf",
+          "notes": 128,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 39255,
+          "sha256": "cb17d9528a729f20726d6d3b2432409c539354b2affd78774f4eab8b2b7cb29d"
+        },
+        "SIR": {
+          "path": "leaf/ante-nicene-citations/SIR.leaf",
+          "r2Path": "andcross/ante-nicene-citations/SIR.leaf",
+          "notes": 183,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 52740,
+          "sha256": "62729f8251d4e1d99f4bff3102776375715a6063ca34da15db251d9da456ba6b"
+        },
+        "BAR": {
+          "path": "leaf/ante-nicene-citations/BAR.leaf",
+          "r2Path": "andcross/ante-nicene-citations/BAR.leaf",
+          "notes": 19,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 5931,
+          "sha256": "d5d7a4287b54f845a72d12deb73cfffe7baba15079fbd752501a5dfe10f57729"
+        },
+        "S3Y": {
+          "path": "leaf/ante-nicene-citations/S3Y.leaf",
+          "r2Path": "andcross/ante-nicene-citations/S3Y.leaf",
+          "notes": 4,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1792,
+          "sha256": "3b8299d86d8723d5ed998bf264be350c041761565814bb6bcd0fb8626dac0917"
+        },
+        "SUS": {
+          "path": "leaf/ante-nicene-citations/SUS.leaf",
+          "r2Path": "andcross/ante-nicene-citations/SUS.leaf",
+          "notes": 31,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 7253,
+          "sha256": "388cd967a7604fc6fc0b2b01a4877646cb829f57e9f6b9ccad3900dcb8db9661"
+        },
+        "BEL": {
+          "path": "leaf/ante-nicene-citations/BEL.leaf",
+          "r2Path": "andcross/ante-nicene-citations/BEL.leaf",
+          "notes": 4,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1642,
+          "sha256": "a23cdece74c06c1df592db7563cbffbbfd0e778b9a170f91643c75d86479b6bf"
+        },
+        "1MA": {
+          "path": "leaf/ante-nicene-citations/1MA.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1MA.leaf",
+          "notes": 14,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 3952,
+          "sha256": "4e813b2b65f37b254187cb8971dd0f35bf1d9185d333372018d22c5d26a0d416"
+        },
+        "2MA": {
+          "path": "leaf/ante-nicene-citations/2MA.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2MA.leaf",
+          "notes": 20,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 6406,
+          "sha256": "d8c6ae23f58321b43e6512860e040a7e93ef95ac17635bf5a0adea9e033a3fcd"
+        },
+        "1ES": {
+          "path": "leaf/ante-nicene-citations/1ES.leaf",
+          "r2Path": "andcross/ante-nicene-citations/1ES.leaf",
+          "notes": 3,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 974,
+          "sha256": "90f29252bff5d814d7547ed1d1c5afb505397a2bcb4a529cfb97404755386303"
+        },
+        "2ES": {
+          "path": "leaf/ante-nicene-citations/2ES.leaf",
+          "r2Path": "andcross/ante-nicene-citations/2ES.leaf",
+          "notes": 10,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2765,
+          "sha256": "be7565b238e6cfc0bc90d5d502b20c948cd92da62073d0ff306077d4e5760cf7"
+        }
+      }
     },
     {
       "id": "catena",
@@ -5277,12 +7026,12 @@
       "publicDomain": true,
       "upstreamUrl": "https://ccel.org/ccel/aquinas/catena1.xml",
       "kind": "sharded",
-      "bookCount": 4,
-      "r2FullPath": "helloao/catena.leaf",
       "notes": 12070,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 6132901,
+      "bookCount": 4,
+      "r2FullPath": "helloao/catena.leaf",
       "books": {
         "MAT": {
           "path": "leaf/catena/MAT.leaf",
@@ -5335,12 +7084,12 @@
       "publicDomain": false,
       "upstreamUrl": "https://github.com/neuu-org/bible-commentaries-dataset",
       "kind": "sharded",
-      "bookCount": 10,
-      "r2FullPath": "patristic/commentaries.leaf",
       "notes": 5267,
       "xrefs": 0,
       "chains": 0,
       "rawBytes": 5057044,
+      "bookCount": 10,
+      "r2FullPath": "patristic/commentaries.leaf",
       "books": {
         "PHM": {
           "path": "leaf/patristic/PHM.leaf",

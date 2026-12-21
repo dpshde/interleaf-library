@@ -1,0 +1,42 @@
+# Source: Early Church Fathers Scripture Citations (Philemon)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (via andcross-studio/open-library) (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Early Church Fathers Scripture Citations — Philemon"
+v11n eng
+by source:early-church-fathers
+
+@PHM.1.1
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VII (Section IV) — Of Colossæ, Philemon.
+
+@PHM.1.2
+  note: #patristic #quote [by source:eusebius]
+    Church History III (Chapter IV) — Clement also, who was appointed third bishop of the church at Rome, was, as Paul testifies, his co-laborer and fellow-soldier.
+  note: #patristic #quote [by source:eusebius]
+    Church History III (Chapter IV) — For he had innumerable fellow-laborers, or “fellow-soldiers,” as he called them, and most of them were honored by him with an imperishable memorial, for he gave enduring testimony concerning them in his own epistles.
+
+@PHM.1.8
+  note: #allusion #patristic [by source:ignatius]
+    Ignatius to the Ephesians (Chapter III) — But inasmuch as love suffers me not to be silent in regard to you, I have therefore taken upon me first to exhort you that ye would all run together in accordance with the will of God.
+  note: #allusion #patristic [by source:ignatius]
+    Ignatius to the Ephesians (Chapter III) — But inasmuch as love suffers me not to be silent in regard to you, I have therefore taken upon me first to exhort you that ye would run together in accordance with the will of God.
+
+@PHM.1.9
+  note: #allusion #patristic [by source:ignatius]
+    Ignatius to the Ephesians (Chapter III) — But inasmuch as love suffers me not to be silent in regard to you, I have therefore taken upon me first to exhort you that ye would all run together in accordance with the will of God.
+  note: #allusion #patristic [by source:ignatius]
+    Ignatius to the Ephesians (Chapter III) — But inasmuch as love suffers me not to be silent in regard to you, I have therefore taken upon me first to exhort you that ye would run together in accordance with the will of God.
+
+@PHM.1.10
+  note: #patristic #quote [by source:constitutions-of-the-holy-apostles]
+    Apostolic Constitutions VII (Section IV) — Of Borea in Macedonia, Onesimus, once the servant of Philemon.
+
+@PHM.1.12
+  note: #allusion #patristic [by source:eusebius]
+    Church History VII (Chapter XXI) — Truly I need to send letters to those who are as my own bowels, dwelling in one home, and brethren of one soul, and citizens of the same church; but how to send them I cannot tell.
+
+@PHM.1.24
+  note: #patristic #quote [by source:eusebius]
+    Church History II (Chapter XV) — the splendor of piety illumine the minds of Peter’s hearers that they were not satisfied with hearing once only, and were not content with the unwritten teaching of the divine Gospel, but with all sorts of entreaties they besought Mark, a follower of Peter, and the one whose Gospel is extant, that he would leave them a written monument of the doctrine which had been orally communicated to them.
+  note: #patristic #quote [by source:eusebius]
+    Church History III (Chapter IV) — But Luke, who was of Antiochian parentage and a physician by profession, and who was especially intimate with Paul and well acquainted with the rest of the apostles, has left us, in two inspired books, proofs of that spiritual healing art which he learned from them.
