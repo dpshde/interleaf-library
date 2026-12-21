@@ -1,19 +1,635 @@
 {
   "version": 1,
-  "release": "v2026.12",
-  "sourceSnapshot": "2026-12-19T20:28:27.614Z",
+  "release": "v2026.12.1",
+  "sourceSnapshot": "2026-12-21T19:42:15.757Z",
   "format": "interleaf (.leaf) Part I v1.0-rc1",
   "specUrl": "https://github.com/dpshde/interleaf/blob/main/SPEC.md",
   "totals": {
-    "packs": 15,
-    "publicDomainPacks": 12,
-    "files": 368,
-    "notes": 201689,
-    "xrefs": 4918,
+    "packs": 18,
+    "publicDomainPacks": 14,
+    "files": 566,
+    "notes": 223812,
+    "xrefs": 346406,
     "chains": 1550,
-    "rawBytes": 138307909
+    "rawBytes": 183004137
   },
   "packs": [
+    {
+      "id": "tsk",
+      "category": "xrefs",
+      "title": "Treasury of Scripture Knowledge (OpenBible.info)",
+      "shortTitle": "Treasury of Scripture Knowledge",
+      "author": "OpenBible.info (CC-BY 4.0)",
+      "by": "source:tsk",
+      "description": "341,488 positive-voted cross-references across all 66 books (94.3% Bible coverage) derived from TSK.",
+      "license": "CC BY 4.0 (OpenBible.info cross-references derived from TSK)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "publicDomain": false,
+      "upstreamUrl": "https://a.openbible.info/data/cross-references.zip",
+      "kind": "sharded",
+      "bookCount": 66,
+      "r2FullPath": "tsk/openbible.leaf",
+      "notes": 0,
+      "xrefs": 341488,
+      "chains": 0,
+      "rawBytes": 4353330,
+      "books": {
+        "GEN": {
+          "path": "leaf/tsk/GEN.leaf",
+          "r2Path": "tsk/GEN.leaf",
+          "notes": 0,
+          "xrefs": 13177,
+          "chains": 0,
+          "rawBytes": 171925,
+          "sha256": "dc09355d80ea2553ce330e7eb8d0a7250e45f869a91fbbeccbb7521b5c329c17"
+        },
+        "EXO": {
+          "path": "leaf/tsk/EXO.leaf",
+          "r2Path": "tsk/EXO.leaf",
+          "notes": 0,
+          "xrefs": 9898,
+          "chains": 0,
+          "rawBytes": 129839,
+          "sha256": "1f29449dd7d0ad9912e3c2d5260958934e150873c9dc9699272aae83eeba2cdf"
+        },
+        "LEV": {
+          "path": "leaf/tsk/LEV.leaf",
+          "r2Path": "tsk/LEV.leaf",
+          "notes": 0,
+          "xrefs": 6836,
+          "chains": 0,
+          "rawBytes": 89996,
+          "sha256": "2870908a5b7dd7eb2e77ea62f37c880ae01f491ceeb3d6ba367bd6e80cde02f7"
+        },
+        "NUM": {
+          "path": "leaf/tsk/NUM.leaf",
+          "r2Path": "tsk/NUM.leaf",
+          "notes": 0,
+          "xrefs": 7733,
+          "chains": 0,
+          "rawBytes": 106118,
+          "sha256": "59512036d0cd0a57890c9d5c41677936b2d29f4e700f83db48b8cd1068c2f2c3"
+        },
+        "DEU": {
+          "path": "leaf/tsk/DEU.leaf",
+          "r2Path": "tsk/DEU.leaf",
+          "notes": 0,
+          "xrefs": 9036,
+          "chains": 0,
+          "rawBytes": 118423,
+          "sha256": "b57ca9792c850491d0d6dd6b84582750baf2453d98e5702f8ed1e6723ad3078b"
+        },
+        "JOS": {
+          "path": "leaf/tsk/JOS.leaf",
+          "r2Path": "tsk/JOS.leaf",
+          "notes": 0,
+          "xrefs": 4603,
+          "chains": 0,
+          "rawBytes": 62876,
+          "sha256": "f60c6f474fae4d44df3b2684272d2415088b3a02b190a69de15d8c240ec1a1e8"
+        },
+        "JDG": {
+          "path": "leaf/tsk/JDG.leaf",
+          "r2Path": "tsk/JDG.leaf",
+          "notes": 0,
+          "xrefs": 4042,
+          "chains": 0,
+          "rawBytes": 55121,
+          "sha256": "03c2ea45ecdd1227964da999953aa9833448f4914442d03852cd877dd49b1a0e"
+        },
+        "RUT": {
+          "path": "leaf/tsk/RUT.leaf",
+          "r2Path": "tsk/RUT.leaf",
+          "notes": 0,
+          "xrefs": 569,
+          "chains": 0,
+          "rawBytes": 8037,
+          "sha256": "b809b4cd05fd82827fa2d7e47d1d30bd6f2b6b687440bd9607e1e1da7ddd9da7"
+        },
+        "1SA": {
+          "path": "leaf/tsk/1SA.leaf",
+          "r2Path": "tsk/1SA.leaf",
+          "notes": 0,
+          "xrefs": 5910,
+          "chains": 0,
+          "rawBytes": 79843,
+          "sha256": "24552af40ad195c18d98f844164eaf5db0253a64b790c5968225e6dc9d2871b6"
+        },
+        "2SA": {
+          "path": "leaf/tsk/2SA.leaf",
+          "r2Path": "tsk/2SA.leaf",
+          "notes": 0,
+          "xrefs": 5173,
+          "chains": 0,
+          "rawBytes": 69779,
+          "sha256": "e76404f23ff9b9b7c075f18f57a54a0eb61fc0a28f248855c41de5eed420ecfb"
+        },
+        "1KI": {
+          "path": "leaf/tsk/1KI.leaf",
+          "r2Path": "tsk/1KI.leaf",
+          "notes": 0,
+          "xrefs": 6962,
+          "chains": 0,
+          "rawBytes": 92018,
+          "sha256": "e75d9786ea14a6c8619aec04e2ca3cd531ffcc2b45937ab524ad2ca1f815ba48"
+        },
+        "2KI": {
+          "path": "leaf/tsk/2KI.leaf",
+          "r2Path": "tsk/2KI.leaf",
+          "notes": 0,
+          "xrefs": 6359,
+          "chains": 0,
+          "rawBytes": 84229,
+          "sha256": "1829305f5e012410ac2dae04f4a174397829448e56ce503877cec09f07b5f1cf"
+        },
+        "1CH": {
+          "path": "leaf/tsk/1CH.leaf",
+          "r2Path": "tsk/1CH.leaf",
+          "notes": 0,
+          "xrefs": 5192,
+          "chains": 0,
+          "rawBytes": 72696,
+          "sha256": "c1745d498b71d9bd618b2f12d5f1301c23648731ab7069c51bc8fc4068718674"
+        },
+        "2CH": {
+          "path": "leaf/tsk/2CH.leaf",
+          "r2Path": "tsk/2CH.leaf",
+          "notes": 0,
+          "xrefs": 7116,
+          "chains": 0,
+          "rawBytes": 95227,
+          "sha256": "19580fd93504fa1c6cf1851f1cc0667e7a331daa3c9f2c9cb903caa52e98a5fe"
+        },
+        "EZR": {
+          "path": "leaf/tsk/EZR.leaf",
+          "r2Path": "tsk/EZR.leaf",
+          "notes": 0,
+          "xrefs": 1961,
+          "chains": 0,
+          "rawBytes": 26334,
+          "sha256": "6622864887244efd63c2289040c2cb035f0d052d3db609268d7e4078112f3b29"
+        },
+        "NEH": {
+          "path": "leaf/tsk/NEH.leaf",
+          "r2Path": "tsk/NEH.leaf",
+          "notes": 0,
+          "xrefs": 3028,
+          "chains": 0,
+          "rawBytes": 40713,
+          "sha256": "27b833c463e9407d07689b9ea227b80489fc8a1acbe8ec3fd08f0726dd3aa0b1"
+        },
+        "EST": {
+          "path": "leaf/tsk/EST.leaf",
+          "r2Path": "tsk/EST.leaf",
+          "notes": 0,
+          "xrefs": 1159,
+          "chains": 0,
+          "rawBytes": 15582,
+          "sha256": "e5df1656ade971945090901e61b2dcd39cf369c33f0a2bf74858fd5cf447aa34"
+        },
+        "JOB": {
+          "path": "leaf/tsk/JOB.leaf",
+          "r2Path": "tsk/JOB.leaf",
+          "notes": 0,
+          "xrefs": 9561,
+          "chains": 0,
+          "rawBytes": 125700,
+          "sha256": "887ac61784543c320fa1959c7bfbebff9d1f48d7f7c0755727c192913208aacd"
+        },
+        "PSA": {
+          "path": "leaf/tsk/PSA.leaf",
+          "r2Path": "tsk/PSA.leaf",
+          "notes": 0,
+          "xrefs": 30703,
+          "chains": 0,
+          "rawBytes": 391144,
+          "sha256": "17802153dabb2125026176a26b3e6392bb53cfeb37978f7a4abad84890930655"
+        },
+        "PRO": {
+          "path": "leaf/tsk/PRO.leaf",
+          "r2Path": "tsk/PRO.leaf",
+          "notes": 0,
+          "xrefs": 9495,
+          "chains": 0,
+          "rawBytes": 123338,
+          "sha256": "1ef9222fdcb67d4a55f5123b657d8d0601fc879f175b657fddeedd73017f28e3"
+        },
+        "ECC": {
+          "path": "leaf/tsk/ECC.leaf",
+          "r2Path": "tsk/ECC.leaf",
+          "notes": 0,
+          "xrefs": 2770,
+          "chains": 0,
+          "rawBytes": 35276,
+          "sha256": "1859b7dfe973c383a0b944d5d087e4383bb32b7f7187315e6e61bebd84c44506"
+        },
+        "SNG": {
+          "path": "leaf/tsk/SNG.leaf",
+          "r2Path": "tsk/SNG.leaf",
+          "notes": 0,
+          "xrefs": 1656,
+          "chains": 0,
+          "rawBytes": 20319,
+          "sha256": "21ed34995f495a3aa4d2c319046a20c69383ddb22cc862e2f3d0d4b6fe54413e"
+        },
+        "ISA": {
+          "path": "leaf/tsk/ISA.leaf",
+          "r2Path": "tsk/ISA.leaf",
+          "notes": 0,
+          "xrefs": 20163,
+          "chains": 0,
+          "rawBytes": 249411,
+          "sha256": "63baa076d08e6d934dc62e837b9e82158fb3aaf03e3d51001149a6c2d02900ad"
+        },
+        "JER": {
+          "path": "leaf/tsk/JER.leaf",
+          "r2Path": "tsk/JER.leaf",
+          "notes": 0,
+          "xrefs": 18388,
+          "chains": 0,
+          "rawBytes": 230436,
+          "sha256": "b330145d82d4cb0dca78f67a277660e1959dc895561060d89db09ee092a375c9"
+        },
+        "LAM": {
+          "path": "leaf/tsk/LAM.leaf",
+          "r2Path": "tsk/LAM.leaf",
+          "notes": 0,
+          "xrefs": 2011,
+          "chains": 0,
+          "rawBytes": 25466,
+          "sha256": "9f295bb2a5f3c4ab13d3e1309d5ec44fc57c24a4676ee3a188c8609fe2cc7ba3"
+        },
+        "EZK": {
+          "path": "leaf/tsk/EZK.leaf",
+          "r2Path": "tsk/EZK.leaf",
+          "notes": 0,
+          "xrefs": 13631,
+          "chains": 0,
+          "rawBytes": 174761,
+          "sha256": "d64308874fa6ad65cffc3c5ff23ae2f16df1a8d0769f2d9afaf42e4d42a1af96"
+        },
+        "DAN": {
+          "path": "leaf/tsk/DAN.leaf",
+          "r2Path": "tsk/DAN.leaf",
+          "notes": 0,
+          "xrefs": 4601,
+          "chains": 0,
+          "rawBytes": 57208,
+          "sha256": "816092173d1ef29374c971cb2f1e2cbab8496fd17b36ce62b5096c6c41ced40e"
+        },
+        "HOS": {
+          "path": "leaf/tsk/HOS.leaf",
+          "r2Path": "tsk/HOS.leaf",
+          "notes": 0,
+          "xrefs": 3344,
+          "chains": 0,
+          "rawBytes": 40315,
+          "sha256": "c2f01f63d788b2d52a05258f2b672833ffb82747b2b480f72dc51a57ab4d3124"
+        },
+        "JOL": {
+          "path": "leaf/tsk/JOL.leaf",
+          "r2Path": "tsk/JOL.leaf",
+          "notes": 0,
+          "xrefs": 1022,
+          "chains": 0,
+          "rawBytes": 12831,
+          "sha256": "9f690e6986944fb83a454d39f41b3ac89ae443fe7103cff6a0e93cf1620726df"
+        },
+        "AMO": {
+          "path": "leaf/tsk/AMO.leaf",
+          "r2Path": "tsk/AMO.leaf",
+          "notes": 0,
+          "xrefs": 2059,
+          "chains": 0,
+          "rawBytes": 25569,
+          "sha256": "592cd25770b5e8238681e2dc994efebd9213ad32c1b3e7d7dff59f933f7685d9"
+        },
+        "OBA": {
+          "path": "leaf/tsk/OBA.leaf",
+          "r2Path": "tsk/OBA.leaf",
+          "notes": 0,
+          "xrefs": 308,
+          "chains": 0,
+          "rawBytes": 4208,
+          "sha256": "5b43a560deade8f68c590dca60e840e655f63f10f1e05bd491eaa3932bdf0933"
+        },
+        "JON": {
+          "path": "leaf/tsk/JON.leaf",
+          "r2Path": "tsk/JON.leaf",
+          "notes": 0,
+          "xrefs": 525,
+          "chains": 0,
+          "rawBytes": 7013,
+          "sha256": "5da1ae56a6815484c23059a146e6980d5944da0fad9f53292dee86ed0a17447b"
+        },
+        "MIC": {
+          "path": "leaf/tsk/MIC.leaf",
+          "r2Path": "tsk/MIC.leaf",
+          "notes": 0,
+          "xrefs": 1939,
+          "chains": 0,
+          "rawBytes": 23824,
+          "sha256": "ab9c7d34031d6345b4e955f92ad409e1a238d6749bbae5c3fd86300a2e2865b0"
+        },
+        "NAM": {
+          "path": "leaf/tsk/NAM.leaf",
+          "r2Path": "tsk/NAM.leaf",
+          "notes": 0,
+          "xrefs": 579,
+          "chains": 0,
+          "rawBytes": 7572,
+          "sha256": "2d9536537439bc54d5dbb391ac72fae1ecf9cb6e3afc451390e866ac6162b54b"
+        },
+        "HAB": {
+          "path": "leaf/tsk/HAB.leaf",
+          "r2Path": "tsk/HAB.leaf",
+          "notes": 0,
+          "xrefs": 887,
+          "chains": 0,
+          "rawBytes": 11440,
+          "sha256": "93e2f8075a71451d178b36088c4824df542560918d795fa7ed02aec18f9354f9"
+        },
+        "ZEP": {
+          "path": "leaf/tsk/ZEP.leaf",
+          "r2Path": "tsk/ZEP.leaf",
+          "notes": 0,
+          "xrefs": 995,
+          "chains": 0,
+          "rawBytes": 12289,
+          "sha256": "d084f3d8217b752e79fec2c7f506197bb6432fffda9334db5ecf8c7dc3ce71eb"
+        },
+        "HAG": {
+          "path": "leaf/tsk/HAG.leaf",
+          "r2Path": "tsk/HAG.leaf",
+          "notes": 0,
+          "xrefs": 470,
+          "chains": 0,
+          "rawBytes": 6146,
+          "sha256": "d20716868ff29a56afc55c734d447daca186eaa5d46ff42b62d992238ba4e521"
+        },
+        "ZEC": {
+          "path": "leaf/tsk/ZEC.leaf",
+          "r2Path": "tsk/ZEC.leaf",
+          "notes": 0,
+          "xrefs": 3696,
+          "chains": 0,
+          "rawBytes": 45507,
+          "sha256": "502cfd13f28c3b3516b1ef86d495322ff1e2387bbbfec2d4810bf273fc86e816"
+        },
+        "MAL": {
+          "path": "leaf/tsk/MAL.leaf",
+          "r2Path": "tsk/MAL.leaf",
+          "notes": 0,
+          "xrefs": 1245,
+          "chains": 0,
+          "rawBytes": 15304,
+          "sha256": "413cd5e1c7feaf4b0bbac307b4b3af752ff94ef9a93e757fb6c956940a5ef323"
+        },
+        "MAT": {
+          "path": "leaf/tsk/MAT.leaf",
+          "r2Path": "tsk/MAT.leaf",
+          "notes": 0,
+          "xrefs": 13517,
+          "chains": 0,
+          "rawBytes": 171729,
+          "sha256": "5fb03f36e6c7145e402bf4a527333d195fe73eb0fe702b41561976f1c722907b"
+        },
+        "MRK": {
+          "path": "leaf/tsk/MRK.leaf",
+          "r2Path": "tsk/MRK.leaf",
+          "notes": 0,
+          "xrefs": 6372,
+          "chains": 0,
+          "rawBytes": 84165,
+          "sha256": "7aab5deece46a7658ffe169125d57c77cfaf165ef9b8ea4787af2ea8a6b7ec58"
+        },
+        "LUK": {
+          "path": "leaf/tsk/LUK.leaf",
+          "r2Path": "tsk/LUK.leaf",
+          "notes": 0,
+          "xrefs": 12122,
+          "chains": 0,
+          "rawBytes": 157440,
+          "sha256": "522e34ceb03fac947929cd2b833f14911a3993d2eaffe5648ec723c73e12fe4c"
+        },
+        "JHN": {
+          "path": "leaf/tsk/JHN.leaf",
+          "r2Path": "tsk/JHN.leaf",
+          "notes": 0,
+          "xrefs": 11616,
+          "chains": 0,
+          "rawBytes": 144373,
+          "sha256": "2c192b80891f2a06fc5960f9b2bc464138d40731c1042e8146dc83ab170372da"
+        },
+        "ACT": {
+          "path": "leaf/tsk/ACT.leaf",
+          "r2Path": "tsk/ACT.leaf",
+          "notes": 0,
+          "xrefs": 13152,
+          "chains": 0,
+          "rawBytes": 164166,
+          "sha256": "28cee5a1d58e83631eb8974625ca85154e346b77f9efc6e09874cb84f3680840"
+        },
+        "ROM": {
+          "path": "leaf/tsk/ROM.leaf",
+          "r2Path": "tsk/ROM.leaf",
+          "notes": 0,
+          "xrefs": 7636,
+          "chains": 0,
+          "rawBytes": 91337,
+          "sha256": "cf1f9474282006076858168a0b09b4104a6879b8a2076bfbac9b545f58bb5606"
+        },
+        "1CO": {
+          "path": "leaf/tsk/1CO.leaf",
+          "r2Path": "tsk/1CO.leaf",
+          "notes": 0,
+          "xrefs": 5619,
+          "chains": 0,
+          "rawBytes": 69389,
+          "sha256": "022cd810fd031bd2b0d637479ee920e02440c7c16cd3343c8d11dbc3ced1c0e5"
+        },
+        "2CO": {
+          "path": "leaf/tsk/2CO.leaf",
+          "r2Path": "tsk/2CO.leaf",
+          "notes": 0,
+          "xrefs": 4204,
+          "chains": 0,
+          "rawBytes": 50536,
+          "sha256": "0c51af8ecdac2738724a69ba15acceb16e906a3a7b25f5db47f23175a770b88b"
+        },
+        "GAL": {
+          "path": "leaf/tsk/GAL.leaf",
+          "r2Path": "tsk/GAL.leaf",
+          "notes": 0,
+          "xrefs": 2499,
+          "chains": 0,
+          "rawBytes": 30137,
+          "sha256": "6d71c9d91421e51495ff57df0e5f3e74fedfe60124496be7cad420b19d62a373"
+        },
+        "EPH": {
+          "path": "leaf/tsk/EPH.leaf",
+          "r2Path": "tsk/EPH.leaf",
+          "notes": 0,
+          "xrefs": 3417,
+          "chains": 0,
+          "rawBytes": 39640,
+          "sha256": "9576f945445bdbf6a0bac39ffc28403ed35f1c2e834827fe3cddc34fa66b982e"
+        },
+        "PHP": {
+          "path": "leaf/tsk/PHP.leaf",
+          "r2Path": "tsk/PHP.leaf",
+          "notes": 0,
+          "xrefs": 2183,
+          "chains": 0,
+          "rawBytes": 25709,
+          "sha256": "8daaab68235cb195feb6bf3b04c067d30a71349960ad0b54a1b7edc43aaa777f"
+        },
+        "COL": {
+          "path": "leaf/tsk/COL.leaf",
+          "r2Path": "tsk/COL.leaf",
+          "notes": 0,
+          "xrefs": 2104,
+          "chains": 0,
+          "rawBytes": 24479,
+          "sha256": "43ecb30cca2c81eb91729b072a089eba99c97b1062aaf74631ecd4cf7c99a69f"
+        },
+        "1TH": {
+          "path": "leaf/tsk/1TH.leaf",
+          "r2Path": "tsk/1TH.leaf",
+          "notes": 0,
+          "xrefs": 1883,
+          "chains": 0,
+          "rawBytes": 22127,
+          "sha256": "039cb2351d00a62839bfa269fac60b90d63e707e3e50aae5865e798172c2a520"
+        },
+        "2TH": {
+          "path": "leaf/tsk/2TH.leaf",
+          "r2Path": "tsk/2TH.leaf",
+          "notes": 0,
+          "xrefs": 896,
+          "chains": 0,
+          "rawBytes": 10669,
+          "sha256": "a5f908bfda75bf52c0fa63aef4b7a88fa25552b8e6715c3ca56674a38d5a634f"
+        },
+        "1TI": {
+          "path": "leaf/tsk/1TI.leaf",
+          "r2Path": "tsk/1TI.leaf",
+          "notes": 0,
+          "xrefs": 2401,
+          "chains": 0,
+          "rawBytes": 27959,
+          "sha256": "139981d7153ed487ff4828fb348c82f99a83100175b166a9f873787a00ab1d51"
+        },
+        "2TI": {
+          "path": "leaf/tsk/2TI.leaf",
+          "r2Path": "tsk/2TI.leaf",
+          "notes": 0,
+          "xrefs": 1712,
+          "chains": 0,
+          "rawBytes": 20062,
+          "sha256": "0927ba8d8ffcc601e9b28156a77ba74e8630ec02fb53fa0b181532bcf05db327"
+        },
+        "TIT": {
+          "path": "leaf/tsk/TIT.leaf",
+          "r2Path": "tsk/TIT.leaf",
+          "notes": 0,
+          "xrefs": 927,
+          "chains": 0,
+          "rawBytes": 10868,
+          "sha256": "9820b270a87ce6d07feea07a6e3fbaaac1c43d63474b9d99dd20953e1709e6b6"
+        },
+        "PHM": {
+          "path": "leaf/tsk/PHM.leaf",
+          "r2Path": "tsk/PHM.leaf",
+          "notes": 0,
+          "xrefs": 217,
+          "chains": 0,
+          "rawBytes": 3054,
+          "sha256": "859727af990fcfdac1667e21010340d30b449ba5a4986725f1d4011579a9a999"
+        },
+        "HEB": {
+          "path": "leaf/tsk/HEB.leaf",
+          "r2Path": "tsk/HEB.leaf",
+          "notes": 0,
+          "xrefs": 5457,
+          "chains": 0,
+          "rawBytes": 65237,
+          "sha256": "40fb6f7dbd3b7f1b5d6aeea8416b1108ff11cf5c0f123bf07a992165951b7b56"
+        },
+        "JAS": {
+          "path": "leaf/tsk/JAS.leaf",
+          "r2Path": "tsk/JAS.leaf",
+          "notes": 0,
+          "xrefs": 2089,
+          "chains": 0,
+          "rawBytes": 24848,
+          "sha256": "0342ebf0677f9f76b580f5967434a129ceb75a715507d3a3444cccf24dc02f03"
+        },
+        "1PE": {
+          "path": "leaf/tsk/1PE.leaf",
+          "r2Path": "tsk/1PE.leaf",
+          "notes": 0,
+          "xrefs": 2462,
+          "chains": 0,
+          "rawBytes": 28462,
+          "sha256": "2b1b47e7b29a7c5e825f272b12258996092acdeb15fc2b05b7c760e030d5202e"
+        },
+        "2PE": {
+          "path": "leaf/tsk/2PE.leaf",
+          "r2Path": "tsk/2PE.leaf",
+          "notes": 0,
+          "xrefs": 1137,
+          "chains": 0,
+          "rawBytes": 13398,
+          "sha256": "2df86ed323e955517b99566b9d5b3eee7f69510403859b6d35e85c72f3d784fa"
+        },
+        "1JN": {
+          "path": "leaf/tsk/1JN.leaf",
+          "r2Path": "tsk/1JN.leaf",
+          "notes": 0,
+          "xrefs": 1976,
+          "chains": 0,
+          "rawBytes": 23246,
+          "sha256": "4a5cddf4f32d0decebf527ac2645f899d3e406c0c05c8ee7e234ec5db2442977"
+        },
+        "2JN": {
+          "path": "leaf/tsk/2JN.leaf",
+          "r2Path": "tsk/2JN.leaf",
+          "notes": 0,
+          "xrefs": 144,
+          "chains": 0,
+          "rawBytes": 2096,
+          "sha256": "a966799c4704fc36992fa517976fbacfce5187176733a7ee4d85c295b58e3047"
+        },
+        "3JN": {
+          "path": "leaf/tsk/3JN.leaf",
+          "r2Path": "tsk/3JN.leaf",
+          "notes": 0,
+          "xrefs": 151,
+          "chains": 0,
+          "rawBytes": 2222,
+          "sha256": "770700a001fed5cbf8b16d03377192afd4b80bc212923422cc6896b7c0d2ee7e"
+        },
+        "JUD": {
+          "path": "leaf/tsk/JUD.leaf",
+          "r2Path": "tsk/JUD.leaf",
+          "notes": 0,
+          "xrefs": 489,
+          "chains": 0,
+          "rawBytes": 6068,
+          "sha256": "2214902cce517651d93e9591ebad5cb0c14441066d9bd9946daeb69bf494bd1b"
+        },
+        "REV": {
+          "path": "leaf/tsk/REV.leaf",
+          "r2Path": "tsk/REV.leaf",
+          "notes": 0,
+          "xrefs": 6304,
+          "chains": 0,
+          "rawBytes": 76081,
+          "sha256": "098949ffb00091a093f78e517a1b3fc26e96b6461adb9b622ed64c0c8261d36f"
+        }
+      }
+    },
     {
       "id": "quotingpassages",
       "category": "xrefs",
@@ -1949,6 +2565,1238 @@
           "chains": 0,
           "rawBytes": 571059,
           "sha256": "e7c1f7bae526e8e2bf7dbbf19e10c1b1ef45474d3d79d852e84c8f8633ded36b"
+        }
+      }
+    },
+    {
+      "id": "john-wesley",
+      "category": "study-notes",
+      "title": "John Wesley's Explanatory Notes",
+      "shortTitle": "Wesley's Explanatory Notes",
+      "author": "John Wesley",
+      "by": "source:john-wesley",
+      "description": "Concise verse-by-verse Old & New Testament explanatory notes from native CCEL ThML XML.",
+      "license": "Public Domain (CCEL ThML XML)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://ccel.org/ccel/wesley/notes.xml",
+      "kind": "sharded",
+      "bookCount": 66,
+      "r2FullPath": "ccel/john-wesley.leaf",
+      "notes": 17866,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 5605073,
+      "books": {
+        "GEN": {
+          "path": "leaf/john-wesley/GEN.leaf",
+          "r2Path": "ccel/john-wesley/GEN.leaf",
+          "notes": 563,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 352871,
+          "sha256": "db8cf0cbae7bbc3f0160effd8a820f0da411eb23fe91a85ae0352655553e31ef"
+        },
+        "EXO": {
+          "path": "leaf/john-wesley/EXO.leaf",
+          "r2Path": "ccel/john-wesley/EXO.leaf",
+          "notes": 458,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 239945,
+          "sha256": "e69e4dbfd9f3c83f341ff41e610163e57ef27c781b94e0b994a21d2f8e238d2d"
+        },
+        "LEV": {
+          "path": "leaf/john-wesley/LEV.leaf",
+          "r2Path": "ccel/john-wesley/LEV.leaf",
+          "notes": 473,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 169962,
+          "sha256": "5f07e18eb0725a1e8840e2846831091cb20fc4ab1fc6c29e8443246b4409a53c"
+        },
+        "NUM": {
+          "path": "leaf/john-wesley/NUM.leaf",
+          "r2Path": "ccel/john-wesley/NUM.leaf",
+          "notes": 531,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 189416,
+          "sha256": "dd80cd1466da21d989a8c5fef7089d46ccd1206778fc169049f6fd0e9ba403fb"
+        },
+        "DEU": {
+          "path": "leaf/john-wesley/DEU.leaf",
+          "r2Path": "ccel/john-wesley/DEU.leaf",
+          "notes": 503,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 178512,
+          "sha256": "a62867ced283e8b1eb3a7731db25a61e2cd081180084d5995e2321989f96a87a"
+        },
+        "JOS": {
+          "path": "leaf/john-wesley/JOS.leaf",
+          "r2Path": "ccel/john-wesley/JOS.leaf",
+          "notes": 391,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 164737,
+          "sha256": "32748e525c853ba68cbf722a9a25b922a96fd26cb7695359a79fc045b2c89374"
+        },
+        "JDG": {
+          "path": "leaf/john-wesley/JDG.leaf",
+          "r2Path": "ccel/john-wesley/JDG.leaf",
+          "notes": 429,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 148091,
+          "sha256": "d3cff37ed0fa0ae40729fb63308e723536daeebf85c232afbd2c3a4ed5b7e7d8"
+        },
+        "RUT": {
+          "path": "leaf/john-wesley/RUT.leaf",
+          "r2Path": "ccel/john-wesley/RUT.leaf",
+          "notes": 53,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 13904,
+          "sha256": "13b22d5b103fb656b83139df0ed916eac418de2ee85bff43072c0148ca716bca"
+        },
+        "1SA": {
+          "path": "leaf/john-wesley/1SA.leaf",
+          "r2Path": "ccel/john-wesley/1SA.leaf",
+          "notes": 463,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 159882,
+          "sha256": "7b213468fa420c1b22fe6d935ecb5f85398d80cc55f23308adebecc41e9fd0f1"
+        },
+        "2SA": {
+          "path": "leaf/john-wesley/2SA.leaf",
+          "r2Path": "ccel/john-wesley/2SA.leaf",
+          "notes": 311,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 112090,
+          "sha256": "f60fd33ee84982b65ec53052e80902fcbc3539b94657527c05662de164948fa4"
+        },
+        "1KI": {
+          "path": "leaf/john-wesley/1KI.leaf",
+          "r2Path": "ccel/john-wesley/1KI.leaf",
+          "notes": 469,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 179551,
+          "sha256": "cffd84398d921a1eab9710625b4cce22a80eadf704ac50bd2086c39d6cd08603"
+        },
+        "2KI": {
+          "path": "leaf/john-wesley/2KI.leaf",
+          "r2Path": "ccel/john-wesley/2KI.leaf",
+          "notes": 322,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 110727,
+          "sha256": "4b29bd208c6f6c12d38f0075760f02a564acc15a180445cecdb7f12865ce0b82"
+        },
+        "1CH": {
+          "path": "leaf/john-wesley/1CH.leaf",
+          "r2Path": "ccel/john-wesley/1CH.leaf",
+          "notes": 247,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 77069,
+          "sha256": "7fc2122e368af6a669aeff2dbc013ae495af76686318235d67c7044cb2da5e68"
+        },
+        "2CH": {
+          "path": "leaf/john-wesley/2CH.leaf",
+          "r2Path": "ccel/john-wesley/2CH.leaf",
+          "notes": 272,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 74448,
+          "sha256": "b29241cb224ed1f12eab053ebf4db29ab8863aca7c89aa00c59ddbac8870f482"
+        },
+        "EZR": {
+          "path": "leaf/john-wesley/EZR.leaf",
+          "r2Path": "ccel/john-wesley/EZR.leaf",
+          "notes": 90,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 27050,
+          "sha256": "009bb5f7b4691733aa79c947c427771b4c7cde0739896f130c8d22943bdb29f1"
+        },
+        "NEH": {
+          "path": "leaf/john-wesley/NEH.leaf",
+          "r2Path": "ccel/john-wesley/NEH.leaf",
+          "notes": 133,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 41479,
+          "sha256": "d547f998acf796983e05cd3c12e0eac226b87b7ba2cc25237358258b926eb6a6"
+        },
+        "EST": {
+          "path": "leaf/john-wesley/EST.leaf",
+          "r2Path": "ccel/john-wesley/EST.leaf",
+          "notes": 75,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 23563,
+          "sha256": "f017e6fd50bfba4ad26734c0b7b01dfd931e4722f71ef4bb74a7d2f2efe077e1"
+        },
+        "JOB": {
+          "path": "leaf/john-wesley/JOB.leaf",
+          "r2Path": "ccel/john-wesley/JOB.leaf",
+          "notes": 758,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 213133,
+          "sha256": "937c3495b03b2a980c0e582df0b7738a0f8fd3436011f3cf5b9758e63de6eba3"
+        },
+        "PSA": {
+          "path": "leaf/john-wesley/PSA.leaf",
+          "r2Path": "ccel/john-wesley/PSA.leaf",
+          "notes": 1283,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 247646,
+          "sha256": "bb9ca0f8129174b4a6956fc93a03c126014d9baa71ad729408503894b05fc68b"
+        },
+        "PRO": {
+          "path": "leaf/john-wesley/PRO.leaf",
+          "r2Path": "ccel/john-wesley/PRO.leaf",
+          "notes": 541,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 82715,
+          "sha256": "cb5d1c2d2370631f4ec1ffc904699a70a5c6f4449e5ea27ce426c23b48caff3e"
+        },
+        "ECC": {
+          "path": "leaf/john-wesley/ECC.leaf",
+          "r2Path": "ccel/john-wesley/ECC.leaf",
+          "notes": 194,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 62416,
+          "sha256": "47a0de6d6ae9a6f90986996d4f6c80620c08a8e61855e2ac4deebcd73820b6b1"
+        },
+        "SNG": {
+          "path": "leaf/john-wesley/SNG.leaf",
+          "r2Path": "ccel/john-wesley/SNG.leaf",
+          "notes": 108,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 45588,
+          "sha256": "77a7d62bf9fa64c8d04cb18e57bc082cf8d29b3ef47705a2d0a9cbf7c1d98854"
+        },
+        "ISA": {
+          "path": "leaf/john-wesley/ISA.leaf",
+          "r2Path": "ccel/john-wesley/ISA.leaf",
+          "notes": 1019,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 295432,
+          "sha256": "443814601bf7bbe6054c97928d0676d2bf8964ba1ecf224798f758ad89e7a121"
+        },
+        "JER": {
+          "path": "leaf/john-wesley/JER.leaf",
+          "r2Path": "ccel/john-wesley/JER.leaf",
+          "notes": 604,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 137816,
+          "sha256": "084fa6398c376c546bac4d8a1fb4cab859c348cd06906cc33356b53b7cb556ec"
+        },
+        "LAM": {
+          "path": "leaf/john-wesley/LAM.leaf",
+          "r2Path": "ccel/john-wesley/LAM.leaf",
+          "notes": 80,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 12905,
+          "sha256": "feddd34958c0ab813c2cae732f9f678464929d420af8437b62a80a52f58646ca"
+        },
+        "EZK": {
+          "path": "leaf/john-wesley/EZK.leaf",
+          "r2Path": "ccel/john-wesley/EZK.leaf",
+          "notes": 798,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 173826,
+          "sha256": "b00f1737f6dcb26c8373c33a097f7df9eafc017e09bab657d9ba76593c07cda7"
+        },
+        "DAN": {
+          "path": "leaf/john-wesley/DAN.leaf",
+          "r2Path": "ccel/john-wesley/DAN.leaf",
+          "notes": 173,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 43737,
+          "sha256": "7f7116717fa23093447066612a73051949797fa4eb314428ca2029518051427a"
+        },
+        "HOS": {
+          "path": "leaf/john-wesley/HOS.leaf",
+          "r2Path": "ccel/john-wesley/HOS.leaf",
+          "notes": 175,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 49123,
+          "sha256": "64ea4e22d3eece7eb7a6ac7b315252bad5b4efab9f8b266039baf9f77300773d"
+        },
+        "JOL": {
+          "path": "leaf/john-wesley/JOL.leaf",
+          "r2Path": "ccel/john-wesley/JOL.leaf",
+          "notes": 59,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 16160,
+          "sha256": "bd5a6622452f86ccb481579012a04c95d5a021485268d59c4e7e23022d86d643"
+        },
+        "AMO": {
+          "path": "leaf/john-wesley/AMO.leaf",
+          "r2Path": "ccel/john-wesley/AMO.leaf",
+          "notes": 127,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 28149,
+          "sha256": "3bcb118e5abc44058ed414f85aba613489ac8c4dbda9caabc698d6ee0ce06ade"
+        },
+        "OBA": {
+          "path": "leaf/john-wesley/OBA.leaf",
+          "r2Path": "ccel/john-wesley/OBA.leaf",
+          "notes": 19,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 5381,
+          "sha256": "48a301f340e3ce310477a45b55ec8706b1a36b2f7a0537c6a66ea2d63bd400be"
+        },
+        "JON": {
+          "path": "leaf/john-wesley/JON.leaf",
+          "r2Path": "ccel/john-wesley/JON.leaf",
+          "notes": 35,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 7753,
+          "sha256": "8ec07050697790afdd5f71ffa855717eea203754d579889615ddd2a8877c9c3a"
+        },
+        "MIC": {
+          "path": "leaf/john-wesley/MIC.leaf",
+          "r2Path": "ccel/john-wesley/MIC.leaf",
+          "notes": 97,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 26491,
+          "sha256": "cd56924c2093b5c452a29736b0cc0b5c4ceb52114883e01923a60a985e14ef35"
+        },
+        "NAM": {
+          "path": "leaf/john-wesley/NAM.leaf",
+          "r2Path": "ccel/john-wesley/NAM.leaf",
+          "notes": 40,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 9479,
+          "sha256": "4ce77019094ee371cab99cf3c9b6adf07834acd9586b27b809a16d7c4f49fbf6"
+        },
+        "HAB": {
+          "path": "leaf/john-wesley/HAB.leaf",
+          "r2Path": "ccel/john-wesley/HAB.leaf",
+          "notes": 42,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 9734,
+          "sha256": "fec3243212c22142e226d56e4ebb2f6d12d475c186d5248026b38a3c8b6c3a6d"
+        },
+        "ZEP": {
+          "path": "leaf/john-wesley/ZEP.leaf",
+          "r2Path": "ccel/john-wesley/ZEP.leaf",
+          "notes": 44,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 9015,
+          "sha256": "f1e7ed9aea6447a17c8e8fb97c7e56f756744af6b5ecdef20e9605f3b1363cbf"
+        },
+        "HAG": {
+          "path": "leaf/john-wesley/HAG.leaf",
+          "r2Path": "ccel/john-wesley/HAG.leaf",
+          "notes": 25,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 6340,
+          "sha256": "cdeaf8b164849d1b218683e020cc64c4d992b333c20ab6e8c80f08aee25f6dea"
+        },
+        "ZEC": {
+          "path": "leaf/john-wesley/ZEC.leaf",
+          "r2Path": "ccel/john-wesley/ZEC.leaf",
+          "notes": 171,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 45810,
+          "sha256": "80060ed5a5682810ce3a5dea37a88c6767ed38b2be26b3aac95a68720a402384"
+        },
+        "MAL": {
+          "path": "leaf/john-wesley/MAL.leaf",
+          "r2Path": "ccel/john-wesley/MAL.leaf",
+          "notes": 48,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 14638,
+          "sha256": "0fad2e74a7522eb8e6471eee4884729f7fc82268e7f73717b80fefd354b2f941"
+        },
+        "MAT": {
+          "path": "leaf/john-wesley/MAT.leaf",
+          "r2Path": "ccel/john-wesley/MAT.leaf",
+          "notes": 701,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 214706,
+          "sha256": "2b46625318772da776ea4782a830e808c91cdaeb18fed067ce3d6b4fcb6d8323"
+        },
+        "MRK": {
+          "path": "leaf/john-wesley/MRK.leaf",
+          "r2Path": "ccel/john-wesley/MRK.leaf",
+          "notes": 309,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 59780,
+          "sha256": "cd9bc047b671a6f958ca3bb82a84cde6b72dd2d6188ebf003ad5ff80e3fc6037"
+        },
+        "LUK": {
+          "path": "leaf/john-wesley/LUK.leaf",
+          "r2Path": "ccel/john-wesley/LUK.leaf",
+          "notes": 585,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 127219,
+          "sha256": "412722613b39d47b37c294f133f02a74d2357c66f9c7b981b0330407d083bb55"
+        },
+        "JHN": {
+          "path": "leaf/john-wesley/JHN.leaf",
+          "r2Path": "ccel/john-wesley/JHN.leaf",
+          "notes": 575,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 140485,
+          "sha256": "0cba7548024ab081c86c4d260d66f1d09b9a7b3bed9b7dfbfb902503fddc886f"
+        },
+        "ACT": {
+          "path": "leaf/john-wesley/ACT.leaf",
+          "r2Path": "ccel/john-wesley/ACT.leaf",
+          "notes": 676,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 194083,
+          "sha256": "0756fa6f04f892e364b5dbfb5eeb25e0871ccfbae779ee3c56f345b007ac6dc4"
+        },
+        "ROM": {
+          "path": "leaf/john-wesley/ROM.leaf",
+          "r2Path": "ccel/john-wesley/ROM.leaf",
+          "notes": 383,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 140501,
+          "sha256": "8af98ed28733d3676337ea6ab0c33e05a32778039c083aadcb7437bf5101eed3"
+        },
+        "1CO": {
+          "path": "leaf/john-wesley/1CO.leaf",
+          "r2Path": "ccel/john-wesley/1CO.leaf",
+          "notes": 386,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 112131,
+          "sha256": "1cb7711162ff0cecab8d5f8b52b71bd53d412f3fefe15cf17d0c112291acfd47"
+        },
+        "2CO": {
+          "path": "leaf/john-wesley/2CO.leaf",
+          "r2Path": "ccel/john-wesley/2CO.leaf",
+          "notes": 216,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 59876,
+          "sha256": "77a09e56b14bcb176cd0d372b72b5a800dbc91e2df9d25deb40f7ed62b280723"
+        },
+        "GAL": {
+          "path": "leaf/john-wesley/GAL.leaf",
+          "r2Path": "ccel/john-wesley/GAL.leaf",
+          "notes": 141,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 45337,
+          "sha256": "59b27bda09a7c3d52cc91a40a7935713d95cc1fd3cc583b6a37719e847c7ba67"
+        },
+        "EPH": {
+          "path": "leaf/john-wesley/EPH.leaf",
+          "r2Path": "ccel/john-wesley/EPH.leaf",
+          "notes": 142,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 45973,
+          "sha256": "acf3be53ea52548d133f6f724c6adb8531f325a8e3b89542b521659bc0bb1de9"
+        },
+        "PHP": {
+          "path": "leaf/john-wesley/PHP.leaf",
+          "r2Path": "ccel/john-wesley/PHP.leaf",
+          "notes": 87,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 27000,
+          "sha256": "d7e4bc6568cedc968105c080f984464ba24abc23e9d8ab82aa52e89869050689"
+        },
+        "COL": {
+          "path": "leaf/john-wesley/COL.leaf",
+          "r2Path": "ccel/john-wesley/COL.leaf",
+          "notes": 76,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 20100,
+          "sha256": "9bb7997459692a194e5d1bc03c8845c09b376f71a81afc3059c5c2c7532f1030"
+        },
+        "1TH": {
+          "path": "leaf/john-wesley/1TH.leaf",
+          "r2Path": "ccel/john-wesley/1TH.leaf",
+          "notes": 66,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 17003,
+          "sha256": "7ba7325df5b0789836e02a28e897470cd719f38b3eba9ec0d4051d6761cc7e3c"
+        },
+        "2TH": {
+          "path": "leaf/john-wesley/2TH.leaf",
+          "r2Path": "ccel/john-wesley/2TH.leaf",
+          "notes": 33,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 8071,
+          "sha256": "3ef998539b6c8435d80c1cd11a8a25d66c502d6aee26f434b386efe575c1cc88"
+        },
+        "1TI": {
+          "path": "leaf/john-wesley/1TI.leaf",
+          "r2Path": "ccel/john-wesley/1TI.leaf",
+          "notes": 96,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 30794,
+          "sha256": "55cd33c010815d257ec453ac76617fd1ec49846dd5ca12e6fff61a308a24b91b"
+        },
+        "2TI": {
+          "path": "leaf/john-wesley/2TI.leaf",
+          "r2Path": "ccel/john-wesley/2TI.leaf",
+          "notes": 64,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 15091,
+          "sha256": "837c077deebc45997238bc188e08ed481eac1ccbabe53f36a6a9a218f00dff58"
+        },
+        "TIT": {
+          "path": "leaf/john-wesley/TIT.leaf",
+          "r2Path": "ccel/john-wesley/TIT.leaf",
+          "notes": 39,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 11867,
+          "sha256": "9983e4c53b20a5085baea0a03be38c46e7fb79c1c9435e1d32d934158444ff05"
+        },
+        "PHM": {
+          "path": "leaf/john-wesley/PHM.leaf",
+          "r2Path": "ccel/john-wesley/PHM.leaf",
+          "notes": 18,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 3292,
+          "sha256": "6259f7d74dd6874fb271e97dc3ac59a7f09a5960771008708c2707e202b8017c"
+        },
+        "HEB": {
+          "path": "leaf/john-wesley/HEB.leaf",
+          "r2Path": "ccel/john-wesley/HEB.leaf",
+          "notes": 275,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 88494,
+          "sha256": "4d62b658ce18b2085c87d581a8b994a3bed1ce8e1e22b4e6e4bc9ae5e9ffe3ab"
+        },
+        "JAS": {
+          "path": "leaf/john-wesley/JAS.leaf",
+          "r2Path": "ccel/john-wesley/JAS.leaf",
+          "notes": 93,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 28723,
+          "sha256": "0cbd8a72d17cba8be10902b32477849e9fc913938d24a0e55c33342f36a40e3d"
+        },
+        "1PE": {
+          "path": "leaf/john-wesley/1PE.leaf",
+          "r2Path": "ccel/john-wesley/1PE.leaf",
+          "notes": 97,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 32391,
+          "sha256": "cbc2095d16005a599f36421a1dbfce9fcc0bc68bef3cf6c64bd361fb5a365d33"
+        },
+        "2PE": {
+          "path": "leaf/john-wesley/2PE.leaf",
+          "r2Path": "ccel/john-wesley/2PE.leaf",
+          "notes": 54,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 25372,
+          "sha256": "bee0ad9b13c69302f9ab52340d17e4a3f33fa9c078d640388e3148c6fb4c129c"
+        },
+        "1JN": {
+          "path": "leaf/john-wesley/1JN.leaf",
+          "r2Path": "ccel/john-wesley/1JN.leaf",
+          "notes": 98,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 37158,
+          "sha256": "4a3965ce50f94f6e8a2993c62593787b9c8b6bde74308b7ab5bcad52a236c21c"
+        },
+        "2JN": {
+          "path": "leaf/john-wesley/2JN.leaf",
+          "r2Path": "ccel/john-wesley/2JN.leaf",
+          "notes": 13,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 3309,
+          "sha256": "e324b3360ff4952ddd045d90606e095d1718f7687b7ed5fa8c5cee845339b2bd"
+        },
+        "3JN": {
+          "path": "leaf/john-wesley/3JN.leaf",
+          "r2Path": "ccel/john-wesley/3JN.leaf",
+          "notes": 12,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2498,
+          "sha256": "572c71b5d8a0d4a06fa01a5cd3383d6af7a685d8c43e4b612ff72713678c743e"
+        },
+        "JUD": {
+          "path": "leaf/john-wesley/JUD.leaf",
+          "r2Path": "ccel/john-wesley/JUD.leaf",
+          "notes": 21,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 10434,
+          "sha256": "a6baaba8015cc242fc750a7488469348ea46cc30f7d172e7b922b33d22e1712c"
+        },
+        "REV": {
+          "path": "leaf/john-wesley/REV.leaf",
+          "r2Path": "ccel/john-wesley/REV.leaf",
+          "notes": 387,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 296801,
+          "sha256": "21be7d0f9fb4ca048c01f84a69ae9e284175a1a01cba1a26e0843dc84390432a"
+        }
+      }
+    },
+    {
+      "id": "matthew-henry",
+      "category": "commentaries",
+      "title": "Matthew Henry's Complete Commentary",
+      "shortTitle": "Matthew Henry's Commentary",
+      "author": "Matthew Henry",
+      "by": "source:matthew-henry",
+      "description": "Complete devotional and expository commentary across all 66 books from native CCEL ThML XML.",
+      "license": "Public Domain (CCEL ThML XML)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "publicDomain": true,
+      "upstreamUrl": "https://ccel.org/ccel/henry/mhc1",
+      "kind": "sharded",
+      "bookCount": 66,
+      "r2FullPath": "ccel/matthew-henry.leaf",
+      "notes": 4257,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 34737825,
+      "books": {
+        "GEN": {
+          "path": "leaf/matthew-henry/GEN.leaf",
+          "r2Path": "ccel/matthew-henry/GEN.leaf",
+          "notes": 238,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1265798,
+          "sha256": "8565de2db2c01492e47186341b386cfa77b8c7131cea4c8a1012500e55d83ec1"
+        },
+        "EXO": {
+          "path": "leaf/matthew-henry/EXO.leaf",
+          "r2Path": "ccel/matthew-henry/EXO.leaf",
+          "notes": 136,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 790429,
+          "sha256": "57599593a257dd71dd7318fe678a07b36203348dee5f5209c8145894274e1c63"
+        },
+        "LEV": {
+          "path": "leaf/matthew-henry/LEV.leaf",
+          "r2Path": "ccel/matthew-henry/LEV.leaf",
+          "notes": 88,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 489588,
+          "sha256": "035b12eb679194ea6d4307a04f74261430459672f1df38ff3052bb788c4fa8f2"
+        },
+        "NUM": {
+          "path": "leaf/matthew-henry/NUM.leaf",
+          "r2Path": "ccel/matthew-henry/NUM.leaf",
+          "notes": 107,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 691533,
+          "sha256": "3fcc338fca827143c3eb6fcab3e4701981f6091d310ed087218129e655c3c438"
+        },
+        "DEU": {
+          "path": "leaf/matthew-henry/DEU.leaf",
+          "r2Path": "ccel/matthew-henry/DEU.leaf",
+          "notes": 101,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 731455,
+          "sha256": "6efadbc384092eba58f4b05368546341d16ac2a2802b398d1bb2223e8db0a5ed"
+        },
+        "JOS": {
+          "path": "leaf/matthew-henry/JOS.leaf",
+          "r2Path": "ccel/matthew-henry/JOS.leaf",
+          "notes": 75,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 535535,
+          "sha256": "88b77b22162d2b73349c81a6fd2df74edc0de89accf9155a2cfde83505a83d0f"
+        },
+        "JDG": {
+          "path": "leaf/matthew-henry/JDG.leaf",
+          "r2Path": "ccel/matthew-henry/JDG.leaf",
+          "notes": 72,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 613359,
+          "sha256": "dde4b6c34624c50027174a6aabb742ff4aaa7d874a0fc9a6a2155d4f7fa45787"
+        },
+        "RUT": {
+          "path": "leaf/matthew-henry/RUT.leaf",
+          "r2Path": "ccel/matthew-henry/RUT.leaf",
+          "notes": 12,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 111960,
+          "sha256": "cc2b57c2139a7ebaf810610718bfa80775e3f12450a6504aec7b7ea71b1bc2da"
+        },
+        "1SA": {
+          "path": "leaf/matthew-henry/1SA.leaf",
+          "r2Path": "ccel/matthew-henry/1SA.leaf",
+          "notes": 103,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 795139,
+          "sha256": "ee0036b18110d1de5f066a71cd977243d9ea4f1b0ad61455d80a10ffe002b9a9"
+        },
+        "2SA": {
+          "path": "leaf/matthew-henry/2SA.leaf",
+          "r2Path": "ccel/matthew-henry/2SA.leaf",
+          "notes": 77,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 590339,
+          "sha256": "24b647c7e38d416429277a18b1d65c300df6fd423b254d69ce19d614fe155818"
+        },
+        "1KI": {
+          "path": "leaf/matthew-henry/1KI.leaf",
+          "r2Path": "ccel/matthew-henry/1KI.leaf",
+          "notes": 74,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 567656,
+          "sha256": "6372b9fc35b47555522559b7840032a7f3652523de0f18bfa2fc80d968fac167"
+        },
+        "2KI": {
+          "path": "leaf/matthew-henry/2KI.leaf",
+          "r2Path": "ccel/matthew-henry/2KI.leaf",
+          "notes": 82,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 572148,
+          "sha256": "872e27e9d0a6318627ff5f71e020076761135c46a018d2577cf1c6a446ed95c5"
+        },
+        "1CH": {
+          "path": "leaf/matthew-henry/1CH.leaf",
+          "r2Path": "ccel/matthew-henry/1CH.leaf",
+          "notes": 66,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 279437,
+          "sha256": "1222b9ee8f3a84bddf40e2eec415573b57e6a31ca5bdfc44b4dca0855fab548a"
+        },
+        "2CH": {
+          "path": "leaf/matthew-henry/2CH.leaf",
+          "r2Path": "ccel/matthew-henry/2CH.leaf",
+          "notes": 83,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 452358,
+          "sha256": "32092706436ab940fb02ffe385a3d79b67425ff5eed8f752e236bc958a819b0d"
+        },
+        "EZR": {
+          "path": "leaf/matthew-henry/EZR.leaf",
+          "r2Path": "ccel/matthew-henry/EZR.leaf",
+          "notes": 26,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 163847,
+          "sha256": "fd771270bb27899205e47395d332d4d1e813eacafede32065733916946556d99"
+        },
+        "NEH": {
+          "path": "leaf/matthew-henry/NEH.leaf",
+          "r2Path": "ccel/matthew-henry/NEH.leaf",
+          "notes": 32,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 225337,
+          "sha256": "e049445db878962c46399fbb38976d07852ef854f66865ad24d1d37e2987efab"
+        },
+        "EST": {
+          "path": "leaf/matthew-henry/EST.leaf",
+          "r2Path": "ccel/matthew-henry/EST.leaf",
+          "notes": 21,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 141994,
+          "sha256": "0de583fcd9d7c4ddb03f79469a626560cffc4c25c6d0a71a69f84b36aa5d8297"
+        },
+        "JOB": {
+          "path": "leaf/matthew-henry/JOB.leaf",
+          "r2Path": "ccel/matthew-henry/JOB.leaf",
+          "notes": 134,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1234465,
+          "sha256": "928d252c29344d88207d1d224bc6a325100ee111c7320ea12cf3e2b3d04c002b"
+        },
+        "PSA": {
+          "path": "leaf/matthew-henry/PSA.leaf",
+          "r2Path": "ccel/matthew-henry/PSA.leaf",
+          "notes": 446,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2965762,
+          "sha256": "e700059161aee99fc7072b29c98ebc149249d5f20e938a7148e5d3436afaf461"
+        },
+        "PRO": {
+          "path": "leaf/matthew-henry/PRO.leaf",
+          "r2Path": "ccel/matthew-henry/PRO.leaf",
+          "notes": 536,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 970350,
+          "sha256": "7badfab592b66f8530f704cbb60e7751d6d72e1612a2bbd5a77979d336a01c4f"
+        },
+        "ECC": {
+          "path": "leaf/matthew-henry/ECC.leaf",
+          "r2Path": "ccel/matthew-henry/ECC.leaf",
+          "notes": 42,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 386205,
+          "sha256": "4bfa573050db677408000f616516d5de3e49aaccedf9a2e9737445dc886f00f8"
+        },
+        "SNG": {
+          "path": "leaf/matthew-henry/SNG.leaf",
+          "r2Path": "ccel/matthew-henry/SNG.leaf",
+          "notes": 26,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 259177,
+          "sha256": "0ab93fd2319ab0d8ba5570f35fbfe01e8c2ff16aa3e62c83c51a2db5cb11b7c9"
+        },
+        "ISA": {
+          "path": "leaf/matthew-henry/ISA.leaf",
+          "r2Path": "ccel/matthew-henry/ISA.leaf",
+          "notes": 192,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2002679,
+          "sha256": "00c73cf96640ba8a63d053e6b05f31c9c0e5f84d71374dd69669cc7799674d33"
+        },
+        "JER": {
+          "path": "leaf/matthew-henry/JER.leaf",
+          "r2Path": "ccel/matthew-henry/JER.leaf",
+          "notes": 148,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1486045,
+          "sha256": "244f38874386561413b99ebea5f4f8cb62e08cf0c282641f52f556532aba9da3"
+        },
+        "LAM": {
+          "path": "leaf/matthew-henry/LAM.leaf",
+          "r2Path": "ccel/matthew-henry/LAM.leaf",
+          "notes": 14,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 169457,
+          "sha256": "55d47859f165fe252fb986dea093dfc028a1bca3bfeff1d570664dfefa2e75fc"
+        },
+        "EZK": {
+          "path": "leaf/matthew-henry/EZK.leaf",
+          "r2Path": "ccel/matthew-henry/EZK.leaf",
+          "notes": 133,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1269982,
+          "sha256": "3df523ad93e7d00103b66f33bba9ffb3e149b7a5ff576c26136ff851a1a8d0f1"
+        },
+        "DAN": {
+          "path": "leaf/matthew-henry/DAN.leaf",
+          "r2Path": "ccel/matthew-henry/DAN.leaf",
+          "notes": 40,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 490282,
+          "sha256": "aebc0fee667808391a382ea8b421683876f9eb664ea4eb235008464a69a5b903"
+        },
+        "HOS": {
+          "path": "leaf/matthew-henry/HOS.leaf",
+          "r2Path": "ccel/matthew-henry/HOS.leaf",
+          "notes": 33,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 448916,
+          "sha256": "104bfdffa831e6e1918af13dad39284c84fb828e0e715d2cdab1b7ab4abaf82c"
+        },
+        "JOL": {
+          "path": "leaf/matthew-henry/JOL.leaf",
+          "r2Path": "ccel/matthew-henry/JOL.leaf",
+          "notes": 10,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 107365,
+          "sha256": "c3377f5bd69448ed7e9f109835a57b084d380ba6bda74e1217ee2c9bdf7bac7d"
+        },
+        "AMO": {
+          "path": "leaf/matthew-henry/AMO.leaf",
+          "r2Path": "ccel/matthew-henry/AMO.leaf",
+          "notes": 21,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 230240,
+          "sha256": "6b74ce12eb3399095b35ba0c530e890e9770e72c420b864554e66ec53908d0d6"
+        },
+        "OBA": {
+          "path": "leaf/matthew-henry/OBA.leaf",
+          "r2Path": "ccel/matthew-henry/OBA.leaf",
+          "notes": 3,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 37946,
+          "sha256": "e59192a3c18f816d5a3302565702cb41400524e3c3ff668f0fd800bbc2db04e4"
+        },
+        "JON": {
+          "path": "leaf/matthew-henry/JON.leaf",
+          "r2Path": "ccel/matthew-henry/JON.leaf",
+          "notes": 9,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 128127,
+          "sha256": "51760e3d2bcb71c54e0c9d70c12c6605ea669e615faf7cf777d38bfe487a6963"
+        },
+        "MIC": {
+          "path": "leaf/matthew-henry/MIC.leaf",
+          "r2Path": "ccel/matthew-henry/MIC.leaf",
+          "notes": 17,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 185376,
+          "sha256": "2648ff80f6e510f8f81a2c95320da36a8dfaa7a373ba757d0c54396e8fad767a"
+        },
+        "NAM": {
+          "path": "leaf/matthew-henry/NAM.leaf",
+          "r2Path": "ccel/matthew-henry/NAM.leaf",
+          "notes": 7,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 59276,
+          "sha256": "3ea61aa91de74aae024dc68988852ba5dbb0ac8e8d3ad273705a353204d7049f"
+        },
+        "HAB": {
+          "path": "leaf/matthew-henry/HAB.leaf",
+          "r2Path": "ccel/matthew-henry/HAB.leaf",
+          "notes": 9,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 97755,
+          "sha256": "d122d8a56dd84042b376281560c31ab131f22d105652793e02e5d3aa005b1e11"
+        },
+        "ZEP": {
+          "path": "leaf/matthew-henry/ZEP.leaf",
+          "r2Path": "ccel/matthew-henry/ZEP.leaf",
+          "notes": 10,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 83168,
+          "sha256": "d6de57ec0936e2f1511b92b57a3d23a8381fbbc46ce2fa6365e2dade41db44de"
+        },
+        "HAG": {
+          "path": "leaf/matthew-henry/HAG.leaf",
+          "r2Path": "ccel/matthew-henry/HAG.leaf",
+          "notes": 5,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 56570,
+          "sha256": "978e6ed646bd70e1ba6a5fa015773c681a2c3eb8df6b663689a54c3a71861507"
+        },
+        "ZEC": {
+          "path": "leaf/matthew-henry/ZEC.leaf",
+          "r2Path": "ccel/matthew-henry/ZEC.leaf",
+          "notes": 34,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 385773,
+          "sha256": "45be23206e102ad8c2d1ed716623577661ff42706e07832465f837deb0c6a7e6"
+        },
+        "MAL": {
+          "path": "leaf/matthew-henry/MAL.leaf",
+          "r2Path": "ccel/matthew-henry/MAL.leaf",
+          "notes": 9,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 162723,
+          "sha256": "677dade0a753c659357e21733ad3db506170c9a37ec518ac249d64e78a8045f6"
+        },
+        "MAT": {
+          "path": "leaf/matthew-henry/MAT.leaf",
+          "r2Path": "ccel/matthew-henry/MAT.leaf",
+          "notes": 131,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2387713,
+          "sha256": "c627aefba387e40d42b4346825a13eb35c8d78a74b0fe42f54ccb408101da432"
+        },
+        "MRK": {
+          "path": "leaf/matthew-henry/MRK.leaf",
+          "r2Path": "ccel/matthew-henry/MRK.leaf",
+          "notes": 69,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 596943,
+          "sha256": "2bb3020e5786c4775685bf2c0b9c571b90c08520d20732f8278254b45959da1e"
+        },
+        "LUK": {
+          "path": "leaf/matthew-henry/LUK.leaf",
+          "r2Path": "ccel/matthew-henry/LUK.leaf",
+          "notes": 109,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1381500,
+          "sha256": "d9a81b1b788a41c04c1502f9ad34a93ae1163965bc0651826e2aa90a15c164a2"
+        },
+        "JHN": {
+          "path": "leaf/matthew-henry/JHN.leaf",
+          "r2Path": "ccel/matthew-henry/JHN.leaf",
+          "notes": 96,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 2096970,
+          "sha256": "ac1a1de379ba0b52f1cf1eead246656dce14d76b5b9b8a9de465cd9061cd703e"
+        },
+        "ACT": {
+          "path": "leaf/matthew-henry/ACT.leaf",
+          "r2Path": "ccel/matthew-henry/ACT.leaf",
+          "notes": 109,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1893783,
+          "sha256": "b1bc33a934a0c210e012d7945a0c2cccd76c570730865b555af58b268e1b7f45"
+        },
+        "ROM": {
+          "path": "leaf/matthew-henry/ROM.leaf",
+          "r2Path": "ccel/matthew-henry/ROM.leaf",
+          "notes": 50,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 742318,
+          "sha256": "c46172bd61d6a33ed28615aa078bb6f01ae6f0016c92da40d13024ee753974d1"
+        },
+        "1CO": {
+          "path": "leaf/matthew-henry/1CO.leaf",
+          "r2Path": "ccel/matthew-henry/1CO.leaf",
+          "notes": 67,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 506318,
+          "sha256": "731dc403fac853129927d04f49b534dbd96559aecf7597ac3f2b6b9e94ec3684"
+        },
+        "2CO": {
+          "path": "leaf/matthew-henry/2CO.leaf",
+          "r2Path": "ccel/matthew-henry/2CO.leaf",
+          "notes": 38,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 190201,
+          "sha256": "b93a7e458558b06beb6afd36fc688827614724896afdc098df66df8a1aedb99a"
+        },
+        "GAL": {
+          "path": "leaf/matthew-henry/GAL.leaf",
+          "r2Path": "ccel/matthew-henry/GAL.leaf",
+          "notes": 18,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 194875,
+          "sha256": "68f9b8f49eb936c98bfa6ce7d9380a1bf488a3afd762356b233f8e46b60f3380"
+        },
+        "EPH": {
+          "path": "leaf/matthew-henry/EPH.leaf",
+          "r2Path": "ccel/matthew-henry/EPH.leaf",
+          "notes": 18,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 192344,
+          "sha256": "272aba3321a7a5d0482be5415a710a424ead4066cd67e781c577d6b22945a8ae"
+        },
+        "PHP": {
+          "path": "leaf/matthew-henry/PHP.leaf",
+          "r2Path": "ccel/matthew-henry/PHP.leaf",
+          "notes": 19,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 126984,
+          "sha256": "ad2f07ef0cc822f6cf41bdaaa28588b0a232dfea6db6e95d96edf76d79a30d21"
+        },
+        "COL": {
+          "path": "leaf/matthew-henry/COL.leaf",
+          "r2Path": "ccel/matthew-henry/COL.leaf",
+          "notes": 17,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 110764,
+          "sha256": "dee08685b3ea0e48c09bfd91877fb2438990c83fb159bb4a435720b06b5f1a96"
+        },
+        "1TH": {
+          "path": "leaf/matthew-henry/1TH.leaf",
+          "r2Path": "ccel/matthew-henry/1TH.leaf",
+          "notes": 18,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 109229,
+          "sha256": "8b902b626d8c8b584b6bbd177da7ef688e0fc901e3ef16ccb5024264de9ac8b2"
+        },
+        "2TH": {
+          "path": "leaf/matthew-henry/2TH.leaf",
+          "r2Path": "ccel/matthew-henry/2TH.leaf",
+          "notes": 10,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 66955,
+          "sha256": "2fdc1027df06daaa75e38dc005084e4cb0ccaaeb9a54334cca6b748de6952310"
+        },
+        "1TI": {
+          "path": "leaf/matthew-henry/1TI.leaf",
+          "r2Path": "ccel/matthew-henry/1TI.leaf",
+          "notes": 17,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 130952,
+          "sha256": "4de6af34df988b36be1a77fbfe662131169de62c16e7a1ea9f844c251a6d765e"
+        },
+        "2TI": {
+          "path": "leaf/matthew-henry/2TI.leaf",
+          "r2Path": "ccel/matthew-henry/2TI.leaf",
+          "notes": 13,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 101884,
+          "sha256": "1c36d08a5f6fede9077df947666ec1b904c271f50269d69e8f29c008edbfa862"
+        },
+        "TIT": {
+          "path": "leaf/matthew-henry/TIT.leaf",
+          "r2Path": "ccel/matthew-henry/TIT.leaf",
+          "notes": 8,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 133868,
+          "sha256": "87bcb4b2b85c4c34bb5866377b8d07fd95361aa1ef58a13fb06b10dd25a58b9d"
+        },
+        "PHM": {
+          "path": "leaf/matthew-henry/PHM.leaf",
+          "r2Path": "ccel/matthew-henry/PHM.leaf",
+          "notes": 2,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 48247,
+          "sha256": "b931c1efbb7e91afe32d0ff848a36bfa8664ce2be050123659875c516c43c4f1"
+        },
+        "HEB": {
+          "path": "leaf/matthew-henry/HEB.leaf",
+          "r2Path": "ccel/matthew-henry/HEB.leaf",
+          "notes": 33,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 397585,
+          "sha256": "4a7b3e7cd4cd2fddc70d8119618b163e9af49544006fe1c00b989d71576bb854"
+        },
+        "JAS": {
+          "path": "leaf/matthew-henry/JAS.leaf",
+          "r2Path": "ccel/matthew-henry/JAS.leaf",
+          "notes": 13,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 182597,
+          "sha256": "649a74b2fb5e68eaee99f1135be89096ddc970c616a00c988418aa22847afa82"
+        },
+        "1PE": {
+          "path": "leaf/matthew-henry/1PE.leaf",
+          "r2Path": "ccel/matthew-henry/1PE.leaf",
+          "notes": 22,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 178715,
+          "sha256": "bca09d067a631ec9ea24e6a302131d598b0bd571fce9884b67fda4d0323c66d2"
+        },
+        "2PE": {
+          "path": "leaf/matthew-henry/2PE.leaf",
+          "r2Path": "ccel/matthew-henry/2PE.leaf",
+          "notes": 14,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 117365,
+          "sha256": "b7c6d690ce6e7f017feb8059f98f764198fc2403dfaf4c616f5a74951a8f33e7"
+        },
+        "1JN": {
+          "path": "leaf/matthew-henry/1JN.leaf",
+          "r2Path": "ccel/matthew-henry/1JN.leaf",
+          "notes": 26,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 204692,
+          "sha256": "19b051e3e51db550bcc09672ab7aaaf0574a7cb56346a1316e02157737396e29"
+        },
+        "2JN": {
+          "path": "leaf/matthew-henry/2JN.leaf",
+          "r2Path": "ccel/matthew-henry/2JN.leaf",
+          "notes": 5,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 20451,
+          "sha256": "587d0aacc74c7770c11b509cb6fbc097ef213c9e3bc10dea8d8bee8eea6cb276"
+        },
+        "3JN": {
+          "path": "leaf/matthew-henry/3JN.leaf",
+          "r2Path": "ccel/matthew-henry/3JN.leaf",
+          "notes": 4,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 15824,
+          "sha256": "961814ebe7572ea1cd3316db3cb91ac9eee2638fc4686f147ad48eedcbf4439a"
+        },
+        "JUD": {
+          "path": "leaf/matthew-henry/JUD.leaf",
+          "r2Path": "ccel/matthew-henry/JUD.leaf",
+          "notes": 4,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 55676,
+          "sha256": "56b18a227c9f9f2fde8ab36f2fdc44bf82e09a21d9a9ad1c8c5341f5fb59fe0c"
+        },
+        "REV": {
+          "path": "leaf/matthew-henry/REV.leaf",
+          "r2Path": "ccel/matthew-henry/REV.leaf",
+          "notes": 56,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 317521,
+          "sha256": "98a2f7c2d218cb9a76524ff39bf71235f88ebe9ec8c4e81200b3ff0d8d38ba97"
         }
       }
     },

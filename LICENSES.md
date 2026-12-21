@@ -4,13 +4,15 @@ All original metadata, catalog files, and documentation in this repository (`REA
 
 The `.leaf` commentary, study note, patristic, creed, and cross-reference files under `leaf/` retain their respective upstream licenses and are **not** relicensed under MIT. Each `.leaf` file also carries its `# Source:`, `# Upstream:`, and `# License:` headers at the top of the file.
 
-## Public Domain Packs (12 packs, 227 files)
+## Public Domain Packs (14 packs, 359 files)
 
-No share-alike requirements. Bundled separately in the GitHub Release as `interleaf-library-v2026.12-public-domain.tar.gz`.
+No share-alike requirements. Bundled separately in the GitHub Release as `interleaf-library-v2026.12.1-public-domain.tar.gz`.
 
 | Pack | Title | Upstream | License |
 | --- | --- | --- | --- |
+| `matthew-henry` | Matthew Henry's Complete Commentary (66 books) | [CCEL ThML XML](https://ccel.org/ccel/henry/mhc1) (`mhc1`–`mhc6`) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | `john-calvin` | John Calvin's Commentaries (48 books) | [CCEL ThML XML](https://ccel.org/ccel/calvin/commentaries) (Calvin Translation Society) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `john-wesley` | John Wesley's Explanatory Notes (66 books) | [CCEL ThML XML](https://ccel.org/ccel/wesley/notes.xml) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | `keil-delitzsch` | Keil & Delitzsch Commentary on the Old Testament (39 books) | [HelloAO](https://bible.helloao.org/api/c/keil-delitzsch/complete.simple.json) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | `jamieson-fausset-brown` | Jamieson, Fausset & Brown Commentary (66 books) | [HelloAO](https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | `catena` | Catena Aurea — Thomas Aquinas (4 Gospels) | [CCEL ThML XML](https://ccel.org/ccel/aquinas/catena1.xml) (Mat/Mrk) + [HelloAO](https://bible.helloao.org/api/c/catena/complete.simple.json) (Luk/Jhn) | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
@@ -23,12 +25,13 @@ No share-alike requirements. Bundled separately in the GitHub Release as `interl
 | `quotingpassages` | Scripture Passages Quoting Scripture | [HelloAO](https://bible.helloao.org/api/c/quotingpassages/complete.simple.json) / [CrossWire](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=QuotingPassages) | Public Domain (CrossWire) |
 | `spurious` | Tischendorf Textual-Criticism Notes | [HelloAO](https://bible.helloao.org/api/c/spurious/complete.simple.json) / [CrossWire](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Spurious) | Public Domain (CrossWire) |
 
-## Creative Commons Attribution Packs (1 pack, 10 files)
+## Creative Commons Attribution Packs (2 packs, 76 files)
 
 Requires attribution to the upstream maintainers.
 
 | Pack | Title | Upstream | License |
 | --- | --- | --- | --- |
+| `tsk` | Treasury of Scripture Knowledge — OpenBible.info (66 books, 341,488 xrefs) | [OpenBible.info Cross-References](https://a.openbible.info/data/cross-references.zip) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `patristic` | Church Fathers Anthology (10 NT epistles) | [neuu-org/bible-commentaries-dataset](https://github.com/neuu-org/bible-commentaries-dataset) | [CC BY 4.0](https://github.com/neuu-org/bible-commentaries-dataset/blob/main/LICENSE) |
 
 ## Creative Commons Attribution-ShareAlike Packs (2 packs, 131 files)
