@@ -10,6 +10,6 @@
     "Parse .leaf files with zero external dependencies using interleaf-core (pip install interleaf-core / cargo add interleaf-core), interleaf (npm i interleaf), or the offline leaf CLI.",
     "For Python/ML/RAG pipelines, load pre-built Parquet tables via datasets.load_dataset('dpshade22/open-bible-commentaries', 'notes' | 'xrefs' | 'chains') and filter public_domain == True for zero share-alike terms.",
     "For commercial or closed-source apps avoiding CC BY-SA, use the 20 Public Domain / CC0 packs (170,026 notes, 4,918 xrefs, 1,550 chains) via the public-domain release tarball.",
-    "Every anchor uses canonical 85-book Paratext v11n: eng USFM coordinates (including Deuterocanonical books in Haydock, Early Church Fathers Citations, and Catechism & CCC Index) and explicit provenance (by source:charles-spurgeon, by source:george-leo-haydock, by source:irenaeus, by source:matthew-henry, by source:tsk)."
+    "Every anchor uses 85-book Paratext v11n: eng USFM coordinates (incl. Deuterocanonical books in Haydock, Early Fathers & Catechisms) and explicit provenance (by source:charles-spurgeon, by source:irenaeus, by source:matthew-henry, by source:tsk)."
   ]
 }
