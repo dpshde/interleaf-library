@@ -1,0 +1,64 @@
+name: Submit a .leaf edition
+description: Propose an open-licensed .leaf file (or set of per-book .leaf files) you authored or converted for inclusion in the library.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Prefer a direct Pull Request? See [`CONTRIBUTING.md`](https://github.com/dpshde/interleaf-library/blob/main/CONTRIBUTING.md) — drop your `.leaf` file(s) under `leaf/`, add one entry to `packs.json`, and CI will validate everything automatically.
+
+        Want to share personal notes immediately without merging here? Paste any public GitHub `.leaf` URL into `https://interleaf.bible/?follow=<url>`.
+  - type: input
+    id: title
+    attributes:
+      label: Title and short description
+      placeholder: "e.g., Spurgeon on Romans — selected exposition anchored to ROM.1–16"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - commentaries
+        - study-notes
+        - church-fathers
+        - creeds
+        - xrefs
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to your .leaf file or repository
+      placeholder: "https://github.com/<user>/<repo>/blob/main/study.leaf"
+    validations:
+      required: true
+  - type: input
+    id: actor
+    attributes:
+      label: Provenance (`by` header)
+      description: "`by source:<slug>` for historical/published editions, or `by human:<slug>` for original human study notes."
+      placeholder: "source:charles-spurgeon"
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: Open license
+      options:
+        - Public Domain / CC0 1.0
+        - CC BY 4.0
+        - CC BY-SA 4.0
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I confirm this work is Public Domain, CC0, CC BY 4.0, or CC BY-SA 4.0 and contains no copyrighted modern study Bible text.
+          required: true
+        - label: Every .leaf file declares `v11n eng` and `by <actor>` and passes `interleaf check` with 0 errors.
+          required: true

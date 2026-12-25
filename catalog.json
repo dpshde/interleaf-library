@@ -1,7 +1,7 @@
 {
   "version": 1,
   "release": "v2026.12.2",
-  "sourceSnapshot": "2026-12-21T21:14:05.499Z",
+  "sourceSnapshot": "2026-12-25T03:42:46.803Z",
   "format": "interleaf (.leaf) Part I v1.0-rc1",
   "specUrl": "https://github.com/dpshde/interleaf/blob/main/SPEC.md",
   "totals": {
@@ -7091,68 +7091,14 @@
       "bookCount": 10,
       "r2FullPath": "patristic/commentaries.leaf",
       "books": {
-        "PHM": {
-          "path": "leaf/patristic/PHM.leaf",
-          "r2Path": "patristic/PHM.leaf",
-          "notes": 130,
+        "ROM": {
+          "path": "leaf/patristic/ROM.leaf",
+          "r2Path": "patristic/ROM.leaf",
+          "notes": 2028,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 110265,
-          "sha256": "a2fbb99e27a89e6337b2456ecdc1cf1b61a538265ce536fc4e9adf8a632a9ef0"
-        },
-        "JUD": {
-          "path": "leaf/patristic/JUD.leaf",
-          "r2Path": "patristic/JUD.leaf",
-          "notes": 62,
-          "xrefs": 0,
-          "chains": 0,
-          "rawBytes": 30931,
-          "sha256": "60f2cc096ccc1f4de5b121290debab16e8741758fc40840171553d107c2ab902"
-        },
-        "2JN": {
-          "path": "leaf/patristic/2JN.leaf",
-          "r2Path": "patristic/2JN.leaf",
-          "notes": 25,
-          "xrefs": 0,
-          "chains": 0,
-          "rawBytes": 29631,
-          "sha256": "9de86797683a4dd4ae2dc6e171fe5dccfd4479e9097380e7ad4cb6d782aca4fb"
-        },
-        "3JN": {
-          "path": "leaf/patristic/3JN.leaf",
-          "r2Path": "patristic/3JN.leaf",
-          "notes": 19,
-          "xrefs": 0,
-          "chains": 0,
-          "rawBytes": 21244,
-          "sha256": "621eefef3515e553ed98288a4c3cff0ba501e80c371bfe5bd4b4d328c2d4cd79"
-        },
-        "TIT": {
-          "path": "leaf/patristic/TIT.leaf",
-          "r2Path": "patristic/TIT.leaf",
-          "notes": 222,
-          "xrefs": 0,
-          "chains": 0,
-          "rawBytes": 208220,
-          "sha256": "f0abc2e94860b60812d5c8f64fd69183ace8e94a9fa3288efe0fee1dd72ebe3b"
-        },
-        "COL": {
-          "path": "leaf/patristic/COL.leaf",
-          "r2Path": "patristic/COL.leaf",
-          "notes": 446,
-          "xrefs": 0,
-          "chains": 0,
-          "rawBytes": 467085,
-          "sha256": "8d08c6ef82d79a0ac327eca3b32f72d03558380145fd8fb8d4fc0694309bdfb4"
-        },
-        "PHP": {
-          "path": "leaf/patristic/PHP.leaf",
-          "r2Path": "patristic/PHP.leaf",
-          "notes": 525,
-          "xrefs": 0,
-          "chains": 0,
-          "rawBytes": 542456,
-          "sha256": "cdb04b91c28ccf754f69720e90550f1d8e529a348d7a8f0aadf08131e4493894"
+          "rawBytes": 1944229,
+          "sha256": "c858915b02899f1126d7448560a64f1b638f77f69b7157cc84d0af2dbe20dc02"
         },
         "GAL": {
           "path": "leaf/patristic/GAL.leaf",
@@ -7172,14 +7118,68 @@
           "rawBytes": 892335,
           "sha256": "ea38311e6f693b7b3f59da7e777f43a18f08f56694a5aaa725403f981d36268c"
         },
-        "ROM": {
-          "path": "leaf/patristic/ROM.leaf",
-          "r2Path": "patristic/ROM.leaf",
-          "notes": 2028,
+        "PHP": {
+          "path": "leaf/patristic/PHP.leaf",
+          "r2Path": "patristic/PHP.leaf",
+          "notes": 525,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1944229,
-          "sha256": "c858915b02899f1126d7448560a64f1b638f77f69b7157cc84d0af2dbe20dc02"
+          "rawBytes": 542456,
+          "sha256": "cdb04b91c28ccf754f69720e90550f1d8e529a348d7a8f0aadf08131e4493894"
+        },
+        "COL": {
+          "path": "leaf/patristic/COL.leaf",
+          "r2Path": "patristic/COL.leaf",
+          "notes": 446,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 467085,
+          "sha256": "8d08c6ef82d79a0ac327eca3b32f72d03558380145fd8fb8d4fc0694309bdfb4"
+        },
+        "TIT": {
+          "path": "leaf/patristic/TIT.leaf",
+          "r2Path": "patristic/TIT.leaf",
+          "notes": 222,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 208220,
+          "sha256": "f0abc2e94860b60812d5c8f64fd69183ace8e94a9fa3288efe0fee1dd72ebe3b"
+        },
+        "PHM": {
+          "path": "leaf/patristic/PHM.leaf",
+          "r2Path": "patristic/PHM.leaf",
+          "notes": 130,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 110265,
+          "sha256": "a2fbb99e27a89e6337b2456ecdc1cf1b61a538265ce536fc4e9adf8a632a9ef0"
+        },
+        "2JN": {
+          "path": "leaf/patristic/2JN.leaf",
+          "r2Path": "patristic/2JN.leaf",
+          "notes": 25,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 29631,
+          "sha256": "9de86797683a4dd4ae2dc6e171fe5dccfd4479e9097380e7ad4cb6d782aca4fb"
+        },
+        "3JN": {
+          "path": "leaf/patristic/3JN.leaf",
+          "r2Path": "patristic/3JN.leaf",
+          "notes": 19,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 21244,
+          "sha256": "621eefef3515e553ed98288a4c3cff0ba501e80c371bfe5bd4b4d328c2d4cd79"
+        },
+        "JUD": {
+          "path": "leaf/patristic/JUD.leaf",
+          "r2Path": "patristic/JUD.leaf",
+          "notes": 62,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 30931,
+          "sha256": "60f2cc096ccc1f4de5b121290debab16e8741758fc40840171553d107c2ab902"
         }
       }
     }

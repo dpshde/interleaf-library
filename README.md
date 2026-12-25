@@ -100,6 +100,7 @@ leaf query leaf/ante-nicene-citations/ 'notes where ref in JHN.1 and by = source
 
 ## Downloads & Mirrors
 
+- **Canonical source:** This repository (`packs.json` + `leaf/`) is the upstream source of truth for Interleaf's Open `.leaf` Library. Pre-compressed edge mirrors (`https://interleaf.bible/library/catalog.json`, Brotli-11 + precomputed Graph Atlases) and Hugging Face Parquet tables are built from here.
 - **Shallow clone (all 749 `.leaf` files):** `git clone --depth 1 https://github.com/dpshde/interleaf-library.git`
 - **GitHub Releases ([`v2026.12.2`](https://github.com/dpshde/interleaf-library/releases/tag/v2026.12.2)):**
   - `interleaf-library-v2026.12.2-all.tar.gz` — all 24 packs (per-book shards + single files)
@@ -107,9 +108,17 @@ leaf query leaf/ante-nicene-citations/ 'notes where ref in JHN.1 and by = source
   - `interleaf-library-v2026.12.2-full-works.tar.gz` — 24 assembled single-file works (one `.leaf` per pack)
   - `SHA256SUMS.txt` — checksums for all release tarballs
 - **Hugging Face Datasets (Parquet + raw `.leaf`):** [`dpshade22/open-bible-commentaries`](https://huggingface.co/datasets/dpshade22/open-bible-commentaries) (`load_dataset("dpshade22/open-bible-commentaries", "notes")`)
-- **Live edge mirror (Brotli-11 / Gzip-9):** `https://interleaf.bible/library/catalog.json`
+- **Live edge cache (Brotli-11 / Gzip-9):** `https://interleaf.bible/library/catalog.json`
 - **Interactive web reader:** [interleaf.bible](https://interleaf.bible)
 - **Citation:** See [`CITATION.cff`](./CITATION.cff)
+
+---
+
+## Request or Contribute
+
+- **Upvote or request a work:** Browse [open work requests sorted by `+1` reactions](https://github.com/dpshde/interleaf-library/issues?q=is%3Aissue+is%3Aopen+label%3Arequest+sort%3Areactions-%2B1-desc) or [request an open-licensed work](https://github.com/dpshde/interleaf-library/issues/new?template=request-work.yml).
+- **Submit a `.leaf` edition:** Drop your validated file under `leaf/`, add one entry to [`packs.json`](./packs.json), and open a Pull Request (see [`CONTRIBUTING.md`](./CONTRIBUTING.md)) — or [submit via issue](https://github.com/dpshde/interleaf-library/issues/new?template=submit-leaf.yml).
+- **Share personal notes immediately:** Any public GitHub `.leaf` URL works right now in Interleaf via `https://interleaf.bible/?follow=<url>`.
 
 ---
 
