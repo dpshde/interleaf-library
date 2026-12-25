@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Share your own .leaf right now (Live Spaces)
-    url: https://interleaf.bible/docs/workflows/live-spaces
-    about: Any public GitHub .leaf URL works immediately in Interleaf via interleaf.bible/?follow=<url> without waiting for inclusion here.
+  - name: Open Interleaf Web Reader
+    url: https://interleaf.bible
+    about: Open, study, or import any .leaf file directly in the browser.
   - name: .leaf Format Specification
     url: https://github.com/dpshde/interleaf/blob/main/SPEC.md
     about: Syntax rules, canonical USFM book codes, and provenance headers for .leaf files.

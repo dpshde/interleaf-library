@@ -7,8 +7,6 @@ body:
     attributes:
       value: |
         Prefer a direct Pull Request? See [`CONTRIBUTING.md`](https://github.com/dpshde/interleaf-library/blob/main/CONTRIBUTING.md) — drop your `.leaf` file(s) under `leaf/`, add one entry to `packs.json`, and CI will validate everything automatically.
-
-        Want to share personal notes immediately without merging here? Paste any public GitHub `.leaf` URL into `https://interleaf.bible/?follow=<url>`.
   - type: input
     id: title
     attributes:

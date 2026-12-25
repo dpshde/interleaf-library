@@ -118,7 +118,6 @@ leaf query leaf/ante-nicene-citations/ 'notes where ref in JHN.1 and by = source
 
 - **Upvote or request a work:** Browse [open work requests sorted by `+1` reactions](https://github.com/dpshde/interleaf-library/issues?q=is%3Aissue+is%3Aopen+label%3Arequest+sort%3Areactions-%2B1-desc) or [request an open-licensed work](https://github.com/dpshde/interleaf-library/issues/new?template=request-work.yml).
 - **Submit a `.leaf` edition:** Drop your validated file under `leaf/`, add one entry to [`packs.json`](./packs.json), and open a Pull Request (see [`CONTRIBUTING.md`](./CONTRIBUTING.md)) — or [submit via issue](https://github.com/dpshde/interleaf-library/issues/new?template=submit-leaf.yml).
-- **Share personal notes immediately:** Any public GitHub `.leaf` URL works right now in Interleaf via `https://interleaf.bible/?follow=<url>`.
 
 ---
 
