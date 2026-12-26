@@ -56,7 +56,7 @@ jobs:
           tar -xzf "/tmp/${ASSET}" -C /tmp/blood-tc
           rm -f "/tmp/${ASSET}"
           BLOOD_BIN="$(find /tmp/blood-tc -maxdepth 3 -name blood -type f | head -n 1)"
-          (cd tools/leaf-turbo && "$BLOOD_BIN" build leaf_turbo.main --release --opt 2 -o leaf-turbo)
+          (cd tools/leaf-turbo && "$BLOOD_BIN" pkg fetch && "$BLOOD_BIN" build leaf_turbo.main --release --opt 2 -o leaf-turbo)
           rm -rf /tmp/blood-tc
           ls -lh tools/leaf-turbo/leaf-turbo
 
