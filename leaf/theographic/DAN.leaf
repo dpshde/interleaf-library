@@ -1,0 +1,36 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Daniel
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Daniel"
+v11n eng
+by source:theographic
+
+@DAN.1.1-21
+  note: #chronology #events
+    Prophecies of Daniel (c. 605 BC)
+    People: Daniel
+    Passages: [[DAN.1.1-21]], [[DAN.2.1-49]], [[DAN.3.1-30]], [[DAN.4.1-37]], [[DAN.5.1-31]], [[DAN.6.1-28]], [[DAN.7.1-28]], [[DAN.8.1-27]]
+
+@DAN.1.3-7
+  note: #chronology #events
+    First deportation to Babylon (c. 605 BC)
+    People: Daniel, Shadrach, Meshach, Azariah, Ashpenaz, Nebuchadnezzar
+    Places: Jerusalem, Babylon
+
+@DAN.2.1-49
+  note: #chronology #events
+    Daniel interprets Nebuchadnezzar's dream (c. 603 BC)
+    People: Daniel, Nebuchadnezzar, Arioch, Shadrach, Meshach, Azariah
+    Places: Babylon
+
+@DAN.5.1-31
+  note: #chronology #events
+    Fall of Babylon (c. 538 BC)
+    People: Belshazzar, Daniel, Darius
+    Places: Babylon
+
+@DAN.6.1-28
+  note: #chronology #events
+    Daniel in the lions' den (c. 537 BC)
+    People: Daniel, Darius
+    Places: Babylon

@@ -1,0 +1,763 @@
+# Source: OpenBible.info Bible Geocoding Data — Deuteronomy
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Deuteronomy"
+v11n eng
+by source:openbible-places
+
+@DEU.1.1
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Dizahab — Ad Duhaybah (settlement · 31.8066°N, 36.0508°E)
+    Hazeroth — Ain el Khadra (spring · 28.8969°N, 34.4217°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Laban — another name for Libnah 2 (human)
+    Paran (region · 30.3032°N, 34.7767°E)
+    Suph — another name for the Red Sea 2 (natural)
+    Tophel — Tafila (settlement · 30.8375°N, 35.6042°E)
+
+@DEU.1.2
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Mount Horeb — another name for Mount Sinai (natural)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.1.3
+  note: #geography #places
+    Egypt (human)
+
+@DEU.1.4
+  note: #geography #places
+    Ashtaroth — Tell Ashtara (settlement · 32.8042°N, 36.0158°E)
+    Bashan (natural)
+    Edrei — Daraa (settlement · 32.6253°N, 36.1061°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@DEU.1.5
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 1 (human)
+
+@DEU.1.6
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.1.7
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Negeb (natural)
+    Shephelah (region · 31.6917°N, 34.8750°E)
+
+@DEU.1.19
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.1.24
+  note: #geography #places
+    Valley of Eshcol — within 5 km of Hebron (natural)
+
+@DEU.1.27
+  note: #geography #places
+    Egypt (human)
+
+@DEU.1.30
+  note: #geography #places
+    Egypt (human)
+
+@DEU.1.40
+  note: #geography #places
+    Way of the Red Sea — road between the Dead Sea and the Gulf of Aqaba (road · 29.7272°N, 34.9983°E)
+
+@DEU.1.44
+  note: #geography #places
+    Hormah — Tel Masos (settlement · 31.2123°N, 34.9583°E)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.1.46
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+
+@DEU.2.1
+  note: #geography #places
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+    Way of the Red Sea — road between the Dead Sea and the Gulf of Aqaba (road · 29.7272°N, 34.9983°E)
+
+@DEU.2.4
+  note: #geography #places
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.2.5
+  note: #geography #places
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.2.8
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Elath — Aqaba (settlement · 29.5307°N, 35.0000°E)
+    Ezion-geber — Jezirat Faraun (island · 29.4628°N, 34.8601°E)
+    Moab — Moab 1 (human)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.2.9
+  note: #geography #places
+    Ar — Khirbet al Balua (settlement · 31.3599°N, 35.7828°E)
+    Moab — Moab 1 (human)
+
+@DEU.2.10
+  note: #geography #places
+    Ar — Khirbet al Balua (settlement · 31.3599°N, 35.7828°E)
+
+@DEU.2.12
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.2.13
+  note: #geography #places
+    Zered — Wadi al Hasa (wadi · 31.0270°N, 35.4853°E)
+
+@DEU.2.14
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Zered — Wadi al Hasa (wadi · 31.0270°N, 35.4853°E)
+
+@DEU.2.18
+  note: #geography #places
+    Ar — Khirbet al Balua (settlement · 31.3599°N, 35.7828°E)
+    Moab — Moab 1 (human)
+
+@DEU.2.19
+  note: #geography #places
+    Ammon (human)
+
+@DEU.2.22
+  note: #geography #places
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.2.23
+  note: #geography #places
+    Caphtor — another name for Crete (natural)
+    Gaza — Tell Harube (settlement · 31.5040°N, 34.4644°E)
+
+@DEU.2.24
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Valley of the Arnon — another name for the Arnon (natural)
+
+@DEU.2.26
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Kedemoth — Aleiyan (settlement · 31.5318°N, 35.8803°E)
+
+@DEU.2.29
+  note: #geography #places
+    Ar — Khirbet al Balua (settlement · 31.3599°N, 35.7828°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@DEU.2.30
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@DEU.2.32
+  note: #geography #places
+    Jahaz — Khirbet el Medeiyineh (settlement · 31.5883°N, 35.9079°E)
+
+@DEU.2.36
+  note: #geography #places
+    Aroer — Arair (settlement · 31.4708°N, 35.8194°E)
+    Gilead — Gilead 1 (natural)
+    Valley of the Arnon — another name for the Arnon (natural)
+
+@DEU.2.37
+  note: #geography #places
+    Ammon (human)
+    Jabbok — Zarqa River (river · 32.1153°N, 35.5431°E)
+
+@DEU.3.1
+  note: #geography #places
+    Bashan (natural)
+    Edrei — Daraa (settlement · 32.6253°N, 36.1061°E)
+
+@DEU.3.2
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@DEU.3.3
+  note: #geography #places
+    Bashan (natural)
+
+@DEU.3.4
+  note: #geography #places
+    Argob (region · 32.9695°N, 36.4554°E)
+    Bashan (natural)
+
+@DEU.3.6
+  note: #geography #places
+    Bashan (natural)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@DEU.3.8
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Mount Hermon (mountain · 33.4000°N, 35.8500°E)
+    Valley of the Arnon — another name for the Arnon (natural)
+
+@DEU.3.9
+  note: #geography #places
+    Mount Hermon (mountain · 33.4000°N, 35.8500°E)
+    Senir — another name for Mount Hermon (natural)
+
+@DEU.3.10
+  note: #geography #places
+    Bashan (natural)
+    Edrei — Daraa (settlement · 32.6253°N, 36.1061°E)
+    Gilead — Gilead 1 (natural)
+    Salecah — Salkhad (settlement · 32.4939°N, 36.7105°E)
+
+@DEU.3.11
+  note: #geography #places
+    Ammon (human)
+    Bashan (natural)
+    Rabbah — Amman (settlement · 31.9547°N, 35.9343°E)
+
+@DEU.3.12
+  note: #geography #places
+    Aroer — Arair (settlement · 31.4708°N, 35.8194°E)
+    Gilead — Gilead 1 (natural)
+    Valley of the Arnon — another name for the Arnon (natural)
+
+@DEU.3.13
+  note: #geography #places
+    Argob (region · 32.9695°N, 36.4554°E)
+    Bashan (natural)
+    Gilead — Gilead 1 (natural)
+
+@DEU.3.14
+  note: #geography #places
+    Argob (region · 32.9695°N, 36.4554°E)
+    Bashan (natural)
+    Havvoth-jair (human)
+
+@DEU.3.15
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@DEU.3.16
+  note: #geography #places
+    Ammon (human)
+    Gilead — Gilead 1 (natural)
+    Jabbok — Zarqa River (river · 32.1153°N, 35.5431°E)
+    Valley of the Arnon — another name for the Arnon (natural)
+
+@DEU.3.17
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Chinnereth — Tel Kinrot (settlement · 32.8694°N, 35.5383°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Pisgah — Rujm Siyaghah (mountain · 31.7678°N, 35.7256°E)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+
+@DEU.3.18
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.3.20
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.3.21
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.3.25
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@DEU.3.27
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Pisgah — Rujm Siyaghah (mountain · 31.7678°N, 35.7256°E)
+
+@DEU.3.28
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.3.29
+  note: #geography #places
+    Beth-peor — Khirbet Ayun Musa (settlement · 31.7770°N, 35.7385°E)
+
+@DEU.4.3
+  note: #geography #places
+    Baal-peor — another name for Peor (natural)
+    Peor — within 1 km of Beth-peor (natural)
+
+@DEU.4.10
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.4.14
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.4.15
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.4.20
+  note: #geography #places
+    Egypt (human)
+
+@DEU.4.21
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.4.22
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.4.26
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.4.34
+  note: #geography #places
+    Egypt (human)
+
+@DEU.4.37
+  note: #geography #places
+    Egypt (human)
+
+@DEU.4.41
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.4.43
+  note: #geography #places
+    Bashan (natural)
+    Bezer — Umm el Amad (settlement · 31.7860°N, 35.9017°E)
+    Gilead — Gilead 1 (natural)
+    Golan — Saham al Jawlan (settlement · 32.7811°N, 35.9347°E)
+    Ramoth — another name for Ramoth-gilead (human)
+
+@DEU.4.45
+  note: #geography #places
+    Egypt (human)
+
+@DEU.4.46
+  note: #geography #places
+    Beth-peor — Khirbet Ayun Musa (settlement · 31.7770°N, 35.7385°E)
+    Egypt (human)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.4.47
+  note: #geography #places
+    Bashan (natural)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.4.48
+  note: #geography #places
+    Aroer — Arair (settlement · 31.4708°N, 35.8194°E)
+    Mount Hermon (mountain · 33.4000°N, 35.8500°E)
+    Valley of the Arnon — another name for the Arnon (natural)
+
+@DEU.4.49
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Pisgah — Rujm Siyaghah (mountain · 31.7678°N, 35.7256°E)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+
+@DEU.5.2
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.5.6
+  note: #geography #places
+    Egypt (human)
+
+@DEU.5.15
+  note: #geography #places
+    Egypt (human)
+
+@DEU.6.1
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.6.12
+  note: #geography #places
+    Egypt (human)
+
+@DEU.6.16
+  note: #geography #places
+    Massah — another name for Meribah 2 (human)
+
+@DEU.6.21
+  note: #geography #places
+    Egypt (human)
+
+@DEU.6.22
+  note: #geography #places
+    Egypt (human)
+
+@DEU.6.23
+  note: #geography #places
+    Egypt (human)
+
+@DEU.7.8
+  note: #geography #places
+    Egypt (human)
+
+@DEU.7.15
+  note: #geography #places
+    Egypt (human)
+
+@DEU.7.18
+  note: #geography #places
+    Egypt (human)
+
+@DEU.7.19
+  note: #geography #places
+    Egypt (human)
+
+@DEU.8.14
+  note: #geography #places
+    Egypt (human)
+
+@DEU.9.1
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.9.7
+  note: #geography #places
+    Egypt (human)
+
+@DEU.9.8
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.9.12
+  note: #geography #places
+    Egypt (human)
+
+@DEU.9.22
+  note: #geography #places
+    Kibroth-hattaavah — Erweis el Ebeirig (spring · 28.7887°N, 34.2754°E)
+    Massah — another name for Meribah 2 (human)
+    Taberah — within 50 km of Kibroth-hattaavah (human)
+
+@DEU.9.23
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+
+@DEU.9.26
+  note: #geography #places
+    Egypt (human)
+
+@DEU.9.29
+  note: #geography #places
+    Egypt (human)
+
+@DEU.10.6
+  note: #geography #places
+    Beeroth Bene-jaakan — another name for Bene-jaakan (human)
+    Moseroth — within 50 km of Mount Hor 1 (human)
+
+@DEU.10.7
+  note: #geography #places
+    Hor-haggidgad — Wadi Khadakhid (wadi · 30.1142°N, 34.7115°E)
+    Jotbathah — Taba (settlement · 29.4925°N, 34.8969°E)
+
+@DEU.10.19
+  note: #geography #places
+    Egypt (human)
+
+@DEU.10.22
+  note: #geography #places
+    Egypt (human)
+
+@DEU.11.3
+  note: #geography #places
+    Egypt (human)
+
+@DEU.11.4
+  note: #geography #places
+    Egypt (human)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@DEU.11.8
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.11.10
+  note: #geography #places
+    Egypt (human)
+
+@DEU.11.11
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.11.24
+  note: #geography #places
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@DEU.11.29
+  note: #geography #places
+    Mount Ebal (mountain · 32.2340°N, 35.2733°E)
+    Mount Gerizim (mountain · 32.1994°N, 35.2728°E)
+
+@DEU.11.30
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Gilgal — another name for Gilgal 1 (human)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moreh — within 1 km of Shechem (natural)
+
+@DEU.11.31
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.12.10
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.13.5
+  note: #geography #places
+    Egypt (human)
+
+@DEU.13.10
+  note: #geography #places
+    Egypt (human)
+
+@DEU.15.15
+  note: #geography #places
+    Egypt (human)
+
+@DEU.16.1
+  note: #geography #places
+    Egypt (human)
+
+@DEU.16.3
+  note: #geography #places
+    Egypt (human)
+
+@DEU.16.6
+  note: #geography #places
+    Egypt (human)
+
+@DEU.16.12
+  note: #geography #places
+    Egypt (human)
+
+@DEU.17.16
+  note: #geography #places
+    Egypt (human)
+
+@DEU.18.16
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.20.1
+  note: #geography #places
+    Egypt (human)
+
+@DEU.23.4
+  note: #geography #places
+    Egypt (human)
+    Mesopotamia — Aram-naharaim (natural)
+    Pethor — another name for Pitru (human)
+
+@DEU.24.9
+  note: #geography #places
+    Egypt (human)
+
+@DEU.24.18
+  note: #geography #places
+    Egypt (human)
+
+@DEU.24.22
+  note: #geography #places
+    Egypt (human)
+
+@DEU.25.17
+  note: #geography #places
+    Amalek (human)
+    Egypt (human)
+
+@DEU.25.19
+  note: #geography #places
+    Amalek (human)
+
+@DEU.26.5
+  note: #geography #places
+    Egypt (human)
+
+@DEU.26.8
+  note: #geography #places
+    Egypt (human)
+
+@DEU.27.2
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.27.4
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Mount Ebal (mountain · 32.2340°N, 35.2733°E)
+
+@DEU.27.12
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Mount Gerizim (mountain · 32.1994°N, 35.2728°E)
+
+@DEU.27.13
+  note: #geography #places
+    Mount Ebal (mountain · 32.2340°N, 35.2733°E)
+
+@DEU.28.27
+  note: #geography #places
+    Egypt (human)
+
+@DEU.28.60
+  note: #geography #places
+    Egypt (human)
+
+@DEU.28.68
+  note: #geography #places
+    Egypt (human)
+
+@DEU.29.1
+  note: #geography #places
+    Moab — Moab 1 (human)
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@DEU.29.2
+  note: #geography #places
+    Egypt (human)
+
+@DEU.29.7
+  note: #geography #places
+    Bashan (natural)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@DEU.29.16
+  note: #geography #places
+    Egypt (human)
+
+@DEU.29.23
+  note: #geography #places
+    Admah — in the Valley of Siddim (human)
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+    Zeboiim — in the Valley of Siddim (human)
+
+@DEU.29.25
+  note: #geography #places
+    Egypt (human)
+
+@DEU.30.18
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.31.2
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.31.13
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.32.14
+  note: #geography #places
+    Bashan (natural)
+
+@DEU.32.32
+  note: #geography #places
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+
+@DEU.32.47
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@DEU.32.49
+  note: #geography #places
+    Abarim (mountain range · 31.7539°N, 35.7152°E)
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Moab — Moab 1 (human)
+    Mount Nebo — Jabal al Naba (mountain · 31.7667°N, 35.7500°E)
+
+@DEU.32.50
+  note: #geography #places
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@DEU.32.51
+  note: #geography #places
+    Meribah — another name for Kadesh-barnea (human)
+    Zin — Zin Desert (region · 30.9710°N, 35.3250°E)
+
+@DEU.33.2
+  note: #geography #places
+    Meribah — another name for Kadesh-barnea (human)
+    Mount Paran — another name for Mount Sinai (natural)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@DEU.33.8
+  note: #geography #places
+    Massah — another name for Meribah 2 (human)
+    Meribah — within 500 m of Rephidim (human)
+
+@DEU.33.16
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@DEU.33.22
+  note: #geography #places
+    Bashan (natural)
+
+@DEU.34.1
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Moab — Moab 2 (human)
+    Mount Nebo — Jabal al Naba (mountain · 31.7667°N, 35.7500°E)
+    Pisgah — Rujm Siyaghah (mountain · 31.7678°N, 35.7256°E)
+
+@DEU.34.2
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+
+@DEU.34.3
+  note: #geography #places
+    City of Palms — another name for Jericho 1 (human)
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Negeb (natural)
+    Valley of Jericho (natural)
+    Zoar — Al Safi (settlement · 31.0369°N, 35.4877°E)
+
+@DEU.34.5
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@DEU.34.6
+  note: #geography #places
+    Beth-peor — Khirbet Ayun Musa (settlement · 31.7770°N, 35.7385°E)
+    Moab — Moab 1 (human)
+
+@DEU.34.8
+  note: #geography #places
+    Moab — Moab 2 (human)
+
+@DEU.34.11
+  note: #geography #places
+    Egypt (human)

@@ -1,0 +1,1456 @@
+# Source: Gustave Dore — La Sainte Bible Engravings (1866, 244 plates via andcross-studio/open-library)
+# Upstream: https://github.com/andcross-studio/open-library
+# License: Public Domain / CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Gustave Dore Bible Engravings (1866)"
+v11n eng
+by source:gustave-dore
+
+@GEN.1.1
+  note: #art #dore-1866
+    Plate 1: God Creates Light
+    1866 French title: Dieu crée la lumière
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:001.The_Creation_of_Light.jpg
+
+@GEN.1.26
+  note: #art #dore-1866
+    Plate 2: The Creation of Eve
+    1866 French title: Formation d'Ève
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:002.The_Creation_of_Eve.jpg
+
+@GEN.3.1
+  note: #art #dore-1866
+    Plate 3: Adam and Eve Driven out of Eden
+    1866 French title: Adam et Ève chassés
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:003.Adam_and_Eve_Are_Driven_out_of_Eden.jpg
+
+@GEN.4.1
+  note: #art #dore-1866
+    Plate 4: Cain and Abel Offer Their Sacrifices
+    1866 French title: Caïn et Abel offrant leur sacrifice
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:004.Cain_and_Abel_Offer_Their_Sacrifices.jpg
+
+@GEN.4.8
+  note: #art #dore-1866
+    Plate 5: The Murder of Abel
+    1866 French title: Meurtre d'Abel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:005.Cain_Slays_Abel.jpg
+
+@GEN.7.1
+  note: #art #dore-1866
+    Plate 6: The Deluge
+    1866 French title: Déluge
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:006.The_World_Is_Destroyed_by_Water.jpg
+
+@GEN.7.10
+  note: #art #dore-1866
+    Plate 7: A Scene of the Deluge
+    1866 French title: Scène du Déluge
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:007.The_Great_Flood.jpg
+
+@GEN.8.1
+  note: #art #dore-1866
+    Plate 8: Noah Sends a Dove from the Ark
+    1866 French title: Noé envoie une colombe sur la terre
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:008.A_Dove_Is_Sent_Forth_from_the_Ark.jpg
+
+@GEN.9.18
+  note: #art #dore-1866
+    Plate 9: Noah Curses Ham
+    1866 French title: Cham maudit par Noé
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:009.Noah_Curses_Ham_and_Canaan.jpg
+
+@GEN.11.1
+  note: #art #dore-1866
+    Plate 10: The Tower of Babel
+    1866 French title: La tour de Babel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:010.The_Tower_of_Babel.jpg
+
+@GEN.12.1
+  note: #art #dore-1866
+    Plate 11: The Call of Abraham
+    1866 French title: Vocation d'Abraham
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k1044316d/page/n64
+  note: #art #dore-1866
+    Plate 12: Abraham Goes into the Land of Canaan
+    1866 French title: Abraham se rend dans la terre de Chanaan
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:011.Abraham_Goes_to_the_Land_of_Canaan.jpg
+
+@GEN.18.1
+  note: #art #dore-1866
+    Plate 13: Abraham Is Visited by Three Angels
+    1866 French title: Abraham reçoit la visite de trois Anges
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:012.Abraham_and_the_Three_Angels.jpg
+
+@GEN.19.1
+  note: #art #dore-1866
+    Plate 14: The Flight of Lot
+    1866 French title: Fuite de Lot
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:013.Lot_Flees_as_Sodom_and_Gomorrah_Burn.jpg
+
+@GEN.21.1
+  note: #art #dore-1866
+    Plate 15: Abraham Sends Hagar Away
+    1866 French title: Abraham renvoie Agar
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:014.Abraham_Sends_Hagar_and_Ishmael_Away.jpg
+
+@GEN.21.14
+  note: #art #dore-1866
+    Plate 16: Hagar and Ishmael in the Wilderness
+    1866 French title: Agar et Ismael dans le désert
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:015.Hagar_and_Ishmael_in_the_Wilderness.jpg
+
+@GEN.22.2
+  note: #art #dore-1866
+    Plate 17: Abraham and Isaac Carry the Wood for the Sacrifice
+    1866 French title: Abraham et Isaac portant le bois du sacrifice
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:016.The_Testing_of_Abraham%27s_Faith.jpg
+
+@GEN.23.1
+  note: #art #dore-1866
+    Plate 18: Abraham Buries Sarah
+    1866 French title: Abraham ensevelit Sara
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:017.The_Burial_of_Sarah.jpg
+
+@GEN.24.10
+  note: #art #dore-1866
+    Plate 19: Eliezer and Rebekah
+    1866 French title: Éliézer et Rébecca
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:018.Eliezer_and_Rebekah_at_the_Well.jpg
+
+@GEN.24.53
+  note: #art #dore-1866
+    Plate 20: Isaac Meets Rebekah
+    1866 French title: Isaac reçoit Rébecca
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:019.The_Meeting_of_Isaac_and_Rebekah.jpg
+
+@GEN.27.1
+  note: #art #dore-1866
+    Plate 21: Isaac Blesses Jacob
+    1866 French title: Isaac bénit Jacob
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:020.Isaac_Blesses_Jacob.jpg
+
+@GEN.28.10
+  note: #art #dore-1866
+    Plate 22: Jacob's Dream
+    1866 French title: Songe de Jacob
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:021.Jacob%27s_Dream.jpg
+
+@GEN.29.1
+  note: #art #dore-1866
+    Plate 23: Jacob with Laban
+    1866 French title: Jacob chez Laban
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:022.Jacob_Tends_Laban%27s_Flocks_and_Meets_Rachel.jpg
+
+@GEN.32.9
+  note: #art #dore-1866
+    Plate 24: Jacob's Prayer
+    1866 French title: Prière de Jacob
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:023.Jacob_Prays_for_Protection.jpg
+
+@GEN.32.23
+  note: #art #dore-1866
+    Plate 25: Jacob Wrestles with the Angel
+    1866 French title: Lutte de Jacob avec l'Ange
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:024.Jacob_Wrestles_with_the_Angel.jpg
+
+@GEN.33.1
+  note: #art #dore-1866
+    Plate 26: Jacob and Esau Reconciled
+    1866 French title: Réconciliation de Jacob et d'Ésau
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:025.Jacob_and_Esau_Meet.jpg
+
+@GEN.37.13
+  note: #art #dore-1866
+    Plate 27: Joseph Is Sold by His Brothers
+    1866 French title: Joseph vendu par ses frères
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:026.Joseph_Is_Sold_by_His_Brothers.jpg
+
+@GEN.41.14
+  note: #art #dore-1866
+    Plate 28: Joseph Interprets Pharaoh's Dreams
+    1866 French title: Joseph explique les songes de Pharaon
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:027.Joseph_Interprets_Pharaoh%27s_Dream.jpg
+
+@GEN.45.1
+  note: #art #dore-1866
+    Plate 29: Joseph Makes Himself Known to His Brothers
+    1866 French title: Joseph reconnu par ses frères
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:028.Joseph_Reveals_Himself_to_His_Brothers.jpg
+
+@GEN.46.1
+  note: #art #dore-1866
+    Plate 30: Jacob Goes down into Egypt
+    1866 French title: Jacob se rend en Égypte
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:029.Jacob_Goes_to_Egypt.jpg
+
+@EXO.1.8
+  note: #art #dore-1866
+    Plate 31: Moses Laid on the Nile
+    1866 French title: Moïse exposé sur le Nil
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:030.The_Child_Moses_on_the_Nile.jpg
+
+@EXO.2.5
+  note: #art #dore-1866
+    Plate 32: Moses Drawn from the Water
+    1866 French title: Moïse sauvé des eaux
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:031.The_Finding_of_Moses.jpg
+
+@EXO.3.1
+  note: #art #dore-1866
+    Plate 33: The Burning Bush
+    1866 French title: Le buisson ardent
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k1044316d/page/n188
+
+@EXO.6.26
+  note: #art #dore-1866
+    Plate 34: Moses before Pharaoh
+    1866 French title: Moïse devant Pharaon
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:032.Moses_and_Aaron_Appear_before_Pharaoh.jpg
+
+@EXO.9.6
+  note: #art #dore-1866
+    Plate 35: The Plague on the Livestock
+    1866 French title: Plaie de la peste
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:033.The_Fifth_Plague._Livestock_Disease.jpg
+
+@EXO.10.21
+  note: #art #dore-1866
+    Plate 36: The Plague of Darkness
+    1866 French title: Plaie des ténèbres
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:034.The_Ninth_Plague._Darkness.jpg
+
+@EXO.12.21
+  note: #art #dore-1866
+    Plate 37: The Death of the Firstborn of Egypt
+    1866 French title: Mort des premiers-nés en Égypte
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg
+
+@EXO.12.30
+  note: #art #dore-1866
+    Plate 38: Pharaoh Urges Moses to Leave Egypt
+    1866 French title: Pharaon conjure Moïse de quitter l'Égypte
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:036.The_Egyptians_Ask_Moses_to_Depart.jpg
+
+@EXO.14.5
+  note: #art #dore-1866
+    Plate 39: Pharaoh's Army Engulfed in the Red Sea
+    1866 French title: L'armée de Pharaon engloutie dans la mer Rouge
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:037.The_Egyptians_Drown_in_the_Sea.jpg
+
+@EXO.19.9
+  note: #art #dore-1866
+    Plate 40: The Law Given on Mount Sinai
+    1866 French title: Promulgation de la loi sur le mont Sinaï
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:038.The_Giving_of_the_Law_on_Mount_Sinai.jpg
+
+@EXO.19.25
+  note: #art #dore-1866
+    Plate 41: Moses Comes down from Sinai
+    1866 French title: Moïse descend du Sinaï
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:039.Moses_Comes_Down_from_Mount_Sinai.jpg
+
+@EXO.32.19
+  note: #art #dore-1866
+    Plate 42: Moses Breaks the Tablets of the Law
+    1866 French title: Moïse brise les tables de la loi
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:041A.Moses_Breaks_the_Tables_of_the_Law.jpg
+
+@NUM.13.25
+  note: #art #dore-1866
+    Plate 43: The Return of the Spies from the Promised Land
+    1866 French title: Retour des envoyés de la Terre promise
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:041B.The_Spies_Return_from_the_Promised_Land.jpg
+
+@NUM.16.16
+  note: #art #dore-1866
+    Plate 44: The Punishment of Korah, Dathan and Abiram
+    1866 French title: Chatiment de Coré, Dathan et Abiron
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:040.The_Death_of_Korah,_Dathan,_and_Abiram.jpg
+
+@NUM.20.1
+  note: #art #dore-1866
+    Plate 45: Moses Strikes Water from the Rock
+    1866 French title: Moïse fait jaillir l'eau du rocher
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:041.Moses_Strikes_the_Rock_at_Horeb.jpg
+
+@NUM.21.4
+  note: #art #dore-1866
+    Plate 46: The Bronze Serpent
+    1866 French title: Le serpent d'airain
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:042.The_Bronze_Serpent.jpg
+
+@NUM.22.21
+  note: #art #dore-1866
+    Plate 47: Balaam Stopped by an Angel
+    1866 French title: Balaam arrêté par un ange
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:043.An_Angel_Appears_to_Balaam.jpg
+
+@JOS.3.1
+  note: #art #dore-1866
+    Plate 48: The Israelites Cross the Jordan
+    1866 French title: Passage du Jourdain par les Hébreux
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:044._The_Israelites_Cross_the_Jordan_River.jpg
+
+@JOS.5.9
+  note: #art #dore-1866
+    Plate 49: An Angel Appears to Joshua
+    1866 French title: Un ange apparaît a Josué
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:045._An_Angel_Appears_to_the_Israelites.jpg
+
+@JOS.6.6
+  note: #art #dore-1866
+    Plate 50: The Walls of Jericho Fall
+    1866 French title: Les murs de Jéricho renversés
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:046.The_Walls_of_Jericho_Fall_Down.jpg
+
+@JOS.6.25
+  note: #art #dore-1866
+    Plate 51: Joshua Spares Rahab
+    1866 French title: Josué épargne Rahab
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:047.Joshua_Spares_Rahab.jpg
+
+@JOS.7.1
+  note: #art #dore-1866
+    Plate 52: Achan Is Stoned
+    1866 French title: Achan lapidé
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:048.Achan_Is_Stoned_to_Death.jpg
+
+@JOS.8.1
+  note: #art #dore-1866
+    Plate 53: Joshua Burns the City of Ai
+    1866 French title: Josué livre aux flammes la ville d'Haï
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:049.Joshua_Burns_the_Town_of_Ai.jpg
+
+@JOS.10.1
+  note: #art #dore-1866
+    Plate 54: The Amorite Army Destroyed by Hailstones
+    1866 French title: L'armée des Amorrhéens détruite par une grêle de pierres
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:050.The_Army_of_the_Amorites_Is_Destroyed.jpg
+
+@JOS.10.12
+  note: #art #dore-1866
+    Plate 55: Joshua Commands the Sun to Stand Still
+    1866 French title: Josué arrête le soleil
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:051.Joshua_Commands_the_Sun_to_Stand_Still.jpg
+
+@JDG.4.6
+  note: #art #dore-1866
+    Plate 56: Jael and Sisera
+    1866 French title: Jahel et Sisara
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:052.Jael_Kills_Sisera.jpg
+
+@JDG.5.1
+  note: #art #dore-1866
+    Plate 57: Deborah Sings Her Song
+    1866 French title: Débora chantant son cantique
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:053.Deborah_Praises_Jael.jpg
+
+@JDG.7.1
+  note: #art #dore-1866
+    Plate 58: Gideon Chooses His Soldiers
+    1866 French title: Gédéon choisit ses soldats
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:054.Gideon_Chooses_300_Soldiers.jpg
+
+@JDG.7.9
+  note: #art #dore-1866
+    Plate 59: Gideon Throws the Midianite Army into Panic
+    1866 French title: Gédéon jette l'épouvante dans l'armée de Madian
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:055.The_Midianites_Are_Routed.jpg
+
+@JDG.9.1
+  note: #art #dore-1866
+    Plate 60: The Death of Jerubbaal's Sons
+    1866 French title: Mort des fils de Jérobaal
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:056.The_Death_of_Gideon%27s_Sons.jpg
+
+@JDG.9.50
+  note: #art #dore-1866
+    Plate 61: The Death of Abimelech
+    1866 French title: Mort d'Abimélech
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:057.The_Death_of_Abimelech.jpg
+
+@JDG.11.34
+  note: #art #dore-1866
+    Plate 62: Jephthah's Daughter Comes to Meet Her Father
+    1866 French title: La fille de Jephté courant au-devant de son père
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:058.Jephthah%27s_Daughter_Comes_to_Meet_Her_Father.jpg
+
+@JDG.11.37
+  note: #art #dore-1866
+    Plate 63: Jephthah's Daughter with Her Companions
+    1866 French title: La fille de Jephté et ses compagnes
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:059.Israelite_Women_Mourn_with_Jephthah%27s_Daughter.jpg
+
+@JDG.14.1
+  note: #art #dore-1866
+    Plate 64: Samson Kills a Lion
+    1866 French title: Samson terrasse un lion
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:060.Samson_Slays_a_Lion.jpg
+
+@JDG.15.1
+  note: #art #dore-1866
+    Plate 65: Samson Slays the Philistines with a Donkey's Jawbone
+    1866 French title: Samson tue les Philistins avec une machoire d'ane
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:061.Samson_Destroys_the_Philistines_with_an_Ass%27_Jawbone.jpg
+
+@JDG.16.1
+  note: #art #dore-1866
+    Plate 66: Samson Carries away the Gates of Gaza
+    1866 French title: Samson enlève les portes de Gaza
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:062.Samson_Carries_away_the_Gates_of_Gaza.jpg
+
+@JDG.16.4
+  note: #art #dore-1866
+    Plate 67: Samson and Delilah
+    1866 French title: Samson et Dalila
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:063.Samson_and_Delilah.jpg
+
+@JDG.16.25
+  note: #art #dore-1866
+    Plate 68: The Death of Samson
+    1866 French title: Mort de Samson
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:064.The_Death_of_Samson.jpg
+
+@JDG.19.16
+  note: #art #dore-1866
+    Plate 69: The Levite's Wife Abused
+    1866 French title: La femme du lévite outragée
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:065.A_Levite_Finds_a_Woman%27s_Corpse.jpg
+
+@JDG.19.28
+  note: #art #dore-1866
+    Plate 70: The Levite of Ephraim Carries away His Wife's Body
+    1866 French title: Le lévite d'Éphraïm emmène le corps de sa femme
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:066.The_Levite_Carries_the_Woman%27s_Body_Away.jpg
+
+@JDG.21.15
+  note: #art #dore-1866
+    Plate 71: The Benjamites Seize the Daughters of Shiloh
+    1866 French title: Les Benjamites enlèvent les filles de Silo
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:067.The_Benjaminites_Take_the_Virgins_of_Jabesh-gilead.jpg
+
+@RUT.1.3
+  note: #art #dore-1866
+    Plate 72: Naomi and Her Daughters-in-Law
+    1866 French title: Noémi et ses belles-filles
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:068.Naomi_and_Her_Daughters-in-Law.jpg
+
+@RUT.2.2
+  note: #art #dore-1866
+    Plate 73: Boaz and Ruth
+    1866 French title: Booz et Ruth
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:069.Ruth_and_Boaz.jpg
+
+@1SA.6.1
+  note: #art #dore-1866
+    Plate 74: The Return of the Ark
+    1866 French title: Retour de l'arche
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:070.The_Ark_Is_Returned_to_Beth-shemesh.jpg
+
+@1SA.10.1
+  note: #art #dore-1866
+    Plate 75: Samuel Anoints Saul
+    1866 French title: Samuel sacre Saul
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:070A.Samuel_Blesses_Saul.jpg
+
+@1SA.15.32
+  note: #art #dore-1866
+    Plate 76: Samuel Has Agag Put to Death
+    1866 French title: Samuel fait mettre a mort Agag
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:071.The_Death_of_Agag.jpg
+
+@1SA.17.49
+  note: #art #dore-1866
+    Plate 77: David and Goliath
+    1866 French title: David et Goliath
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:071A.David_Slays_Goliath.jpg
+
+@1SA.18.6
+  note: #art #dore-1866
+    Plate 78: Saul Tries to Pin David with His Spear
+    1866 French title: Saul veut percer David de sa lance
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:072.Saul_Attempts_to_Kill_David.jpg
+
+@1SA.19.11
+  note: #art #dore-1866
+    Plate 79: David Escapes through a Window
+    1866 French title: Évasion de David
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:073.David_Escapes_through_a_Window.jpg
+
+@1SA.20.41
+  note: #art #dore-1866
+    Plate 80: David and Jonathan
+    1866 French title: David et Jonathas
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:073A.David_and_Jonathan.jpg
+
+@1SA.24.2
+  note: #art #dore-1866
+    Plate 81: David Shows Saul That He Spared Him
+    1866 French title: David montre a Saul qu'il l'a épargné
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:074.David_Shows_Saul_How_He_Spared_His_Life.jpg
+
+@1SA.28.7
+  note: #art #dore-1866
+    Plate 82: Saul and the Medium of Endor
+    1866 French title: Saul devant la pythonisse
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:075.Saul_and_the_Witch_of_Endor.jpg
+
+@1SA.31.1
+  note: #art #dore-1866
+    Plate 83: The Death of Saul
+    1866 French title: Mort de Saul
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:076.The_Death_of_Saul.jpg
+
+@1SA.31.8
+  note: #art #dore-1866
+    Plate 84: The Men of Jabesh-gilead Recover the Bodies of Saul and His Sons
+    1866 French title: Les habitants de Jabès-Galaad recueillent les corps de Saul et de ses fils
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:077.Jabesh-Gileadites_Recover_the_Bodies_of_Saul_and_His_Sons.jpg
+
+@2SA.2.5
+  note: #art #dore-1866
+    Plate 85: The Combat of Ish-bosheth's and David's Champions
+    1866 French title: Combat des champions d'Isboseth et de David
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:078.Combat_between_Soldiers_of_Ish-bosheth_and_David.jpg
+
+@2SA.12.26
+  note: #art #dore-1866
+    Plate 86: David Punishes the Ammonites
+    1866 French title: David fait passer sur les Ammonites des chars armés de faux
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:079.David_Attacks_the_Ammonites.jpg
+
+@2SA.18.1
+  note: #art #dore-1866
+    Plate 87: The Death of Absalom
+    1866 French title: Mort d'Absalon
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:080.The_Death_of_Absalom.jpg
+
+@2SA.18.33
+  note: #art #dore-1866
+    Plate 88: David Mourns the Death of Absalom
+    1866 French title: David inconsolable de la mort d'Absalon
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:081.David_Mourns_the_Death_of_Absalom.jpg
+
+@2SA.21.8
+  note: #art #dore-1866
+    Plate 89: Rizpah Guards the Bodies of Her Sons
+    1866 French title: Respha protége les corps de ses enfants
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:082.Rizpah%E2%80%99s_Kindness_toward_the_Dead.jpg
+
+@2SA.21.15
+  note: #art #dore-1866
+    Plate 90: Abishai Saves David's Life
+    1866 French title: Abisaï sauve la vie a David
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:083.Abishai_Saves_David%27s_Life.jpg
+
+@2SA.24.15
+  note: #art #dore-1866
+    Plate 91: The Plague of Jerusalem
+    1866 French title: Peste de Jérusalem
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:102A.The_Plague_of_Jerusalem.jpg
+
+@1KI.3.16
+  note: #art #dore-1866
+    Plate 92: The Judgment of Solomon
+    1866 French title: Jugement de Salomon
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:084.The_Judgment_of_Solomon.jpg
+
+@1KI.5.2
+  note: #art #dore-1866
+    Plate 93: The Cedars of Lebanon for the Temple
+    1866 French title: Cèdres du Liban destinés a la construction du temple
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg
+
+@1KI.10.1
+  note: #art #dore-1866
+    Plate 94: Solomon Receives the Queen of Sheba
+    1866 French title: Salomon reçoit la reine de Saba
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:086.Solomon_Receives_the_Queen_of_Sheba.jpg
+
+@1KI.13.11
+  note: #art #dore-1866
+    Plate 95: The Prophet of Bethel
+    1866 French title: Le prophète de Béthel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:088.The_Disobedient_Prophet_Is_Slain_by_a_Lion.jpg
+
+@1KI.17.1
+  note: #art #dore-1866
+    Plate 96: Elijah Raises the Son of the Widow of Zarephath
+    1866 French title: Élie ressuscite le fils de la veuve de Sarepta
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:089.Elijah_Raises_the_Son_of_the_Widow_of_Zarephath.jpg
+
+@1KI.18.20
+  note: #art #dore-1866
+    Plate 97: Elijah Destroys the Prophets of Baal
+    1866 French title: Élie fait périr les prêtres de Baal
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:090.The_Prophets_of_Baal_Are_Slaughtered.jpg
+
+@1KI.19.1
+  note: #art #dore-1866
+    Plate 98: Elijah Fed by an Angel
+    1866 French title: Élie nourri par un ange
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:091.Elijah_Is_Nourished_by_an_Angel.jpg
+
+@1KI.20.26
+  note: #art #dore-1866
+    Plate 99: Ahab's Army Slays a Hundred Thousand Syrians
+    1866 French title: Achab tue cent mille Syriens
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:092.The_Israelites_Slaughter_the_Syrians.jpg
+
+@1KI.22.29
+  note: #art #dore-1866
+    Plate 100: The Death of Ahab
+    1866 French title: Mort d'Achab
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:093.The_Death_of_Ahab.jpg
+
+@2KI.1.3
+  note: #art #dore-1866
+    Plate 102: Elijah Calls down Fire on Ahaziah's Messengers
+    1866 French title: Élie de Thesbé fait tomber la foudre sur les envoyés d'Ochozias
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:094.Elijah_Destroys_the_Messengers_of_Ahaziah.jpg
+
+@2KI.2.1
+  note: #art #dore-1866
+    Plate 103: Elijah Taken up in a Chariot of Fire
+    1866 French title: Élie enlevé sur un char de feu
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:095.Elijah_Ascends_to_Heaven_in_a_Chariot_of_Fire.jpg
+
+@2KI.2.23
+  note: #art #dore-1866
+    Plate 104: Children Who Mocked Elisha Are Mauled by Bears
+    1866 French title: Des enfants, ayant insulté Élisée, sont dévorés par des ours
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:095.Some_Children_Are_Destroyed_by_Bears.jpg
+
+@2KI.6.18
+  note: #art #dore-1866
+    Plate 105: The Famine in Samaria
+    1866 French title: Famine de Samarie
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:096.A_Famine_in_Samaria.jpg
+
+@2KI.9.22
+  note: #art #dore-1866
+    Plate 106: Jehu Has Jezebel Thrown Down
+    1866 French title: Jéhu fait précipiter Jézabel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:097.The_Death_of_Jezebel.jpg
+
+@2KI.9.34
+  note: #art #dore-1866
+    Plate 107: Jehu's Men Find the Remains of Jezebel
+    1866 French title: Les compagnons de Jéhu retrouvent la tête et les extrémités de Jézabel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:098.Jehu%27s_Companions_Find_Jezebel%27s_Remains.jpg
+
+@2KI.11.1
+  note: #art #dore-1866
+    Plate 108: The Death of Athaliah
+    1866 French title: Mort d'Athalie
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:099.The_Death_of_Athaliah.jpg
+
+@2KI.17.20
+  note: #art #dore-1866
+    Plate 109: Foreigners Killed by Lions in Samaria
+    1866 French title: Étrangers dévorés par des lions dans la Samarie
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:100.Foreign_Nations_Are_Slain_by_Lions_in_Samaria.jpg
+
+@2KI.19.20
+  note: #art #dore-1866
+    Plate 110: An Angel Destroys Sennacherib's Army
+    1866 French title: Un ange détruit l'armée de Sennachérib
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:101.Sennacherib%27s_Army_Is_Destroyed.jpg
+
+@2KI.25.1
+  note: #art #dore-1866
+    Plate 111: Nebuchadnezzar Has Zedekiah's Sons Killed before Him
+    1866 French title: Nabuchodonosor fait tuer les fils de Sédécias devant leur père
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:102.Zedekiah%27s_Sons_Are_Slaughtered_before_His_Eyes.jpg
+
+@2CH.20.14
+  note: #art #dore-1866
+    Plate 101: Jehoshaphat Sees the Armies of Ammon and Moab Destroyed
+    1866 French title: Josaphat voit les armées d'Ammon et de Moab détruites
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:103.The_Ammonite_and_Moabite_Armies_Are_Destroyed.jpg
+
+@EZR.1.1
+  note: #art #dore-1866
+    Plate 112: Cyrus Restores the Vessels of the Temple
+    1866 French title: Cyrus rendant les vases du temple de Jérusalem
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg
+
+@EZR.3.1
+  note: #art #dore-1866
+    Plate 113: The Rebuilding of the Temple
+    1866 French title: Reconstruction du temple
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:105.The_Rebuilding_of_the_Temple_Is_Begun.jpg
+
+@EZR.7.1
+  note: #art #dore-1866
+    Plate 114: Artaxerxes Grants Freedom to the Israelites
+    1866 French title: Artaxercès accorde la liberté aux Israélites
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:106.Artaxerxes_Grants_Freedom_to_the_Jews.jpg
+
+@EZR.9.1
+  note: #art #dore-1866
+    Plate 115: Ezra in Prayer
+    1866 French title: Esdras en prière
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:107.Ezra_Kneels_in_Prayer.jpg
+
+@NEH.2.1
+  note: #art #dore-1866
+    Plate 116: Nehemiah and His Companions at the Gates of Jerusalem
+    1866 French title: Néhémias et ses compagnons devant les portes de Jérusalem
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg
+
+@NEH.8.1
+  note: #art #dore-1866
+    Plate 117: Ezra Reads the Law to the People
+    1866 French title: Esdras montre le texte de la loi
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:109.Ezra_Reads_the_Law_to_the_People.jpg
+
+@EST.1.10
+  note: #art #dore-1866
+    Plate 122: Queen Vashti Refuses to Obey Ahasuerus
+    1866 French title: La reine Vasthi refusant d'obéir aux ordres d'Assuérus
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:114.Queen_Vashti_Refuses_to_Obey_Ahasuerus%27_Command.jpg
+
+@EST.5.1
+  note: #art #dore-1866
+    Plate 124: Esther Faints before the King
+    1866 French title: Évanouissement d'Esther
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:115.Esther_Before_the_King.jpg
+
+@EST.6.10
+  note: #art #dore-1866
+    Plate 123: The Triumph of Mordecai
+    1866 French title: Triomphe de Mardochée
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:116.The_Triumph_of_Mordecai.jpg
+
+@EST.7.1
+  note: #art #dore-1866
+    Plate 125: Esther Accuses Haman
+    1866 French title: Esther confond Aman
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:117.Esther_Accuses_Haman.jpg
+
+@JOB.1.1
+  note: #art #dore-1866
+    Plate 126: Job Hears of His Ruin
+    1866 French title: Job apprenant sa ruine
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:118.Job_Hears_of_His_Misfortunes.jpg
+
+@JOB.2.1
+  note: #art #dore-1866
+    Plate 127: Job on the Ash Heap
+    1866 French title: Job sur son fumier
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:119.Job_Speaks_with_His_Friends.jpg
+
+@ISA.1.1
+  note: #art #dore-1866
+    Plate 130: The Prophet Isaiah
+    1866 French title: Isaïe
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:120.The_Prophet_Isaiah.jpg
+
+@ISA.13.1
+  note: #art #dore-1866
+    Plate 131: Isaiah's Vision of the Destruction of Babylon
+    1866 French title: Isaïe voit en songe Babylone détruite
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg
+
+@ISA.27.1
+  note: #art #dore-1866
+    Plate 132: God Destroys Leviathan
+    1866 French title: Dieu fait périr Léviathan (Vision d'Isaïe)
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:122.The_Destruction_of_Leviathan.jpg
+
+@JER.1.1
+  note: #art #dore-1866
+    Plate 133: The Prophet Jeremiah
+    1866 French title: Jérémie
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:123.The_Prophet_Jeremiah.jpg
+
+@JER.36.4
+  note: #art #dore-1866
+    Plate 134: Jeremiah Dictates His Prophecies to Baruch
+    1866 French title: Jérémie dicte ses prophéties a Baruch
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:123.Baruch_Writes_Jeremiah%27s_Prophecies.jpg
+
+@JER.39.8
+  note: #art #dore-1866
+    Plate 135: Jerusalem Mourns Her Ruin
+    1866 French title: Deuil de Jérusalem après sa ruine
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:124.People_Mourn_over_the_Destruction_of_Jerusalem.jpg
+
+@EZK.1.1
+  note: #art #dore-1866
+    Plate 137: The Prophet Ezekiel
+    1866 French title: Ézéchiel prophétisant
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:126.The_Prophet_Ezekiel.jpg
+
+@EZK.37.1
+  note: #art #dore-1866
+    Plate 138: Ezekiel's Vision of the Valley of Dry Bones
+    1866 French title: Vision d'Ézéchiel
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n70
+
+@DAN.1.1
+  note: #art #dore-1866
+    Plate 139: The Prophet Daniel
+    1866 French title: Daniel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:128.Daniel_among_the_Exiles.jpg
+
+@DAN.3.23
+  note: #art #dore-1866
+    Plate 140: The Three Young Men in the Fiery Furnace
+    1866 French title: Les trois jeunes Hommes dans la fournaise
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:129.Shadrach,_Meshach_and_Abednego_in_the_Furnace.jpg
+
+@DAN.5.1
+  note: #art #dore-1866
+    Plate 141: Belshazzar's Feast
+    1866 French title: Festin de Balthassar
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:130.Daniel_Interprets_the_Writing_on_the_Wall.jpg
+
+@DAN.6.16
+  note: #art #dore-1866
+    Plate 142: Daniel in the Lions' Den
+    1866 French title: Daniel dans la fosse aux lions
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:131.Daniel_in_the_Lions%27_Den.jpg
+
+@DAN.7.1
+  note: #art #dore-1866
+    Plate 143: Daniel's Vision of the Four Beasts
+    1866 French title: Vision du prophète Daniel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:132.Daniel%27s_Vision_of_the_Four_Beasts.jpg
+
+@AMO.1.1
+  note: #art #dore-1866
+    Plate 147: The Prophet Amos
+    1866 French title: Le prophète Amos
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:136.The_Prophet_Amos.jpg
+
+@JON.2.10
+  note: #art #dore-1866
+    Plate 148: Jonah Cast up by the Great Fish
+    1866 French title: Jonas rejeté par la baleine
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg
+
+@JON.3.1
+  note: #art #dore-1866
+    Plate 149: Jonah Calls Nineveh to Repent
+    1866 French title: Jonas exhorte les Ninivites a la pénitence
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:138.Jonah_Preaches_to_the_Ninevites.jpg
+
+@MIC.1.1
+  note: #art #dore-1866
+    Plate 150: Micah Calls Israel to Repent
+    1866 French title: Michée exhorte Israel a la pénitence
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:139.Micah_Exhorts_the_Israelites_to_Repent.jpg
+
+@ZEC.6.1
+  note: #art #dore-1866
+    Plate 151: Zechariah's Vision of the Four Chariots
+    1866 French title: Vision de Zacharie
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:140.Zechariah%27s_Vision_of_Four_Chariots.jpg
+
+@MAT.2.1
+  note: #art #dore-1866
+    Plate 166: The Magi Guided by the Star
+    1866 French title: Les Mages guidés par une étoile mystérieuse
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n238
+
+@MAT.2.14
+  note: #art #dore-1866
+    Plate 167: The Flight into Egypt
+    1866 French title: Fuite en Égypte
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n244
+
+@MAT.2.16
+  note: #art #dore-1866
+    Plate 168: The Massacre of the Innocents
+    1866 French title: Massacre des Innocents
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n250
+
+@MAT.3.1
+  note: #art #dore-1866
+    Plate 170: John the Baptist Preaching
+    1866 French title: Prédications de saint Jean-Baptiste
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n262
+
+@MAT.3.16
+  note: #art #dore-1866
+    Plate 171: The Baptism of Jesus
+    1866 French title: Baptême de Jésus
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n268
+
+@MAT.4.8
+  note: #art #dore-1866
+    Plate 172: The Temptation of Jesus
+    1866 French title: Jésus tenté par le démon
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n274
+
+@MAT.4.23
+  note: #art #dore-1866
+    Plate 178: Jesus Preaching to the Multitude
+    1866 French title: Jésus prêchant la multitude
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n310
+  note: #art #dore-1866
+    Plate 179: Jesus Healing the Sick
+    1866 French title: Jésus guérissant des malades
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n316
+
+@MAT.5.1
+  note: #art #dore-1866
+    Plate 180: The Sermon on the Mount
+    1866 French title: Sermon sur la montagne
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n322
+
+@MAT.9.32
+  note: #art #dore-1866
+    Plate 184: Jesus Heals a Mute Man Possessed by a Demon
+    1866 French title: Jésus guérit un muet possédé du démon
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n342
+
+@MAT.12.1
+  note: #art #dore-1866
+    Plate 185: The Disciples Pluck Grain on the Sabbath
+    1866 French title: Les apôtres cueillant des épis le jour du sabbat
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n346
+
+@MAT.14.6
+  note: #art #dore-1866
+    Plate 186: Herodias Receives the Head of John the Baptist
+    1866 French title: Hérodiade recevant la tête de saint Jean
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n350
+
+@MAT.14.25
+  note: #art #dore-1866
+    Plate 187: Jesus Walks on the Water
+    1866 French title: Jésus marche sur les eaux
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n356
+
+@MAT.15.32
+  note: #art #dore-1866
+    Plate 188: The Feeding of the Multitude
+    1866 French title: Multiplication des pains
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n362
+
+@MAT.17.1
+  note: #art #dore-1866
+    Plate 189: The Transfiguration
+    1866 French title: La Transfiguration
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n368
+
+@MAT.17.14
+  note: #art #dore-1866
+    Plate 190: The Healing of the Boy with Epilepsy
+    1866 French title: Guérison du lunatique
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n374
+
+@MAT.21.6
+  note: #art #dore-1866
+    Plate 200: Jesus Enters Jerusalem
+    1866 French title: Entrée de Jésus a Jérusalem
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n434
+
+@MAT.22.16
+  note: #art #dore-1866
+    Plate 202: The Tribute Money
+    1866 French title: Le denier de César
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n446
+
+@MAT.26.20
+  note: #art #dore-1866
+    Plate 204: The Last Supper
+    1866 French title: La Cène
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n456
+
+@MAT.26.39
+  note: #art #dore-1866
+    Plate 205: Jesus Prays in the Garden of Gethsemane
+    1866 French title: Prière de Jésus au jardin des Oliviers
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n460
+
+@MAT.26.49
+  note: #art #dore-1866
+    Plate 207: The Kiss of Judas
+    1866 French title: Le Baiser de Judas
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n472
+
+@MAT.26.69
+  note: #art #dore-1866
+    Plate 208: Peter Denies Jesus
+    1866 French title: Reniement de saint Pierre
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n478
+
+@MAT.27.30
+  note: #art #dore-1866
+    Plate 211: Jesus Mocked
+    1866 French title: Jésus insulté
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n496
+
+@MAT.27.50
+  note: #art #dore-1866
+    Plate 217: The Death of Christ
+    1866 French title: Mort du Christ
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n532
+
+@MRK.4.37
+  note: #art #dore-1866
+    Plate 181: Jesus Calms the Storm
+    1866 French title: Jésus apaise la tempête
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n328
+
+@MRK.10.13
+  note: #art #dore-1866
+    Plate 128: Jesus Blesses the Little Children
+    1866 French title: Jésus et les petits enfants
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n11
+
+@MRK.11.15
+  note: #art #dore-1866
+    Plate 201: Jesus Drives the Money Changers from the Temple
+    1866 French title: Jésus chasse les marchands du temple
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n440
+
+@MRK.12.41
+  note: #art #dore-1866
+    Plate 203: The Widow's Offering
+    1866 French title: Le denier de la veuve
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n452
+
+@MRK.16.5
+  note: #art #dore-1866
+    Plate 222: The Angel and the Women at the Tomb
+    1866 French title: L'Ange et les saintes femmes
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n558
+
+@MRK.16.19
+  note: #art #dore-1866
+    Plate 224: The Ascension
+    1866 French title: L'Ascension
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n570
+
+@LUK.1.28
+  note: #art #dore-1866
+    Plate 164: The Annunciation
+    1866 French title: L'Annonciation
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n226
+
+@LUK.2.6
+  note: #art #dore-1866
+    Plate 165: The Nativity
+    1866 French title: La Nativité
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n232
+
+@LUK.2.46
+  note: #art #dore-1866
+    Plate 169: Jesus among the Teachers
+    1866 French title: Jésus parmi les docteurs
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n256
+
+@LUK.4.16
+  note: #art #dore-1866
+    Plate 175: Jesus in the Synagogue
+    1866 French title: Jésus dans la synagogue
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n292
+
+@LUK.5.1
+  note: #art #dore-1866
+    Plate 176: Jesus Preaching by the Sea of Galilee
+    1866 French title: Jésus prêchant sur la mer de Galilée
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n298
+
+@LUK.5.4
+  note: #art #dore-1866
+    Plate 177: The Miraculous Catch of Fish
+    1866 French title: Pêche miraculeuse
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n304
+
+@LUK.7.50
+  note: #art #dore-1866
+    Plate 182: Mary Magdalene Repentant
+    1866 French title: Marie Madeleine repentante
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n332
+
+@LUK.8.54
+  note: #art #dore-1866
+    Plate 183: Jesus Raises the Daughter of Jairus
+    1866 French title: Résurrection de la fille de Jaïre
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n336
+
+@LUK.10.33
+  note: #art #dore-1866
+    Plate 191: The Good Samaritan
+    1866 French title: Le bon Samaritain
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n380
+
+@LUK.10.34
+  note: #art #dore-1866
+    Plate 192: The Good Samaritan Arrives at the Inn
+    1866 French title: Arrivée du bon Samaritain a l'hôtellerie
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n386
+
+@LUK.10.38
+  note: #art #dore-1866
+    Plate 193: Jesus with Martha and Mary
+    1866 French title: Jésus chez Marthe et Marie
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n392
+
+@LUK.15.20
+  note: #art #dore-1866
+    Plate 194: The Return of the Prodigal Son
+    1866 French title: Retour de l'enfant prodigue
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n398
+  note: #art #dore-1866
+    Plate 195: The Prodigal Son in His Father's Arms
+    1866 French title: L'enfant prodigue dans les bras de son père
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n404
+
+@LUK.16.19
+  note: #art #dore-1866
+    Plate 196: Lazarus and the Rich Man
+    1866 French title: Lazare et le mauvais riche
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n410
+
+@LUK.18.10
+  note: #art #dore-1866
+    Plate 198: The Pharisee and the Tax Collector
+    1866 French title: Le pharisien et le publicain
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n422
+
+@LUK.22.41
+  note: #art #dore-1866
+    Plate 206: Jesus in the Garden of Olives
+    1866 French title: Jésus au jardin des Oliviers
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n466
+
+@LUK.23.25
+  note: #art #dore-1866
+    Plate 213: Jesus Falls under the Cross
+    1866 French title: Jésus succombant sous sa croix
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n508
+
+@LUK.23.45
+  note: #art #dore-1866
+    Plate 218: The Darkness at the Death of Jesus
+    1866 French title: Ténèbres qui suivirent la mort de Notre-Seigneur
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n538
+
+@LUK.24.13
+  note: #art #dore-1866
+    Plate 223: Jesus and the Disciples on the Road to Emmaus
+    1866 French title: Jésus et les disciples d'Emmaüs
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n564
+
+@JHN.2.1
+  note: #art #dore-1866
+    Plate 173: The Wedding at Cana
+    1866 French title: Noces de Cana
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n280
+
+@JHN.4.6
+  note: #art #dore-1866
+    Plate 174: Jesus and the Woman of Samaria
+    1866 French title: Jésus et la Samaritaine
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n286
+
+@JHN.8.3
+  note: #art #dore-1866
+    Plate 197: Jesus and the Woman Caught in Adultery
+    1866 French title: Jésus et la femme adultère
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n416
+
+@JHN.11.43
+  note: #art #dore-1866
+    Plate 199: The Raising of Lazarus
+    1866 French title: Résurrection de Lazare
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n428
+
+@JHN.19.1
+  note: #art #dore-1866
+    Plate 209: The Scourging
+    1866 French title: La Flagellation
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n484
+
+@JHN.19.2
+  note: #art #dore-1866
+    Plate 210: The Crowning with Thorns
+    1866 French title: Couronnement d'épines
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n490
+
+@JHN.19.15
+  note: #art #dore-1866
+    Plate 212: Jesus Presented to the People
+    1866 French title: Jésus présenté au peuple
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n502
+
+@JHN.19.17
+  note: #art #dore-1866
+    Plate 214: Jesus Arrives at the Summit of Calvary
+    1866 French title: Jésus arrive au sommet du Calvaire
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n514
+
+@JHN.19.18
+  note: #art #dore-1866
+    Plate 215: The Crucifixion
+    1866 French title: Crucifiement
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n520
+  note: #art #dore-1866
+    Plate 216: The Raising of the Cross
+    1866 French title: Érection de la Croix
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n526
+
+@JHN.19.38
+  note: #art #dore-1866
+    Plate 219: The Descent from the Cross
+    1866 French title: Descente de la Croix
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n544
+
+@JHN.19.40
+  note: #art #dore-1866
+    Plate 220: Christ Taken down from the Cross
+    1866 French title: Le Christ descendu de la croix
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n548
+
+@JHN.19.41
+  note: #art #dore-1866
+    Plate 221: Christ Laid in the Tomb
+    1866 French title: Le Christ mis au tombeau
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n552
+
+@ACT.2.1
+  note: #art #dore-1866
+    Plate 225: Pentecost
+    1866 French title: La Pentecôte
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n574
+
+@ACT.2.4
+  note: #art #dore-1866
+    Plate 226: The Apostles Preaching the Gospel
+    1866 French title: Les Apôtres prêchant l'Évangile
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n578
+
+@ACT.3.1
+  note: #art #dore-1866
+    Plate 227: Peter and John Heal a Lame Man
+    1866 French title: Saint Pierre et saint Jean guérissant un boiteux
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n584
+
+@ACT.5.1
+  note: #art #dore-1866
+    Plate 228: The Death of Ananias
+    1866 French title: Mort d'Ananie
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n590
+
+@ACT.7.57
+  note: #art #dore-1866
+    Plate 229: The Martyrdom of Stephen
+    1866 French title: Martyre de saint Étienne
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n596
+
+@ACT.9.3
+  note: #art #dore-1866
+    Plate 230: Saul on the Road to Damascus
+    1866 French title: Saint Paul sur le chemin de Damas
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n602
+
+@ACT.10.24
+  note: #art #dore-1866
+    Plate 231: Peter in the House of Cornelius
+    1866 French title: Saint Pierre dans la maison de Corneille
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n608
+
+@ACT.12.9
+  note: #art #dore-1866
+    Plate 232: Peter Delivered from Prison
+    1866 French title: Délivrance de saint Pierre
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n614
+
+@ACT.17.2
+  note: #art #dore-1866
+    Plate 233: Paul in the Synagogue at Thessalonica
+    1866 French title: Saint Paul dans la synagogue de Thessalonique
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n620
+
+@ACT.19.19
+  note: #art #dore-1866
+    Plate 234: Paul at Ephesus
+    1866 French title: Saint Paul a Éphèse
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n628
+
+@ACT.21.27
+  note: #art #dore-1866
+    Plate 235: Paul Threatened by the Jews in Jerusalem
+    1866 French title: Saint Paul menacé par les Juifs a Jérusalem
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n638
+
+@ACT.27.39
+  note: #art #dore-1866
+    Plate 236: Paul Comes Ashore on Malta
+    1866 French title: Saint Paul abordant a l'île de Malte
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n648
+
+@REV.1.9
+  note: #art #dore-1866
+    Plate 237: John on Patmos
+    1866 French title: Saint Jean a Patmos
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n654
+
+@REV.5.6
+  note: #art #dore-1866
+    Plate 238: The Worship of the Lamb
+    1866 French title: Adoration de l'Agneau (Vision de saint Jean)
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n660
+
+@REV.6.8
+  note: #art #dore-1866
+    Plate 239: Death on the Pale Horse
+    1866 French title: La mort (Vision de saint Jean)
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n670
+
+@REV.12.1
+  note: #art #dore-1866
+    Plate 240: The Woman Crowned with Stars
+    1866 French title: La Vierge couronnée d'étoiles (Vision de saint Jean)
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n680
+
+@REV.18.1
+  note: #art #dore-1866
+    Plate 241: Babylon Fallen
+    1866 French title: Babylone en ruines (Vision de saint Jean)
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n690
+
+@REV.20.11
+  note: #art #dore-1866
+    Plate 242: The Last Judgment
+    1866 French title: Jugement dernier
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n700
+
+@REV.21.9
+  note: #art #dore-1866
+    Plate 243: The Angel Shows John the New Jerusalem
+    1866 French title: L'Ange montre Jérusalem a saint Jean
+    BnF 1866 scan: https://archive.org/details/bnf-bpt6k10443187/page/n710
+
+@TOB.6.1
+  note: #art #dore-1866
+    Plate 118: Tobias and the Angel
+    1866 French title: Tobie et l'Ange
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:110.Tobias_and_the_Angel.jpg
+
+@TOB.12.17
+  note: #art #dore-1866
+    Plate 119: The Angel Raphael Leaves Tobit's Family
+    1866 French title: La famille de Tobie voit disparaître l'ange Raphael
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:111.The_Angel_Raphael_and_the_Family_of_Tobit.jpg
+
+@JDT.13.8
+  note: #art #dore-1866
+    Plate 120: Judith and Holofernes
+    1866 French title: Judith et Holopherne
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:112.Judith_and_Holofernes.jpg
+
+@JDT.13.14
+  note: #art #dore-1866
+    Plate 121: Judith Shows the Head of Holofernes
+    1866 French title: Judith montrant la tête d'Holopherne
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:113.Judith_Shows_the_Head_of_Holofernes.jpg
+
+@SIR.47.14
+  note: #art #dore-1866
+    Plate 129: Solomon
+    1866 French title: Salomon
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:087.King_Solomon_in_Old_Age.jpg
+
+@BAR.1.1
+  note: #art #dore-1866
+    Plate 136: The Prophet Baruch
+    1866 French title: Baruch
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:125.Baruch.jpg
+
+@SUS.1.1
+  note: #art #dore-1866
+    Plate 144: Susanna in the Bath
+    1866 French title: Susanne au bain
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:133.Susanna_in_the_Bath.jpg
+
+@SUS.1.36
+  note: #art #dore-1866
+    Plate 145: The Vindication of Susanna
+    1866 French title: Justification de Susanne
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:134.The_Justification_of_Susanna.jpg
+
+@BEL.1.1
+  note: #art #dore-1866
+    Plate 146: Daniel Confounds the Priests of Bel
+    1866 French title: Daniel confond les prêtres de Baal
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:135.Daniel_Confounds_the_Priests_of_Bel.jpg
+
+@1MA.2.1
+  note: #art #dore-1866
+    Plate 156: Mattathias Kills the Apostate
+    1866 French title: Mathathias tue le profanateur
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:141.Mattathias_and_the_Apostate.jpg
+
+@1MA.2.39
+  note: #art #dore-1866
+    Plate 157: Mattathias Calls the Refugees in the Mountains to Arms
+    1866 French title: Mathathias appelle aux armes les Juifs réfugiés dans les montagnes
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:142.Matthias_Appealing_to_Jewish_Refugees.jpg
+
+@1MA.5.28
+  note: #art #dore-1866
+    Plate 158: Judas Maccabeus Pursues Timothy
+    1866 French title: Judas Machabée poursuit Timothée
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:143.Judas_Maccabeus_Pursues_Timotheus.jpg
+
+@1MA.6.33
+  note: #art #dore-1866
+    Plate 161: The Death of Eleazar Maccabeus
+    1866 French title: Mort d'Éléazar Machabée
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:144.The_Death_of_Eleazar.jpg
+
+@1MA.10.60
+  note: #art #dore-1866
+    Plate 163: Jonathan Destroys the Temple of Dagon
+    1866 French title: Jonathas détruit le temple de Dagon
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:146.Jonathan_Destroys_the_Temple_of_Dagon.jpg
+
+@1MA.10.77
+  note: #art #dore-1866
+    Plate 162: Jonathan before the Army of Nicanor
+    1866 French title: Jonathas en présence de l'armée de Nicanor
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:145.Judas_Maccabeus_before_the_Army_of_Nicanor.jpg
+
+@2MA.3.23
+  note: #art #dore-1866
+    Plate 152: Heliodorus Driven from the Temple
+    1866 French title: Héliodore chassé du temple
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:147.Heliodorus_Is_Cast_Down.jpg
+
+@2MA.5.1
+  note: #art #dore-1866
+    Plate 153: Armies Appear in the Sky over Jerusalem
+    1866 French title: Les habitants de Jérusalem voient apparaître des armées dans le ciel
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:148.The_Army_Appears_in_the_Heavens.jpg
+
+@2MA.6.18
+  note: #art #dore-1866
+    Plate 154: The Martyrdom of the Aged Eleazar
+    1866 French title: Martyre du vieillard Éléazar
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:149.The_Martyrdom_of_Eleazar_the_Scribe.jpg
+
+@2MA.7.1
+  note: #art #dore-1866
+    Plate 155: The Mother of the Maccabees
+    1866 French title: La mère des Machabées
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:150.The_Courage_of_a_Mother.jpg
+
+@2MA.9.1
+  note: #art #dore-1866
+    Plate 159: The Fall of Antiochus
+    1866 French title: Chute d'Antiochus
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:151.The_Punishment_of_Antiochus.jpg
+
+@2MA.11.8
+  note: #art #dore-1866
+    Plate 160: The Angel of the Maccabees
+    1866 French title: L'Ange des Machabées
+    BnF 1866 scan: https://commons.wikimedia.org/wiki/File:152.The_Angel_Is_Sent_to_Deliver_Israel.jpg

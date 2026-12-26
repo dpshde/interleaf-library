@@ -1,0 +1,11 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Obadiah
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Obadiah"
+v11n eng
+by source:theographic
+
+@OBA.1.1-21
+  note: #chronology #events
+    Prophecies of Obadiah (c. 584 BC)
+    People: Obadiah

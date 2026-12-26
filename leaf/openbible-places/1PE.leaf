@@ -1,0 +1,22 @@
+# Source: OpenBible.info Bible Geocoding Data — 1 Peter
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 1 Peter"
+v11n eng
+by source:openbible-places
+
+@1PE.1.1
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+    Bithynia (region · 40.5000°N, 31.0000°E)
+    Cappadocia (region · 38.6706°N, 34.8392°E)
+    Galatia (region · 39.2667°N, 32.9833°E)
+    Pontus (region · 40.6800°N, 37.8300°E)
+
+@1PE.2.6
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@1PE.5.13
+  note: #geography #places
+    Babylon — another name for Rome (human)

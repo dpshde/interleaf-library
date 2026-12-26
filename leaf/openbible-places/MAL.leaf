@@ -1,0 +1,22 @@
+# Source: OpenBible.info Bible Geocoding Data — Malachi
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Malachi"
+v11n eng
+by source:openbible-places
+
+@MAL.1.4
+  note: #geography #places
+    Edom (human)
+
+@MAL.2.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@MAL.3.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@MAL.4.4
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)

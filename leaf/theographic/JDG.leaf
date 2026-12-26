@@ -1,0 +1,125 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Judges
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Judges"
+v11n eng
+by source:theographic
+
+@JDG.2.16-23
+  note: #chronology #events
+    Deliverance by Othniel (c. 1409 BC)
+    People: Othniel
+    Places: Canaan
+    Passages: [[JDG.2.16-23]], [[JDG.3.9-11]]
+
+@JDG.3.7-8
+  note: #chronology #events
+    Subjugation by Cushan-rishathaim (c. 1417 BC)
+    People: Chushan-rishathaim
+    Places: Canaan, Mesopotamia
+
+@JDG.3.12-14
+  note: #chronology #events
+    Subjugation by Eglon (c. 1377 BC)
+    People: Eglon
+    Places: Canaan, Moab
+
+@JDG.3.15-30
+  note: #chronology #events
+    Deliverance by Ehud (c. 1359 BC)
+    People: Ehud, Moab
+    Places: Canaan
+
+@JDG.4.1-3
+  note: #chronology #events
+    Subjugation by Jabin (c. 1297 BC)
+    People: Jabin (king of Hazor)
+    Places: Canaan, Hazor
+
+@JDG.4.4-24
+  note: #chronology #events
+    Deliverance by Barak And Deborah (c. 1277 BC)
+    People: Barak, Deborah
+    Places: Canaan
+    Passages: [[JDG.4.4-24]], [[JDG.5.1-31]]
+
+@JDG.6.1-10
+  note: #chronology #events
+    Subjugation by Midian (c. 1257 BC)
+    People: Midian
+    Places: Canaan, Midian
+
+@JDG.6.11-40
+  note: #chronology #events
+    Deliverance by Gideon (c. 1250 BC)
+    People: Gideon
+    Places: Canaan
+    Passages: [[JDG.6.11-40]], [[JDG.7.1-25]], [[JDG.8.1-28]]
+
+@JDG.8.29-35
+  note: #chronology #events
+    Usurpation by Abimelech (c. 1217 BC)
+    People: Abimelech
+    Places: Canaan
+    Passages: [[JDG.8.29-35]], [[JDG.9.1-57]]
+
+@JDG.10.1-2
+  note: #chronology #events
+    Judgeship of Tola (c. 1214 BC)
+    People: Tola
+    Places: Canaan
+
+@JDG.10.3-5
+  note: #chronology #events
+    Judgeship of Jair (c. 1191 BC)
+    People: Jair
+    Places: Canaan
+
+@JDG.10.6-18
+  note: #chronology #events
+    Oppression by Ammon and Philistia (c. 1169 BC)
+    Places: Canaan
+
+@JDG.11.1-40
+  note: #chronology #events
+    Deliverance by Jephthah (c. 1151 BC)
+    People: Jephthah
+    Places: Canaan
+    Passages: [[JDG.11.1-40]], [[JDG.12.1-7]]
+
+@JDG.12.8-10
+  note: #chronology #events
+    Judgeship of Ibzan (c. 1145 BC)
+    People: Ibzan
+    Places: Canaan
+
+@JDG.12.11-12
+  note: #chronology #events
+    Judgeship of Elon (c. 1138 BC)
+    People: Elon
+    Places: Canaan
+
+@JDG.12.13-15
+  note: #chronology #events
+    Judgeship of Abdon (c. 1128 BC)
+    People: Abdon
+    Places: Canaan
+
+@JDG.13.1
+  note: #chronology #events
+    Philistine Dominion (c. 1140 BC)
+    People: Samson
+    Places: Canaan
+    Passages: [[JDG.13.1]], [[JDG.14.4]], [[JDG.15.11]], [[JDG.15.20]]
+
+@JDG.15.20
+  note: #chronology #events
+    Judgeship of Samson (c. 1120 BC)
+    People: Samson
+    Places: Canaan
+    Passages: [[JDG.15.20]], [[JDG.16.31]]
+
+@JDG.16.23-31
+  note: #chronology #events
+    Samson destroys Temple of Dagon (c. 1100 BC)
+    People: Samson

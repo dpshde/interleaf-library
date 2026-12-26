@@ -1,0 +1,1124 @@
+# Source: OpenBible.info Bible Geocoding Data — Ezekiel
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Ezekiel"
+v11n eng
+by source:openbible-places
+
+@EZK.1.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+
+@EZK.1.3
+  note: #geography #places
+    Chaldea (human)
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+
+@EZK.3.15
+  note: #geography #places
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+    Tel-abib — Nippur (settlement · 32.1261°N, 45.2308°E)
+
+@EZK.3.23
+  note: #geography #places
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+
+@EZK.4.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.4.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.4.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.4.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.5.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.5.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.5.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.5.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.5.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.6.14
+  note: #geography #places
+    Riblah — Rableh (settlement · 34.4595°N, 36.5726°E)
+
+@EZK.7.23
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.8.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.9.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.9.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.10.9
+  note: #geography #places
+    Tarshish — another name for Tartessos (human)
+
+@EZK.10.15
+  note: #geography #places
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+
+@EZK.10.20
+  note: #geography #places
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+
+@EZK.10.22
+  note: #geography #places
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+
+@EZK.11.1
+  note: #geography #places
+    East Gate — in Jerusalem (human)
+
+@EZK.11.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.11.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.11.24
+  note: #geography #places
+    Chaldea (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.12.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.12.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.12.13
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@EZK.12.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.13.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.14.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.14.22
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.15.6
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.16.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.16.3
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.16.26
+  note: #geography #places
+    Egypt (human)
+
+@EZK.16.29
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Chaldea (human)
+
+@EZK.16.46
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Sodom — in the Valley of Siddim (human)
+
+@EZK.16.48
+  note: #geography #places
+    Sodom — in the Valley of Siddim (human)
+
+@EZK.16.49
+  note: #geography #places
+    Sodom — in the Valley of Siddim (human)
+
+@EZK.16.51
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@EZK.16.53
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Sodom — in the Valley of Siddim (human)
+
+@EZK.16.55
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Sodom — in the Valley of Siddim (human)
+
+@EZK.16.56
+  note: #geography #places
+    Sodom — in the Valley of Siddim (human)
+
+@EZK.16.57
+  note: #geography #places
+    Philistia (human)
+    Syria — Aram (human)
+
+@EZK.16.61
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Sodom — in the Valley of Siddim (human)
+
+@EZK.17.3
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@EZK.17.4
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@EZK.17.12
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.17.14
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@EZK.17.15
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Egypt (human)
+
+@EZK.17.16
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@EZK.17.17
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.17.20
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@EZK.19.4
+  note: #geography #places
+    Egypt (human)
+
+@EZK.19.9
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@EZK.20.5
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.6
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.7
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.8
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.9
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.10
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.14
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.22
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.29
+  note: #geography #places
+    Bamah — unknown location (special)
+
+@EZK.20.36
+  note: #geography #places
+    Egypt (human)
+
+@EZK.20.46
+  note: #geography #places
+    Negeb (natural)
+
+@EZK.20.47
+  note: #geography #places
+    Negeb (natural)
+
+@EZK.21.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.21.19
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@EZK.21.20
+  note: #geography #places
+    Ammon (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Rabbah — Amman (settlement · 31.9547°N, 35.9343°E)
+
+@EZK.21.21
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Rabbah — Amman (settlement · 31.9547°N, 35.9343°E)
+
+@EZK.21.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.21.23
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.21.28
+  note: #geography #places
+    Ammon (human)
+
+@EZK.22.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.22.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.23.3
+  note: #geography #places
+    Egypt (human)
+
+@EZK.23.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@EZK.23.5
+  note: #geography #places
+    Assyria (human)
+
+@EZK.23.7
+  note: #geography #places
+    Assyria (human)
+
+@EZK.23.8
+  note: #geography #places
+    Egypt (human)
+
+@EZK.23.14
+  note: #geography #places
+    Chaldea (human)
+
+@EZK.23.15
+  note: #geography #places
+    Chaldea (human)
+
+@EZK.23.16
+  note: #geography #places
+    Chaldea (human)
+
+@EZK.23.19
+  note: #geography #places
+    Egypt (human)
+
+@EZK.23.21
+  note: #geography #places
+    Egypt (human)
+
+@EZK.23.23
+  note: #geography #places
+    Chaldea (human)
+    Koa — another name for Gutium (human)
+    Pekod — mouth of Nahr al Kassarah (mouth of river · 31.3611°N, 47.4496°E)
+    Shoa — another name for Sutu (human)
+
+@EZK.23.27
+  note: #geography #places
+    Egypt (human)
+
+@EZK.23.33
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@EZK.24.2
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.24.6
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.24.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.24.26
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.25.2
+  note: #geography #places
+    Ammon (human)
+
+@EZK.25.3
+  note: #geography #places
+    Ammon (human)
+
+@EZK.25.4
+  note: #geography #places
+    East — region around Rabbah 1 (natural)
+
+@EZK.25.5
+  note: #geography #places
+    Ammon (human)
+    Rabbah — Amman (settlement · 31.9547°N, 35.9343°E)
+
+@EZK.25.8
+  note: #geography #places
+    Moab — Moab 1 (human)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@EZK.25.9
+  note: #geography #places
+    Baal-meon — Ma‘in (settlement · 31.6795°N, 35.7353°E)
+    Beth-jeshimoth — Tell Azeimeh (settlement · 31.7826°N, 35.6213°E)
+    Kiriathaim — Khirbet al Mukhayyat (settlement · 31.7491°N, 35.7439°E)
+    Moab — Moab 1 (human)
+
+@EZK.25.10
+  note: #geography #places
+    Ammon (human)
+    East — region around Rabbah 1 (natural)
+    Moab — Moab 1 (human)
+
+@EZK.25.11
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@EZK.25.12
+  note: #geography #places
+    Edom (human)
+
+@EZK.25.13
+  note: #geography #places
+    Dedan — Al Khuraybah (settlement · 26.6500°N, 37.9167°E)
+    Edom (human)
+    Teman — about 30 km around Bozrah 1 (human)
+
+@EZK.25.14
+  note: #geography #places
+    Edom (human)
+
+@EZK.25.15
+  note: #geography #places
+    Philistia (human)
+
+@EZK.26.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.26.3
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.26.4
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.26.5
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.26.7
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.26.15
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.26.19
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.27.2
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.27.3
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.27.5
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Senir — another name for Mount Hermon (natural)
+
+@EZK.27.6
+  note: #geography #places
+    Bashan (natural)
+    Cyprus (island · 35.0000°N, 33.0000°E)
+
+@EZK.27.7
+  note: #geography #places
+    Egypt (human)
+    Elishah — another name for Cyprus (natural)
+
+@EZK.27.8
+  note: #geography #places
+    Arvad — Arwad (settlement · 34.8561°N, 35.8583°E)
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.27.9
+  note: #geography #places
+    Gebal — Byblos (settlement · 34.1192°N, 35.6458°E)
+
+@EZK.27.10
+  note: #geography #places
+    Lud — another name for Lydia (human)
+    Persia (human)
+    Put — another name for Libya (human)
+
+@EZK.27.11
+  note: #geography #places
+    Arvad — Arwad (settlement · 34.8561°N, 35.8583°E)
+    Gamad — another name for Kumidi (human)
+    Helech — another name for Hilakku (human)
+
+@EZK.27.12
+  note: #geography #places
+    Tarshish — another name for Tartessos (human)
+
+@EZK.27.13
+  note: #geography #places
+    Javan — Ionia (region · 38.2000°N, 27.5000°E)
+    Meshech — Gordion (settlement · 39.6550°N, 31.9942°E)
+    Tubal — Tabal (region · 37.2956°N, 36.2536°E)
+
+@EZK.27.14
+  note: #geography #places
+    Beth-togarmah — another name for Tegarama (human)
+
+@EZK.27.15
+  note: #geography #places
+    Dedan — Al Khuraybah (settlement · 26.6500°N, 37.9167°E)
+    Rhodes (island · 36.4402°N, 28.2109°E)
+
+@EZK.27.16
+  note: #geography #places
+    Syria — Aram (human)
+
+@EZK.27.17
+  note: #geography #places
+    Minnith — Umm el Hanafish (settlement · 31.8202°N, 35.8747°E)
+
+@EZK.27.18
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Helbon — Halbun (settlement · 33.6667°N, 36.2500°E)
+    Sahar — Sahl as Sahra (settlement · 33.5508°N, 36.1397°E)
+
+@EZK.27.19
+  note: #geography #places
+    Dan — Tel Dan (settlement · 33.2490°N, 35.6520°E)
+    Uzal — Sanaa (settlement · 15.3551°N, 44.2145°E)
+
+@EZK.27.20
+  note: #geography #places
+    Dedan — Al Khuraybah (settlement · 26.6500°N, 37.9167°E)
+
+@EZK.27.21
+  note: #geography #places
+    Arabia — Arabian Peninsula (region · 23.0000°N, 46.0000°E)
+    Kedar — Dumat al Jandal (settlement · 29.8114°N, 39.8683°E)
+
+@EZK.27.22
+  note: #geography #places
+    Raamah — another name for Ragmat (human)
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@EZK.27.23
+  note: #geography #places
+    Asshur — Assur (settlement · 35.4567°N, 43.2625°E)
+    Canneh — another name for Calneh 2 (human)
+    Chilmad — another name for Media (human)
+    Eden — another name for Beth-eden (human)
+    Haran — Harran (settlement · 36.8644°N, 39.0328°E)
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@EZK.27.25
+  note: #geography #places
+    Tarshish — another name for Tartessos (human)
+
+@EZK.27.32
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.28.2
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.28.12
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.28.13
+  note: #geography #places
+    Eden — unknown location (special)
+
+@EZK.28.21
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+
+@EZK.28.22
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+
+@EZK.29.2
+  note: #geography #places
+    Egypt (human)
+
+@EZK.29.3
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EZK.29.4
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EZK.29.5
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EZK.29.6
+  note: #geography #places
+    Egypt (human)
+
+@EZK.29.8
+  note: #geography #places
+    Egypt (human)
+
+@EZK.29.9
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EZK.29.10
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+    Migdol — another name for Migdol 2 (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+    Syene — Aswan (settlement · 24.0889°N, 32.8997°E)
+
+@EZK.29.12
+  note: #geography #places
+    Egypt (human)
+
+@EZK.29.13
+  note: #geography #places
+    Egypt (human)
+
+@EZK.29.14
+  note: #geography #places
+    Egypt (human)
+    Pathros — Upper Egypt (region · 24.1000°N, 32.7000°E)
+
+@EZK.29.15
+  note: #geography #places
+    Egypt (human)
+
+@EZK.29.16
+  note: #geography #places
+    Egypt (human)
+
+@EZK.29.18
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.29.19
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Egypt (human)
+
+@EZK.29.20
+  note: #geography #places
+    Egypt (human)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZK.30.4
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+
+@EZK.30.5
+  note: #geography #places
+    Arabia — Arabian Peninsula (region · 23.0000°N, 46.0000°E)
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+    Libya (human)
+    Lud — another name for Lud 1 (human)
+    Put — another name for Libya (human)
+
+@EZK.30.6
+  note: #geography #places
+    Egypt (human)
+    Migdol — another name for Migdol 2 (human)
+    Syene — Aswan (settlement · 24.0889°N, 32.8997°E)
+
+@EZK.30.7
+  note: #geography #places
+    Egypt (human)
+
+@EZK.30.8
+  note: #geography #places
+    Egypt (human)
+
+@EZK.30.9
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+
+@EZK.30.10
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Egypt (human)
+
+@EZK.30.11
+  note: #geography #places
+    Egypt (human)
+
+@EZK.30.12
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EZK.30.13
+  note: #geography #places
+    Egypt (human)
+    Memphis (settlement · 29.8488°N, 31.2530°E)
+
+@EZK.30.14
+  note: #geography #places
+    Pathros — Upper Egypt (region · 24.1000°N, 32.7000°E)
+    Thebes (settlement · 25.7206°N, 32.6103°E)
+    Zoan — Tanis (settlement · 30.9769°N, 31.8800°E)
+
+@EZK.30.15
+  note: #geography #places
+    Egypt (human)
+    Pelusium — Tell el Farama (settlement · 31.0425°N, 32.5461°E)
+    Thebes (settlement · 25.7206°N, 32.6103°E)
+
+@EZK.30.16
+  note: #geography #places
+    Egypt (human)
+    Memphis (settlement · 29.8488°N, 31.2530°E)
+    Pelusium — Tell el Farama (settlement · 31.0425°N, 32.5461°E)
+    Thebes (settlement · 25.7206°N, 32.6103°E)
+
+@EZK.30.17
+  note: #geography #places
+    Heliopolis — Ain Shams (settlement · 30.1294°N, 31.3075°E)
+    Pi-beseth — Tell Basteh (settlement · 30.5728°N, 31.5100°E)
+
+@EZK.30.18
+  note: #geography #places
+    Egypt (human)
+    Tahpanhes — Tell Defenneh (settlement · 30.8606°N, 32.1714°E)
+
+@EZK.30.19
+  note: #geography #places
+    Egypt (human)
+
+@EZK.30.21
+  note: #geography #places
+    Egypt (human)
+
+@EZK.30.22
+  note: #geography #places
+    Egypt (human)
+
+@EZK.30.23
+  note: #geography #places
+    Egypt (human)
+
+@EZK.30.24
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Egypt (human)
+
+@EZK.30.25
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Egypt (human)
+
+@EZK.30.26
+  note: #geography #places
+    Egypt (human)
+
+@EZK.31.2
+  note: #geography #places
+    Egypt (human)
+
+@EZK.31.3
+  note: #geography #places
+    Assyria (human)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@EZK.31.9
+  note: #geography #places
+    Eden — unknown location (special)
+
+@EZK.31.10
+  note: #geography #places
+    Egypt (human)
+
+@EZK.31.15
+  note: #geography #places
+    Assyria (human)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@EZK.31.16
+  note: #geography #places
+    Eden — unknown location (special)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@EZK.31.18
+  note: #geography #places
+    Eden — unknown location (special)
+    Egypt (human)
+
+@EZK.32.2
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.11
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@EZK.32.12
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.14
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.15
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.16
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.18
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.19
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.20
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.21
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.22
+  note: #geography #places
+    Assyria (human)
+
+@EZK.32.24
+  note: #geography #places
+    Elam (human)
+
+@EZK.32.25
+  note: #geography #places
+    Elam (human)
+
+@EZK.32.26
+  note: #geography #places
+    Meshech — Gordion (settlement · 39.6550°N, 31.9942°E)
+
+@EZK.32.28
+  note: #geography #places
+    Egypt (human)
+
+@EZK.32.29
+  note: #geography #places
+    Edom (human)
+
+@EZK.33.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.35.2
+  note: #geography #places
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@EZK.35.3
+  note: #geography #places
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@EZK.35.7
+  note: #geography #places
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@EZK.35.15
+  note: #geography #places
+    Edom (human)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@EZK.36.5
+  note: #geography #places
+    Edom (human)
+
+@EZK.36.35
+  note: #geography #places
+    Eden — unknown location (special)
+
+@EZK.36.38
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.38.2
+  note: #geography #places
+    Magog — another name for Lydia (human)
+    Meshech — Gordion (settlement · 39.6550°N, 31.9942°E)
+    Tubal — Tabal (region · 37.2956°N, 36.2536°E)
+
+@EZK.38.3
+  note: #geography #places
+    Meshech — Gordion (settlement · 39.6550°N, 31.9942°E)
+    Tubal — Tabal (region · 37.2956°N, 36.2536°E)
+
+@EZK.38.5
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Persia (human)
+    Put — another name for Libya (human)
+
+@EZK.38.6
+  note: #geography #places
+    Beth-togarmah — another name for Tegarama (human)
+    Gomer — Asia Minor (region · 39.0000°N, 32.0000°E)
+
+@EZK.38.13
+  note: #geography #places
+    Dedan — Al Khuraybah (settlement · 26.6500°N, 37.9167°E)
+    Sheba (region · 15.3483°N, 44.2064°E)
+    Tarshish — another name for Tartessos (human)
+
+@EZK.39.1
+  note: #geography #places
+    Meshech — Gordion (settlement · 39.6550°N, 31.9942°E)
+    Tubal — Tabal (region · 37.2956°N, 36.2536°E)
+
+@EZK.39.6
+  note: #geography #places
+    Magog — another name for Lydia (human)
+
+@EZK.39.11
+  note: #geography #places
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+    Valley of Hamon-gog — in Abarim (natural)
+
+@EZK.39.15
+  note: #geography #places
+    Valley of Hamon-gog — in Abarim (natural)
+
+@EZK.39.16
+  note: #geography #places
+    Hamonah — in the Valley of Hamon-gog (human)
+
+@EZK.39.18
+  note: #geography #places
+    Bashan (natural)
+
+@EZK.40.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.41.4
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@EZK.41.21
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@EZK.41.23
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@EZK.42.14
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@EZK.43.3
+  note: #geography #places
+    Chebar — Shatt en Nil (river · 32.1269°N, 45.2308°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZK.44.13
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@EZK.44.27
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@EZK.45.3
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@EZK.47.8
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+
+@EZK.47.9
+  note: #geography #places
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+
+@EZK.47.10
+  note: #geography #places
+    Eneglaim — Mutraba (settlement · 31.2806°N, 35.5336°E)
+    Engedi — Ein Gedi (region · 31.4500°N, 35.3833°E)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+
+@EZK.47.15
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Hethlon — Haitla (settlement · 34.6031°N, 36.1336°E)
+    Lebo-hamath — Labweh (settlement · 34.1949°N, 36.3496°E)
+    Zedad — Sadad (settlement · 34.3135°N, 36.9242°E)
+
+@EZK.47.16
+  note: #geography #places
+    Berothah — Brital (settlement · 33.9353°N, 36.1508°E)
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Hauran (region · 32.7301°N, 36.3681°E)
+    Hazer-hatticon — another name for Hazar-enan (human)
+    Sibraim — between Damascus and Hamath (region · 34.4011°N, 36.6364°E)
+
+@EZK.47.17
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Hazar-enan — Al Qaryatayn (settlement · 34.2294°N, 37.2406°E)
+
+@EZK.47.18
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Gilead — Gilead 1 (natural)
+    Hauran (region · 32.7301°N, 36.3681°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+    Tamar — En Hazeva (settlement · 30.8087°N, 35.2459°E)
+
+@EZK.47.19
+  note: #geography #places
+    Brook of Egypt — Wadi al Arish (wadi · 31.1457°N, 33.8065°E)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Meribah — another name for Kadesh-barnea (human)
+    Negeb (natural)
+    Tamar — En Hazeva (settlement · 30.8087°N, 35.2459°E)
+
+@EZK.47.20
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Lebo-hamath — Labweh (settlement · 34.1949°N, 36.3496°E)
+
+@EZK.48.1
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Hazar-enan — Al Qaryatayn (settlement · 34.2294°N, 37.2406°E)
+    Hethlon — Haitla (settlement · 34.6031°N, 36.1336°E)
+    Lebo-hamath — Labweh (settlement · 34.1949°N, 36.3496°E)
+
+@EZK.48.12
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@EZK.48.28
+  note: #geography #places
+    Brook of Egypt — Wadi al Arish (wadi · 31.1457°N, 33.8065°E)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Meribah — another name for Kadesh-barnea (human)
+    Negeb (natural)
+    Tamar — En Hazeva (settlement · 30.8087°N, 35.2459°E)
+
+@EZK.48.35
+  note: #geography #places
+    The Lord Is There — another name for Jerusalem (human)

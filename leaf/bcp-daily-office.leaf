@@ -1,0 +1,2547 @@
+# Source: Book of Common Prayer (1979) — Daily Office Lectionary (Year 1, Year 2, Holy Days)
+# Upstream: https://github.com/reubenlillie/daily-office
+# License: Public Domain (1979 BCP text & lectionary; MIT JSON via reubenlillie/daily-office) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Book of Common Prayer — Daily Office Lectionary"
+v11n eng
+by source:bcp-daily-office
+
+chain "Year 1 — The First Sunday of Advent"
+  ISA.1.1-9 -> 2PE.3.1-10 -> MAT.25.1-13 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Week of 1 Advent · Monday"
+  ISA.1.10-20 -> 1TH.1.1-10 -> LUK.20.1-8 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Week of 1 Advent · Tuesday"
+  ISA.1.21-31 -> 1TH.2.1-12 -> LUK.20.9-18 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Week of 1 Advent · Wednesday"
+  ISA.2.1-11 -> 1TH.2.13-20 -> LUK.20.19-26 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Week of 1 Advent · Thursday"
+  ISA.2.12-22 -> 1TH.3.1-13 -> LUK.20.27-40 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Week of 1 Advent · Friday"
+  ISA.3.8-15 -> 1TH.4.1-12 -> LUK.20.41-21.4 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 1 — Week of 1 Advent · Saturday"
+  ISA.4.2-6 -> 1TH.4.13-18 -> LUK.21.5-19 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — The Second Sunday of Advent"
+  ISA.5.1-7 -> 2PE.3.11-18 -> LUK.7.28-35 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Week of 2 Advent · Monday"
+  ISA.5.8-12 -> 1TH.5.1-11 -> LUK.21.20-28 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Week of 2 Advent · Tuesday"
+  ISA.5.13-17 -> 1TH.5.12-28 -> LUK.21.29-38 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — Week of 2 Advent · Wednesday"
+  ISA.6.1-13 -> 2TH.1.1-12 -> JHN.7.53-8.11 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 1 — Week of 2 Advent · Thursday"
+  ISA.7.1-9 -> 2TH.2.1-12 -> LUK.22.1-13 -> PSA.37.1-18
+
+chain "Year 1 — Week of 2 Advent · Friday"
+  ISA.7.10-25 -> 2TH.2.13-3.5 -> LUK.22.14-30 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Week of 2 Advent · Saturday"
+  ISA.8.1-15 -> 2TH.3.6-18 -> LUK.22.31-38 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — The Third Sunday of Advent"
+  ISA.13.6-13 -> HEB.12.18-29 -> JHN.3.22-30 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Week of 3 Advent · Monday"
+  ISA.8.16-9.1 -> 2PE.1.1-11 -> LUK.22.39-53 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Week of 3 Advent · Tuesday"
+  ISA.9.1-7 -> 2PE.1.12-21 -> LUK.22.54-69 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Week of 3 Advent · Wednesday"
+  ISA.9.8-17 -> MRK.1.1-8 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Week of 3 Advent · Thursday"
+  ISA.9.18-10.4 -> MAT.3.1-12 -> PSA.50 -> PSA.33
+
+chain "Year 1 — Week of 3 Advent · Friday"
+  ISA.10.5-19 -> 2PE.2.17-22 -> MAT.11.2-15 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Week of 3 Advent · Saturday"
+  ISA.10.20-27 -> JUD.1.17-25 -> LUK.3.19 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — The Fourth Sunday of Advent"
+  ISA.42.1-12 -> EPH.6.10-20 -> JHN.3.16-21 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Week of 4 Advent · Monday"
+  ISA.11.1-9 -> REV.20.1-10 -> JHN.5.30-47 -> PSA.61 -> PSA.62 -> PSA.112 -> PSA.115
+
+chain "Year 1 — Week of 4 Advent · Tuesday"
+  ISA.11.10-16 -> REV.20.11-21.8 -> LUK.1.5-25 -> PSA.66 -> PSA.67 -> PSA.116 -> PSA.117
+
+chain "Year 1 — Week of 4 Advent · Wednesday"
+  ISA.28.9-22 -> REV.21.9-21 -> LUK.1.26-38 -> PSA.72 -> PSA.111 -> PSA.113
+
+chain "Year 1 — Week of 4 Advent · Thursday"
+  ISA.29.13-24 -> REV.21.22-22.5 -> LUK.1.39-48 -> PSA.80 -> PSA.146 -> PSA.147
+
+chain "Year 1 — Week of 4 Advent · Friday"
+  ISA.33.17-22 -> REV.22.6-11 -> LUK.1.57-66 -> PSA.93 -> PSA.96 -> PSA.148 -> PSA.150
+
+chain "Year 1 — Christmas Eve"
+  ISA.35.1-10 -> REV.22.12-17 -> PHP.2.5-11 -> PSA.45 -> PSA.46 -> PSA.89.1-29
+
+chain "Year 1 — The Nativity of Our Lord Jesus Christ: Christmas Day"
+  ZEC.2.10-13 -> 1JN.4.7-16 -> JHN.3.31-36 -> PSA.2 -> PSA.85 -> PSA.110.1-5 -> PSA.132
+
+chain "Year 1 — The First Sunday after Christmas"
+  ISA.62.6-7 -> HEB.2.10-18 -> MAT.1.18-25 -> PSA.93 -> PSA.96 -> PSA.36
+
+chain "Year 1 — Christmas Day and Following · Dec 29"
+  ISA.12.1-6 -> REV.1.1-8 -> JHN.7.37-52 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Christmas Day and Following · Dec 30"
+  ISA.25.1-9 -> REV.1.9-20 -> JHN.7.53-8.11 -> PSA.20 -> PSA.21.1-7 -> PSA.23 -> PSA.27
+
+chain "Year 1 — Eve of Holy Name"
+  ISA.26.1-9 -> 2CO.5.16-6.2 -> REV.21.1-6 -> PSA.46 -> PSA.48 -> PSA.90
+
+chain "Year 1 — The Holy Name of Our Lord Jesus Christ"
+  COL.2.6-12 -> PSA.103 -> PSA.148
+
+chain "Year 1 — The Second Sunday after Christmas"
+  SIR.3.3-9 -> 1JN.2.12-17 -> JHN.6.41-47 -> PSA.66 -> PSA.67 -> PSA.145
+
+chain "Year 1 — Christmas Day and Following · Jan 2"
+  GEN.12.1-7 -> HEB.11.1-12 -> PSA.34 -> PSA.33
+
+chain "Year 1 — Christmas Day and Following · Jan 3"
+  GEN.28.10-22 -> HEB.11.13-22 -> JHN.10.7-17 -> PSA.68 -> PSA.72
+
+chain "Year 1 — Christmas Day and Following · Jan 4"
+  EXO.3.1-12 -> HEB.11.23-31 -> JHN.14.6-14 -> PSA.85 -> PSA.87 -> PSA.89.1-29
+
+chain "Year 1 — Eve of Epiphany"
+  JOS.1.1-9 -> HEB.11.32-12.2 -> ISA.66.18-23 -> ROM.15.7-13 -> PSA.2 -> PSA.110.1-5 -> PSA.29 -> PSA.98
+
+chain "Year 1 — The Epiphany, or the Manifestation of Christ to the Gentiles"
+  ISA.52.7-10 -> REV.21.22-27 -> MAT.12.14-21 -> PSA.46 -> PSA.97 -> PSA.96 -> PSA.100
+
+chain "Year 1 — The Epiphany and Following · Jan 7"
+  ISA.52.3-6 -> REV.2.1-7 -> JHN.2.1-11 -> PSA.103 -> PSA.114 -> PSA.115
+
+chain "Year 1 — The Epiphany and Following · Jan 8"
+  ISA.59.15-21 -> REV.2.8-17 -> JHN.4.46-54 -> PSA.117 -> PSA.118 -> PSA.112 -> PSA.113
+
+chain "Year 1 — The Epiphany and Following · Jan 9"
+  ISA.63.1-5 -> REV.2.18-29 -> JHN.5.1-15 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.131 -> PSA.132
+
+chain "Year 1 — The Epiphany and Following · Jan 10"
+  ISA.65.1-9 -> REV.3.1-6 -> JHN.6.1-14 -> PSA.138 -> PSA.139.1-17 -> PSA.147
+
+chain "Year 1 — The Epiphany and Following · Jan 11"
+  ISA.65.13-16 -> REV.3.7-13 -> JHN.6.15-27 -> PSA.148 -> PSA.150 -> PSA.91 -> PSA.92
+
+chain "Year 1 — The Epiphany and Following · Jan 12"
+  ISA.66.1-2 -> REV.3.14-22 -> JHN.9.1-12 -> PSA.98 -> PSA.99
+
+chain "Year 1 — Eve of 1 Epiphany"
+  ISA.61.1-9 -> GAL.3.23-29 -> PSA.104
+
+chain "Year 1 — The First Sunday after the Epiphany: The Baptism of our Lord Jesus Christ"
+  ISA.40.1-11 -> HEB.1.1-12 -> JHN.1.1-7 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Week of 1 Epiphany · Monday"
+  ISA.40.12-23 -> EPH.1.1-14 -> MRK.1.1-13 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Week of 1 Epiphany · Tuesday"
+  ISA.40.25-31 -> EPH.1.15-23 -> MRK.1.14-28 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Week of 1 Epiphany · Wednesday"
+  ISA.41.1-16 -> EPH.2.1-10 -> MRK.1.29-45 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Week of 1 Epiphany · Thursday"
+  ISA.41.17-29 -> EPH.2.11-22 -> MRK.2.1-12 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Week of 1 Epiphany · Friday"
+  ISA.42.10-17 -> EPH.3.1-13 -> MRK.2.13-22 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 1 — Week of 1 Epiphany · Saturday"
+  ISA.43.1-13 -> EPH.3.14-21 -> MRK.2.23-3.6 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — The Second Sunday after the Epiphany"
+  ISA.43.14-44.5 -> HEB.6.17-7.10 -> JHN.4.27-42 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Week of 2 Epiphany · Monday"
+  ISA.44.6-8 -> EPH.4.1-16 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Week of 2 Epiphany · Tuesday"
+  ISA.44.9-20 -> EPH.4.17-32 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — Week of 2 Epiphany · Wednesday"
+  ISA.44.24-45.7 -> EPH.5.1-14 -> MRK.4.1-20 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 1 — Week of 2 Epiphany · Thursday"
+  ISA.45.5-17 -> EPH.5.15-33 -> MRK.4.21-34 -> PSA.37.1-18
+
+chain "Year 1 — Week of 2 Epiphany · Friday"
+  ISA.45.18-25 -> EPH.6.1-9 -> MRK.4.35-41 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Week of 2 Epiphany · Saturday"
+  ISA.46.1-13 -> EPH.6.10-24 -> MRK.5.1-20 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — The Third Sunday after the Epiphany"
+  ISA.47.1-15 -> HEB.10.19-31 -> JHN.5.2-18 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Week of 3 Epiphany · Monday"
+  ISA.48.1-11 -> GAL.1.1-17 -> MRK.5.21-43 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Week of 3 Epiphany · Tuesday"
+  ISA.48.12-21 -> GAL.1.18-2.10 -> MRK.6.1-13 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Week of 3 Epiphany · Wednesday"
+  ISA.49.1-12 -> GAL.2.11-21 -> MRK.6.13-29 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Week of 3 Epiphany · Thursday"
+  ISA.49.13-23 -> GAL.3.1-14 -> MRK.6.30-46 -> PSA.50 -> PSA.118
+
+chain "Year 1 — Week of 3 Epiphany · Friday"
+  ISA.50.1-11 -> GAL.3.15-22 -> MRK.6.47-56 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Week of 3 Epiphany · Saturday"
+  ISA.51.1-8 -> GAL.3.23-29 -> MRK.7.1-23 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — The Fourth Sunday after the Epiphany"
+  ISA.51.9-16 -> HEB.11.8-16 -> JHN.7.14-31 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Week of 4 Epiphany · Monday"
+  ISA.51.17-23 -> GAL.4.1-11 -> MRK.7.24-37 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 1 — Week of 4 Epiphany · Tuesday"
+  ISA.52.1-12 -> GAL.4.12-20 -> MRK.8.1-10 -> PSA.61 -> PSA.62 -> PSA.68.1-20
+
+chain "Year 1 — Week of 4 Epiphany · Wednesday"
+  ISA.54.1-10 -> GAL.4.21-31 -> MRK.8.11-26 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 1 — Week of 4 Epiphany · Thursday"
+  ISA.55.1-13 -> GAL.5.1-15 -> MRK.8.27-9.1 -> PSA.71 -> PSA.74
+
+chain "Year 1 — Week of 4 Epiphany · Friday"
+  ISA.56.1-8 -> GAL.5.16-24 -> MRK.9.2-13 -> PSA.73
+
+chain "Year 1 — Week of 4 Epiphany · Saturday"
+  ISA.57.3-13 -> GAL.5.25-6.10 -> MRK.9.14-29 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 1 — The Fifth Sunday after the Epiphany"
+  ISA.57.14-21 -> HEB.12.1-6 -> JHN.7.37-46 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 1 — Week of 5 Epiphany · Monday"
+  ISA.58.1-12 -> GAL.6.11-18 -> MRK.9.30-41 -> PSA.80 -> PSA.77
+
+chain "Year 1 — Week of 5 Epiphany · Tuesday"
+  2TI.1.1-14 -> MRK.9.42-50 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 1 — Week of 5 Epiphany · Wednesday"
+  2TI.1.15-2.13 -> MRK.10.1-16 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 1 — Week of 5 Epiphany · Thursday"
+  ISA.60.1-17 -> 2TI.2.14-26 -> MRK.10.17-31 -> PSA.146 -> PSA.147 -> PSA.85 -> PSA.86
+
+chain "Year 1 — Week of 5 Epiphany · Friday"
+  ISA.61.1-9 -> 2TI.3.1-17 -> MRK.10.32-45 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 1 — Week of 5 Epiphany · Saturday"
+  ISA.61.10-62.5 -> 2TI.4.1-8 -> MRK.10.46-52 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 1 — The Sixth Sunday after the Epiphany"
+  ISA.62.6-12 -> 1JN.2.3-11 -> JHN.8.12-19 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Week of 6 Epiphany · Monday"
+  ISA.63.1-6 -> 1TI.1.1-17 -> MRK.11.1-11 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 1 — Week of 6 Epiphany · Tuesday"
+  ISA.63.7-14 -> 1TI.1.18-2.8 -> MRK.11.12-26 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 1 — Week of 6 Epiphany · Wednesday"
+  ISA.63.15-64.9 -> 1TI.3.1-16 -> MRK.11.27-12.12 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 1 — Week of 6 Epiphany · Thursday"
+  ISA.65.1-12 -> 1TI.4.1-16 -> MRK.12.13-27 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 1 — Week of 6 Epiphany · Friday"
+  ISA.65.17-25 -> 1TI.5.17-22 -> MRK.12.28-34 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 1 — Week of 6 Epiphany · Saturday"
+  ISA.66.1-6 -> 1TI.6.6-21 -> MRK.12.35-44 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 1 — The Seventh Sunday after the Epiphany"
+  ISA.66.7-14 -> 1JN.3.4-10 -> JHN.10.7-16 -> PSA.118 -> PSA.145
+
+chain "Year 1 — Week of 7 Epiphany · Monday"
+  RUT.1.1-14 -> 2CO.1.1-11 -> MAT.5.1-12 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 1 — Week of 7 Epiphany · Tuesday"
+  RUT.1.15-22 -> 2CO.1.12-22 -> MAT.5.13-20 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 1 — Week of 7 Epiphany · Wednesday"
+  RUT.2.14-23 -> 2CO.1.23-2.17 -> MAT.5.21-26 -> PSA.119.146-175 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 1 — Week of 7 Epiphany · Thursday"
+  RUT.2.14-23 -> 2CO.3.1-18 -> MAT.5.27-37 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 1 — Week of 7 Epiphany · Friday"
+  RUT.3.1-18 -> 2CO.4.1-12 -> MAT.5.38-48 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 1 — Week of 7 Epiphany · Saturday"
+  RUT.4.1-17 -> 2CO.4.13-5.10 -> MAT.6.1-16 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 1 — The Eighth Sunday after the Epiphany"
+  DEU.4.1-9 -> 2TI.4.1-8 -> JHN.12.1-8 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Week of 8 Epiphany · Monday"
+  DEU.4.9-14 -> 2CO.10.1-18 -> MAT.6.7-15 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Week of 8 Epiphany · Tuesday"
+  DEU.4.15-24 -> MAT.6.16-23 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Week of 8 Epiphany · Wednesday"
+  DEU.4.23-31 -> MAT.6.24-34 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Week of 8 Epiphany · Thursday"
+  DEU.4.32-40 -> 2CO.12.1-10 -> MAT.7.1-12 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Week of 8 Epiphany · Friday"
+  DEU.5.1-22 -> 2CO.12.11-21 -> MAT.7.13-21 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 1 — Week of 8 Epiphany · Saturday"
+  DEU.5.23-33 -> 2CO.13.1-14 -> MAT.7.22-29 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — The Last Sunday after the Epiphany"
+  DEU.6.1-9 -> HEB.12.18-29 -> JHN.12.24-32 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Week of Last Epiphany · Monday"
+  DEU.6.10-15 -> HEB.1.1-14 -> JHN.1.1-18 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Week of Last Epiphany · Tuesday"
+  DEU.6.16-25 -> HEB.2.1-10 -> JHN.1.19-28 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — The First Day of Lent, or Ash Wednesday"
+  JON.3.1-4.11 -> HEB.12.1-14 -> LUK.18.9-14 -> PSA.95 -> PSA.32 -> PSA.143 -> PSA.102 -> PSA.130
+
+chain "Year 1 — Ash Wednesday and Following · Thursday"
+  DEU.7.6-11 -> TIT.1.1-16 -> JHN.1.29-34 -> PSA.37.1-18
+
+chain "Year 1 — Ash Wednesday and Following · Friday"
+  DEU.7.12-16 -> TIT.2.1-15 -> JHN.1.35-42 -> PSA.95 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Ash Wednesday and Following · Saturday"
+  DEU.7.17-26 -> TIT.3.1-15 -> JHN.1.43-51 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — The First Sunday in Lent"
+  DEU.8.1-10 -> 1CO.1.17-31 -> MRK.2.18-22 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Week of 1 Lent · Monday"
+  DEU.8.11-20 -> HEB.2.11-18 -> JHN.2.1-12 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Week of 1 Lent · Tuesday"
+  DEU.9.4-12 -> HEB.3.1-11 -> JHN.2.13-22 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Week of 1 Lent · Wednesday"
+  DEU.9.13-21 -> HEB.3.12-19 -> JHN.2.23-3.15 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Week of 1 Lent · Thursday"
+  DEU.9.23-10.5 -> HEB.4.1-10 -> JHN.3.16-21 -> PSA.50 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Week of 1 Lent · Friday"
+  DEU.10.12-22 -> HEB.4.11-16 -> JHN.3.22-36 -> PSA.95 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Week of 1 Lent · Saturday"
+  DEU.11.18-28 -> HEB.5.1-10 -> JHN.4.1-26 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — The Second Sunday in Lent"
+  JER.1.1-10 -> 1CO.3.11-23 -> MRK.3.31-4.9 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Week of 2 Lent · Monday"
+  JER.1.11-19 -> ROM.1.1-15 -> JHN.4.27-42 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 1 — Week of 2 Lent · Tuesday"
+  JER.2.1-13 -> ROM.1.16-25 -> JHN.4.43-54 -> PSA.61 -> PSA.62
+
+chain "Year 1 — Week of 2 Lent · Wednesday"
+  JER.3.6-18 -> ROM.1.28-2.11 -> JHN.5.1-18 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 1 — Week of 2 Lent · Thursday"
+  JER.4.9-10 -> ROM.2.12-24 -> JHN.5.19-29 -> PSA.71 -> PSA.74
+
+chain "Year 1 — Week of 2 Lent · Friday"
+  JER.5.1-9 -> ROM.2.25-3.18 -> JHN.5.30-47 -> PSA.95 -> PSA.73
+
+chain "Year 1 — Week of 2 Lent · Saturday"
+  JER.5.20-31 -> ROM.3.19-31 -> JHN.7.1-13 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 1 — The Third Sunday in Lent"
+  JER.6.9-15 -> 1CO.6.12-20 -> MRK.5.1-20 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 1 — Week of 3 Lent · Monday"
+  JER.7.1-15 -> ROM.4.1-12 -> JHN.7.14-36 -> PSA.80 -> PSA.77
+
+chain "Year 1 — Week of 3 Lent · Tuesday"
+  JER.7.21-34 -> ROM.4.13-25 -> JHN.7.37-52 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 1 — Week of 3 Lent · Wednesday"
+  JER.8.18-9.6 -> ROM.5.1-11 -> JHN.8.12-20 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 1 — Week of 3 Lent · Thursday"
+  JER.10.11-24 -> ROM.5.12-21 -> JHN.8.21-32 -> PSA.42 -> PSA.43 -> PSA.85 -> PSA.86
+
+chain "Year 1 — Week of 3 Lent · Friday"
+  JER.11.1-8 -> ROM.6.1-11 -> JHN.8.33-47 -> PSA.95 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 1 — Week of 3 Lent · Saturday"
+  JER.13.1-11 -> ROM.6.12-23 -> JHN.8.47-59 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 1 — The Fourth Sunday in Lent"
+  JER.14.1-9 -> GAL.4.21-5.1 -> MRK.8.11-21 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Week of 4 Lent · Monday"
+  JER.16.10-21 -> ROM.7.1-12 -> JHN.6.1-15 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 1 — Week of 4 Lent · Tuesday"
+  JER.17.19-27 -> ROM.7.13-25 -> JHN.6.16-27 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 1 — Week of 4 Lent · Wednesday"
+  JER.18.1-11 -> ROM.8.1-11 -> JHN.6.27-40 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 1 — Week of 4 Lent · Thursday"
+  JER.22.13-23 -> ROM.8.12-27 -> JHN.6.41-51 -> PSA.73
+
+chain "Year 1 — Week of 4 Lent · Friday"
+  JER.23.1-8 -> ROM.8.28-39 -> JHN.6.52-59 -> PSA.95 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 1 — Week of 4 Lent · Saturday"
+  JER.23.9-15 -> ROM.9.1-18 -> JHN.6.60-71 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 1 — The Fifth Sunday in Lent"
+  JER.23.16-32 -> 1CO.9.19-27 -> MRK.8.31-9.1 -> PSA.118 -> PSA.145
+
+chain "Year 1 — Week of 5 Lent · Monday"
+  JER.24.1-10 -> ROM.9.19-33 -> JHN.9.1-17 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Week of 5 Lent · Tuesday"
+  JER.25.8-17 -> ROM.10.1-13 -> JHN.9.18-41 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 1 — Week of 5 Lent · Wednesday"
+  JER.25.30-38 -> ROM.10.14-21 -> JHN.10.1-18 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 1 — Week of 5 Lent · Thursday"
+  JER.26.1-16 -> ROM.11.1-12 -> JHN.10.19-42 -> PSA.131 -> PSA.132 -> PSA.140 -> PSA.142
+
+chain "Year 1 — Week of 5 Lent · Friday"
+  JER.29.1 -> ROM.11.13-24 -> JHN.11.1-27 -> PSA.95 -> PSA.22 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 1 — Week of 5 Lent · Saturday"
+  JER.31.27-34 -> ROM.11.25-36 -> JHN.11.28-44 -> PSA.137.1-6 -> PSA.144 -> PSA.42 -> PSA.43
+
+chain "Year 1 — The Sunday of the Passion: Palm Sunday"
+  ZEC.9.9-12 -> 1TI.6.12-16 -> ZEC.12.9-11 -> PSA.24 -> PSA.29 -> PSA.103
+
+chain "Year 1 — Monday in Holy Week"
+  JER.12.1-16 -> PHP.3.1-14 -> JHN.12.9-19 -> PSA.51.1-18 -> PSA.69.1-23
+
+chain "Year 1 — Tuesday in Holy Week"
+  JER.15.10-21 -> PHP.3.15-21 -> JHN.12.20-26 -> PSA.6 -> PSA.12 -> PSA.94
+
+chain "Year 1 — Wednesday in Holy Week"
+  JER.17.5-10 -> PHP.4.1-13 -> JHN.12.27-36 -> PSA.55 -> PSA.74
+
+chain "Year 1 — Maundy Thursday"
+  JER.20.7-11 -> 1CO.10.14-17 -> JHN.17.1-11 -> PSA.102 -> PSA.142 -> PSA.143
+
+chain "Year 1 — Good Friday"
+  WIS.1.16-2.1 -> 1PE.1.10-20 -> JHN.13.36-38 -> PSA.95 -> PSA.22 -> PSA.40.1-14
+
+chain "Year 1 — Holy Saturday"
+  HEB.4.1-16 -> PSA.95 -> PSA.88 -> PSA.27
+
+chain "Year 1 — The Sunday of the Resurrection, or Easter Day"
+  EXO.12.1-14 -> ISA.51.9-11 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.113 -> PSA.114 -> PSA.118
+
+chain "Year 1 — Monday in Easter Week"
+  JON.2.1-9 -> ACT.2.14 -> JHN.14.1-14 -> PSA.93 -> PSA.98 -> PSA.66
+
+chain "Year 1 — Tuesday in Easter Week"
+  ISA.30.18-21 -> ACT.2.36-41 -> JHN.14.15-31 -> PSA.103 -> PSA.111 -> PSA.114
+
+chain "Year 1 — Wednesday in Easter Week"
+  MIC.7.7-15 -> ACT.3.1-10 -> JHN.15.1-11 -> PSA.97 -> PSA.99 -> PSA.115
+
+chain "Year 1 — Thursday in Easter Week"
+  EZK.37.1-14 -> ACT.3.11-26 -> JHN.15.12-27 -> PSA.146 -> PSA.147 -> PSA.148 -> PSA.149
+
+chain "Year 1 — Friday in Easter Week"
+  DAN.12.1-4 -> ACT.4.1-12 -> JHN.16.1-15 -> PSA.136 -> PSA.118
+
+chain "Year 1 — Saturday in Easter Week"
+  ISA.25.1-9 -> ACT.4.13-21 -> JHN.16.16-33 -> PSA.145 -> PSA.104
+
+chain "Year 1 — The Second Sunday of Easter"
+  ISA.43.8-13 -> 1PE.2.2-10 -> JHN.14.1-7 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Week of 2 Easter · Monday"
+  DAN.1.1-21 -> 1JN.1.1-10 -> JHN.17.1-11 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Week of 2 Easter · Tuesday"
+  DAN.2.1-16 -> 1JN.2.1-11 -> JHN.17.12-19 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Week of 2 Easter · Wednesday"
+  DAN.2.17-30 -> 1JN.2.12-17 -> JHN.17.20-26 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Week of 2 Easter · Thursday"
+  DAN.2.31-49 -> 1JN.2.18-29 -> LUK.3.1-14 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Week of 2 Easter · Friday"
+  DAN.3.1-18 -> 1JN.3.1-10 -> LUK.3.15-22 -> PSA.16 -> PSA.17 -> PSA.134 -> PSA.135
+
+chain "Year 1 — Week of 2 Easter · Saturday"
+  DAN.3.19-30 -> 1JN.3.11-18 -> LUK.4.1-13 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — The Third Sunday of Easter"
+  DAN.4.1-18 -> 1PE.4.7-11 -> JHN.21.15-25 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Week of 3 Easter · Monday"
+  DAN.4.19-27 -> 1JN.3.19-4.6 -> LUK.4.14-30 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Week of 3 Easter · Tuesday"
+  DAN.4.28-37 -> 1JN.4.7-21 -> LUK.4.31-37 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — Week of 3 Easter · Wednesday"
+  DAN.5.1-12 -> 1JN.5.1-12 -> LUK.4.38-44 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 1 — Week of 3 Easter · Thursday"
+  DAN.5.13-30 -> 1JN.5.13-20 -> LUK.5.1-11 -> PSA.37.1-18
+
+chain "Year 1 — Week of 3 Easter · Friday"
+  DAN.6.1-15 -> 2JN.1.1-13 -> LUK.5.12-26 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 1 — Week of 3 Easter · Saturday"
+  DAN.6.16-28 -> LUK.5.27-39 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — The Fourth Sunday of Easter"
+  WIS.1.1-15 -> 1PE.5.1-11 -> MAT.7.15-29 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Week of 4 Easter · Monday"
+  WIS.1.16-2.11 -> COL.1.1-14 -> LUK.6.1-11 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Week of 4 Easter · Tuesday"
+  WIS.3.1-9 -> COL.1.15-23 -> LUK.6.12-26 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Week of 4 Easter · Wednesday"
+  WIS.4.16-5.8 -> COL.1.24-2.7 -> LUK.6.27-38 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Week of 4 Easter · Thursday"
+  WIS.5.9-23 -> COL.2.8-23 -> LUK.6.39-49 -> PSA.50 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Week of 4 Easter · Friday"
+  WIS.6.12-23 -> COL.3.1-11 -> LUK.7.1-17 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Week of 4 Easter · Saturday"
+  WIS.7.1-14 -> COL.3.12-17 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — The Fifth Sunday of Easter"
+  WIS.7.22-8.1 -> 2TH.2.13-17 -> MAT.7.7-14 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Week of 5 Easter · Monday"
+  WIS.9.1 -> LUK.7.36-50 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 1 — Week of 5 Easter · Tuesday"
+  ROM.12.1-21 -> LUK.8.1-15 -> PSA.61 -> PSA.62
+
+chain "Year 1 — Week of 5 Easter · Wednesday"
+  WIS.13.1-9 -> ROM.13.1-14 -> LUK.8.16-25 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 1 — Week of 5 Easter · Thursday"
+  WIS.14.27-15.3 -> ROM.14.1-12 -> LUK.8.26-39 -> PSA.71 -> PSA.74
+
+chain "Year 1 — Week of 5 Easter · Friday"
+  WIS.16.15-17.1 -> ROM.14.13-23 -> LUK.8.40-56 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 1 — Week of 5 Easter · Saturday"
+  WIS.19.1-8 -> ROM.15.1-13 -> LUK.9.1-17 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 1 — The Sixth Sunday of Easter"
+  SIR.43.1-12 -> 1TI.3.14-4.5 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 1 — Week of 6 Easter · Monday"
+  DEU.8.1-10 -> JAS.1.1-15 -> LUK.9.18-27 -> PSA.80 -> PSA.77
+
+chain "Year 1 — Week of 6 Easter · Tuesday"
+  DEU.8.11-20 -> JAS.1.16-27 -> LUK.11.1-13 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 1 — Eve of Ascension"
+  DEU.8.11-20 -> JAS.1.16-27 -> 2KI.2.1-15 -> REV.5.1-14 -> PSA.119.97-120 -> PSA.68.1-20
+
+chain "Year 1 — Ascension Day"
+  EZK.1.14 -> HEB.2.5-18 -> MAT.28.1-20 -> PSA.8 -> PSA.47 -> PSA.24 -> PSA.96
+
+chain "Year 1 — Week of 6 Easter · Friday"
+  EZK.1.28-3.3 -> HEB.4.14-5.6 -> LUK.9.28-36 -> PSA.85 -> PSA.86 -> PSA.91 -> PSA.92
+
+chain "Year 1 — Week of 6 Easter · Saturday"
+  EZK.3.4-17 -> HEB.5.7-14 -> LUK.9.37-50 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 1 — The Seventh Sunday of Easter: The Sunday after Ascension Day"
+  EZK.3.16-27 -> EPH.2.1-10 -> MAT.10.24-33 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Week of 7 Easter · Monday"
+  EZK.4.1-17 -> HEB.6.1-12 -> LUK.9.51-62 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 1 — Week of 7 Easter · Tuesday"
+  EZK.7.10-15 -> HEB.6.13-20 -> LUK.10.1-17 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 1 — Week of 7 Easter · Wednesday"
+  EZK.11.14-25 -> HEB.7.1-17 -> LUK.10.17-24 -> PSA.101
+
+chain "Year 1 — Week of 7 Easter · Thursday"
+  EZK.18.1-4 -> HEB.7.18-28 -> LUK.10.25-37 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 1 — Week of 7 Easter · Friday"
+  EZK.34.17-31 -> HEB.8.1-13 -> LUK.10.38-42 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 1 — Eve of Pentecost"
+  EZK.43.1-12 -> HEB.9.1-14 -> 1PE.2.4-10 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 1 — The Day of Pentecost: Whitsunday"
+  ISA.11.1-9 -> 1CO.2.1-13 -> JHN.14.21-29 -> PSA.118 -> PSA.145
+
+chain "Year 1 — Eve of Trinity Sunday"
+  SIR.42.15-25 -> EPH.3.14-21 -> PSA.104
+
+chain "Year 1 — The First Sunday after Pentecost: Trinity Sunday"
+  SIR.43.1-12 -> EPH.4.1-16 -> JHN.1.1-18 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Proper 1 · Monday"
+  ISA.63.7-14 -> 2TI.1.1-14 -> LUK.11.24-36 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 1 — Proper 1 · Tuesday"
+  ISA.63.15-64.9 -> 2TI.1.15-2.13 -> LUK.11.37-52 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 1 — Proper 1 · Wednesday"
+  ISA.65.1-12 -> 2TI.2.14-26 -> LUK.11.53-12.12 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 1 — Proper 1 · Thursday"
+  ISA.65.17-25 -> 2TI.3.1-17 -> LUK.12.13-31 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 1 — Proper 1 · Friday"
+  ISA.66.1-6 -> 2TI.4.1-8 -> LUK.12.32-48 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 1 — Proper 1 · Saturday"
+  ISA.66.7-14 -> 2TI.4.9-22 -> LUK.12.49-59 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 1 — Proper 2 · Monday"
+  RUT.1.1-18 -> 1TI.1.1-17 -> LUK.13.1-9 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Proper 2 · Tuesday"
+  RUT.1.19-2.13 -> 1TI.1.18-2.8 -> LUK.13.10-17 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Proper 2 · Wednesday"
+  RUT.2.14-23 -> 1TI.3.1-16 -> LUK.13.18-30 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Proper 2 · Thursday"
+  RUT.3.1-18 -> 1TI.4.1-16 -> LUK.13.31-35 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Proper 2 · Friday"
+  RUT.4.1-17 -> 1TI.5.17-22 -> LUK.14.1-11 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 1 — Proper 2 · Saturday"
+  DEU.1.1-8 -> 1TI.6.6-21 -> LUK.14.12-24 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — Proper 3 · Sunday"
+  DEU.4.1-9 -> REV.7.1-4 -> MAT.12.33-45 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Proper 3 · Monday"
+  DEU.4.9-14 -> 2CO.1.11 -> LUK.14.25-35 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Proper 3 · Tuesday"
+  DEU.4.15-24 -> 2CO.1.12-22 -> LUK.15.1-10 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — Proper 3 · Wednesday"
+  DEU.4.25-31 -> 2CO.1.23-2.17 -> LUK.15.1-2 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 1 — Proper 3 · Thursday"
+  DEU.4.32-40 -> 2CO.3.1-18 -> LUK.16.1-9 -> PSA.37.1-18
+
+chain "Year 1 — Proper 3 · Friday"
+  DEU.5.1-22 -> 2CO.4.1-12 -> LUK.16.10-17 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Proper 3 · Saturday"
+  DEU.5.22-33 -> 2CO.4.13-5.10 -> LUK.16.19-31 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — Proper 4 · Sunday"
+  DEU.11.1-12 -> REV.10.1-11 -> MAT.13.44-58 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Proper 4 · Monday"
+  DEU.11.13-19 -> 2CO.5.11-6.2 -> LUK.17.1-10 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Proper 4 · Tuesday"
+  DEU.12.1-12 -> 2CO.6.2-13 -> LUK.17.11-19 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Proper 4 · Wednesday"
+  DEU.13.1-11 -> 2CO.7.2-16 -> LUK.17.20-37 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Proper 4 · Thursday"
+  DEU.16.18-20 -> 2CO.8.1-16 -> LUK.18.1-8 -> PSA.50 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Proper 4 · Friday"
+  DEU.26.1-11 -> 2CO.8.16-24 -> LUK.18.9-14 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Proper 4 · Saturday"
+  DEU.29.2-15 -> 2CO.9.1-15 -> LUK.18.15-30 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — Proper 5 · Sunday"
+  DEU.29.16-29 -> REV.12.1-12 -> MAT.15.29-39 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Proper 5 · Monday"
+  DEU.30.1-10 -> 2CO.10.1-18 -> LUK.18.31-43 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 1 — Proper 5 · Tuesday"
+  DEU.30.11-20 -> LUK.19.1-10 -> PSA.61 -> PSA.62
+
+chain "Year 1 — Proper 5 · Wednesday"
+  DEU.31.30-32.14 -> LUK.19.11-27 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 1 — Proper 5 · Thursday"
+  SIR.44.19-45.5 -> 2CO.12.1-10 -> LUK.19.28-40 -> PSA.71 -> PSA.74
+
+chain "Year 1 — Proper 5 · Friday"
+  SIR.45.6-16 -> 2CO.12.11-21 -> LUK.19.41-48 -> PSA.73
+
+chain "Year 1 — Proper 5 · Saturday"
+  SIR.46.1-10 -> 2CO.13.1-14 -> LUK.20.1-8 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 1 — Proper 6 · Sunday"
+  SIR.46.11-20 -> REV.15.1-8 -> MAT.18.1-14 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 1 — Proper 6 · Monday"
+  1SA.1.1-20 -> ACT.1.1-14 -> LUK.20.9-19 -> PSA.80 -> PSA.77
+
+chain "Year 1 — Proper 6 · Tuesday"
+  1SA.1.21-2.11 -> ACT.1.15-26 -> LUK.20.19-26 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 1 — Proper 6 · Wednesday"
+  1SA.2.12-26 -> ACT.2.1-21 -> LUK.20.27-40 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 1 — Proper 6 · Thursday"
+  1SA.2.27-36 -> ACT.2.22-36 -> LUK.20.41-21.4 -> PSA.34 -> PSA.85 -> PSA.86
+
+chain "Year 1 — Proper 6 · Friday"
+  1SA.3.1-21 -> ACT.2.37-47 -> LUK.21.5-19 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 1 — Proper 6 · Saturday"
+  ACT.4.32-5.11 -> LUK.21.20-28 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 1 — Proper 7 · Sunday"
+  1SA.4.12-22 -> JAS.1.18 -> MAT.19.23-30 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Proper 7 · Monday"
+  1SA.5.1-12 -> ACT.5.12-26 -> LUK.21.29-36 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 1 — Proper 7 · Tuesday"
+  1SA.6.1-16 -> ACT.5.27-42 -> LUK.21.37-22.13 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 1 — Proper 7 · Wednesday"
+  1SA.7.2-17 -> ACT.6.1-15 -> LUK.22.14-23 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 1 — Proper 7 · Thursday"
+  1SA.8.1-22 -> ACT.6.15-7.16 -> LUK.22.24-30 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 1 — Proper 7 · Friday"
+  1SA.9.1-14 -> ACT.7.17-29 -> LUK.22.31-38 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 1 — Proper 7 · Saturday"
+  1SA.9.15-10.1 -> ACT.7.30-43 -> LUK.22.39-51 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 1 — Proper 8 · Sunday"
+  1SA.10.1-16 -> ROM.4.13-25 -> MAT.21.23-32 -> PSA.118 -> PSA.145
+
+chain "Year 1 — Proper 8 · Monday"
+  1SA.10.17-27 -> LUK.22.52-62 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 1 — Proper 8 · Tuesday"
+  1SA.11.1-15 -> ACT.8.1-13 -> LUK.22.63-71 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 1 — Proper 8 · Wednesday"
+  1SA.12.1-6 -> ACT.8.14-25 -> LUK.23.1-12 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 1 — Proper 8 · Thursday"
+  1SA.13.5-18 -> ACT.8.26-40 -> LUK.23.13-25 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 1 — Proper 8 · Friday"
+  1SA.13.19-14.15 -> ACT.9.1-9 -> LUK.23.26-31 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 1 — Proper 8 · Saturday"
+  1SA.14.16-30 -> LUK.23.32-43 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 1 — Proper 9 · Sunday"
+  1SA.14.36-45 -> ROM.5.1-11 -> MAT.22.1-14 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Proper 9 · Monday"
+  1SA.15.1-3 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Proper 9 · Tuesday"
+  1SA.15.24-35 -> ACT.9.32-43 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Proper 9 · Wednesday"
+  1SA.16.1-13 -> ACT.10.1-16 -> LUK.24.13-35 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Proper 9 · Thursday"
+  1SA.16.14-17.11 -> ACT.10.17-33 -> LUK.24.36-53 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Proper 9 · Friday"
+  1SA.17.17-30 -> ACT.10.34-48 -> MRK.1.1-13 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 1 — Proper 9 · Saturday"
+  1SA.17.31-49 -> ACT.11.1-18 -> MRK.1.14-28 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — Proper 10 · Sunday"
+  1SA.17.50-18.4 -> ROM.10.4-17 -> MAT.23.29-39 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115 -> PSA.117
+
+chain "Year 1 — Proper 10 · Monday"
+  1SA.18.5-16 -> ACT.11.19-30 -> MRK.1.29-45 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Proper 10 · Tuesday"
+  1SA.19.1-18 -> ACT.12.1-17 -> MRK.2.1-12 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — Proper 10 · Wednesday"
+  1SA.20.1-23 -> ACT.12.18-25 -> MRK.2.13-22 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 1 — Proper 10 · Thursday"
+  1SA.20.24-42 -> ACT.13.1-12 -> MRK.2.23-3.6 -> PSA.37.1-18
+
+chain "Year 1 — Proper 10 · Friday"
+  1SA.21.1-15 -> ACT.13.13-25 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Proper 10 · Saturday"
+  1SA.22.1-23 -> ACT.13.16-43 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — Proper 11 · Sunday"
+  1SA.23.7-18 -> ROM.11.33-12.2 -> MAT.25.14-30 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Proper 11 · Monday"
+  1SA.24.1-22 -> ACT.13.44-52 -> MRK.4.1-20 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Proper 11 · Tuesday"
+  1SA.25.1-22 -> ACT.14.1-18 -> MRK.4.21-34 -> PSA.42 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Proper 11 · Wednesday"
+  1SA.25.23-44 -> ACT.14.19-28 -> MRK.4.35-41 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Proper 11 · Thursday"
+  1SA.28.3-20 -> ACT.15.1-11 -> MRK.5.1-20 -> PSA.50 -> PSA.66 -> PSA.67
+
+chain "Year 1 — Proper 11 · Friday"
+  1SA.31.1-13 -> ACT.15.12-21 -> MRK.5.21-43 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Proper 11 · Saturday"
+  2SA.1.1-16 -> ACT.15.22-35 -> MRK.6.1-13 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — Proper 12 · Sunday"
+  2SA.1.17-27 -> ROM.12.9-21 -> MAT.25.31-46 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Proper 12 · Monday"
+  2SA.2.1-11 -> ACT.15.36-16.5 -> MRK.6.14-29 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 1 — Proper 12 · Tuesday"
+  2SA.3.6-21 -> ACT.16.6-15 -> MRK.6.30-46 -> PSA.61 -> PSA.62
+
+chain "Year 1 — Proper 12 · Wednesday"
+  2SA.3.22-39 -> ACT.16.16-24 -> MRK.6.47-56 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 1 — Proper 12 · Thursday"
+  2SA.4.1-12 -> ACT.16.25-40 -> MRK.7.1-23 -> PSA.71 -> PSA.74
+
+chain "Year 1 — Proper 12 · Friday"
+  2SA.5.1-12 -> ACT.17.1-15 -> MRK.7.24-37 -> PSA.73
+
+chain "Year 1 — Proper 12 · Saturday"
+  2SA.5.22-6.11 -> ACT.17.16-34 -> MRK.8.1-10 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 1 — Proper 13 · Sunday"
+  2SA.6.12-23 -> ROM.14.7-12 -> JHN.1.43-51 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 1 — Proper 13 · Monday"
+  2SA.7.1-17 -> ACT.18.1-11 -> MRK.8.11-21 -> PSA.80 -> PSA.77
+
+chain "Year 1 — Proper 13 · Tuesday"
+  2SA.7.18-29 -> ACT.18.12-28 -> MRK.8.22-33 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 1 — Proper 13 · Wednesday"
+  2SA.9.1-13 -> ACT.19.1-10 -> MRK.8.34-9.1 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 1 — Proper 13 · Thursday"
+  2SA.11.1-27 -> ACT.19.11-20 -> MRK.9.2-13 -> PSA.145 -> PSA.85 -> PSA.86
+
+chain "Year 1 — Proper 13 · Friday"
+  2SA.12.1-14 -> ACT.19.21-41 -> MRK.9.14-29 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 1 — Proper 13 · Saturday"
+  2SA.12.15-31 -> ACT.20.1-16 -> MRK.9.30-41 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 1 — Proper 14 · Sunday"
+  2SA.13.1-22 -> ROM.15.1-13 -> JHN.3.22-36 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Proper 14 · Monday"
+  2SA.13.23-39 -> ACT.20.17-38 -> MRK.9.42-50 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 1 — Proper 14 · Tuesday"
+  2SA.14.1-20 -> ACT.21.1-14 -> MRK.10.1-16 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 1 — Proper 14 · Wednesday"
+  2SA.14.21-33 -> ACT.21.15-26 -> MRK.10.17-31 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 1 — Proper 14 · Thursday"
+  2SA.15.1-18 -> ACT.21.27-36 -> MRK.10.32-45 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 1 — Proper 14 · Friday"
+  2SA.15.19-37 -> ACT.21.37-22.16 -> MRK.10.46-52 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 1 — Proper 14 · Saturday"
+  2SA.16.1-23 -> ACT.22.17-29 -> MRK.11.1-11 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 1 — Proper 15 · Sunday"
+  2SA.17.1-23 -> GAL.3.6-14 -> JHN.5.30-47 -> PSA.118 -> PSA.145
+
+chain "Year 1 — Proper 15 · Monday"
+  2SA.17.24-18.8 -> ACT.22.30-23.11 -> MRK.11.12-26 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 1 — Proper 15 · Tuesday"
+  2SA.18.9-18 -> ACT.23.12-24 -> MRK.11.27-12.12 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 1 — Proper 15 · Wednesday"
+  2SA.18.19-33 -> ACT.23.23-35 -> MRK.12.13-27 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 1 — Proper 15 · Thursday"
+  2SA.19.1-23 -> ACT.24.1-23 -> MRK.12.28-34 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 1 — Proper 15 · Friday"
+  2SA.19.24-43 -> ACT.24.24-25.12 -> MRK.12.35-44 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 1 — Proper 15 · Saturday"
+  2SA.23.1-7 -> ACT.25.13-27 -> MRK.13.1-13 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 1 — Proper 16 · Sunday"
+  2SA.24.1-2 -> GAL.3.23-4.7 -> JHN.8.12-20 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Proper 16 · Monday"
+  1KI.1.5-31 -> ACT.25.1-23 -> MRK.13.14-27 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Proper 16 · Tuesday"
+  1KI.1.38-2.4 -> ACT.26.24-27.8 -> MRK.13.28-37 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Proper 16 · Wednesday"
+  1KI.3.1-15 -> ACT.27.9-26 -> MRK.14.1-11 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Proper 16 · Thursday"
+  1KI.3.16-28 -> ACT.27.27-44 -> MRK.14.12-26 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Proper 16 · Friday"
+  1KI.5.1-6.1 -> ACT.28.1-16 -> MRK.14.27-42 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 1 — Proper 16 · Saturday"
+  1KI.7.51-8.21 -> ACT.28.17-31 -> MRK.14.43-52 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — Proper 17 · Sunday"
+  1KI.8.22-30 -> JHN.8.47-59 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Proper 17 · Monday"
+  2CH.6.32-7.7 -> JAS.2.1-13 -> MRK.14.53-65 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Proper 17 · Tuesday"
+  1KI.8.65-9.9 -> JAS.2.14-26 -> MRK.14.66-72 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — Proper 17 · Wednesday"
+  1KI.9.24-10.13 -> JAS.3.1-12 -> MRK.15.1-11 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 1 — Proper 17 · Thursday"
+  1KI.11.1-13 -> JAS.3.13-4.12 -> MRK.15.12-21 -> PSA.37.1-8
+
+chain "Year 1 — Proper 17 · Friday"
+  1KI.11.26-43 -> MRK.15.22-32 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Proper 17 · Saturday"
+  1KI.12.1-20 -> JAS.5.7-12 -> MRK.15.33-39 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — Proper 18 · Sunday"
+  1KI.12.21-33 -> ACT.4.18-31 -> JHN.10.31-42 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Proper 18 · Monday"
+  1KI.13.1-10 -> PHP.1.1-11 -> MRK.15.40-47 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Proper 18 · Tuesday"
+  1KI.16.23-34 -> PHP.1.23-30 -> MRK.16.1-8 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Proper 18 · Wednesday"
+  1KI.17.1-24 -> PHP.2.1-11 -> MAT.2.1-12 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Proper 18 · Thursday"
+  1KI.18.1-19 -> PHP.2.12-30 -> MAT.2.13-23 -> PSA.50 -> PSA.93 -> PSA.96
+
+chain "Year 1 — Proper 18 · Friday"
+  1KI.18.20-40 -> PHP.3.1-16 -> MAT.3.1-12 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Proper 18 · Saturday"
+  1KI.18.41-19.8 -> PHP.3.17-4.7 -> MAT.3.13-17 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — Proper 19 · Sunday"
+  1KI.19.8-21 -> ACT.5.34-42 -> JHN.11.45-57 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Proper 19 · Monday"
+  1KI.21.1-16 -> 1CO.1.1-19 -> MAT.4.1-11 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 1 — Proper 19 · Tuesday"
+  1KI.21.17-29 -> 1CO.1.20-31 -> MAT.4.12-17 -> PSA.61 -> PSA.62
+
+chain "Year 1 — Proper 19 · Wednesday"
+  1KI.22.1-28 -> 1CO.2.1-13 -> MAT.4.18-25 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 1 — Proper 19 · Thursday"
+  1KI.22.29-45 -> 1CO.2.14-3.15 -> MAT.5.1-10 -> PSA.71 -> PSA.74
+
+chain "Year 1 — Proper 19 · Friday"
+  2KI.1.2-17 -> 1CO.3.16-23 -> MAT.5.11-16 -> PSA.73
+
+chain "Year 1 — Proper 19 · Saturday"
+  2KI.2.1-18 -> 1CO.4.1-7 -> MAT.5.17-20 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 1 — Proper 20 · Sunday"
+  2KI.4.8-37 -> ACT.9.10-31 -> LUK.3.7-18 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 1 — Proper 20 · Monday"
+  2KI.5.1-19 -> 1CO.4.8-21 -> MAT.5.21-26 -> PSA.80 -> PSA.77
+
+chain "Year 1 — Proper 20 · Tuesday"
+  2KI.5.19-27 -> 1CO.5.1-8 -> MAT.5.23-37 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 1 — Proper 20 · Wednesday"
+  2KI.6.1-23 -> 1CO.5.9-6.8 -> MAT.5.38-48 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 1 — Proper 20 · Thursday"
+  2KI.9.1-16 -> 1CO.6.12-20 -> MAT.6.1-6 -> PSA.116 -> PSA.117 -> PSA.85 -> PSA.86
+
+chain "Year 1 — Proper 20 · Friday"
+  2KI.9.17-37 -> 1CO.7.1-9 -> MAT.6.7-15 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 1 — Proper 20 · Saturday"
+  1CO.7.10-24 -> MAT.6.19-24 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 1 — Proper 21 · Sunday"
+  2KI.17.1-18 -> ACT.9.36-43 -> LUK.5.1-11 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Proper 21 · Monday"
+  2KI.17.24-41 -> 1CO.7.25-31 -> MAT.6.25-34 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 1 — Proper 21 · Tuesday"
+  2CH.29.1-3 -> 1CO.7.32-40 -> MAT.7.1-12 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 1 — Proper 21 · Wednesday"
+  2KI.18.9-25 -> 1CO.8.1-13 -> MAT.7.13-21 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 1 — Proper 21 · Thursday"
+  2KI.18.28-37 -> 1CO.9.1-15 -> MAT.7.22-29 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 1 — Proper 21 · Friday"
+  2KI.19.1-20 -> 1CO.9.16-27 -> MAT.8.1-17 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 1 — Proper 21 · Saturday"
+  2KI.19.21-36 -> 1CO.10.1-13 -> MAT.8.18-27 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 1 — Proper 22 · Sunday"
+  2KI.20.1-21 -> ACT.12.1-17 -> LUK.7.11-17 -> PSA.118 -> PSA.145
+
+chain "Year 1 — Proper 22 · Monday"
+  2KI.21.1-18 -> 1CO.10.14-11.1 -> MAT.8.28-34 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 1 — Proper 22 · Tuesday"
+  2KI.22.1-13 -> 1CO.11.2 -> MAT.9.1-8 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 1 — Proper 22 · Wednesday"
+  2KI.22.14-23.3 -> 1CO.11.23-34 -> MAT.9.9-17 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 1 — Proper 22 · Thursday"
+  2KI.23.4-25 -> 1CO.12.1-11 -> MAT.9.18-26 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 1 — Proper 22 · Friday"
+  2KI.23.36-24.17 -> 1CO.12.12-26 -> MAT.9.27-34 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 1 — Proper 22 · Saturday"
+  JER.35.1-19 -> 1CO.12.27-13.3 -> MAT.9.35-10.4 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 1 — Proper 23 · Sunday"
+  JER.36.1-10 -> ACT.14.8-18 -> LUK.7.36-50 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 1 — Proper 23 · Monday"
+  JER.36.11-26 -> 1CO.13.4-13 -> MAT.10.5-15 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 1 — Proper 23 · Tuesday"
+  1CO.14.1-12 -> MAT.10.16-23 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 1 — Proper 23 · Wednesday"
+  JER.37.3-21 -> 1CO.14.13-25 -> MAT.10.24-33 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 1 — Proper 23 · Thursday"
+  JER.38.1-13 -> MAT.10.34-42 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 1 — Proper 23 · Friday"
+  JER.38.14-28 -> 1CO.15.1-11 -> MAT.11.1-6 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 1 — Proper 23 · Saturday"
+  2KI.25.8-12 -> 1CO.15.12-29 -> MAT.11.7-15 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 1 — Proper 24 · Sunday"
+  JER.29.1 -> ACT.16.6-15 -> LUK.10.1-12 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 1 — Proper 24 · Monday"
+  JER.44.1-14 -> 1CO.15.30-41 -> MAT.11.16-24 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 1 — Proper 24 · Tuesday"
+  1CO.15.41-50 -> MAT.11.25-30 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 1 — Proper 24 · Wednesday"
+  LAM.2.8-15 -> 1CO.15.51-58 -> MAT.12.1-14 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 1 — Proper 24 · Thursday"
+  EZR.1.1-11 -> 1CO.16.1-9 -> MAT.12.15-21 -> PSA.37.1-18
+
+chain "Year 1 — Proper 24 · Friday"
+  EZR.3.1-13 -> 1CO.16.10-24 -> MAT.12.22-32 -> PSA.31 -> PSA.35
+
+chain "Year 1 — Proper 24 · Saturday"
+  EZR.4.7 -> PHM.1.1-24 -> MAT.12.33-42 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 1 — Proper 25 · Sunday"
+  HAG.1.1-2.9 -> ACT.18.24-19.7 -> LUK.10.25-37 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 1 — Proper 25 · Monday"
+  ZEC.1.7-17 -> REV.1.4-20 -> MAT.12.43-50 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 1 — Proper 25 · Tuesday"
+  EZR.5.1-17 -> REV.4.1-11 -> MAT.13.1-9 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 1 — Proper 25 · Wednesday"
+  EZR.6.1-22 -> REV.5.1-10 -> MAT.13.10-17 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 1 — Proper 25 · Thursday"
+  NEH.1.1-11 -> REV.5.11-6.11 -> MAT.13.18-23 -> PSA.50 -> PSA.103
+
+chain "Year 1 — Proper 25 · Friday"
+  NEH.2.1-20 -> REV.6.12-7.4 -> MAT.13.24-30 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 1 — Proper 25 · Saturday"
+  NEH.4.1-23 -> REV.7.9-17 -> MAT.13.31-55 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 1 — Proper 26 · Sunday"
+  NEH.5.1-19 -> ACT.20.7-12 -> LUK.12.22-31 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 1 — Proper 26 · Monday"
+  NEH.6.1-19 -> REV.10.1-11 -> MAT.13.36-43 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 1 — Proper 26 · Tuesday"
+  REV.11.1-19 -> MAT.13.44-52 -> PSA.61 -> PSA.62
+
+chain "Year 1 — Proper 26 · Wednesday"
+  NEH.13.4-22 -> REV.12.1-12 -> MAT.13.53-58 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 1 — Proper 26 · Thursday"
+  EZR.7.11-26 -> REV.14.1-13 -> MAT.14.1-12 -> PSA.71 -> PSA.74
+
+chain "Year 1 — Proper 26 · Friday"
+  EZR.7.27-28 -> REV.15.1-8 -> MAT.14.13-21 -> PSA.73
+
+chain "Year 1 — Proper 26 · Saturday"
+  EZR.9.1-15 -> REV.17.1-14 -> MAT.14.22-36 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 1 — Proper 27 · Sunday"
+  EZR.10.1-17 -> ACT.24.10-21 -> LUK.14.12-24 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 1 — Proper 27 · Monday"
+  NEH.9.1-15 -> REV.18.1-8 -> MAT.15.1-20 -> PSA.80 -> PSA.77
+
+chain "Year 1 — Proper 27 · Tuesday"
+  NEH.9.26-38 -> REV.18.9-20 -> MAT.15.21-28 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 1 — Proper 27 · Wednesday"
+  REV.18.21-24 -> MAT.15.29-39 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 1 — Proper 27 · Thursday"
+  1MA.1.1-28 -> REV.19.1-10 -> MAT.16.1-12 -> PSA.23 -> PSA.27 -> PSA.85 -> PSA.86
+
+chain "Year 1 — Proper 27 · Friday"
+  1MA.1.41-63 -> REV.19.11-16 -> MAT.16.1-12 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 1 — Proper 27 · Saturday"
+  1MA.2.1-28 -> REV.20.1-6 -> MAT.16.21-28 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 1 — Proper 28 · Sunday"
+  1MA.2.29-43 -> LUK.16.1-13 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 1 — Proper 28 · Monday"
+  1MA.3.1-24 -> REV.20.7-15 -> MAT.17.1-13 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 1 — Proper 28 · Tuesday"
+  1MA.3.25-41 -> REV.21.1-8 -> MAT.17.14-21 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 1 — Proper 28 · Wednesday"
+  1MA.3.42-60 -> REV.21.9-21 -> MAT.17.22-27 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 1 — Proper 28 · Thursday"
+  1MA.4.1-25 -> REV.21.22-22.5 -> MAT.18.1-9 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 1 — Proper 28 · Friday"
+  1MA.4.36-59 -> REV.22.6-13 -> MAT.18.10-20 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 1 — Proper 28 · Saturday"
+  ISA.65.17-25 -> REV.22.14-21 -> MAT.18.21-35 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 1 — Proper 29 · Sunday"
+  ISA.19.19-25 -> ROM.15.5-13 -> LUK.19.11-27 -> PSA.118 -> PSA.145
+
+chain "Year 1 — Proper 29 · Monday"
+  JOL.3.1-2 -> 1PE.1.1-12 -> MAT.19.1-12 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 1 — Proper 29 · Tuesday"
+  NAM.1.1-13 -> 1PE.1.13-25 -> MAT.19.13-22 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 1 — Proper 29 · Wednesday"
+  OBA.1.15-21 -> 1PE.2.1-10 -> MAT.19.23-30 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 1 — Proper 29 · Thursday"
+  ZEP.3.1-13 -> 1PE.2.11-25 -> MAT.20.1-16 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 1 — Proper 29 · Friday"
+  ISA.24.14-23 -> 1PE.3.13-4.6 -> MAT.20.17-28 -> PSA.140 -> PSA.142 -> PSA.141
+
+chain "Year 1 — Proper 29 · Saturday"
+  MIC.7.11-20 -> 1PE.4.7-19 -> MAT.20.29-34 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 2 — The First Sunday of Advent"
+  AMO.1.1-5 -> 1TH.5.1-11 -> LUK.21.5-19 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Week of 1 Advent · Monday"
+  AMO.2.6-16 -> 2PE.1.1-11 -> MAT.21.1-11 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Week of 1 Advent · Tuesday"
+  AMO.3.1-11 -> 2PE.1.12-21 -> MAT.21.12-22 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Week of 1 Advent · Wednesday"
+  AMO.3.12-4.5 -> 2PE.3.1-10 -> MAT.21.23-32 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Week of 1 Advent · Thursday"
+  AMO.4.6-13 -> 2PE.3.11-18 -> MAT.21.33-46 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Week of 1 Advent · Friday"
+  AMO.5.1-17 -> JUD.1.1-16 -> MAT.22.1-14 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 2 — Week of 1 Advent · Saturday"
+  AMO.5.18-27 -> JUD.1.17-25 -> MAT.22.15-22 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — The Second Sunday of Advent"
+  AMO.6.1-14 -> 2TH.1.5-12 -> LUK.1.57-68 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Week of 2 Advent · Monday"
+  AMO.7.1-9 -> REV.1.1-8 -> MAT.22.23-33 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Week of 2 Advent · Tuesday"
+  AMO.7.10-17 -> REV.1.9-16 -> MAT.22.34-46 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — Week of 2 Advent · Wednesday"
+  AMO.8.1-14 -> REV.1.17-2.7 -> MAT.23.1-12 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 2 — Week of 2 Advent · Thursday"
+  AMO.9.1-10 -> REV.2.8-17 -> MAT.23.13-26 -> PSA.37.1-18
+
+chain "Year 2 — Week of 2 Advent · Friday"
+  HAG.1.1-15 -> REV.2.18-29 -> MAT.23.27-39 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Week of 2 Advent · Saturday"
+  HAG.2.1-9 -> REV.3.1-6 -> MAT.24.1-14 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — The Third Sunday of Advent"
+  AMO.9.11-15 -> 2TH.2.1-3 -> JHN.5.30-47 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Week of 3 Advent · Monday"
+  ZEC.1.7-17 -> REV.3.7-13 -> MAT.24.15-31 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Week of 3 Advent · Tuesday"
+  ZEC.2.1-13 -> REV.3.14-22 -> MAT.24.32-44 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Week of 3 Advent · Wednesday"
+  ZEC.3.1-10 -> REV.4.1-8 -> MAT.24.45-51 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Week of 3 Advent · Thursday"
+  ZEC.4.1-14 -> REV.4.9-5.5 -> MAT.25.1-13 -> PSA.50 -> PSA.33
+
+chain "Year 2 — Week of 3 Advent · Friday"
+  ZEC.7.8-8.8 -> REV.5.6-14 -> MAT.25.14-30 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Week of 3 Advent · Saturday"
+  ZEC.8.9-17 -> REV.6.1-17 -> MAT.25.31-46 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — The Fourth Sunday of Advent"
+  GEN.3.8-15 -> REV.12.1-10 -> JHN.3.16-21 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Week of 4 Advent · Monday"
+  ZEP.3.14-20 -> TIT.1.1-16 -> LUK.1.1-25 -> PSA.61 -> PSA.62 -> PSA.112 -> PSA.115
+
+chain "Year 2 — Week of 4 Advent · Tuesday"
+  TIT.2.1-10 -> LUK.1.26-38 -> PSA.66 -> PSA.67 -> PSA.116 -> PSA.117
+
+chain "Year 2 — Week of 4 Advent · Wednesday"
+  2SA.7.1-17 -> PSA.72 -> PSA.111 -> PSA.113
+
+chain "Year 2 — Week of 4 Advent · Thursday"
+  2SA.7.18-29 -> GAL.3.1-14 -> LUK.1.57-66 -> PSA.80 -> PSA.146 -> PSA.147
+
+chain "Year 2 — Week of 4 Advent · Friday"
+  BAR.4.21-29 -> GAL.3.15-22 -> LUK.1.67-80 -> PSA.93 -> PSA.96 -> PSA.148 -> PSA.150
+
+chain "Year 2 — Christmas Eve"
+  BAR.4.36-5.9 -> GAL.3.23-4.7 -> PHP.2.5-11 -> PSA.45 -> PSA.46 -> PSA.89.1-29
+
+chain "Year 2 — The Nativity of Our Lord Jesus Christ: Christmas Day"
+  MIC.4.1-5 -> 1JN.4.7-16 -> JHN.3.31-36 -> PSA.2 -> PSA.85 -> PSA.110.1-5 -> PSA.132
+
+chain "Year 2 — The First Sunday after Christmas"
+  1SA.1.1-2 -> COL.1.9-20 -> LUK.2.22-40 -> PSA.93 -> PSA.96 -> PSA.36
+
+chain "Year 2 — Christmas Day and Following · Dec 29"
+  2JN.1.1-13 -> JHN.2.1-11 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Christmas Day and Following · Dec 30"
+  1KI.17.17-24 -> JHN.4.46-54 -> PSA.20 -> PSA.21.1-7 -> PSA.23 -> PSA.27
+
+chain "Year 2 — Eve of Holy Name"
+  1KI.3.5-14 -> JAS.4.13-17 -> REV.21.1-6 -> PSA.46 -> PSA.48 -> PSA.90
+
+chain "Year 2 — The Holy Name of Our Lord Jesus Christ"
+  ISA.62.1-5 -> REV.19.11-16 -> MAT.1.18-25 -> PSA.103 -> PSA.148
+
+chain "Year 2 — The Second Sunday after Christmas"
+  WIS.7.3-14 -> COL.3.12-17 -> JHN.6.41-47 -> PSA.66 -> PSA.67 -> PSA.145
+
+chain "Year 2 — Christmas Day and Following · Jan 2"
+  1KI.19.1-8 -> EPH.4.1-16 -> JHN.6.1-14 -> PSA.34 -> PSA.33
+
+chain "Year 2 — Christmas Day and Following · Jan 3"
+  1KI.19.9-18 -> EPH.4.17-32 -> JHN.6.15-27 -> PSA.68 -> PSA.72
+
+chain "Year 2 — Christmas Day and Following · Jan 4"
+  JOS.3.14-4.7 -> EPH.5.1-20 -> JHN.9.1-12 -> PSA.85 -> PSA.87 -> PSA.89.1-29
+
+chain "Year 2 — Eve of Epiphany"
+  JON.2.2-9 -> EPH.6.10-20 -> ISA.66.18-23 -> ROM.15.7-13 -> PSA.2 -> PSA.110.1-5 -> PSA.29 -> PSA.98
+
+chain "Year 2 — The Epiphany, or the Manifestation of Christ to the Gentiles"
+  ISA.49.1-7 -> REV.21.22-27 -> MAT.12.14-21 -> PSA.46 -> PSA.97 -> PSA.96 -> PSA.100
+
+chain "Year 2 — The Epiphany and Following · Jan 7"
+  DEU.8.1-3 -> COL.1.1-14 -> JHN.6.30-33 -> PSA.103 -> PSA.114 -> PSA.115
+
+chain "Year 2 — The Epiphany and Following · Jan 8"
+  EXO.17.1-7 -> COL.1.15-23 -> JHN.7.37-52 -> PSA.117 -> PSA.118 -> PSA.112 -> PSA.113
+
+chain "Year 2 — The Epiphany and Following · Jan 9"
+  ISA.45.14-19 -> COL.1.24-2.17 -> JHN.8.12-19 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.131 -> PSA.132
+
+chain "Year 2 — The Epiphany and Following · Jan 10"
+  JER.23.1-8 -> COL.2.8-23 -> JHN.10.7-17 -> PSA.138 -> PSA.139.1-17 -> PSA.147
+
+chain "Year 2 — The Epiphany and Following · Jan 11"
+  ISA.55.3-9 -> COL.3.1-17 -> JHN.14.6-14 -> PSA.148 -> PSA.150 -> PSA.91 -> PSA.92
+
+chain "Year 2 — The Epiphany and Following · Jan 12"
+  GEN.49.1-2 -> JHN.15.1-16 -> PSA.98 -> PSA.99
+
+chain "Year 2 — Eve of 1 Epiphany"
+  ISA.61.1-9 -> GAL.3.23-29 -> PSA.104
+
+chain "Year 2 — The First Sunday after the Epiphany: The Baptism of Our Lord Jesus Christ"
+  GEN.1.1-2.3 -> EPH.1.3-14 -> JHN.1.29-34 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Week of 1 Epiphany · Monday"
+  JHN.1.1-18 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Week of 1 Epiphany · Tuesday"
+  GEN.3.1-24 -> HEB.2.1-10 -> JHN.1.19-28 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Week of 1 Epiphany · Wednesday"
+  GEN.4.1-16 -> JHN.1.35-42 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Week of 1 Epiphany · Thursday"
+  GEN.4.17-26 -> HEB.3.1-11 -> JHN.1.43-51 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Week of 1 Epiphany · Friday"
+  GEN.6.1-8 -> HEB.3.12-19 -> JHN.2.1-12 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 2 — Week of 1 Epiphany · Saturday"
+  GEN.6.9-22 -> HEB.4.1-13 -> JHN.2.13-22 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — The Second Sunday after the Epiphany"
+  GEN.7.1-10 -> EPH.4.1-16 -> MRK.3.7-19 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Week of 2 Epiphany · Monday"
+  GEN.8.6-22 -> HEB.4.14-5.6 -> JHN.2.23-3.15 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Week of 2 Epiphany · Tuesday"
+  GEN.9.1-17 -> HEB.5.7-14 -> JHN.3.16-21 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — Week of 2 Epiphany · Wednesday"
+  GEN.9.18-29 -> HEB.6.1-12 -> JHN.3.22-36 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 2 — Week of 2 Epiphany · Thursday"
+  GEN.11.1-9 -> HEB.6.13-20 -> JHN.4.1-15 -> PSA.37.1-18
+
+chain "Year 2 — Week of 2 Epiphany · Friday"
+  GEN.11.27-12.8 -> HEB.7.1-17 -> JHN.4.16-26 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Week of 2 Epiphany · Saturday"
+  GEN.12.9-13.1 -> HEB.7.18-28 -> JHN.4.27-42 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — The Third Sunday after the Epiphany"
+  GEN.13.2-18 -> GAL.2.1-10 -> MRK.7.31-37 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Week of 3 Epiphany · Monday"
+  GEN.14.8-24 -> HEB.8.1-13 -> JHN.4.43-54 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Week of 3 Epiphany · Tuesday"
+  GEN.15.1-11 -> HEB.9.1-14 -> JHN.5.1-18 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Week of 3 Epiphany · Wednesday"
+  GEN.16.1-14 -> HEB.9.15-28 -> JHN.5.19-29 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Week of 3 Epiphany · Thursday"
+  GEN.16.15-17.14 -> HEB.10.1-10 -> JHN.5.30-47 -> PSA.50 -> PSA.118
+
+chain "Year 2 — Week of 3 Epiphany · Friday"
+  GEN.17.15-27 -> HEB.10.11-25 -> JHN.6.1-15 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Week of 3 Epiphany · Saturday"
+  GEN.18.1-16 -> HEB.10.26-39 -> JHN.6.16-27 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — The Fourth Sunday after the Epiphany"
+  GEN.18.16-33 -> GAL.5.13-25 -> MRK.8.22-30 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Week of 4 Epiphany · Monday"
+  GEN.19.1-17 -> HEB.11.1-2 -> JHN.6.27-40 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 2 — Week of 4 Epiphany · Tuesday"
+  GEN.21.1-21 -> HEB.11.13-22 -> JHN.6.41-51 -> PSA.61 -> PSA.62 -> PSA.68.1-20
+
+chain "Year 2 — Week of 4 Epiphany · Wednesday"
+  GEN.22.1-18 -> HEB.11.23-31 -> JHN.6.52-59 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 2 — Week of 4 Epiphany · Thursday"
+  GEN.23.1-20 -> HEB.11.32-12.2 -> JHN.6.60-71 -> PSA.71 -> PSA.74
+
+chain "Year 2 — Week of 4 Epiphany · Friday"
+  GEN.24.1-27 -> HEB.12.3-11 -> JHN.7.1-13 -> PSA.73
+
+chain "Year 2 — Week of 4 Epiphany · Saturday"
+  GEN.24.28-38 -> HEB.12.12-29 -> JHN.7.14-36 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 2 — The Fifth Sunday after the Epiphany"
+  GEN.24.50-67 -> 2TI.2.14-21 -> MRK.10.13-22 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 2 — Week of 5 Epiphany · Monday"
+  GEN.25.19-34 -> HEB.13.1-16 -> JHN.7.37-52 -> PSA.80 -> PSA.77
+
+chain "Year 2 — Week of 5 Epiphany · Tuesday"
+  HEB.13.17-25 -> JHN.7.53-8.11 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 2 — Week of 5 Epiphany · Wednesday"
+  GEN.27.1-29 -> ROM.12.1-8 -> JHN.8.12-20 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 2 — Week of 5 Epiphany · Thursday"
+  GEN.27.30-45 -> ROM.12.9-21 -> JHN.8.21-32 -> PSA.146 -> PSA.147 -> PSA.85 -> PSA.86
+
+chain "Year 2 — Week of 5 Epiphany · Friday"
+  GEN.27.46-28.4 -> ROM.13.1-14 -> JHN.8.33-47 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 2 — Week of 5 Epiphany · Saturday"
+  GEN.29.1-20 -> ROM.14.1-23 -> JHN.8.47-59 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 2 — The Sixth Sunday after the Epiphany"
+  GEN.29.20-35 -> 1TI.3.14-4.10 -> MRK.10.23-31 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Week of 6 Epiphany · Monday"
+  GEN.30.1-24 -> 1JN.1.1-10 -> JHN.9.1-17 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 2 — Week of 6 Epiphany · Tuesday"
+  GEN.31.1-24 -> 1JN.2.1-11 -> JHN.9.18-41 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 2 — Week of 6 Epiphany · Wednesday"
+  GEN.31.25-50 -> 1JN.2.12-17 -> JHN.10.1-18 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 2 — Week of 6 Epiphany · Thursday"
+  GEN.32.3-21 -> 1JN.2.18-29 -> JHN.10.19-30 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 2 — Week of 6 Epiphany · Friday"
+  GEN.32.22-33.17 -> 1JN.3.1-10 -> JHN.10.31-42 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 2 — Week of 6 Epiphany · Saturday"
+  GEN.35.1-20 -> 1JN.3.11-18 -> JHN.11.1-16 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 2 — The Seventh Sunday after the Epiphany"
+  PRO.1.20-33 -> MRK.10.35-45 -> PSA.118 -> PSA.145
+
+chain "Year 2 — Week of 7 Epiphany · Monday"
+  PRO.3.11-20 -> 1JN.3.18-4.6 -> JHN.11.17-29 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 2 — Week of 7 Epiphany · Tuesday"
+  PRO.4.1-27 -> 1JN.4.7-21 -> JHN.11.30-44 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 2 — Week of 7 Epiphany · Wednesday"
+  PRO.6.1-19 -> 1JN.5.1-12 -> JHN.11.45-54 -> PSA.119.146-175 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 2 — Week of 7 Epiphany · Thursday"
+  PRO.7.1-27 -> 1JN.5.13-21 -> JHN.11.55-12.8 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 2 — Week of 7 Epiphany · Friday"
+  PRO.8.1-21 -> PHM.1.1-25 -> JHN.12.9-19 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 2 — Week of 7 Epiphany · Saturday"
+  PRO.8.22-36 -> 2TI.1.1-14 -> JHN.12.20-26 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 2 — The Eighth Sunday after the Epiphany"
+  PRO.9.1-12 -> MRK.10.46-52 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Week of 8 Epiphany · Monday"
+  PRO.10.1-12 -> 2TI.1.15-2.13 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Week of 8 Epiphany · Tuesday"
+  PRO.15.16-33 -> 2TI.2.14-26 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Week of 8 Epiphany · Wednesday"
+  PRO.17.1-20 -> 2TI.3.1-17 -> JHN.13.1-20 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Week of 8 Epiphany · Thursday"
+  PRO.21.30-22.6 -> 2TI.4.1-8 -> JHN.13.21-30 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Week of 8 Epiphany · Friday"
+  PRO.23.19-21 -> 2TI.4.9-22 -> JHN.13.31-38 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 2 — Week of 8 Epiphany · Saturday"
+  PRO.25.15-28 -> PHP.1.1-11 -> JHN.18.1-14 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — The Last Sunday after the Epiphany"
+  SIR.48.1-11 -> 2CO.3.7-18 -> LUK.9.18-27 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Week of Last Epiphany · Monday"
+  PRO.27.1-6 -> PHP.2.1-13 -> JHN.18.15-18 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Week of Last Epiphany · Tuesday"
+  PRO.30.1-4 -> PHP.3.1-11 -> JHN.18.28-38 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — The First Day of Lent, or Ash Wednesday"
+  AMO.5.6-15 -> HEB.12.1-14 -> LUK.18.9-14 -> PSA.95 -> PSA.32 -> PSA.143 -> PSA.102 -> PSA.130
+
+chain "Year 2 — Ash Wednesday and Following · Thursday"
+  PHP.3.12-21 -> JHN.17.1-8 -> PSA.37.1-18
+
+chain "Year 2 — Ash Wednesday and Following · Friday"
+  EZK.18.1-4 -> PHP.4.1-9 -> JHN.17.9-19 -> PSA.95 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Ash Wednesday and Following · Saturday"
+  EZK.39.21-29 -> PHP.4.10-20 -> JHN.17.20-26 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — The First Sunday in Lent"
+  DAN.9.3-10 -> HEB.2.10-18 -> JHN.12.44-50 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Week of 1 Lent · Monday"
+  GEN.37.1-11 -> 1CO.1.1-19 -> MRK.1.1-13 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Week of 1 Lent · Tuesday"
+  GEN.37.12-24 -> 1CO.1.20-31 -> MRK.1.14-28 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Week of 1 Lent · Wednesday"
+  GEN.37.25-36 -> 1CO.2.1-13 -> MRK.1.29-45 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Week of 1 Lent · Thursday"
+  GEN.39.1-23 -> 1CO.2.14-3.15 -> MRK.2.1-12 -> PSA.50 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Week of 1 Lent · Friday"
+  GEN.40.1-23 -> 1CO.3.16-23 -> MRK.2.13-22 -> PSA.95 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Week of 1 Lent · Saturday"
+  GEN.41.1-13 -> 1CO.4.1-7 -> MRK.2.23-3.6 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — The Second Sunday in Lent"
+  GEN.41.14-45 -> ROM.6.3-14 -> JHN.5.19-24 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Week of 2 Lent · Monday"
+  GEN.41.46-57 -> 1CO.4.8-20 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 2 — Week of 2 Lent · Tuesday"
+  GEN.42.1-17 -> 1CO.5.1-8 -> PSA.61 -> PSA.62
+
+chain "Year 2 — Week of 2 Lent · Wednesday"
+  GEN.42.18-28 -> 1CO.5.9-6.8 -> MRK.4.1-20 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 2 — Week of 2 Lent · Thursday"
+  GEN.42.29-38 -> 1CO.6.12-20 -> MRK.4.21-34 -> PSA.71 -> PSA.74
+
+chain "Year 2 — Week of 2 Lent · Friday"
+  GEN.43.1-15 -> 1CO.7.1-9 -> MRK.4.35-41 -> PSA.95 -> PSA.73
+
+chain "Year 2 — Week of 2 Lent · Saturday"
+  GEN.43.16-34 -> 1CO.7.10-24 -> MRK.5.1-20 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 2 — The Third Sunday in Lent"
+  GEN.44.1-7 -> ROM.8.1-10 -> JHN.5.25-29 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 2 — Week of 3 Lent · Monday"
+  GEN.44.18-34 -> 1CO.7.25-31 -> MRK.5.21-43 -> PSA.80 -> PSA.77
+
+chain "Year 2 — Week of 3 Lent · Tuesday"
+  GEN.45.1-15 -> 1CO.7.32-40 -> MRK.6.1-13 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 2 — Week of 3 Lent · Wednesday"
+  GEN.45.16-28 -> 1CO.8.1-13 -> MRK.6.13-29 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 2 — Week of 3 Lent · Thursday"
+  GEN.46.1-7 -> 1CO.9.1-15 -> MRK.6.30-46 -> PSA.42 -> PSA.43 -> PSA.85 -> PSA.86
+
+chain "Year 2 — Week of 3 Lent · Friday"
+  GEN.47.1-26 -> 1CO.9.16-27 -> MRK.6.47-56 -> PSA.95 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 2 — Week of 3 Lent · Saturday"
+  GEN.47.27-48.7 -> 1CO.10.1-13 -> MRK.7.1-23 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 2 — The Fourth Sunday in Lent"
+  ROM.8.11-25 -> JHN.6.27-40 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Week of 4 Lent · Monday"
+  GEN.49.1-28 -> 1CO.10.14-11.2 -> MRK.7.24-37 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 2 — Week of 4 Lent · Tuesday"
+  GEN.49.29-50.14 -> 1CO.11.17-34 -> MRK.8.1-10 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 2 — Week of 4 Lent · Wednesday"
+  GEN.50.15-26 -> 1CO.12.1-11 -> MRK.8.11-26 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 2 — Week of 4 Lent · Thursday"
+  EXO.1.6-22 -> 1CO.12.12-26 -> MRK.8.27-9.1 -> PSA.73
+
+chain "Year 2 — Week of 4 Lent · Friday"
+  EXO.2.1-22 -> 1CO.12.27-13.3 -> MRK.9.1-13 -> PSA.95 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 2 — Week of 4 Lent · Saturday"
+  EXO.2.23-3.15 -> 1CO.13.1-13 -> MRK.9.14-29 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 2 — The Fifth Sunday in Lent"
+  EXO.3.16-4.12 -> ROM.12.1-21 -> JHN.8.46-59 -> PSA.118 -> PSA.145
+
+chain "Year 2 — Week of 5 Lent · Monday"
+  1CO.14.1-19 -> MRK.9.30-41 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Week of 5 Lent · Tuesday"
+  EXO.5.1-6.1 -> MRK.9.42-50 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 2 — Week of 5 Lent · Wednesday"
+  EXO.7.8-24 -> 2CO.2.14-3.6 -> MRK.10.1-16 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 2 — Week of 5 Lent · Thursday"
+  EXO.7.25-8.19 -> 2CO.3.7-18 -> PSA.131 -> PSA.132 -> PSA.140 -> PSA.142
+
+chain "Year 2 — Week of 5 Lent · Friday"
+  EXO.9.13-35 -> 2CO.4.1-12 -> MRK.10.32-45 -> PSA.95 -> PSA.22 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 2 — Week of 5 Lent · Saturday"
+  EXO.10.21-11.8 -> 2CO.4.13-18 -> MRK.10.46-52 -> PSA.137.1-6 -> PSA.144 -> PSA.42 -> PSA.43
+
+chain "Year 2 — The Sunday of the Passion: Palm Sunday"
+  ZEC.9.9-12 -> 1TI.6.12-16 -> ZEC.12.9-11 -> PSA.24 -> PSA.29 -> PSA.103
+
+chain "Year 2 — Monday in Holy Week"
+  LAM.1.1-2 -> 2CO.1.1-7 -> MRK.11.12-25 -> PSA.51.1-18 -> PSA.69.1-23
+
+chain "Year 2 — Tuesday in Holy Week"
+  LAM.1.17-22 -> 2CO.1.8-22 -> MRK.11.27-33 -> PSA.6 -> PSA.12 -> PSA.94
+
+chain "Year 2 — Wednesday in Holy Week"
+  LAM.2.1-9 -> 2CO.1.23-2.11 -> MRK.12.1-11 -> PSA.55 -> PSA.74
+
+chain "Year 2 — Maundy Thursday"
+  LAM.2.10-18 -> 1CO.10.14-17 -> MRK.14.12-25 -> PSA.102 -> PSA.142 -> PSA.143
+
+chain "Year 2 — Good Friday"
+  LAM.3.1-9 -> 1PE.1.10-20 -> JHN.13.36-38 -> PSA.95 -> PSA.22 -> PSA.40.1-14
+
+chain "Year 2 — Holy Saturday"
+  LAM.3.37-58 -> HEB.4.1-16 -> PSA.95 -> PSA.88 -> PSA.27
+
+chain "Year 2 — The Sunday of the Resurrection, or Easter Day"
+  EXO.12.1-14 -> ISA.51.9-11 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.113 -> PSA.114 -> PSA.118
+
+chain "Year 2 — Monday in Easter Week"
+  EXO.12.14-27 -> 1CO.15.1-11 -> MRK.16.1-8 -> PSA.93 -> PSA.98 -> PSA.66
+
+chain "Year 2 — Tuesday in Easter Week"
+  EXO.12.28-39 -> 1CO.15.12-28 -> MAT.16.9-20 -> PSA.103 -> PSA.111 -> PSA.114
+
+chain "Year 2 — Wednesday in Easter Week"
+  EXO.12.40-51 -> 1CO.15.30-41 -> MAT.28.1-16 -> PSA.97 -> PSA.99 -> PSA.115
+
+chain "Year 2 — Thursday in Easter Week"
+  EXO.13.3-10 -> 1CO.15.41-50 -> MAT.28.16-20 -> PSA.146 -> PSA.147 -> PSA.148 -> PSA.149
+
+chain "Year 2 — Friday in Easter Week"
+  EXO.13.1-2 -> 1CO.15.51-58 -> LUK.24.1-12 -> PSA.136 -> PSA.118
+
+chain "Year 2 — Saturday in Easter Week"
+  EXO.13.17-14.4 -> 2CO.4.16-5.10 -> MRK.12.18-27 -> PSA.145 -> PSA.104
+
+chain "Year 2 — The Second Sunday of Easter"
+  EXO.14.5-22 -> 1JN.1.1-7 -> JHN.14.1-7 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Week of 2 Easter · Monday"
+  EXO.14.21-31 -> 1PE.1.1-12 -> JHN.14.8-17 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Week of 2 Easter · Tuesday"
+  EXO.15.1-21 -> 1PE.1.13-25 -> JHN.14.18-31 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Week of 2 Easter · Wednesday"
+  EXO.15.22-16.10 -> 1PE.2.1-10 -> JHN.15.1-11 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Week of 2 Easter · Thursday"
+  EXO.16.10-22 -> 1PE.2.11-25 -> JHN.15.12-27 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Week of 2 Easter · Friday"
+  EXO.16.23-36 -> 1PE.3.13-4.6 -> JHN.16.1-15 -> PSA.16 -> PSA.17 -> PSA.134 -> PSA.135
+
+chain "Year 2 — Week of 2 Easter · Saturday"
+  EXO.17.1-16 -> 1PE.4.7-19 -> JHN.16.16-33 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — The Third Sunday of Easter"
+  EXO.18.1-12 -> 1JN.2.7-17 -> MRK.16.9-20 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Week of 3 Easter · Monday"
+  EXO.18.13-27 -> 1PE.5.1-14 -> MAT -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Week of 3 Easter · Tuesday"
+  EXO.19.1-16 -> COL.1.1-14 -> MAT.3.7-12 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — Week of 3 Easter · Wednesday"
+  EXO.19.16-25 -> COL.1.15-23 -> MAT.3.13-17 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 2 — Week of 3 Easter · Thursday"
+  EXO.20.1-21 -> COL.1.24-2.7 -> MAT.4.1-11 -> PSA.37.1-18
+
+chain "Year 2 — Week of 3 Easter · Friday"
+  EXO.24.1-18 -> COL.2.8-23 -> MAT.4.12-17 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 2 — Week of 3 Easter · Saturday"
+  EXO.25.1-22 -> COL.3.1-17 -> MAT.4.18-25 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — The Fourth Sunday of Easter"
+  EXO.28.1-4 -> 1JN.2.18-29 -> MRK.6.30-44 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Week of 4 Easter · Monday"
+  EXO.32.1-20 -> COL.3.18-4.6 -> MAT.5.1-10 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Week of 4 Easter · Tuesday"
+  EXO.32.21-34 -> 1TH.1.1-10 -> MAT.5.11-16 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Week of 4 Easter · Wednesday"
+  EXO.33.1-23 -> 1TH.2.1-12 -> MAT.5.17-20 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Week of 4 Easter · Thursday"
+  EXO.34.1-17 -> 1TH.2.13-20 -> MAT.5.21-26 -> PSA.50 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Week of 4 Easter · Friday"
+  EXO.34.18-35 -> 1TH.3.1-13 -> MAT.5.27-37 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Week of 4 Easter · Saturday"
+  EXO.40.18-38 -> 1TH.4.1-12 -> MAT.5.38-48 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — The Fifth Sunday of Easter"
+  LEV.8.1-13 -> HEB.12.1-14 -> LUK.4.16-30 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Week of 5 Easter · Monday"
+  LEV.16.1-19 -> 1TH.4.13-18 -> MAT.6.1-6 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 2 — Week of 5 Easter · Tuesday"
+  LEV.16.20-34 -> 1TH.5.1-11 -> MAT.6.7-15 -> PSA.61 -> PSA.62
+
+chain "Year 2 — Week of 5 Easter · Wednesday"
+  LEV.19.1-18 -> 1TH.5.12-28 -> MAT.6.19-24 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 2 — Week of 5 Easter · Thursday"
+  LEV.23.1-22 -> 2TH.1.1-12 -> MAT.6.25-34 -> PSA.71 -> PSA.74
+
+chain "Year 2 — Week of 5 Easter · Friday"
+  LEV.23.1-22 -> 2TH.2.1-17 -> MAT.7.1-12 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 2 — Week of 5 Easter · Saturday"
+  LEV.23.23-44 -> 2TH.3.1-18 -> MAT.7.13-21 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 2 — The Sixth Sunday of Easter"
+  LEV.25.1-17 -> JAS.1.2-8 -> LUK.12.13-21 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 2 — Week of 6 Easter · Monday"
+  LEV.25.35-55 -> COL.1.9-14 -> MAT.13.1-16 -> PSA.80 -> PSA.77
+
+chain "Year 2 — Week of 6 Easter · Tuesday"
+  LEV.26.1-20 -> 1TI.2.1-6 -> MAT.13.18-23 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 2 — Eve of Ascension"
+  LEV.26.27-42 -> EPH.1.1-10 -> 2KI.2.1-15 -> REV.5.1-14 -> PSA.119.97-120 -> PSA.68.1-20
+
+chain "Year 2 — Ascension Day"
+  DAN.7.9-14 -> HEB.2.5-18 -> MAT.28.1-20 -> PSA.8 -> PSA.47 -> PSA.24 -> PSA.96
+
+chain "Year 2 — Week of 6 Easter · Friday"
+  1SA.2.1-10 -> EPH.2.1-10 -> MAT.7.22-27 -> PSA.85 -> PSA.86 -> PSA.91 -> PSA.92
+
+chain "Year 2 — Week of 6 Easter · Saturday"
+  NUM.11.16-17 -> EPH.2.11-22 -> MAT.7.28-8.4 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 2 — The Seventh Sunday of Easter: The Sunday after Ascension Day"
+  EXO.3.1-12 -> HEB.12.18-29 -> LUK.10.17-24 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Week of 7 Easter · Monday"
+  JOS.1.1-9 -> EPH.3.1-13 -> MAT.8.5-17 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 2 — Week of 7 Easter · Tuesday"
+  EPH.3.14-21 -> MAT.8.18-27 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 2 — Week of 7 Easter · Wednesday"
+  ISA.4.2-6 -> EPH.4.1-16 -> MAT.8.28-34 -> PSA.101
+
+chain "Year 2 — Week of 7 Easter · Thursday"
+  ZEC.4.1-14 -> EPH.4.17-32 -> MAT.9.1-8 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 2 — Week of 7 Easter · Friday"
+  JER.31.27-34 -> EPH.5.1-20 -> MAT.9.9-17 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 2 — Eve of Pentecost"
+  EZK.36.22-27 -> EPH.6.10-24 -> 1PE.2.4-10 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 2 — The Day of Pentecost: Whitsunday"
+  DEU.16.9-12 -> ACT.4.18-21 -> JHN.4.19-26 -> PSA.118 -> PSA.145
+
+chain "Year 2 — Eve of Trinity Sunday"
+  SIR.42.15-25 -> EPH.3.14-21 -> PSA.104
+
+chain "Year 2 — The First Sunday after Pentecost: Trinity Sunday"
+  JOB.38.1-11 -> REV.19.4-16 -> JHN.1.29-34 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Proper 1 · Monday"
+  EZK.33.1-11 -> 1JN.1.1-10 -> MAT.9.27-34 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 2 — Proper 1 · Tuesday"
+  EZK.33.21-33 -> 1JN.2.1-11 -> MAT.9.35-10.4 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 2 — Proper 1 · Wednesday"
+  EZK.34.1-16 -> 1JN.2.12-17 -> MAT.10.5-15 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 2 — Proper 1 · Thursday"
+  1JN.2.18-29 -> MAT.10.16-23 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 2 — Proper 1 · Friday"
+  EZK.39.21-29 -> 1JN.3.1-10 -> MAT.10.24-33 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 2 — Proper 1 · Saturday"
+  EZK.47.1-12 -> 1JN.3.11-18 -> MAT.10.34-42 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 2 — Proper 2 · Monday"
+  PRO.3.11-20 -> 1JN.3.18-4.6 -> MAT.11.1-6 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Proper 2 · Tuesday"
+  PRO.4.1-27 -> 1JN.4.7-21 -> MAT.11.7-15 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Proper 2 · Wednesday"
+  PRO.6.1-19 -> 1JN.5.1-12 -> MAT.11.16-24 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Proper 2 · Thursday"
+  PRO.7.1-27 -> 1JN.5.13-21 -> MAT.11.25-30 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Proper 2 · Friday"
+  PRO.8.1-21 -> 2JN.1.1-13 -> MAT.12.1-14 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 2 — Proper 2 · Saturday"
+  PRO.8.22-36 -> MAT.12.15-21 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — Proper 3 · Sunday"
+  PRO.9.1-12 -> ACT.8.14-25 -> LUK.10.25-28 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Proper 3 · Monday"
+  PRO.10.1-12 -> 1TI.1.1-17 -> MAT.12.22-32 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Proper 3 · Tuesday"
+  PRO.15.16-33 -> 1TI.1.18-2.8 -> MAT.12.33-42 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — Proper 3 · Wednesday"
+  PRO.17.1-20 -> 1TI.3.1-16 -> MAT.12.43-50 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 2 — Proper 3 · Thursday"
+  PRO.21.30-22.6 -> 1TI.4.1-16 -> MAT.13.24-30 -> PSA.37.1-18
+
+chain "Year 2 — Proper 3 · Friday"
+  PRO.23.19-21 -> 1TI.5.17-22 -> MAT.13.31-35 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Proper 3 · Saturday"
+  PRO.25.15-28 -> 1TI.6.6-21 -> MAT.13.36-43 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — Proper 4 · Sunday"
+  ACT.8.26-40 -> LUK.11.1-13 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Proper 4 · Monday"
+  GAL.1.1-17 -> MAT.13.44-52 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Proper 4 · Tuesday"
+  GAL.1.18-2.10 -> MAT.13.53-58 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Proper 4 · Wednesday"
+  GAL.2.11-21 -> MAT.14.1-12 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Proper 4 · Thursday"
+  GAL.3.1-14 -> MAT.14.13-21 -> PSA.50 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Proper 4 · Friday"
+  GAL.3.15-22 -> MAT.14.22-36 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Proper 4 · Saturday"
+  GAL.3.23-4.11 -> MAT.15.1-20 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — Proper 5 · Sunday"
+  ACT.10.9-23 -> LUK.12.32-40 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Proper 5 · Monday"
+  GAL.4.12-20 -> MAT.15.21-28 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 2 — Proper 5 · Tuesday"
+  GAL.4.21-31 -> MAT.15.29-39 -> PSA.61 -> PSA.62
+
+chain "Year 2 — Proper 5 · Wednesday"
+  GAL.5.1-15 -> MAT.16.1-12 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 2 — Proper 5 · Thursday"
+  GAL.5.16-24 -> MAT.16.13-20 -> PSA.71 -> PSA.74
+
+chain "Year 2 — Proper 5 · Friday"
+  GAL.5.25-6.10 -> MAT.16.21-28 -> PSA.73
+
+chain "Year 2 — Proper 5 · Saturday"
+  NUM.3.1-13 -> GAL.6.11-18 -> MAT.17.1-13 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 2 — Proper 6 · Sunday"
+  NUM.6.22-27 -> ACT.13.1-12 -> LUK.12.41-48 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 2 — Proper 6 · Monday"
+  NUM.9.15-23 -> ROM.1.1-15 -> MAT.17.14-21 -> PSA.80 -> PSA.77
+
+chain "Year 2 — Proper 6 · Tuesday"
+  NUM.11.1-23 -> ROM.1.16-25 -> MAT.17.22-27 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 2 — Proper 6 · Wednesday"
+  NUM.11.24-33 -> ROM.1.28-2.11 -> MAT.18.1-9 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 2 — Proper 6 · Thursday"
+  NUM.12.1-16 -> ROM.2.12-24 -> MAT.18.10-20 -> PSA.34 -> PSA.85 -> PSA.86
+
+chain "Year 2 — Proper 6 · Friday"
+  NUM.13.1-3 -> ROM.2.25-3.8 -> MAT.18.21-35 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 2 — Proper 6 · Saturday"
+  NUM.13.31-14.25 -> ROM.3.9-20 -> MAT.19.1-12 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 2 — Proper 7 · Sunday"
+  NUM.14.26-45 -> ACT.15.1-12 -> LUK.12.49-56 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Proper 7 · Monday"
+  NUM.16.1-19 -> ROM.3.21-31 -> MAT.19.13-22 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 2 — Proper 7 · Tuesday"
+  NUM.15.20-35 -> ROM.4.1-12 -> MAT.19.23-30 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 2 — Proper 7 · Wednesday"
+  NUM.16.36-50 -> ROM.4.13-25 -> MAT.20.1-16 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 2 — Proper 7 · Thursday"
+  NUM.17.1-11 -> ROM.5.1-11 -> MAT.20.17-28 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 2 — Proper 7 · Friday"
+  NUM.20.1-13 -> ROM.5.12-21 -> MAT.20.29-34 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 2 — Proper 7 · Saturday"
+  NUM.20.14-29 -> ROM.6.1-11 -> MAT.21.1-11 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 2 — Proper 8 · Sunday"
+  NUM.21.4-9 -> ACT.17.22-34 -> LUK.13.10-17 -> PSA.118 -> PSA.145
+
+chain "Year 2 — Proper 8 · Monday"
+  NUM.22.1-21 -> ROM.6.12-23 -> MAT.21.12-22 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 2 — Proper 8 · Tuesday"
+  NUM.22.21-38 -> ROM.7.1-12 -> MAT.21.23-32 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 2 — Proper 8 · Wednesday"
+  NUM.22.41-23.12 -> ROM.7.13-25 -> MAT.21.33-46 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 2 — Proper 8 · Thursday"
+  NUM.23.11-26 -> ROM.8.1-11 -> MAT.22.1-14 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 2 — Proper 8 · Friday"
+  NUM.24.1-13 -> ROM.8.12-17 -> MAT.22.15-22 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 2 — Proper 8 · Saturday"
+  NUM.24.12-25 -> ROM.8.18-25 -> MAT.22.23-40 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 2 — Proper 9 · Sunday"
+  NUM.27.12-23 -> ACT.19.11-20 -> MRK.1.14-20 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Proper 9 · Monday"
+  NUM.32.1-6 -> ROM.8.26-30 -> MRK.2.23-3.12 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Proper 9 · Tuesday"
+  NUM.35.1-3 -> ROM.8.31-39 -> MAT.23.13-26 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Proper 9 · Wednesday"
+  DEU.1.1-18 -> ROM.9.1-18 -> MAT.23.27-39 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Proper 9 · Thursday"
+  DEU.3.18-28 -> ROM.9.19-33 -> MAT.24.1-14 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Proper 9 · Friday"
+  DEU.31.7-13 -> ROM.10.1-13 -> MAT.24.15-31 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 2 — Proper 9 · Saturday"
+  DEU.34.1-12 -> ROM.10.14-21 -> MAT.24.32-51 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — Proper 10 · Sunday"
+  JOS.1.1-18 -> ACT.21.3-15 -> MRK.1.21-27 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115 -> PSA.117
+
+chain "Year 2 — Proper 10 · Monday"
+  JOS.2.1-14 -> ROM.11.1-12 -> MAT.25.1-13 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Proper 10 · Tuesday"
+  JOS.2.15-24 -> ROM.11.13-24 -> MAT.25.14-30 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — Proper 10 · Wednesday"
+  JOS.3.1-13 -> ROM.11.25-36 -> MAT.25.31-46 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 2 — Proper 10 · Thursday"
+  JOS.3.14-4.7 -> ROM.12.1-8 -> MAT.26.1-16 -> PSA.37.1-18
+
+chain "Year 2 — Proper 10 · Friday"
+  JOS.4.19-5.1 -> ROM.12.9-21 -> MAT.26.17-25 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Proper 10 · Saturday"
+  JOS.6.1-14 -> ROM.13.1-7 -> MAT.26.26-35 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — Proper 11 · Sunday"
+  JOS.6.15-27 -> ACT.22.30-23.11 -> MRK.2.1-12 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Proper 11 · Monday"
+  JOS.7.1-13 -> ROM.13.8-14 -> MAT.26.36-46 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Proper 11 · Tuesday"
+  JOS.8.1-22 -> ROM.14.1-12 -> MAT.26.47-56 -> PSA.42 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Proper 11 · Wednesday"
+  JOS.8.30-35 -> ROM.14.13-23 -> MAT.26.57-68 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Proper 11 · Thursday"
+  JOS.9.3-21 -> ROM.15.1-13 -> MAT.26.69-75 -> PSA.50 -> PSA.66 -> PSA.67
+
+chain "Year 2 — Proper 11 · Friday"
+  JOS.9.22-10.15 -> ROM.15.14-24 -> MAT.27.1-10 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Proper 11 · Saturday"
+  JOS.23.1-16 -> ROM.15.25-33 -> MAT.27.11-23 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — Proper 12 · Sunday"
+  JOS.24.1-15 -> ACT.28.23-31 -> MRK.2.23-28 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Proper 12 · Monday"
+  JOS.24.16-33 -> ROM.16.1-16 -> MAT.27.24-31 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 2 — Proper 12 · Tuesday"
+  JDG.2.1-5 -> ROM.16.17-27 -> MAT.27.32-44 -> PSA.61 -> PSA.62
+
+chain "Year 2 — Proper 12 · Wednesday"
+  JDG.3.12-30 -> ACT.1.1-14 -> MAT.27.45-54 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 2 — Proper 12 · Thursday"
+  JDG.4.4-23 -> ACT.1.15-26 -> MAT.27.55-66 -> PSA.71 -> PSA.74
+
+chain "Year 2 — Proper 12 · Friday"
+  JDG.5.1-18 -> ACT.2.1-21 -> MAT.28.1-10 -> PSA.73
+
+chain "Year 2 — Proper 12 · Saturday"
+  JDG.5.19-31 -> ACT.2.22-36 -> MAT.28.11-20 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 2 — Proper 13 · Sunday"
+  JDG.6.1-24 -> 2CO.9.6-15 -> MRK.3.20-30 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 2 — Proper 13 · Monday"
+  JDG.6.25-40 -> ACT.3.7-4.7 -> JHN.1.1-18 -> PSA.80 -> PSA.77
+
+chain "Year 2 — Proper 13 · Tuesday"
+  JDG.7.1-18 -> ACT.3.1-11 -> JHN.1.19-28 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 2 — Proper 13 · Wednesday"
+  JDG.7.19-8.12 -> ACT.3.12-26 -> JHN.1.29-42 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 2 — Proper 13 · Thursday"
+  JDG.8.22-35 -> ACT.4.1-12 -> JHN.1.43-51 -> PSA.145 -> PSA.85 -> PSA.86
+
+chain "Year 2 — Proper 13 · Friday"
+  JDG.9.1-16 -> ACT.4.13-31 -> JHN.2.1-12 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 2 — Proper 13 · Saturday"
+  JDG.9.22-25 -> ACT.4.32-5.11 -> JHN.2.13-25 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 2 — Proper 14 · Sunday"
+  JDG.11.1-11 -> MRK.4.35-41 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Proper 14 · Monday"
+  JDG.12.1-7 -> ACT.5.12-26 -> JHN.3.1-21 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 2 — Proper 14 · Tuesday"
+  JDG.13.1-15 -> ACT.5.27-42 -> JHN.3.22-36 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 2 — Proper 14 · Wednesday"
+  JDG.13.15-24 -> ACT.6.1-15 -> JHN.4.1-26 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 2 — Proper 14 · Thursday"
+  JDG.14.1-19 -> ACT.6.15-7.16 -> JHN.4.27-42 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 2 — Proper 14 · Friday"
+  JDG.14.20-15.20 -> ACT.7.17-29 -> JHN.4 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 2 — Proper 14 · Saturday"
+  JDG.16.1-14 -> ACT.7.30-43 -> JHN.4.1-18 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 2 — Proper 15 · Sunday"
+  JDG.16.15-31 -> 2CO.13.1-11 -> MRK.5.25-34 -> PSA.118 -> PSA.145
+
+chain "Year 2 — Proper 15 · Monday"
+  JDG.17.1-13 -> JHN.5.19-29 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 2 — Proper 15 · Tuesday"
+  JDG.18.1-15 -> ACT.8.1-13 -> JHN.5.30-47 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 2 — Proper 15 · Wednesday"
+  JDG.18.16-31 -> ACT.8.14-25 -> JHN.6.1-15 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 2 — Proper 15 · Thursday"
+  JOB.1.1-22 -> ACT.8.26-40 -> JHN.6.16-27 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 2 — Proper 15 · Friday"
+  JOB.2.1-13 -> ACT.9.1-9 -> JHN.6.27-40 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 2 — Proper 15 · Saturday"
+  JOB.3.1-26 -> JHN.6.41-51 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 2 — Proper 16 · Sunday"
+  JOB.4.1-6 -> REV.4.1-11 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Proper 16 · Monday"
+  JOB.4.1 -> JHN.6.52-59 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Proper 16 · Tuesday"
+  JOB.6.1-4 -> ACT.9.32-43 -> JHN.6.60-71 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Proper 16 · Wednesday"
+  JOB.6.1 -> ACT.10.1-16 -> JHN.7.1-13 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Proper 16 · Thursday"
+  JOB.8.1-10 -> ACT.10.17-33 -> JHN.7.14-36 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Proper 16 · Friday"
+  JOB.9.1-15 -> ACT.10.34-48 -> JHN.7.37-52 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 2 — Proper 16 · Saturday"
+  JOB.9.1 -> ACT.11.1-18 -> JHN.8.12-20 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — Proper 17 · Sunday"
+  JOB.11.1-9 -> REV.5.1-14 -> MAT.5.1-12 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Proper 17 · Monday"
+  JOB.12.1-6 -> ACT.11.19-30 -> JHN.8.21-32 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Proper 17 · Tuesday"
+  JOB.12.1 -> ACT.12.1-17 -> JHN.8.33-47 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — Proper 17 · Wednesday"
+  JOB.12.1 -> ACT.12.18-25 -> JHN.8.47-59 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 2 — Proper 17 · Thursday"
+  JOB.16.16-22 -> ACT.13.1-12 -> JHN.9.1-17 -> PSA.37.1-8
+
+chain "Year 2 — Proper 17 · Friday"
+  JOB.19.1-7 -> ACT.13.13-25 -> JHN.9.18-41 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Proper 17 · Saturday"
+  JOB.22.1-4 -> ACT.13.26-43 -> JHN.10.1-18 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — Proper 18 · Sunday"
+  JOB.25.1-6 -> REV.14.1-7 -> MAT.5.13-20 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Proper 18 · Monday"
+  JOB.32.1-10 -> ACT.13.44-52 -> JHN.10.19-30 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Proper 18 · Tuesday"
+  JOB.29.1-20 -> ACT.14.1-18 -> JHN.10.31-42 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Proper 18 · Wednesday"
+  JOB.29.1 -> ACT.14.19-28 -> JHN.11.1-16 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Proper 18 · Thursday"
+  JOB.29.1 -> ACT.15.1-11 -> JHN.11.17-29 -> PSA.50 -> PSA.93 -> PSA.96
+
+chain "Year 2 — Proper 18 · Friday"
+  JOB.29.1 -> ACT.15.12-21 -> JHN.11.30-44 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Proper 18 · Saturday"
+  JOB.38.1-17 -> ACT.15.22-35 -> JHN.11.45-54 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — Proper 19 · Sunday"
+  JOB.38.1 -> REV.18.1-8 -> MAT.5.21-26 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Proper 19 · Monday"
+  JOB.40.1-24 -> ACT.15.36-16.5 -> JHN.11.55-12.8 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 2 — Proper 19 · Tuesday"
+  JOB.40.1 -> ACT.16.6-15 -> JHN.12.9-19 -> PSA.61 -> PSA.62
+
+chain "Year 2 — Proper 19 · Wednesday"
+  JOB.42.1-17 -> ACT.16.16-24 -> JHN.12.20-26 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 2 — Proper 19 · Thursday"
+  JOB.28.1-28 -> ACT.16.25-40 -> PSA.71 -> PSA.74
+
+chain "Year 2 — Proper 19 · Friday"
+  EST.1.1-4 -> ACT.19.11-20 -> LUK.4.14-30 -> PSA.73
+
+chain "Year 2 — Proper 19 · Saturday"
+  EST.2.5-8 -> ACT.17.16-34 -> JHN.12.44-50 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 2 — Proper 20 · Sunday"
+  EST.3.1-4.3 -> JAS.1.19-27 -> MAT.6.1-6 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 2 — Proper 20 · Monday"
+  EST.4.4-17 -> ACT.18.1-11 -> LUK -> PSA.80 -> PSA.77
+
+chain "Year 2 — Proper 20 · Tuesday"
+  EST.5.1-14 -> ACT.18.12-28 -> LUK.3.15-22 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 2 — Proper 20 · Wednesday"
+  EST.6.1-14 -> ACT.19.1-10 -> LUK.4.1-13 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 2 — Proper 20 · Thursday"
+  EST.7.1-10 -> ACT.19.11-20 -> LUK.4.14-30 -> PSA.116 -> PSA.117 -> PSA.85 -> PSA.86
+
+chain "Year 2 — Proper 20 · Friday"
+  EST.8.1-8 -> ACT.19.21-41 -> LUK.4.31-37 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 2 — Proper 20 · Saturday"
+  HOS.1.1-2.1 -> ACT.20.1-16 -> LUK.4.38-44 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 2 — Proper 21 · Sunday"
+  HOS.2.2-14 -> JAS.3.1-13 -> MAT.13.44-52 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Proper 21 · Monday"
+  HOS.2.14-23 -> ACT.20.17-38 -> LUK.5.1-11 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 2 — Proper 21 · Tuesday"
+  HOS.4.1-10 -> ACT.21.1-14 -> LUK.5.12-26 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 2 — Proper 21 · Wednesday"
+  HOS.4.11-19 -> ACT.21.15-26 -> LUK.5.27-39 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 2 — Proper 21 · Thursday"
+  HOS.5.8-6.6 -> ACT.21.27-36 -> LUK.6.1-11 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 2 — Proper 21 · Friday"
+  HOS.10.1-15 -> ACT.21.37-22.16 -> LUK.6.12-26 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 2 — Proper 21 · Saturday"
+  HOS.11.1-9 -> ACT.22.17-29 -> LUK.6.27-38 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 2 — Proper 22 · Sunday"
+  HOS.13.4-14 -> 1CO.2.6-16 -> MAT.14.1-12 -> PSA.118 -> PSA.145
+
+chain "Year 2 — Proper 22 · Monday"
+  HOS.14.1-9 -> ACT.22.30-23.11 -> LUK.6.39-49 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 2 — Proper 22 · Tuesday"
+  MIC.1.1-9 -> ACT.23.12-24 -> LUK.7.1-17 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 2 — Proper 22 · Wednesday"
+  MIC.2.1-13 -> ACT.23.23-35 -> LUK.7.18-35 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 2 — Proper 22 · Thursday"
+  MIC.3.1-8 -> ACT.24.1-23 -> LUK.7.36-50 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 2 — Proper 22 · Friday"
+  MIC.3.9-4.5 -> ACT.24.24-25.12 -> LUK.8.1-15 -> PSA.140 -> PSA.142 -> PSA.141 -> PSA.143.1-11
+
+chain "Year 2 — Proper 22 · Saturday"
+  MIC.5.1-4 -> ACT.25.13-27 -> LUK.8.16-25 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Year 2 — Proper 23 · Sunday"
+  MIC.6.1-8 -> 1CO.4.9-16 -> MAT.15.21-28 -> PSA.146 -> PSA.147 -> PSA.111 -> PSA.112 -> PSA.113
+
+chain "Year 2 — Proper 23 · Monday"
+  MIC.7.1-7 -> ACT.26.1-23 -> LUK.8.26-39 -> PSA.1 -> PSA.2 -> PSA.3 -> PSA.4 -> PSA.7
+
+chain "Year 2 — Proper 23 · Tuesday"
+  ACT.26.24-27.8 -> LUK.8.40-56 -> PSA.5 -> PSA.6 -> PSA.10 -> PSA.11
+
+chain "Year 2 — Proper 23 · Wednesday"
+  JON.1.17-2.10 -> ACT.27.9-26 -> LUK.9.1-17 -> PSA.119.1-24 -> PSA.12 -> PSA.13 -> PSA.14
+
+chain "Year 2 — Proper 23 · Thursday"
+  JON.3.1-4.11 -> ACT.27.27-44 -> LUK.9.18-27 -> PSA.18.1-20 -> PSA.18.21-50
+
+chain "Year 2 — Proper 23 · Friday"
+  SIR.1.1-10 -> ACT.28.1-16 -> LUK.9.28-36 -> PSA.16 -> PSA.17 -> PSA.22
+
+chain "Year 2 — Proper 23 · Saturday"
+  SIR.3.17-31 -> ACT.28.17-31 -> LUK.9.37-50 -> PSA.20 -> PSA.21.1-7 -> PSA.110.1-5 -> PSA.116 -> PSA.117
+
+chain "Year 2 — Proper 24 · Sunday"
+  SIR.4.1-10 -> 1CO.10.1-13 -> MAT.16.13-20 -> PSA.148 -> PSA.149 -> PSA.150 -> PSA.114 -> PSA.115
+
+chain "Year 2 — Proper 24 · Monday"
+  SIR.4.20-5.7 -> REV.7.1-8 -> LUK.9.51-62 -> PSA.25 -> PSA.9 -> PSA.15
+
+chain "Year 2 — Proper 24 · Tuesday"
+  SIR.6.5-17 -> REV.7.9-17 -> LUK.10.1-16 -> PSA.26 -> PSA.28 -> PSA.36 -> PSA.39
+
+chain "Year 2 — Proper 24 · Wednesday"
+  SIR.7.4-14 -> REV.3.1-13 -> LUK.10.17-24 -> PSA.38 -> PSA.119.25-48
+
+chain "Year 2 — Proper 24 · Thursday"
+  SIR.10.1-18 -> REV.9.1-12 -> LUK.10.25-37 -> PSA.37.1-18
+
+chain "Year 2 — Proper 24 · Friday"
+  SIR.11.2-20 -> REV.9.13-21 -> LUK.10.38-42 -> PSA.31 -> PSA.35
+
+chain "Year 2 — Proper 24 · Saturday"
+  SIR.15.9-20 -> REV.10.1-11 -> LUK.11.1-13 -> PSA.30 -> PSA.32 -> PSA.42 -> PSA.43
+
+chain "Year 2 — Proper 25 · Sunday"
+  SIR.18.19-33 -> 1CO.10.15-24 -> MAT.18.15-20 -> PSA.63.1-8 -> PSA.98 -> PSA.103
+
+chain "Year 2 — Proper 25 · Monday"
+  SIR.19.4-17 -> REV.11.1-14 -> LUK.11.14-26 -> PSA.41 -> PSA.52 -> PSA.44
+
+chain "Year 2 — Proper 25 · Tuesday"
+  SIR.24.1-12 -> REV.11.14-19 -> LUK.11.27-36 -> PSA.45 -> PSA.47 -> PSA.48
+
+chain "Year 2 — Proper 25 · Wednesday"
+  SIR.28.14-26 -> REV.12.1-6 -> LUK.11.37-52 -> PSA.119.49-72 -> PSA.49
+
+chain "Year 2 — Proper 25 · Thursday"
+  SIR.31.12-18 -> REV.12.7-17 -> LUK.11.53-12.12 -> PSA.50 -> PSA.103
+
+chain "Year 2 — Proper 25 · Friday"
+  SIR.34.1-8 -> REV.13.1-10 -> LUK.12.13-31 -> PSA.40 -> PSA.54 -> PSA.51
+
+chain "Year 2 — Proper 25 · Saturday"
+  SIR.35.1-17 -> REV.13.11-18 -> LUK.12.32-48 -> PSA.55 -> PSA.138 -> PSA.139.1-17
+
+chain "Year 2 — Proper 26 · Sunday"
+  SIR.36.1-17 -> 1CO.12.27-13.13 -> MAT.18.21-35 -> PSA.24 -> PSA.29 -> PSA.8 -> PSA.84
+
+chain "Year 2 — Proper 26 · Monday"
+  SIR.38.24-34 -> REV.14.1-13 -> LUK.12.49-59 -> PSA.56 -> PSA.57 -> PSA.64 -> PSA.65
+
+chain "Year 2 — Proper 26 · Tuesday"
+  SIR.43.1-22 -> REV.14.14-15.8 -> LUK.13.1-9 -> PSA.61 -> PSA.62
+
+chain "Year 2 — Proper 26 · Wednesday"
+  SIR.43.23-33 -> REV.16.1-11 -> LUK.13.10-17 -> PSA.72 -> PSA.119.73-96
+
+chain "Year 2 — Proper 26 · Thursday"
+  SIR.44.1-15 -> REV.16.12-21 -> LUK.13.18-30 -> PSA.71 -> PSA.74
+
+chain "Year 2 — Proper 26 · Friday"
+  SIR.50.1 -> REV.17.1-18 -> LUK.13.31-35 -> PSA.73
+
+chain "Year 2 — Proper 26 · Saturday"
+  SIR.51.1-12 -> REV.18.1-14 -> LUK.14.1-11 -> PSA.75 -> PSA.76 -> PSA.23 -> PSA.27
+
+chain "Year 2 — Proper 27 · Sunday"
+  SIR.51.13-22 -> 1CO.14.1-12 -> MAT.20.1-16 -> PSA.93 -> PSA.96 -> PSA.34
+
+chain "Year 2 — Proper 27 · Monday"
+  JOL.1.1-13 -> REV.18.15-24 -> LUK.14.12-24 -> PSA.80 -> PSA.77
+
+chain "Year 2 — Proper 27 · Tuesday"
+  JOL.1.15-2.2 -> REV.19.1-10 -> LUK.14.25-35 -> PSA.78.1-39 -> PSA.78.40-72
+
+chain "Year 2 — Proper 27 · Wednesday"
+  JOL.2.12-19 -> REV.19.11-21 -> LUK.15.1-10 -> PSA.119.97-120 -> PSA.81 -> PSA.82
+
+chain "Year 2 — Proper 27 · Thursday"
+  JOL.2.21-27 -> JAS.1.1-15 -> LUK.15.1-2 -> PSA.23 -> PSA.27 -> PSA.85 -> PSA.86
+
+chain "Year 2 — Proper 27 · Friday"
+  JOL.2.28-3.8 -> JAS.1.16-27 -> LUK.16.1-9 -> PSA.88 -> PSA.91 -> PSA.92
+
+chain "Year 2 — Proper 27 · Saturday"
+  JOL.3.9-17 -> JAS.2.1-13 -> LUK.16.10-17 -> PSA.87 -> PSA.90 -> PSA.136
+
+chain "Year 2 — Proper 28 · Sunday"
+  PHP.3.13-4.1 -> MAT.23.13-24 -> PSA.66 -> PSA.67 -> PSA.19 -> PSA.46
+
+chain "Year 2 — Proper 28 · Monday"
+  HAB.2.1-4 -> JAS.2.14-26 -> LUK.16.19-31 -> PSA.89.1-18 -> PSA.89.19-52
+
+chain "Year 2 — Proper 28 · Tuesday"
+  JAS.3.1-12 -> LUK.17.1-10 -> PSA.97 -> PSA.99 -> PSA.94
+
+chain "Year 2 — Proper 28 · Wednesday"
+  MAL.1.1 -> JAS.3.13-4.12 -> LUK.17.11-19 -> PSA.101 -> PSA.119.121-144
+
+chain "Year 2 — Proper 28 · Thursday"
+  MAL.2.1-16 -> JAS.4.13-5.6 -> LUK.17.20-37 -> PSA.105.1-22 -> PSA.105.23-45
+
+chain "Year 2 — Proper 28 · Friday"
+  MAL.3.1-12 -> JAS.5.7-12 -> LUK.18.1-8 -> PSA.102 -> PSA.107.1-32
+
+chain "Year 2 — Proper 28 · Saturday"
+  MAL.3.13-4.6 -> JAS.5.13-20 -> LUK.18.9-14 -> PSA.107.33-43 -> PSA.108.1-6 -> PSA.33
+
+chain "Year 2 — Proper 29 · Sunday"
+  ZEC.9.9-16 -> 1PE.3.13-22 -> MAT.21.1-13 -> PSA.118 -> PSA.145
+
+chain "Year 2 — Proper 29 · Monday"
+  ZEC.10.1-12 -> GAL.6.1-10 -> LUK.18.15-30 -> PSA.106.1-18 -> PSA.106.19-48
+
+chain "Year 2 — Proper 29 · Tuesday"
+  ZEC.11.4-17 -> 1CO.3.10-23 -> LUK.18.31-43 -> PSA.121 -> PSA.122 -> PSA.123 -> PSA.124 -> PSA.125 -> PSA.126
+
+chain "Year 2 — Proper 29 · Wednesday"
+  ZEC.12.1-10 -> EPH.1.3-14 -> LUK.19.1-10 -> PSA.119.145-176 -> PSA.128 -> PSA.129 -> PSA.130
+
+chain "Year 2 — Proper 29 · Thursday"
+  ZEC.13.1-9 -> EPH.1.15-23 -> LUK.19.11-27 -> PSA.131 -> PSA.132 -> PSA.134 -> PSA.135
+
+chain "Year 2 — Proper 29 · Friday"
+  ZEC.14.1-11 -> ROM.15.7-13 -> LUK.19.28-40 -> PSA.140 -> PSA.142 -> PSA.141
+
+chain "Year 2 — Proper 29 · Saturday"
+  ZEC.14.12-21 -> PHP.2.1-11 -> LUK.19.41-48 -> PSA.137.1-6 -> PSA.144 -> PSA.104
+
+chain "Holy Day — Saint Andrew the Apostle"
+  ISA.49.1-6 -> 1CO.4.1-16 -> ISA.55.1-5 -> JHN.1.35-42 -> PSA.34 -> PSA.96 -> PSA.100
+
+chain "Holy Day — Saint Thomas the Apostle"
+  JOB.42.1-6 -> 1PE.1.3-9 -> ISA.43.8-13 -> JHN.14.1-7 -> PSA.23 -> PSA.121 -> PSA.27
+
+chain "Holy Day — Saint Stephen, Deacon and Martyr"
+  2CH.24.17-22 -> ACT.6.1-7 -> WIS.4.7-15 -> ACT.7.59-8.8 -> PSA.28 -> PSA.30 -> PSA.118
+
+chain "Holy Day — Saint John, Apostle and Evangelist"
+  PRO.8.22-30 -> JHN.13.20-35 -> ISA.44.1-8 -> 1JN.5.1-12 -> PSA.97 -> PSA.98 -> PSA.145
+
+chain "Holy Day — The Holy Innocents"
+  ISA.49.13-23 -> MAT.18.1-14 -> ISA.54.1-13 -> MRK.10.13-16 -> PSA.2 -> PSA.26 -> PSA.19 -> PSA.126
+
+chain "Holy Day — The Confession of Saint Peter the Apostle"
+  EZK.3.4-11 -> ACT.10.34-44 -> EZK.34.11-16 -> JHN.21.15-22 -> PSA.66 -> PSA.67 -> PSA.118
+
+chain "Holy Day — The Conversion of Saint Paul the Apostle"
+  ISA.45.18-25 -> SIR.39.1-10 -> ACT.9.1-22 -> PSA.19
+
+chain "Holy Day — Eve of the Presentation"
+  ROM.8.14-21 -> PSA.113 -> PSA.122
+
+chain "Holy Day — The Presentation of Our Lord Jesus Christ in the Temple"
+  1SA.2.1-10 -> JHN.8.31-36 -> HAG.2.1-9 -> 1JN.3.1-8 -> PSA.42 -> PSA.43 -> PSA.48 -> PSA.87
+
+chain "Holy Day — Saint Matthias the Apostle"
+  1SA.16.1-13 -> 1JN.2.18-25 -> 1SA.12.1-5 -> ACT.20.17-35 -> PSA.80 -> PSA.33
+
+chain "Holy Day — Saint Joseph"
+  ISA.63.7-16 -> MAT.1.18-25 -> 2CH.6.12-17 -> EPH.3.14-21 -> PSA.132 -> PSA.34
+
+chain "Holy Day — Eve of the Annunciation"
+  GEN.3.1-15 -> EPH.3.14-21 -> PSA.8 -> PSA.138
+
+chain "Holy Day — The Annunciation of Our Lord Jesus Christ to Mary"
+  ISA.52.7-12 -> HEB.2.5-10 -> WIS.9.1-12 -> JHN.1.9-14 -> PSA.85 -> PSA.87 -> PSA.110.1-5 -> PSA.132
+
+chain "Holy Day — Saint Mark the Evangelist"
+  SIR.2.1-11 -> ACT.12.25-13.3 -> ISA.62.6-12 -> 2TI.4.1-11 -> PSA.145 -> PSA.67 -> PSA.96
+
+chain "Holy Day — Saint Philip and Saint James, Apostles"
+  JOB.23.1-12 -> JHN.1.42-51 -> PRO.4.7-8 -> JHN.12.20-26 -> PSA.119.137-160 -> PSA.139
+
+chain "Holy Day — Eve of the Visitation"
+  ISA.11.1-10 -> HEB.2.11-18 -> PSA.146 -> PSA.147
+
+chain "Holy Day — The Visitation of Mary to Elizabeth"
+  1SA.1.1-20 -> HEB.3.1-6 -> ZEC.2.10-13 -> JHN.3.25-30 -> PSA.72 -> PSA.146 -> PSA.147
+
+chain "Holy Day — Saint Barnabas the Apostle"
+  SIR.31.3-11 -> ACT.4.32-37 -> JOB.29.1-16 -> ACT.9.26-31 -> PSA.15 -> PSA.67 -> PSA.19 -> PSA.146
+
+chain "Holy Day — Eve of Saint John the Baptist"
+  SIR.48.1-11 -> LUK.1.5-23 -> PSA.103
+
+chain "Holy Day — The Nativity of Saint John the Baptist"
+  MAL.3.1-5 -> JHN.3.22-30 -> MAL.4.1-6 -> MAT.11.2-19 -> PSA.82 -> PSA.98 -> PSA.80
+
+chain "Holy Day — Saint Peter and Saint Paul, Apostles"
+  EZK.2.1-7 -> ACT.11.1-18 -> ISA.49.1-6 -> GAL.2.1-9 -> PSA.66 -> PSA.97 -> PSA.138
+
+chain "Holy Day — Saint Mary Magdalene"
+  ZEP.3.14-20 -> MRK.15.47-16.7 -> EXO.15.19-21 -> 2CO.1.3-7 -> PSA.116 -> PSA.30 -> PSA.149
+
+chain "Holy Day — Saint James the Apostle"
+  JER.16.14-21 -> MRK.1.14-20 -> JER.26.1-15 -> MAT.10.16-32 -> PSA.34 -> PSA.33
+
+chain "Holy Day — Eve of the Transfiguration"
+  1KI.19.1-12 -> 2CO.3.1-9 -> PSA.84
+
+chain "Holy Day — The Transfiguration of Our Lord Jesus Christ"
+  EXO.24.12-18 -> 2CO.4.1-6 -> DAN.7.9-10 -> PSA.2 -> PSA.24 -> PSA.72
+
+chain "Holy Day — Saint Mary, Mother of Our Lord Jesus Christ"
+  1SA.2.1-10 -> JHN.2.1-12 -> JER.31.1-14 -> JHN.19.23-27 -> PSA.113 -> PSA.115 -> PSA.45
+
+chain "Holy Day — Saint Bartholomew the Apostle"
+  GEN.28.10-17 -> JHN.1.43-51 -> ISA.66.1-2 -> 1PE.5.1-11 -> PSA.86 -> PSA.15 -> PSA.67
+
+chain "Holy Day — Eve of Holy Cross"
+  1KI.8.22-30 -> EPH.2.11-22 -> PSA.46 -> PSA.87
+
+chain "Holy Day — Holy Cross Day"
+  NUM.21.4-9 -> JHN.3.11-17 -> GEN.3.1-15 -> 1PE.3.17-22 -> PSA.66 -> PSA.118
+
+chain "Holy Day — Saint Matthew, Apostle and Evangelist"
+  ISA.8.11-20 -> ROM.10.1-15 -> JOB.28.12-28 -> MAT.13.44-52 -> PSA.119.41-64 -> PSA.19 -> PSA.112
+
+chain "Holy Day — Saint Michael and All Angels"
+  JOB.38.1-7 -> HEB.1.1-14 -> DAN.12.1-3 -> MRK.13.21-27 -> PSA.8 -> PSA.148 -> PSA.34 -> PSA.150
+
+chain "Holy Day — Saint Luke the Evangelist"
+  EZK.47.1-12 -> LUK.1.1-4 -> ISA.52.7-10 -> ACT.1.1-8 -> PSA.103 -> PSA.67 -> PSA.96
+
+chain "Holy Day — Saint James of Jerusalem, Brother of Our Lord Jesus Christ"
+  JER.11.18-23 -> MAT.10.16-22 -> ISA.65.17-25 -> HEB.12.12-24 -> PSA.119.145-168 -> PSA.122 -> PSA.125
+
+chain "Holy Day — Saint Simon and Saint Jude, Apostles"
+  ISA.28.9-16 -> EPH.4.1-16 -> JHN.14.15-31 -> PSA.66 -> PSA.116 -> PSA.117
+
+chain "Holy Day — Eve of All Saints"
+  WIS.3.1-9 -> REV.19.1 -> PSA.34
+
+chain "Holy Day — All Saints' Day"
+  2ES.2.42-47 -> HEB.11.32-12.2 -> WIS.5.1-5 -> REV.21.1-4 -> PSA.111 -> PSA.112 -> PSA.148 -> PSA.150
+
+chain "Holy Day — Thanksgiving Day"
+  DEU.26.1-11 -> JHN.6.26-35 -> JOL.2.21-27 -> 1TH.5.12-24 -> PSA.147 -> PSA.145

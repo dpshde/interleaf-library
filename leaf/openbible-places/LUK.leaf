@@ -1,0 +1,435 @@
+# Source: OpenBible.info Bible Geocoding Data — Luke
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Luke"
+v11n eng
+by source:openbible-places
+
+@LUK.1.5
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@LUK.1.9
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@LUK.1.21
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@LUK.1.22
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@LUK.1.26
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.1.39
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@LUK.1.65
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@LUK.2.2
+  note: #geography #places
+    Syria — Syria 2 (human)
+
+@LUK.2.4
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.2.11
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+
+@LUK.2.15
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+
+@LUK.2.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.2.25
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.2.38
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.2.39
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.2.41
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.2.42
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.2.43
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.2.45
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.2.51
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.3.1
+  note: #geography #places
+    Abilene (human)
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Ituraea (human)
+    Judea — Judea 1 (human)
+    Trachonitis — Lajat (region · 32.9695°N, 36.4554°E)
+
+@LUK.3.3
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@LUK.3.19
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.4.1
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@LUK.4.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.4.14
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.4.16
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.4.23
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+
+@LUK.4.26
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Zarephath — Sarepta (settlement · 33.4642°N, 35.2951°E)
+
+@LUK.4.31
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.4.34
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.4.44
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@LUK.5.1
+  note: #geography #places
+    Gennesaret — El Ghuweir (region · 32.8606°N, 35.5072°E)
+
+@LUK.5.17
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@LUK.6.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@LUK.7.1
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+
+@LUK.7.11
+  note: #geography #places
+    Nain — Nein (settlement · 32.6307°N, 35.3501°E)
+
+@LUK.7.17
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@LUK.8.26
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Gerasa — Jerash (settlement · 32.2723°N, 35.8914°E)
+
+@LUK.8.37
+  note: #geography #places
+    Gerasa — Jerash (settlement · 32.2723°N, 35.8914°E)
+
+@LUK.9.7
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.9.10
+  note: #geography #places
+    Bethsaida — another name for Bethsaida 1 (human)
+
+@LUK.9.31
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.9.51
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.9.53
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.10.12
+  note: #geography #places
+    Sodom — in the Valley of Siddim (human)
+
+@LUK.10.13
+  note: #geography #places
+    Bethsaida — At Tell (settlement · 32.9104°N, 35.6310°E)
+    Chorazin — Khirbet Karraza (settlement · 32.9114°N, 35.5639°E)
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@LUK.10.14
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@LUK.10.15
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+
+@LUK.10.30
+  note: #geography #places
+    Jericho — Tell el Alayiq (settlement · 31.8519°N, 35.4362°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.10.38
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.11.30
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@LUK.11.31
+  note: #geography #places
+    South — another name for Sheba 1 (human)
+
+@LUK.11.32
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@LUK.13.1
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.13.2
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.13.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Siloam — Pool of Siloam (pool · 31.7706°N, 35.2350°E)
+
+@LUK.13.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.13.33
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.13.34
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.17.11
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Samaria — Samaria 2 (human)
+
+@LUK.17.29
+  note: #geography #places
+    Sodom — in the Valley of Siddim (human)
+
+@LUK.18.31
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.18.35
+  note: #geography #places
+    Jericho — Tell el Alayiq (settlement · 31.8519°N, 35.4362°E)
+
+@LUK.18.37
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.19.1
+  note: #geography #places
+    Jericho — Tell el Alayiq (settlement · 31.8519°N, 35.4362°E)
+
+@LUK.19.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.19.28
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.19.29
+  note: #geography #places
+    Bethany — Al Eizariya (settlement · 31.7717°N, 35.2559°E)
+    Bethphage — Et Tur (settlement · 31.7776°N, 35.2508°E)
+    Mount of Olives (hill · 31.7779°N, 35.2457°E)
+
+@LUK.19.37
+  note: #geography #places
+    Mount of Olives (hill · 31.7779°N, 35.2457°E)
+
+@LUK.19.41
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.21.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.21.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@LUK.21.24
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.21.37
+  note: #geography #places
+    Mount of Olives (hill · 31.7779°N, 35.2457°E)
+
+@LUK.22.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.22.39
+  note: #geography #places
+    Mount of Olives (hill · 31.7779°N, 35.2457°E)
+
+@LUK.23.5
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@LUK.23.6
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.23.7
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.23.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.23.26
+  note: #geography #places
+    Cyrene (settlement · 32.8209°N, 21.8512°E)
+
+@LUK.23.28
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.23.33
+  note: #geography #places
+    Golgotha — Church of the Holy Sepulchre (hill · 31.7784°N, 35.2298°E)
+
+@LUK.23.49
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.23.50
+  note: #geography #places
+    Arimathea — Rantis (settlement · 32.0281°N, 35.0194°E)
+
+@LUK.23.51
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@LUK.23.55
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.24.6
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@LUK.24.13
+  note: #geography #places
+    Emmaus — Qalunya (settlement · 31.7929°N, 35.1642°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.24.18
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.24.19
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@LUK.24.28
+  note: #geography #places
+    Emmaus — Qalunya (settlement · 31.7929°N, 35.1642°E)
+
+@LUK.24.33
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.24.35
+  note: #geography #places
+    Emmaus — Qalunya (settlement · 31.7929°N, 35.1642°E)
+
+@LUK.24.47
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.24.49
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@LUK.24.50
+  note: #geography #places
+    Bethany — Al Eizariya (settlement · 31.7717°N, 35.2559°E)
+
+@LUK.24.52
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)

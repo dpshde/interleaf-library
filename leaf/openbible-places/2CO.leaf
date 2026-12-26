@@ -1,0 +1,81 @@
+# Source: OpenBible.info Bible Geocoding Data — 2 Corinthians
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 2 Corinthians"
+v11n eng
+by source:openbible-places
+
+@2CO.1.1
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@2CO.1.8
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@2CO.1.16
+  note: #geography #places
+    Judea — Judea 1 (human)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@2CO.1.23
+  note: #geography #places
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@2CO.2.12
+  note: #geography #places
+    Troas — Alexandria Troas (settlement · 39.7519°N, 26.1586°E)
+
+@2CO.2.13
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@2CO.7.5
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@2CO.8.1
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@2CO.8.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@2CO.8.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@2CO.9.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@2CO.9.2
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@2CO.9.4
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@2CO.9.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@2CO.10.14
+  note: #geography #places
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@2CO.11.9
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@2CO.11.10
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+
+@2CO.11.32
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)

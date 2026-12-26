@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Hosea
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Hosea"
+v11n eng
+by source:theographic
+
+@HOS.1.1-11
+  note: #chronology #events
+    Prophecies of Hosea (c. 784 BC)
+    People: Hosea
+    Passages: [[HOS.1.1-11]], [[HOS.2.1-23]], [[HOS.3.1-5]], [[HOS.4.1-19]], [[HOS.5.1-15]], [[HOS.6.1-11]], [[HOS.7.1-16]], [[HOS.8.1-14]]

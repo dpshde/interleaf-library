@@ -1,0 +1,19 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Mark
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Mark"
+v11n eng
+by source:theographic
+
+@MRK.1.21-28
+  note: #chronology #events
+    The Demoniac (c. AD 27)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MRK.1.21-28]], [[LUK.4.32-37]]
+
+@MRK.8.22-26
+  note: #chronology #events
+    Healing a Blind Man at Bethsaida (c. AD 29)
+    People: Jesus Christ
+    Places: Bethsaida

@@ -1,0 +1,10 @@
+# Source: OpenBible.info Bible Geocoding Data — Ephesians
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Ephesians"
+v11n eng
+by source:openbible-places
+
+@EPH.1.1
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)

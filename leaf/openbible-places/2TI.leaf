@@ -1,0 +1,43 @@
+# Source: OpenBible.info Bible Geocoding Data — 2 Timothy
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 2 Timothy"
+v11n eng
+by source:openbible-places
+
+@2TI.1.15
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@2TI.1.17
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@2TI.1.18
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@2TI.3.11
+  note: #geography #places
+    Antioch — Antioch in Pisidia (settlement · 38.3061°N, 31.1892°E)
+    Iconium — Konya (settlement · 37.8722°N, 32.4923°E)
+    Lystra — Tel Lystra (settlement · 37.6017°N, 32.3384°E)
+
+@2TI.4.10
+  note: #geography #places
+    Dalmatia (region · 43.8128°N, 16.2188°E)
+    Galatia (region · 39.2667°N, 32.9833°E)
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)
+
+@2TI.4.12
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@2TI.4.13
+  note: #geography #places
+    Troas — Alexandria Troas (settlement · 39.7519°N, 26.1586°E)
+
+@2TI.4.20
+  note: #geography #places
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+    Miletus (settlement · 37.5311°N, 27.2756°E)

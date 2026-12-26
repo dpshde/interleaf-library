@@ -1,0 +1,47 @@
+# Source: OpenBible.info Bible Geocoding Data — Jonah
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Jonah"
+v11n eng
+by source:openbible-places
+
+@JON.1.2
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@JON.1.3
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+    Tarshish — another name for Tartessos (human)
+
+@JON.3.2
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@JON.3.3
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@JON.3.4
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@JON.3.5
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@JON.3.6
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@JON.3.7
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@JON.4.2
+  note: #geography #places
+    Tarshish — another name for Tartessos (human)
+
+@JON.4.11
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)

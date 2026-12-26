@@ -1,0 +1,22 @@
+# Source: Easton's Bible Dictionary (1897, via Theographic Metadata) — James
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: Public Domain text; CC BY-SA 4.0 link markup (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Easton's Bible Dictionary (1897) — James"
+v11n eng
+by source:eastons-dictionary
+
+@JAS.1.1
+  note: #dictionary #easton
+    Dispersion — (Gr. diaspora, “scattered,” [[JAS.1.1]]; [[1PE.1.1]]) of the Jews. At various times, and from the operation of divers causes, the Jews were separated and scattered into foreign countries “to the outmost parts of heaven” ([[DEU.30.4]]).
+
+@JAS.3.4
+  note: #dictionary #easton
+    Governor — A director, i.e., helmsman; Lat. gubernator, ([[JAS.3.4]]).
+
+@JAS.3.13
+  note: #dictionary #easton
+    Meekness — A calm temper of mind, not easily provoked ([[JAS.3.13]]). Peculiar promises are made to the meek ([[MAT.5.5]]; [[ISA.66.2]]). The cultivation of this spirit is enjoined ([[COL.3.12]]; [[1TI.6.11]]; [[ZEP.2.3]]), and is exemplified in Christ ([[MAT.11.29]]), Abraham ([[GEN.13]]; [[GEN.16.5]], [[GEN.16.6]]) Moses ([[NUM.12.3]]), David ([[ZEC.12.8]]; [[2SA.16.10]], [[2SA.16.12]]), and Paul ([[1CO.9.19]]).
+
+@JAS.5.16
+  note: #dictionary #easton
+    Effectual prayer — Occurs in Authorized Version, [[JAS.5.16]]. The Revised Version renders appropriately: “The supplication of a righteous man availeth much in its working”, i.e., “it moves the hand of Him who moves the world.”

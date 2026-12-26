@@ -1,0 +1,11 @@
+# Source: OpenBible.info Bible Geocoding Data — 1 Timothy
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 1 Timothy"
+v11n eng
+by source:openbible-places
+
+@1TI.1.3
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+    Macedonia (region · 41.6000°N, 22.5400°E)

@@ -1,0 +1,19 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Ezekiel
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Ezekiel"
+v11n eng
+by source:theographic
+
+@EZK.1.1-28
+  note: #chronology #events
+    Prophecies of Ezekiel (c. 592 BC)
+    People: Ezekiel
+    Passages: [[EZK.1.1-28]], [[EZK.2.1-10]], [[EZK.3.1-27]], [[EZK.4.1-17]], [[EZK.5.1-17]], [[EZK.6.1-14]], [[EZK.7.1-27]], [[EZK.8.1-18]]
+
+@EZK.8.1-4
+  note: #chronology #events
+    The glory of the LORD leaves the Temple (c. 591 BC)
+    People: Ezekiel, God
+    Places: Jerusalem, Mount of Olives
+    Passages: [[EZK.8.1-4]], [[EZK.10.18-19]], [[EZK.11.22-23]]

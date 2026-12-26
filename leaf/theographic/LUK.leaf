@@ -1,0 +1,157 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Luke
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Luke"
+v11n eng
+by source:theographic
+
+@LUK.1.5-25
+  note: #chronology #events
+    John's birth predicted (c. 5 BC)
+    People: Elisabeth, Zacharias
+    Places: Jerusalem
+
+@LUK.1.26-38
+  note: #chronology #events
+    The Annunciation (c. 4 BC)
+    People: Mary (Mother of Jesus)
+    Places: Nazareth
+
+@LUK.1.39-56
+  note: #chronology #events
+    Mary Visits Elizabeth (c. 4 BC)
+    People: Mary (Mother of Jesus), Elisabeth
+
+@LUK.1.57-80
+  note: #chronology #events
+    Birth of John the Baptist (c. 4 BC)
+    People: John the Baptist
+
+@LUK.2.1-20
+  note: #chronology #events
+    Birth of Jesus (c. 3 BC)
+    People: Jesus Christ
+    Places: Bethlehem
+
+@LUK.2.21
+  note: #chronology #events
+    Jesus Circumcised (c. 3 BC)
+    People: Jesus Christ
+
+@LUK.2.22-38
+  note: #chronology #events
+    Temple Presentation of Jesus (c. 3 BC)
+    People: Joseph (Mary's Husband), Mary (Mother of Jesus), Jesus Christ
+    Places: Jerusalem
+
+@LUK.2.40
+  note: #chronology #events
+    Childhood of Jesus (c. 3 BC)
+    People: Jesus Christ
+    Places: Nazareth
+
+@LUK.2.41-50
+  note: #chronology #events
+    Jesus as a child in the Temple (c. AD 9)
+    People: Jesus Christ
+    Places: Jerusalem
+
+@LUK.2.51-52
+  note: #chronology #events
+    Jesus Growing Up (c. AD 9)
+    People: Jesus Christ
+    Places: Nazareth
+
+@LUK.4.16-30
+  note: #chronology #events
+    Jesus Rejected at Nazareth (c. AD 27)
+    People: Jesus Christ
+    Places: Nazareth
+
+@LUK.7.11-17
+  note: #chronology #events
+    Widow's Son Resurrected (c. AD 28)
+    People: Jesus Christ
+    Places: Nain
+
+@LUK.7.36-50
+  note: #chronology #events
+    Anointed by a Sinner Woman (c. AD 28)
+    People: Jesus Christ
+    Places: Galilee
+
+@LUK.8.1-3
+  note: #chronology #events
+    Jesus' 2nd Tour of Galilee (c. AD 28)
+    People: Jesus Christ, Mary Magdalene, Joanna, Susanna
+    Places: Galilee
+
+@LUK.9.51-56
+  note: #chronology #events
+    Samaritans Reject Jesus (c. AD 29)
+    People: Jesus Christ
+    Places: Jerusalem
+
+@LUK.10.1-24
+  note: #chronology #events
+    70 Sent Out (c. AD 29)
+    People: Jesus Christ
+
+@LUK.10.25-37
+  note: #chronology #events
+    Good Samaritan Parable Taught (c. AD 29)
+    People: Jesus Christ
+    Places: Judea
+
+@LUK.10.38-42
+  note: #chronology #events
+    Jesus meets Martha and Mary (c. AD 29)
+    People: Jesus Christ, Martha, Mary (sister of Lazarus)
+    Places: Bethany
+
+@LUK.11.1-13
+  note: #chronology #events
+    Lord's Prayer Taught (c. AD 29)
+    People: Jesus Christ
+
+@LUK.11.37-54
+  note: #chronology #events
+    Woes and Parables with Pharisees (c. AD 29)
+    People: Jesus Christ, Simon Peter
+    Passages: [[LUK.11.37-54]], [[LUK.12.1-59]], [[LUK.13.1-9]]
+
+@LUK.13.10-17
+  note: #chronology #events
+    Healing Woman With 18-year Infirmity (c. AD 29)
+    People: Jesus Christ
+
+@LUK.13.18-21
+  note: #chronology #events
+    Mustard Seed and Leaven Teaching (c. AD 29)
+    People: Jesus Christ
+
+@LUK.13.22-35
+  note: #chronology #events
+    Teaching and Healing in Perea to Jerusalem (c. AD 30)
+    People: Jesus Christ
+    Places: Jordan
+    Passages: [[LUK.13.22-35]], [[LUK.14.1-35]], [[LUK.15.1-32]], [[LUK.16.1-31]], [[LUK.17.1-10]], [[JHN.10.40-42]]
+
+@LUK.17.11-19
+  note: #chronology #events
+    Lepers Healed (c. AD 30)
+    People: Jesus Christ
+    Places: Galilee
+
+@LUK.17.20-37
+  note: #chronology #events
+    Discourse on the Kingdom and Other Parables (c. AD 30)
+    People: Jesus Christ
+    Places: Galilee
+    Passages: [[LUK.17.20-37]], [[LUK.18.1-14]]
+
+@LUK.19.1-28
+  note: #chronology #events
+    Zacchaeus Converted and Parable of the Pounds (c. AD 30)
+    People: Jesus Christ, Zacchaeus
+    Places: Jericho

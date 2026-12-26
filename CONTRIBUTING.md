@@ -25,6 +25,7 @@
      "description": "One concise sentence describing scope and edition.",
      "license": "Public Domain",
      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "quality": "clean",
      "upstreamUrl": "https://example.org/source",
      "kind": "single",
      "path": "leaf/my-commentary.leaf"
@@ -46,3 +47,7 @@ If you prefer not to open a Pull Request, [open a submission issue](https://gith
 - **Allowed licenses:** Public Domain, CC0 1.0, CC BY 4.0, and CC BY-SA 4.0 only. Do not submit copyrighted modern study Bibles, NC/ND licenses, or unverified scrapes.
 - **Explicit provenance:** Every file must declare `v11n eng` and `by source:<slug>` (or `by human:<slug>` for original human-authored notes). AI-generated notes are not accepted as historical commentaries.
 - **Zero-error formatting:** Every `.leaf` file must pass Interleaf's Rust/WASM parser with `0` errors, `0` warnings, and canonical `interleaf fmt` idempotency.
+- **Honest quality marker (`quality` + `qualityNote`):** Every pack declares its text fidelity so readers know immediately whether to expect upstream artifacts:
+  - `"clean"` — natively structured digital source (CCEL ThML XML, CC0/JSON/TSV, native `.leaf`). CI mechanically rejects `"clean"` if `U+FFFD`, raw XML/HTML tags, unescaped HTML entities, triple brackets, or glued speaker attributions appear.
+  - `"minor-artifacts"` — legacy SWORD plaintext, mixed upstreams, cleaned HTML scrapes, or Tier 3 treatise inversions. Requires a concise `qualityNote` explaining what to expect.
+  - `"raw-ocr"` — unproofed OCR scans or raw first-pass scrapes. Requires a concise `qualityNote`.

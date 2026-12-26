@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Jonah
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Jonah"
+v11n eng
+by source:theographic
+
+@JON.1.1-17
+  note: #chronology #events
+    Prophecies of Jonah (c. 824 BC)
+    People: Jonah
+    Passages: [[JON.1.1-17]], [[JON.2.1-10]], [[JON.3.1-10]], [[JON.4.1-11]]

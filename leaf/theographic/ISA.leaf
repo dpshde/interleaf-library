@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Isaiah
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Isaiah"
+v11n eng
+by source:theographic
+
+@ISA.1.1-31
+  note: #chronology #events
+    Prophecies of Isaiah (c. 758 BC)
+    People: Isaiah
+    Passages: [[ISA.1.1-31]], [[ISA.2.1-22]], [[ISA.3.1-26]], [[ISA.4.1-6]], [[ISA.5.1-30]], [[ISA.6.1-13]], [[ISA.7.1-25]], [[ISA.8.1-22]]

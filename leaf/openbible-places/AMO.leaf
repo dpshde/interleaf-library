@@ -1,0 +1,218 @@
+# Source: OpenBible.info Bible Geocoding Data — Amos
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Amos"
+v11n eng
+by source:openbible-places
+
+@AMO.1.1
+  note: #geography #places
+    Tekoa — Khirbet Teku’a (settlement · 31.6325°N, 35.2105°E)
+
+@AMO.1.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+    Zion — another name for Jerusalem (human)
+
+@AMO.1.3
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Gilead — Gilead 1 (natural)
+
+@AMO.1.5
+  note: #geography #places
+    Beth-eden — Til Barsip (settlement · 36.7014°N, 38.0865°E)
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Kir — Der (settlement · 33.1236°N, 45.9314°E)
+    Syria — Aram (human)
+    Valley of Aven — Baalbek (settlement · 34.0076°N, 36.2044°E)
+
+@AMO.1.6
+  note: #geography #places
+    Edom (human)
+    Gaza — Tell Harube (settlement · 31.5040°N, 34.4644°E)
+
+@AMO.1.7
+  note: #geography #places
+    Gaza — Tell Harube (settlement · 31.5040°N, 34.4644°E)
+
+@AMO.1.8
+  note: #geography #places
+    Ashdod — Tel Ashdod (settlement · 31.7572°N, 34.6578°E)
+    Ashkelon — Tel Ashkelon (settlement · 31.6639°N, 34.5458°E)
+    Ekron — Tel Miqne (settlement · 31.7775°N, 34.8519°E)
+
+@AMO.1.9
+  note: #geography #places
+    Edom (human)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@AMO.1.10
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@AMO.1.11
+  note: #geography #places
+    Edom (human)
+
+@AMO.1.12
+  note: #geography #places
+    Bozrah — Buseira (settlement · 30.7458°N, 35.6039°E)
+    Teman — about 30 km around Bozrah 1 (human)
+
+@AMO.1.13
+  note: #geography #places
+    Ammon (human)
+    Gilead — Gilead 1 (natural)
+
+@AMO.1.14
+  note: #geography #places
+    Rabbah — Amman (settlement · 31.9547°N, 35.9343°E)
+
+@AMO.1.15
+  note: #geography #places
+    Ammon (human)
+
+@AMO.2.1
+  note: #geography #places
+    Edom (human)
+    Moab — Moab 1 (human)
+
+@AMO.2.2
+  note: #geography #places
+    Kerioth — Al Qurayyat (settlement · 31.5406°N, 35.6861°E)
+    Moab — Moab 1 (human)
+
+@AMO.2.3
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@AMO.2.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@AMO.2.10
+  note: #geography #places
+    Egypt (human)
+
+@AMO.3.1
+  note: #geography #places
+    Egypt (human)
+
+@AMO.3.9
+  note: #geography #places
+    Ashdod — Tel Ashdod (settlement · 31.7572°N, 34.6578°E)
+    Egypt (human)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@AMO.3.12
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@AMO.3.14
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@AMO.4.1
+  note: #geography #places
+    Bashan (natural)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@AMO.4.3
+  note: #geography #places
+    Harmon — another name for Mount Hermon (natural)
+
+@AMO.4.4
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+    Gilgal — Khirbet el Mefjir (settlement · 31.8819°N, 35.4600°E)
+
+@AMO.4.10
+  note: #geography #places
+    Egypt (human)
+
+@AMO.4.11
+  note: #geography #places
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+
+@AMO.5.5
+  note: #geography #places
+    Beersheba — Tel Beer Sheva (settlement · 31.2447°N, 34.8408°E)
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+    Gilgal — Khirbet el Mefjir (settlement · 31.8819°N, 35.4600°E)
+
+@AMO.5.6
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@AMO.5.27
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@AMO.6.1
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Zion — another name for Jerusalem (human)
+
+@AMO.6.2
+  note: #geography #places
+    Calneh — Tell Tayinat (settlement · 36.2475°N, 36.3764°E)
+    Gath — Tell es Safi (settlement · 31.6997°N, 34.8469°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Philistia (human)
+
+@AMO.6.8
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@AMO.6.13
+  note: #geography #places
+    Karnaim — Al Shaykh Saad (settlement · 32.8358°N, 36.0350°E)
+    Lo-debar — Tel Dover (settlement · 32.6839°N, 35.6299°E)
+
+@AMO.6.14
+  note: #geography #places
+    Brook of the Arabah — Wadi Kofrein (wadi · 31.8014°N, 35.5467°E)
+    Lebo-hamath — Labweh (settlement · 34.1949°N, 36.3496°E)
+
+@AMO.7.10
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@AMO.7.13
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@AMO.8.8
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@AMO.8.14
+  note: #geography #places
+    Beersheba — Tel Beer Sheva (settlement · 31.2447°N, 34.8408°E)
+    Dan — Tel Dan (settlement · 33.2490°N, 35.6520°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@AMO.9.3
+  note: #geography #places
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+
+@AMO.9.5
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@AMO.9.7
+  note: #geography #places
+    Caphtor — another name for Crete (natural)
+    Egypt (human)
+    Ethiopia — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Kir — Der (settlement · 33.1236°N, 45.9314°E)
+
+@AMO.9.12
+  note: #geography #places
+    Edom (human)

@@ -1,0 +1,18 @@
+# Source: OpenBible.info Bible Geocoding Data — Titus
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Titus"
+v11n eng
+by source:openbible-places
+
+@TIT.1.5
+  note: #geography #places
+    Crete (island · 35.3097°N, 24.8933°E)
+
+@TIT.1.12
+  note: #geography #places
+    Crete (island · 35.3097°N, 24.8933°E)
+
+@TIT.3.12
+  note: #geography #places
+    Nicopolis (settlement · 39.0235°N, 20.7374°E)

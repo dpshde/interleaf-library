@@ -1,0 +1,2514 @@
+# Source: Westminster Shorter Catechism (1647) (symbolics.dev CC0)
+# Upstream: https://symbolics.dev/api/v1/documents/wsc
+# License: CC0 1.0 / Public Domain (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Westminster Shorter Catechism (1647)"
+v11n eng
+by source:westminster-shorter-catechism
+
+@GEN.1
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q9 [1] — What is the work of creation?
+    The work of creation is, God’s making all things of nothing, by the word of his power, in the space of six days, and all very good.
+
+@GEN.1.26-28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q10 [1] — How did God create man?
+    God created man male and female, after his own image, in knowledge, righteousness, and holiness, with dominion over the creatures.
+
+@GEN.2.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q59 [1] — Which day of the seven hath God appointed to be the weekly sabbath?
+    From the beginning of the world to the resurrection of Christ, God appointed the seventh day of the week to be the weekly sabbath; and the first day of the week ever since, to continue to the end of the world, which is the Christian sabbath.
+
+@GEN.2.16-17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q16 [1] — Did all mankind fall in Adam’s first transgression?
+    The covenant being made with Adam, not only for himself, but for his posterity; all mankind, descending from him by ordinary generation, sinned in him, and fell with him, in his first transgression.
+
+@GEN.2.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q12 [1] — What special act of providence did God exercise toward man in the estate wherein he was created?
+    When God had created man, he entered into a covenant of life with him, upon condition of perfect obedience; forbidding him to eat of the tree of the knowledge of good and evil, upon pain of death.
+
+@GEN.3.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q15 [1] — What was the sin whereby our first parents fell from the estate wherein they were created?
+    The sin whereby our first parents fell from the estate wherein they were created, was their eating the forbidden fruit.
+
+@GEN.3.6-8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q13 [1] — Did our first parents continue in the estate wherein they were created?
+    Our first parents, being left to the freedom of their own will, fell from the estate wherein they were created, by sinning against God.
+
+@GEN.3.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [1] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+
+@GEN.3.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [1] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+
+@GEN.3.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q15 [1] — What was the sin whereby our first parents fell from the estate wherein they were created?
+    The sin whereby our first parents fell from the estate wherein they were created, was their eating the forbidden fruit.
+
+@GEN.3.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q13 [1] — Did our first parents continue in the estate wherein they were created?
+    Our first parents, being left to the freedom of their own will, fell from the estate wherein they were created, by sinning against God.
+
+@GEN.3.24
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [1] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+
+@GEN.6.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [2] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@GEN.8.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [2] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@GEN.9.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q69 [1] — What is forbidden in the sixth commandment?
+    The sixth commandment forbiddeth the taking away of our own life, or the life of our neighbour, unjustly, or whatsoever tendeth thereunto.
+
+@GEN.17.7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q92 [1] — What is a sacrament?
+    A sacrament is an holy ordinance instituted by Christ; wherein, by sensible signs, Christ, and the benefits of the new covenant, are represented, sealed, and applied to believers.
+
+@GEN.17.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q92 [1] — What is a sacrament?
+    A sacrament is an holy ordinance instituted by Christ; wherein, by sensible signs, Christ, and the benefits of the new covenant, are represented, sealed, and applied to believers.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q95 [2] — To whom is Baptism to be administered?
+    Baptism is not to be administered to any that are out of the visible church, till they profess their faith in Christ, and obedience to him; but the infants of such as are members of the visible church are to be baptized.
+
+@GEN.28.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q104 [2] — What do we pray for in the fourth petition?
+    In the fourth petition, which is, Give us this day our daily bread, we pray, that of God’s free gift we may receive a competent portion of the good things of this life, and enjoy his blessing with them.
+
+@GEN.30.30
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q74 [1] — What is required in the eighth commandment?
+    The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.
+
+@GEN.47.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q74 [1] — What is required in the eighth commandment?
+    The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.
+
+@GEN.47.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q74 [1] — What is required in the eighth commandment?
+    The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.
+
+@EXO.3.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [5] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@EXO.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q92 [1] — What is a sacrament?
+    A sacrament is an holy ordinance instituted by Christ; wherein, by sensible signs, Christ, and the benefits of the new covenant, are represented, sealed, and applied to believers.
+
+@EXO.16.25-28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [2] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@EXO.20.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q43 [1] — What is the preface to the ten commandments?
+    The preface to the ten commandments is in these words, I am the Lord thy God, which have brought thee out of the land of Egypt, out of the house of bondage.
+
+@EXO.20.3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q45 [1] — Which is the first commandment?
+    The first commandment is, Thou shalt have no other gods before me.
+
+@EXO.20.4-6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q49 [1] — Which is the second commandment?
+    The second commandment is, Thou shalt not make unto thee any graven image, or any likeness of anything that is in heaven above, or that is in the earth beneath, or that is in the water under the earth; thou shalt not bow down thyself to them, nor serve them; for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me: and showing mercy unto thousands of them that love me, and keep my commandments.
+
+@EXO.20.7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q53 [1] — Which is the third commandment?
+    The third commandment is, Thou shalt not take the name of the Lord thy God in vain: for the Lord will not hold him guiltless that taketh his name in vain.
+
+@EXO.20.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [1] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@EXO.20.8-11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q57 [1] — Which is the fourth commandment?
+    The fourth commandment is, Remember the sabbath day, to keep it holy. Six days shalt thou labor, and do all thy work: but the seventh day is the sabbath of the Lord thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy man-servant, nor thy maid-servant, nor thy cattle, nor thy stranger that is within thy gates: for in six days the Lord made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the Lord blessed the sabbath day, and hallowed it.
+
+@EXO.20.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q62 [1] — What are the reasons annexed to the fourth commandment?
+    The reasons annexed to the fourth commandment are, God’s allowing us six days of the week for our own employments, his challenging a special propriety in the seventh, his own example, and his blessing the sabbath day.
+
+@EXO.20.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [1] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@EXO.20.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q62 [2] — What are the reasons annexed to the fourth commandment?
+    The reasons annexed to the fourth commandment are, God’s allowing us six days of the week for our own employments, his challenging a special propriety in the seventh, his own example, and his blessing the sabbath day.
+
+@EXO.20.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q63 [1] — Which is the fifth commandment?
+    The fifth commandment is, Honour thy father and thy mother; that thy days may be long upon the land which the Lord thy God giveth thee.
+
+@EXO.20.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q67 [1] — Which is the sixth commandment?
+    The sixth commandment is, Thou shalt not kill.
+
+@EXO.20.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q70 [1] — Which is the seventh commandment?
+    The seventh commandment is, Thou shalt not commit adultery.
+
+@EXO.20.15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q73 [1] — Which is the eighth commandment?
+    The eighth commandment is, Thou shalt not steal.
+
+@EXO.20.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q76 [1] — Which is the ninth commandment?
+    The ninth commandment is, Thou shalt not bear false witness against thy neighbour.
+
+@EXO.20.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q79 [1] — Which is the tenth commandment?
+    The tenth commandment is, Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his man-servant, nor his maid-servant, nor his ox, nor his ass, nor anything that is thy neighbour’s.
+
+@EXO.23.4-5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q74 [1] — What is required in the eighth commandment?
+    The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.
+
+@EXO.32.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q51 [1] — What is forbidden in the second commandment?
+    The second commandment forbiddeth the worshipping of God by images, or any other way not appointed in his Word.
+
+@EXO.32.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q51 [1] — What is forbidden in the second commandment?
+    The second commandment forbiddeth the worshipping of God by images, or any other way not appointed in his Word.
+
+@EXO.34.6-7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [9] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@EXO.34.13-14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q52 [3] — What are the reasons annexed to the second commandment?
+    The reasons annexed to the second commandment are, God’s sovereignty over us, his propriety in us, and the zeal he hath to his own worship.
+
+@LEV.19.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q78 [1] — What is forbidden in the ninth commandment?
+    The ninth commandment forbiddeth whatsoever is prejudicial to truth, or injurious to our own, or our neighbour’s, good name.
+
+@LEV.25.35
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q74 [1] — What is required in the eighth commandment?
+    The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.
+
+@DEU.4.15-19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q51 [1] — What is forbidden in the second commandment?
+    The second commandment forbiddeth the worshipping of God by images, or any other way not appointed in his Word.
+
+@DEU.5.12-14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q58 [1] — What is required in the fourth commandment?
+    The fourth commandment requireth the keeping holy to God such set times as he hath appointed in his Word; expressly one whole day in seven, to be a holy sabbath to himself.
+
+@DEU.5.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q66 [1] — What is the reason annexed to the fifth commandment?
+    The reason annexed to the fifth commandment is, a promise of long life and prosperity (as far as it shall serve for God’s glory and their own good) to all such as keep this commandment.
+
+@DEU.5.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [3] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@DEU.6.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q5 [1] — Are there more Gods than one?
+    There is but one only, the living and true God.
+
+@DEU.10.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q41 [1] — Where is the moral law summarily comprehended?
+    The moral law is summarily comprehended in the ten commandments.
+
+@DEU.12.31-32
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q51 [2] — What is forbidden in the second commandment?
+    The second commandment forbiddeth the worshipping of God by images, or any other way not appointed in his Word.
+
+@DEU.22.1-5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q74 [1] — What is required in the eighth commandment?
+    The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.
+
+@DEU.26.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q46 [1] — What is required in the first commandment?
+    The first commandment requireth us to know and acknowledge God to be the only true God, and our God; and to worship and glorify him accordingly.
+
+@DEU.28.58
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [1] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@DEU.28.58-59
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q56 [1] — What is the reason annexed to the third commandment?
+    The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment.
+
+@DEU.32.46
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q50 [1] — What is required in the second commandment?
+    The second commandment requireth the receiving, observing, and keeping pure and entire, all such religious worship and ordinances as God hath appointed in his Word.
+
+@1SA.2.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q56 [1] — What is the reason annexed to the third commandment?
+    The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment.
+
+@1SA.2.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q56 [1] — What is the reason annexed to the third commandment?
+    The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment.
+
+@1SA.2.22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q56 [1] — What is the reason annexed to the third commandment?
+    The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment.
+
+@1SA.2.24
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q56 [1] — What is the reason annexed to the third commandment?
+    The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment.
+
+@1SA.3.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q56 [1] — What is the reason annexed to the third commandment?
+    The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment.
+
+@1SA.15.22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q39 [1] — What is the duty which God requireth of man?
+    The duty which God requireth of man, is obedience to his revealed will.
+
+@1SA.17.28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q78 [1] — What is forbidden in the ninth commandment?
+    The ninth commandment forbiddeth whatsoever is prejudicial to truth, or injurious to our own, or our neighbour’s, good name.
+
+@2SA.15.25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q103 [2] — What do we pray for in the third petition?
+    In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.
+
+@1KI.18.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q68 [2] — What is required in the sixth commandment?
+    The sixth commandment requireth all lawful endeavors to preserve our own life, and the life of others.
+
+@1KI.21.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [1] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@1CH.28.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q46 [1] — What is required in the first commandment?
+    The first commandment requireth us to know and acknowledge God to be the only true God, and our God; and to worship and glorify him accordingly.
+
+@1CH.29.10-13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q107 [3] — What doth the conclusion of the Lord’s Prayer teach us?
+    Amen, teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him, ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.
+
+@NEH.8.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@NEH.13.15-19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [2] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@NEH.13.21-22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [2] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@EST.5.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [1] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@JOB.1.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q103 [2] — What do we pray for in the third petition?
+    In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.
+
+@JOB.11.7-9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [2] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@JOB.19.26-27
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [5] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@JOB.31.29
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q80 [2] — What is required in the tenth commandment?
+    The tenth commandment requireth full contentment with our own condition, with a right and charitable frame of spirit toward our neighbor, and all that is his.
+
+@JOB.36.24
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [6] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@PSA.2.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@PSA.2.8-11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@PSA.14.1
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q47 [1] — What is forbidden in the first commandment?
+    The first commandment forbiddeth the denying, or not worshipping and glorifying the true God as God, and our God; and the giving of that worship and glory to any other, which is due to him alone.
+
+@PSA.15.3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q78 [1] — What is forbidden in the ninth commandment?
+    The ninth commandment forbiddeth whatsoever is prejudicial to truth, or injurious to our own, or our neighbour’s, good name.
+
+@PSA.19.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@PSA.29.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q46 [2] — What is required in the first commandment?
+    The first commandment requireth us to know and acknowledge God to be the only true God, and our God; and to worship and glorify him accordingly.
+
+@PSA.32.5-6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q98 [4] — What is prayer?
+    Prayer is an offering up of our desires unto God, for things agreeable to his will, in the name of Christ, with confession of our sins, and thankful acknowledgement of his mercies.
+
+@PSA.45.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q52 [2] — What are the reasons annexed to the second commandment?
+    The reasons annexed to the second commandment are, God’s sovereignty over us, his propriety in us, and the zeal he hath to his own worship.
+
+@PSA.51.1-2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q105 [2] — What do we pray for in the fifth petition?
+    In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray, that God, for Christ’s sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.
+
+@PSA.51.7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q105 [2] — What do we pray for in the fifth petition?
+    In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray, that God, for Christ’s sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.
+
+@PSA.51.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q105 [2] — What do we pray for in the fifth petition?
+    In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray, that God, for Christ’s sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.
+
+@PSA.62.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q98 [1] — What is prayer?
+    Prayer is an offering up of our desires unto God, for things agreeable to his will, in the name of Christ, with confession of our sins, and thankful acknowledgement of his mercies.
+
+@PSA.67
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q103 [2] — What do we pray for in the third petition?
+    In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.
+
+@PSA.67.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q101 [2] — What do we pray for in the first petition?
+    In the first petition, which is, Hallowed be thy name, we pray, that God would enable us and others to glorify him in all that whereby he maketh himself known; and that he would dispose all things to his own glory.
+
+@PSA.68.1
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [2] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@PSA.68.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [2] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@PSA.68.18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [2] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@PSA.73.25-28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q1 [2] — What is the chief end of man?
+    Man’s chief end is to glorify God, and to enjoy him for ever.
+
+@PSA.78.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q83 [1] — Are all transgressions of the law equally heinous?
+    Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.
+
+@PSA.78.32
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q83 [1] — Are all transgressions of the law equally heinous?
+    Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.
+
+@PSA.78.56
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q83 [1] — Are all transgressions of the law equally heinous?
+    Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.
+
+@PSA.81.10-11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q47 [3] — What is forbidden in the first commandment?
+    The first commandment forbiddeth the denying, or not worshipping and glorifying the true God as God, and our God; and the giving of that worship and glory to any other, which is due to him alone.
+
+@PSA.83
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q101 [3] — What do we pray for in the first petition?
+    In the first petition, which is, Hallowed be thy name, we pray, that God would enable us and others to glorify him in all that whereby he maketh himself known; and that he would dispose all things to his own glory.
+
+@PSA.90.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [3] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@PSA.92
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [3] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@PSA.95.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q52 [1] — What are the reasons annexed to the second commandment?
+    The reasons annexed to the second commandment are, God’s sovereignty over us, his propriety in us, and the zeal he hath to his own worship.
+
+@PSA.95.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q52 [1] — What are the reasons annexed to the second commandment?
+    The reasons annexed to the second commandment are, God’s sovereignty over us, his propriety in us, and the zeal he hath to his own worship.
+
+@PSA.103.19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q11 [4] — What are God’s works of providence?
+    God’s works of providence are, his most holy wise and powerful preserving and governing all his creatures, and all their actions.
+
+@PSA.103.20-21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q103 [3] — What do we pray for in the third petition?
+    In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.
+
+@PSA.104.24
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q11 [2] — What are God’s works of providence?
+    God’s works of providence are, his most holy wise and powerful preserving and governing all his creatures, and all their actions.
+
+@PSA.110
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q26 [4] — How doth Christ execute the office of a king?
+    Christ executeth the office of a king, in subduing us to himself in ruling and defending us and in restraining and conquering all his and our enemies.
+
+@PSA.119.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [5] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@PSA.119.18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [3] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@PSA.119.36
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q103 [2] — What do we pray for in the third petition?
+    In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.
+
+@PSA.138.1-2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [5] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@PSA.145.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q11 [1] — What are God’s works of providence?
+    God’s works of providence are, his most holy wise and powerful preserving and governing all his creatures, and all their actions.
+
+@PSA.147.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [6] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@PRO.2.1-6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q85 [2] — What doth God require of us, that we may escape his wrath and curse, due to us for sin?
+    To escape the wrath and curse of God, due to us for sin, God requireth of us faith in Jesus Christ, repentance unto life, with the diligent use of all the outward means whereby Christ communicateth to us the benefits of redemption.
+
+@PRO.4.18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q36 [3] — What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?
+    The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God’s love, peace of conscience joy in the Holy Ghost increase of grace and perseverance therein to the end.
+
+@PRO.8.33-36
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q85 [2] — What doth God require of us, that we may escape his wrath and curse, due to us for sin?
+    To escape the wrath and curse of God, due to us for sin, God requireth of us faith in Jesus Christ, repentance unto life, with the diligent use of all the outward means whereby Christ communicateth to us the benefits of redemption.
+
+@PRO.8.34
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [1] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@PRO.14.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q77 [3] — What is required in the ninth commandment?
+    The ninth commandment requireth the maintaining and promoting of truth between man and man, and of our own and our neighbour’s good name, especially in witness bearing.
+
+@PRO.14.25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q77 [3] — What is required in the ninth commandment?
+    The ninth commandment requireth the maintaining and promoting of truth between man and man, and of our own and our neighbour’s good name, especially in witness bearing.
+
+@PRO.21.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q75 [1] — What is forbidden in the eighth commandment?
+    The eighth commandment forbiddeth whatsoever doth, or may, unjustly hinder our own, or our neighbour’s, wealth or outward estate.
+
+@PRO.23.20-21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q75 [1] — What is forbidden in the eighth commandment?
+    The eighth commandment forbiddeth whatsoever doth, or may, unjustly hinder our own, or our neighbour’s, wealth or outward estate.
+
+@PRO.28.19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q75 [1] — What is forbidden in the eighth commandment?
+    The eighth commandment forbiddeth whatsoever doth, or may, unjustly hinder our own, or our neighbour’s, wealth or outward estate.
+
+@PRO.30.8-9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q104 [2] — What do we pray for in the fourth petition?
+    In the fourth petition, which is, Give us this day our daily bread, we pray, that of God’s free gift we may receive a competent portion of the good things of this life, and enjoy his blessing with them.
+
+@ECC.7.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [1] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@ECC.7.29
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q13 [1] — Did our first parents continue in the estate wherein they were created?
+    Our first parents, being left to the freedom of their own will, fell from the estate wherein they were created, by sinning against God.
+
+@ISA.1.16-17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [5] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@ISA.9.6-7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@ISA.26.3-4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q86 [2] — What is faith in Jesus Christ?
+    Faith in Jesus Christ is a saving grace, whereby we receive and rest upon him alone for salvation, as he is offered to us in the gospel.
+
+@ISA.28.29
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q11 [2] — What are God’s works of providence?
+    God’s works of providence are, his most holy wise and powerful preserving and governing all his creatures, and all their actions.
+
+@ISA.32.1-2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q26 [3] — How doth Christ execute the office of a king?
+    Christ executeth the office of a king, in subduing us to himself in ruling and defending us and in restraining and conquering all his and our enemies.
+
+@ISA.33.22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q26 [2] — How doth Christ execute the office of a king?
+    Christ executeth the office of a king, in subduing us to himself in ruling and defending us and in restraining and conquering all his and our enemies.
+
+@ISA.53.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [3] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@ISA.55.3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q85 [2] — What doth God require of us, that we may escape his wrath and curse, due to us for sin?
+    To escape the wrath and curse of God, due to us for sin, God requireth of us faith in Jesus Christ, repentance unto life, with the diligent use of all the outward means whereby Christ communicateth to us the benefits of redemption.
+
+@ISA.57.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [4] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@ISA.58.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [4] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@ISA.66.23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [3] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@JER.3.22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [3] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@JER.10.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q5 [1] — Are there more Gods than one?
+    There is but one only, the living and true God.
+
+@JER.17.24-26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [4] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@JER.31.18-19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [4] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@LAM.3.39
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [3] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q84 [1] — What doth every sin deserve?
+    Every sin deserveth God’s wrath and curse, both in this life, and that which is to come.
+
+@EZK.8.5-18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q48 [1] — What are we specially taught by these words, ‘before me’, in the first commandment?
+    These words, before me, in the first commandment teach us, that God, who seeth all things, taketh notice of, and is much displeased with, the sin of having any other God.
+
+@EZK.8.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q83 [1] — Are all transgressions of the law equally heinous?
+    Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.
+
+@EZK.8.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q83 [1] — Are all transgressions of the law equally heinous?
+    Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.
+
+@EZK.8.15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q83 [1] — Are all transgressions of the law equally heinous?
+    Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.
+
+@EZK.22.26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [1] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@EZK.23.38
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [3] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@EZK.34.2-4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q65 [1] — What is forbidden in the fifth commandment?
+    The fifth commandment forbiddeth the neglecting of, or doing anything against, the honor and duty which belongeth to every one in their several places and relations.
+
+@EZK.36.26-27
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q31 [4] — What is effectual calling?
+    Effectual calling is the work of God’s Spirit whereby, convincing us of our sin and misery enlightening our minds in the knowledge of Christ and renewing our wills he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.
+
+@EZK.36.31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [4] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@DAN.9.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q107 [2] — What doth the conclusion of the Lord’s Prayer teach us?
+    Amen, teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him, ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q98 [4] — What is prayer?
+    Prayer is an offering up of our desires unto God, for things agreeable to his will, in the name of Christ, with confession of our sins, and thankful acknowledgement of his mercies.
+
+@DAN.9.7-9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q107 [2] — What doth the conclusion of the Lord’s Prayer teach us?
+    Amen, teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him, ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.
+
+@DAN.9.16-19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q107 [2] — What doth the conclusion of the Lord’s Prayer teach us?
+    Amen, teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him, ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.
+
+@DAN.9.17-19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q105 [2] — What do we pray for in the fifth petition?
+    In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray, that God, for Christ’s sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.
+
+@JOL.2.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [3] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@AMO.8.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [1] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@MIC.6.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q39 [1] — What is the duty which God requireth of man?
+    The duty which God requireth of man, is obedience to his revealed will.
+
+@ZEC.8.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q77 [1] — What is required in the ninth commandment?
+    The ninth commandment requireth the maintaining and promoting of truth between man and man, and of our own and our neighbour’s good name, especially in witness bearing.
+
+@MAL.1.6-7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q55 [1] — What is forbidden in the third commandment?
+    The third commandment forbiddeth all profaning or abusing of anything whereby God maketh himself known.
+
+@MAL.1.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [4] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@MAL.1.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q55 [1] — What is forbidden in the third commandment?
+    The third commandment forbiddeth all profaning or abusing of anything whereby God maketh himself known.
+
+@MAL.1.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [1] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@MAL.1.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [4] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@MAL.2.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q55 [1] — What is forbidden in the third commandment?
+    The third commandment forbiddeth all profaning or abusing of anything whereby God maketh himself known.
+
+@MAL.3.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q55 [1] — What is forbidden in the third commandment?
+    The third commandment forbiddeth all profaning or abusing of anything whereby God maketh himself known.
+
+@MAT.3.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q91 [1] — How do the sacraments become effectual means of salvation?
+    The sacraments become effectual means of salvation, not from any virtue in them, or in him that doth administer them; but only by the blessing of Christ, and the working of his Spirit in them that by faith receive them.
+
+@MAT.4.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q46 [2] — What is required in the first commandment?
+    The first commandment requireth us to know and acknowledge God to be the only true God, and our God; and to worship and glorify him accordingly.
+
+@MAT.5.28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q72 [1] — What is forbidden in the seventh commandment?
+    The seventh commandment forbiddeth all unchaste thoughts, words, and actions.
+
+@MAT.6.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q100 [1] — What doth the preface of the Lord’s Prayer teach us?
+    The preface of the Lord’s Prayer, which is, Our Father which art in heaven, teacheth us to draw near to God with all holy reverence and confidence, as children to a father, able and ready to help us; and that we should pray with and for others.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q101 [1] — What do we pray for in the first petition?
+    In the first petition, which is, Hallowed be thy name, we pray, that God would enable us and others to glorify him in all that whereby he maketh himself known; and that he would dispose all things to his own glory.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [1] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@MAT.6.9-13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q99 [2] — What rule hath God given for our direction in prayer?
+    The whole Word of God is of use to direct us in prayer; but the special rule of direction is that form of prayer which Christ taught his disciples, commonly called The Lord’s Prayer.
+
+@MAT.6.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [1] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q103 [1] — What do we pray for in the third petition?
+    In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.
+
+@MAT.6.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q104 [1] — What do we pray for in the fourth petition?
+    In the fourth petition, which is, Give us this day our daily bread, we pray, that of God’s free gift we may receive a competent portion of the good things of this life, and enjoy his blessing with them.
+
+@MAT.6.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q105 [1] — What do we pray for in the fifth petition?
+    In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray, that God, for Christ’s sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.
+
+@MAT.6.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q106 [1] — What do we pray for in the sixth petition?
+    In the sixth petition, which is, And lead us not into temptation, but deliver us from evil, we pray, that God would either keep us from being tempted to sin, or support and deliver us when we are tempted.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q107 [1] — What doth the conclusion of the Lord’s Prayer teach us?
+    Amen, teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him, ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.
+
+@MAT.10.29-31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q11 [4] — What are God’s works of providence?
+    God’s works of providence are, his most holy wise and powerful preserving and governing all his creatures, and all their actions.
+
+@MAT.10.32
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q38 [2] — What benefits do believers receive from Christ at the resurrection?
+    At the resurrection, believers being raised up in glory shall be openly acknowledged and acquitted in the day of judgment and made perfectly blessed in the full enjoying of God to all eternity.
+
+@MAT.12.1-13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [4] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@MAT.15.4-6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q65 [1] — What is forbidden in the fifth commandment?
+    The fifth commandment forbiddeth the neglecting of, or doing anything against, the honor and duty which belongeth to every one in their several places and relations.
+
+@MAT.15.19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q18 [1] — Wherein consists the sinfulness of that estate whereinto man fell?
+    The sinfulness of that estate whereinto man fell, consists in the guilt of Adam’s first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin; together with all actual transgressions which proceed from it.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q72 [1] — What is forbidden in the seventh commandment?
+    The seventh commandment forbiddeth all unchaste thoughts, words, and actions.
+
+@MAT.18.35
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q105 [3] — What do we pray for in the fifth petition?
+    In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray, that God, for Christ’s sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.
+
+@MAT.21.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@MAT.22.37-40
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q42 [1] — What is the sum of the ten commandments?
+    The sum of the ten commandments is, To love the Lord our God with all our heart, with all our soul, with all our strength, and with all our mind; and our neighbour as ourselves.
+
+@MAT.25.23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q38 [2] — What benefits do believers receive from Christ at the resurrection?
+    At the resurrection, believers being raised up in glory shall be openly acknowledged and acquitted in the day of judgment and made perfectly blessed in the full enjoying of God to all eternity.
+
+@MAT.25.41
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [3] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q84 [1] — What doth every sin deserve?
+    Every sin deserveth God’s wrath and curse, both in this life, and that which is to come.
+
+@MAT.25.46
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [3] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+
+@MAT.26.26-28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q93 [2] — Which are the sacraments of the New Testament?
+    The sacraments of the New Testament are, Baptism, and the Lord’s Supper.
+
+@MAT.26.38
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [2] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@MAT.26.39
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q103 [2] — What do we pray for in the third petition?
+    In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.
+
+@MAT.26.41
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q106 [2] — What do we pray for in the sixth petition?
+    In the sixth petition, which is, And lead us not into temptation, but deliver us from evil, we pray, that God would either keep us from being tempted to sin, or support and deliver us when we are tempted.
+
+@MAT.27.46
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [4] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@MAT.28.19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q6 [1] — How many persons are there in the Godhead?
+    There are three persons in the Godhead; the Father, the Son, and the Holy Ghost; and these three are one God, the same in substance, equal in power and glory.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q93 [1] — Which are the sacraments of the New Testament?
+    The sacraments of the New Testament are, Baptism, and the Lord’s Supper.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q94 [1] — What is Baptism?
+    Baptism is a sacrament, wherein the washing with water in the name of the Father, and of the Son, and of the Holy Ghost, doth signify and seal our ingrafting into Christ, and partaking of the benefits of the covenant of grace, and our engagement to be the Lord’s.
+
+@MAT.28.19-20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q88 [1] — What are the outward and ordinary means whereby Christ communicateth to us the benefits of redemption?
+    The outward and ordinary means whereby Christ communicateth to us the benefits of redemption are, his ordinances, especially the Word, sacraments, and prayer; all which are made effectual to the elect for salvation.
+
+@MAT.28.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q50 [1] — What is required in the second commandment?
+    The second commandment requireth the receiving, observing, and keeping pure and entire, all such religious worship and ordinances as God hath appointed in his Word.
+
+@MRK.16.19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q28 [2] — Wherein consisteth Christ’s exaltation?
+    Christ’s exaltation consisteth in his rising again from the dead on the third day in ascending up into heaven in sitting at the right hand of God the Father and in coming to judge the world at the last day.
+
+@LUK.1.27
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [3] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@LUK.1.31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [3] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@LUK.1.35
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q21 [3] — Who is the Redeemer of God’s elect?
+    The only Redeemer of God’s elect is the Lord Jesus Christ who, being the eternal Son of God, became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [3] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@LUK.1.42
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [3] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@LUK.1.74-75
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q44 [1] — What doth the preface to the ten commandments teach us?
+    The preface to the ten commandments teacheth us, That because God is the Lord, and our God, and Redeemer, therefore we are bound to keep all his commandments.
+
+@LUK.2.7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [1] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@LUK.4.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [3] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+
+@LUK.8.15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [6] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@LUK.11.2-4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q99 [2] — What rule hath God given for our direction in prayer?
+    The whole Word of God is of use to direct us in prayer; but the special rule of direction is that form of prayer which Christ taught his disciples, commonly called The Lord’s Prayer.
+
+@LUK.11.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q105 [3] — What do we pray for in the fifth petition?
+    In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray, that God, for Christ’s sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.
+
+@LUK.11.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q100 [2] — What doth the preface of the Lord’s Prayer teach us?
+    The preface of the Lord’s Prayer, which is, Our Father which art in heaven, teacheth us to draw near to God with all holy reverence and confidence, as children to a father, able and ready to help us; and that we should pray with and for others.
+
+@LUK.22.44
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [4] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@LUK.23.43
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [2] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@JHN.1.11-12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q29 [1] — How are we made partakers of the redemption purchased by Christ?
+    We are made partakers of the redemption purchased by Christ, by the effectual application of it to us by his Holy Spirit.
+
+@JHN.1.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q34 [2] — What is adoption?
+    Adoption is an act of God’s free grace whereby we are received into the number, and have a right to all the privileges, of the sons of God.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q86 [2] — What is faith in Jesus Christ?
+    Faith in Jesus Christ is a saving grace, whereby we receive and rest upon him alone for salvation, as he is offered to us in the gospel.
+
+@JHN.1.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q21 [2] — Who is the Redeemer of God’s elect?
+    The only Redeemer of God’s elect is the Lord Jesus Christ who, being the eternal Son of God, became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever.
+
+@JHN.1.18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q24 [1] — How doth Christ execute the office of a prophet?
+    Christ executeth the office of a prophet, in revealing to us, by his Word and Spirit the will of God for our salvation.
+
+@JHN.4.24
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [1] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@JHN.6.37
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q30 [1] — How doth the Spirit apply to us the redemption purchased by Christ?
+    The Spirit applieth to us the redemption purchased by Christ, by working faith in us and thereby uniting us to Christ in our effectual calling.
+
+@JHN.6.39
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q30 [1] — How doth the Spirit apply to us the redemption purchased by Christ?
+    The Spirit applieth to us the redemption purchased by Christ, by working faith in us and thereby uniting us to Christ in our effectual calling.
+
+@JHN.6.44-45
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q31 [5] — What is effectual calling?
+    Effectual calling is the work of God’s Spirit whereby, convincing us of our sin and misery enlightening our minds in the knowledge of Christ and renewing our wills he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.
+
+@JHN.15.15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q24 [1] — How doth Christ execute the office of a prophet?
+    Christ executeth the office of a prophet, in revealing to us, by his Word and Spirit the will of God for our salvation.
+
+@JHN.16.23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q98 [3] — What is prayer?
+    Prayer is an offering up of our desires unto God, for things agreeable to his will, in the name of Christ, with confession of our sins, and thankful acknowledgement of his mercies.
+
+@JHN.17.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [4] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@JHN.17.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [4] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@JHN.20.31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q24 [1] — How doth Christ execute the office of a prophet?
+    Christ executeth the office of a prophet, in revealing to us, by his Word and Spirit the will of God for our salvation.
+
+@ACT.1.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q28 [4] — Wherein consisteth Christ’s exaltation?
+    Christ’s exaltation consisteth in his rising again from the dead on the third day in ascending up into heaven in sitting at the right hand of God the Father and in coming to judge the world at the last day.
+
+@ACT.2.24-27
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [7] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@ACT.2.31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [7] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@ACT.2.37
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q31 [2] — What is effectual calling?
+    Effectual calling is the work of God’s Spirit whereby, convincing us of our sin and misery enlightening our minds in the knowledge of Christ and renewing our wills he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.
+
+@ACT.2.37-38
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [2] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@ACT.2.38
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q95 [1] — To whom is Baptism to be administered?
+    Baptism is not to be administered to any that are out of the visible church, till they profess their faith in Christ, and obedience to him; but the infants of such as are members of the visible church are to be baptized.
+
+@ACT.2.38-39
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q95 [2] — To whom is Baptism to be administered?
+    Baptism is not to be administered to any that are out of the visible church, till they profess their faith in Christ, and obedience to him; but the infants of such as are members of the visible church are to be baptized.
+
+@ACT.2.42
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q50 [1] — What is required in the second commandment?
+    The second commandment requireth the receiving, observing, and keeping pure and entire, all such religious worship and ordinances as God hath appointed in his Word.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q88 [1] — What are the outward and ordinary means whereby Christ communicateth to us the benefits of redemption?
+    The outward and ordinary means whereby Christ communicateth to us the benefits of redemption are, his ordinances, especially the Word, sacraments, and prayer; all which are made effectual to the elect for salvation.
+
+@ACT.2.46-47
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q88 [1] — What are the outward and ordinary means whereby Christ communicateth to us the benefits of redemption?
+    The outward and ordinary means whereby Christ communicateth to us the benefits of redemption are, his ordinances, especially the Word, sacraments, and prayer; all which are made effectual to the elect for salvation.
+
+@ACT.3.21-22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@ACT.8.36-37
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q95 [1] — To whom is Baptism to be administered?
+    Baptism is not to be administered to any that are out of the visible church, till they profess their faith in Christ, and obedience to him; but the infants of such as are members of the visible church are to be baptized.
+
+@ACT.11.18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [1] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@ACT.12.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q100 [3] — What doth the preface of the Lord’s Prayer teach us?
+    The preface of the Lord’s Prayer, which is, Our Father which art in heaven, teacheth us to draw near to God with all holy reverence and confidence, as children to a father, able and ready to help us; and that we should pray with and for others.
+
+@ACT.15.14-16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q26 [1] — How doth Christ execute the office of a king?
+    Christ executeth the office of a king, in subduing us to himself in ruling and defending us and in restraining and conquering all his and our enemies.
+
+@ACT.16.28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q69 [1] — What is forbidden in the sixth commandment?
+    The sixth commandment forbiddeth the taking away of our own life, or the life of our neighbour, unjustly, or whatsoever tendeth thereunto.
+
+@ACT.17.31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q28 [4] — Wherein consisteth Christ’s exaltation?
+    Christ’s exaltation consisteth in his rising again from the dead on the third day in ascending up into heaven in sitting at the right hand of God the Father and in coming to judge the world at the last day.
+
+@ACT.20.7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q59 [1] — Which day of the seven hath God appointed to be the weekly sabbath?
+    From the beginning of the world to the resurrection of Christ, God appointed the seventh day of the week to be the weekly sabbath; and the first day of the week ever since, to continue to the end of the world, which is the Christian sabbath.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q60 [3] — How is the sabbath to be sanctified?
+    The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God’s worship, except so much as is to be taken up in the works of necessity and mercy.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [2] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@ACT.20.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q61 [2] — What is forbidden in the fourth commandment?
+    The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations.
+
+@ACT.20.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q85 [1] — What doth God require of us, that we may escape his wrath and curse, due to us for sin?
+    To escape the wrath and curse of God, due to us for sin, God requireth of us faith in Jesus Christ, repentance unto life, with the diligent use of all the outward means whereby Christ communicateth to us the benefits of redemption.
+
+@ACT.20.32
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@ACT.26.18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q31 [3] — What is effectual calling?
+    Effectual calling is the work of God’s Spirit whereby, convincing us of our sin and misery enlightening our minds in the knowledge of Christ and renewing our wills he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@ROM.1.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@ROM.1.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q47 [2] — What is forbidden in the first commandment?
+    The first commandment forbiddeth the denying, or not worshipping and glorifying the true God as God, and our God; and the giving of that worship and glory to any other, which is due to him alone.
+
+@ROM.1.25-26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q47 [4] — What is forbidden in the first commandment?
+    The first commandment forbiddeth the denying, or not worshipping and glorifying the true God as God, and our God; and the giving of that worship and glory to any other, which is due to him alone.
+
+@ROM.2.14-15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q40 [1] — What did God at first reveal to man for the rule of his obedience?
+    The rule which God at first revealed to man for his obedience, was the moral law.
+
+@ROM.3.9-21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [2] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@ROM.3.20-22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q20 [2] — Did God leave all mankind to perish in the estate of sin and misery?
+    God having, out of his mere good pleasure, from all eternity, elected some to everlasting life did enter into a covenant of grace, to deliver them out of the estate of sin and misery, and to bring them into an estate of salvation by a Redeemer.
+
+@ROM.3.24-25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q33 [1] — What is justification?
+    Justification is an act of God’s free grace, wherein he pardoneth all our sins and accepteth us as righteous in his sight only for the righteousness of Christ imputed to us and received by faith alone.
+
+@ROM.4.6-8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q33 [1] — What is justification?
+    Justification is an act of God’s free grace, wherein he pardoneth all our sins and accepteth us as righteous in his sight only for the righteousness of Christ imputed to us and received by faith alone.
+
+@ROM.5.1-2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q36 [1] — What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?
+    The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God’s love, peace of conscience joy in the Holy Ghost increase of grace and perseverance therein to the end.
+
+@ROM.5.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q36 [1] — What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?
+    The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God’s love, peace of conscience joy in the Holy Ghost increase of grace and perseverance therein to the end.
+
+@ROM.5.10-20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q18 [1] — Wherein consists the sinfulness of that estate whereinto man fell?
+    The sinfulness of that estate whereinto man fell, consists in the guilt of Adam’s first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin; together with all actual transgressions which proceed from it.
+
+@ROM.5.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q16 [1] — Did all mankind fall in Adam’s first transgression?
+    The covenant being made with Adam, not only for himself, but for his posterity; all mankind, descending from him by ordinary generation, sinned in him, and fell with him, in his first transgression.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q17 [1] — Into what estate did the fall bring mankind?
+    The fall brought mankind into an estate of sin and misery.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q18 [1] — Wherein consists the sinfulness of that estate whereinto man fell?
+    The sinfulness of that estate whereinto man fell, consists in the guilt of Adam’s first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin; together with all actual transgressions which proceed from it.
+
+@ROM.5.17-19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q33 [3] — What is justification?
+    Justification is an act of God’s free grace, wherein he pardoneth all our sins and accepteth us as righteous in his sight only for the righteousness of Christ imputed to us and received by faith alone.
+
+@ROM.5.19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q18 [1] — Wherein consists the sinfulness of that estate whereinto man fell?
+    The sinfulness of that estate whereinto man fell, consists in the guilt of Adam’s first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin; together with all actual transgressions which proceed from it.
+
+@ROM.6.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q35 [3] — What is sanctification?
+    Sanctification is the work of God’s free grace whereby we are renewed in the whole man after the image of God and are enabled more and more to die unto sin, and live unto righteousness.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q94 [2] — What is Baptism?
+    Baptism is a sacrament, wherein the washing with water in the name of the Father, and of the Son, and of the Holy Ghost, doth signify and seal our ingrafting into Christ, and partaking of the benefits of the covenant of grace, and our engagement to be the Lord’s.
+
+@ROM.6.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q35 [3] — What is sanctification?
+    Sanctification is the work of God’s free grace whereby we are renewed in the whole man after the image of God and are enabled more and more to die unto sin, and live unto righteousness.
+
+@ROM.6.23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [3] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+
+@ROM.7.7-8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [3] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@ROM.8.15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q100 [2] — What doth the preface of the Lord’s Prayer teach us?
+    The preface of the Lord’s Prayer, which is, Our Father which art in heaven, teacheth us to draw near to God with all holy reverence and confidence, as children to a father, able and ready to help us; and that we should pray with and for others.
+
+@ROM.8.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q34 [2] — What is adoption?
+    Adoption is an act of God’s free grace whereby we are received into the number, and have a right to all the privileges, of the sons of God.
+
+@ROM.8.30
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q32 [1] — What benefits do they that are effectually called partake of in this life?
+    They that are effectually called do in this life partake of justification adoption and sanctification, and the several benefits which in this life do either accompany or flow from them.
+
+@ROM.9.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q21 [3] — Who is the Redeemer of God’s elect?
+    The only Redeemer of God’s elect is the Lord Jesus Christ who, being the eternal Son of God, became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever.
+
+@ROM.9.22-23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q7 [1] — What are the decrees of God?
+    The decrees of God are, his eternal purpose, according to the counsel of his will, whereby, for his own glory, he hath foreordained whatsoever comes to pass.
+
+@ROM.10.1
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [4] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@ROM.10.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q40 [1] — What did God at first reveal to man for the rule of his obedience?
+    The rule which God at first revealed to man for his obedience, was the moral law.
+
+@ROM.10.13-17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@ROM.11.36
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q1 [1] — What is the chief end of man?
+    Man’s chief end is to glorify God, and to enjoy him for ever.
+
+@ROM.12.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q64 [3] — What is required in the fifth commandment?
+    The fifth commandment requireth the preserving the honor, and performing the duties, belonging to every one in their several places and relations, as superiors, inferiors, or equals.
+
+@ROM.12.15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q80 [2] — What is required in the tenth commandment?
+    The tenth commandment requireth full contentment with our own condition, with a right and charitable frame of spirit toward our neighbor, and all that is his.
+
+@ROM.13.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q65 [1] — What is forbidden in the fifth commandment?
+    The fifth commandment forbiddeth the neglecting of, or doing anything against, the honor and duty which belongeth to every one in their several places and relations.
+
+@ROM.13.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [3] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@ROM.14.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q36 [2] — What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?
+    The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God’s love, peace of conscience joy in the Holy Ghost increase of grace and perseverance therein to the end.
+
+@ROM.15.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@1CO.1.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q30 [2] — How doth the Spirit apply to us the redemption purchased by Christ?
+    The Spirit applieth to us the redemption purchased by Christ, by working faith in us and thereby uniting us to Christ in our effectual calling.
+
+@1CO.1.26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q32 [3] — What benefits do they that are effectually called partake of in this life?
+    They that are effectually called do in this life partake of justification adoption and sanctification, and the several benefits which in this life do either accompany or flow from them.
+
+@1CO.1.30
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q32 [3] — What benefits do they that are effectually called partake of in this life?
+    They that are effectually called do in this life partake of justification adoption and sanctification, and the several benefits which in this life do either accompany or flow from them.
+
+@1CO.3.6-7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q91 [1] — How do the sacraments become effectual means of salvation?
+    The sacraments become effectual means of salvation, not from any virtue in them, or in him that doth administer them; but only by the blessing of Christ, and the working of his Spirit in them that by faith receive them.
+
+@1CO.5.7-8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q97 [5] — What is required to the worthy receiving of the Lord’s Supper?
+    It is required of them that would worthily partake of the Lord’s Supper, that they examine themselves of their knowledge to discern the Lord’s body, of their faith to feed upon him, of their repentance, love, and new obedience; lest, coming unworthily, they eat and drink judgment to themselves.
+
+@1CO.7.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q71 [1] — What is required in the seventh commandment?
+    The seventh commandment requireth the preservation of our own and our neighbour’s chastity, in heart, speech, and behavior.
+
+@1CO.7.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q71 [1] — What is required in the seventh commandment?
+    The seventh commandment requireth the preservation of our own and our neighbour’s chastity, in heart, speech, and behavior.
+
+@1CO.7.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q95 [2] — To whom is Baptism to be administered?
+    Baptism is not to be administered to any that are out of the visible church, till they profess their faith in Christ, and obedience to him; but the infants of such as are members of the visible church are to be baptized.
+
+@1CO.7.34
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q71 [1] — What is required in the seventh commandment?
+    The seventh commandment requireth the preservation of our own and our neighbour’s chastity, in heart, speech, and behavior.
+
+@1CO.7.36
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q71 [1] — What is required in the seventh commandment?
+    The seventh commandment requireth the preservation of our own and our neighbour’s chastity, in heart, speech, and behavior.
+
+@1CO.10.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [1] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@1CO.10.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q96 [1] — What is the Lord’s Supper?
+    The Lord’s Supper is a sacrament, wherein, by giving and receiving bread and wine, according to Christ’s appointment, his death is showed forth; and the worthy receivers are, not after a corporal and carnal manner, but by faith, made partakers of his body and blood, with all his benefits, to their spiritual nourishment, and growth in grace.
+
+@1CO.10.16-17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q97 [4] — What is required to the worthy receiving of the Lord’s Supper?
+    It is required of them that would worthily partake of the Lord’s Supper, that they examine themselves of their knowledge to discern the Lord’s body, of their faith to feed upon him, of their repentance, love, and new obedience; lest, coming unworthily, they eat and drink judgment to themselves.
+
+@1CO.10.31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q1 [1] — What is the chief end of man?
+    Man’s chief end is to glorify God, and to enjoy him for ever.
+
+@1CO.11.23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q92 [1] — What is a sacrament?
+    A sacrament is an holy ordinance instituted by Christ; wherein, by sensible signs, Christ, and the benefits of the new covenant, are represented, sealed, and applied to believers.
+
+@1CO.11.23-26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q96 [1] — What is the Lord’s Supper?
+    The Lord’s Supper is a sacrament, wherein, by giving and receiving bread and wine, according to Christ’s appointment, his death is showed forth; and the worthy receivers are, not after a corporal and carnal manner, but by faith, made partakers of his body and blood, with all his benefits, to their spiritual nourishment, and growth in grace.
+
+@1CO.11.26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q92 [1] — What is a sacrament?
+    A sacrament is an holy ordinance instituted by Christ; wherein, by sensible signs, Christ, and the benefits of the new covenant, are represented, sealed, and applied to believers.
+
+@1CO.11.28-29
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q97 [1] — What is required to the worthy receiving of the Lord’s Supper?
+    It is required of them that would worthily partake of the Lord’s Supper, that they examine themselves of their knowledge to discern the Lord’s body, of their faith to feed upon him, of their repentance, love, and new obedience; lest, coming unworthily, they eat and drink judgment to themselves.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q97 [6] — What is required to the worthy receiving of the Lord’s Supper?
+    It is required of them that would worthily partake of the Lord’s Supper, that they examine themselves of their knowledge to discern the Lord’s body, of their faith to feed upon him, of their repentance, love, and new obedience; lest, coming unworthily, they eat and drink judgment to themselves.
+
+@1CO.11.31
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q97 [3] — What is required to the worthy receiving of the Lord’s Supper?
+    It is required of them that would worthily partake of the Lord’s Supper, that they examine themselves of their knowledge to discern the Lord’s body, of their faith to feed upon him, of their repentance, love, and new obedience; lest, coming unworthily, they eat and drink judgment to themselves.
+
+@1CO.12.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q91 [2] — How do the sacraments become effectual means of salvation?
+    The sacraments become effectual means of salvation, not from any virtue in them, or in him that doth administer them; but only by the blessing of Christ, and the working of his Spirit in them that by faith receive them.
+
+@1CO.13.4-7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q80 [2] — What is required in the tenth commandment?
+    The tenth commandment requireth full contentment with our own condition, with a right and charitable frame of spirit toward our neighbor, and all that is his.
+
+@1CO.13.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q38 [3] — What benefits do believers receive from Christ at the resurrection?
+    At the resurrection, believers being raised up in glory shall be openly acknowledged and acquitted in the day of judgment and made perfectly blessed in the full enjoying of God to all eternity.
+
+@1CO.14.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q107 [4] — What doth the conclusion of the Lord’s Prayer teach us?
+    The conclusion of the Lord’s Prayer, which is, For thine is the kingdom, and the power, and the glory, for ever. Amen, teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him, ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.
+
+@1CO.14.24-25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@1CO.15.3-4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [6] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@1CO.15.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q28 [1] — Wherein consisteth Christ’s exaltation?
+    Christ’s exaltation consisteth in his rising again from the dead on the third day in ascending up into heaven in sitting at the right hand of God the Father and in coming to judge the world at the last day.
+
+@1CO.15.21-22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q16 [1] — Did all mankind fall in Adam’s first transgression?
+    The covenant being made with Adam, not only for himself, but for his posterity; all mankind, descending from him by ordinary generation, sinned in him, and fell with him, in his first transgression.
+
+@1CO.15.25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q26 [4] — How doth Christ execute the office of a king?
+    Christ executeth the office of a king, in subduing us to himself in ruling and defending us and in restraining and conquering all his and our enemies.
+
+@1CO.15.43
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q38 [1] — What benefits do believers receive from Christ at the resurrection?
+    At the resurrection, believers being raised up in glory shall be openly acknowledged and acquitted in the day of judgment and made perfectly blessed in the full enjoying of God to all eternity.
+
+@1CO.16.1-2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q59 [1] — Which day of the seven hath God appointed to be the weekly sabbath?
+    From the beginning of the world to the resurrection of Christ, God appointed the seventh day of the week to be the weekly sabbath; and the first day of the week ever since, to continue to the end of the world, which is the Christian sabbath.
+
+@2CO.5.1
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [2] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@2CO.5.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [2] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@2CO.5.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [2] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@2CO.5.19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q33 [2] — What is justification?
+    Justification is an act of God’s free grace, wherein he pardoneth all our sins and accepteth us as righteous in his sight only for the righteousness of Christ imputed to us and received by faith alone.
+
+@2CO.5.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q33 [2] — What is justification?
+    Justification is an act of God’s free grace, wherein he pardoneth all our sins and accepteth us as righteous in his sight only for the righteousness of Christ imputed to us and received by faith alone.
+
+@2CO.7.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q87 [5] — What is repentance unto life?
+    Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.
+
+@2CO.12.7-8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q106 [3] — What do we pray for in the sixth petition?
+    In the sixth petition, which is, And lead us not into temptation, but deliver us from evil, we pray, that God would either keep us from being tempted to sin, or support and deliver us when we are tempted.
+
+@2CO.13.3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@2CO.13.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q97 [2] — What is required to the worthy receiving of the Lord’s Supper?
+    It is required of them that would worthily partake of the Lord’s Supper, that they examine themselves of their knowledge to discern the Lord’s body, of their faith to feed upon him, of their repentance, love, and new obedience; lest, coming unworthily, they eat and drink judgment to themselves.
+
+@GAL.2.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q33 [4] — What is justification?
+    Justification is an act of God’s free grace, wherein he pardoneth all our sins and accepteth us as righteous in his sight only for the righteousness of Christ imputed to us and received by faith alone.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q86 [2] — What is faith in Jesus Christ?
+    Faith in Jesus Christ is a saving grace, whereby we receive and rest upon him alone for salvation, as he is offered to us in the gospel.
+
+@GAL.3.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [2] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q84 [1] — What doth every sin deserve?
+    Every sin deserveth God’s wrath and curse, both in this life, and that which is to come.
+
+@GAL.3.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q12 [1] — What special act of providence did God exercise toward man in the estate wherein he was created?
+    When God had created man, he entered into a covenant of life with him, upon condition of perfect obedience; forbidding him to eat of the tree of the knowledge of good and evil, upon pain of death.
+
+@GAL.3.21-22
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q20 [2] — Did God leave all mankind to perish in the estate of sin and misery?
+    God having, out of his mere good pleasure, from all eternity, elected some to everlasting life did enter into a covenant of grace, to deliver them out of the estate of sin and misery, and to bring them into an estate of salvation by a Redeemer.
+
+@GAL.3.27
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q94 [2] — What is Baptism?
+    Baptism is a sacrament, wherein the washing with water in the name of the Father, and of the Son, and of the Holy Ghost, doth signify and seal our ingrafting into Christ, and partaking of the benefits of the covenant of grace, and our engagement to be the Lord’s.
+
+@GAL.4.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q21 [2] — Who is the Redeemer of God’s elect?
+    The only Redeemer of God’s elect is the Lord Jesus Christ who, being the eternal Son of God, became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [3] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [2] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@GAL.5.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [1] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@GAL.5.26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [2] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@EPH.1.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q20 [1] — Did God leave all mankind to perish in the estate of sin and misery?
+    God having, out of his mere good pleasure, from all eternity, elected some to everlasting life did enter into a covenant of grace, to deliver them out of the estate of sin and misery, and to bring them into an estate of salvation by a Redeemer.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q7 [1] — What are the decrees of God?
+    The decrees of God are, his eternal purpose, according to the counsel of his will, whereby, for his own glory, he hath foreordained whatsoever comes to pass.
+
+@EPH.1.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q32 [2] — What benefits do they that are effectually called partake of in this life?
+    They that are effectually called do in this life partake of justification adoption and sanctification, and the several benefits which in this life do either accompany or flow from them.
+
+@EPH.1.11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q7 [1] — What are the decrees of God?
+    The decrees of God are, his eternal purpose, according to the counsel of his will, whereby, for his own glory, he hath foreordained whatsoever comes to pass.
+
+@EPH.1.13-14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q30 [1] — How doth the Spirit apply to us the redemption purchased by Christ?
+    The Spirit applieth to us the redemption purchased by Christ, by working faith in us and thereby uniting us to Christ in our effectual calling.
+
+@EPH.1.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q28 [3] — Wherein consisteth Christ’s exaltation?
+    Christ’s exaltation consisteth in his rising again from the dead on the third day in ascending up into heaven in sitting at the right hand of God the Father and in coming to judge the world at the last day.
+
+@EPH.2.1-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q18 [1] — Wherein consists the sinfulness of that estate whereinto man fell?
+    The sinfulness of that estate whereinto man fell, consists in the guilt of Adam’s first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin; together with all actual transgressions which proceed from it.
+
+@EPH.2.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q19 [2] — What is the misery of that estate whereinto man fell?
+    All mankind by their fall lost communion with God are under his wrath and curse and so made liable to all miseries in this life, to death itself, and to the pains of hell for ever.
+
+@EPH.2.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q30 [1] — How doth the Spirit apply to us the redemption purchased by Christ?
+    The Spirit applieth to us the redemption purchased by Christ, by working faith in us and thereby uniting us to Christ in our effectual calling.
+
+@EPH.2.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q2 [1] — What rule hath God given to direct us how we may glorify and enjoy him?
+    The Word of God, which is contained in the Scriptures of the Old and New Testaments, is the only rule to direct us how we may glorify and enjoy him.
+
+@EPH.3.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q30 [2] — How doth the Spirit apply to us the redemption purchased by Christ?
+    The Spirit applieth to us the redemption purchased by Christ, by working faith in us and thereby uniting us to Christ in our effectual calling.
+
+@EPH.4.23-24
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q35 [2] — What is sanctification?
+    Sanctification is the work of God’s free grace whereby we are renewed in the whole man after the image of God and are enabled more and more to die unto sin, and live unto righteousness.
+
+@EPH.4.24
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q10 [1] — How did God create man?
+    God created man male and female, after his own image, in knowledge, righteousness, and holiness, with dominion over the creatures.
+
+@EPH.4.28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q75 [1] — What is forbidden in the eighth commandment?
+    The eighth commandment forbiddeth whatsoever doth, or may, unjustly hinder our own, or our neighbour’s, wealth or outward estate.
+
+@EPH.5.3-4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q72 [1] — What is forbidden in the seventh commandment?
+    The seventh commandment forbiddeth all unchaste thoughts, words, and actions.
+
+@EPH.5.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q84 [1] — What doth every sin deserve?
+    Every sin deserveth God’s wrath and curse, both in this life, and that which is to come.
+
+@EPH.5.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q64 [1] — What is required in the fifth commandment?
+    The fifth commandment requireth the preserving the honor, and performing the duties, belonging to every one in their several places and relations, as superiors, inferiors, or equals.
+
+@EPH.5.28-29
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q68 [1] — What is required in the sixth commandment?
+    The sixth commandment requireth all lawful endeavors to preserve our own life, and the life of others.
+
+@EPH.6.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q66 [1] — What is the reason annexed to the fifth commandment?
+    The reason annexed to the fifth commandment is, a promise of long life and prosperity (as far as it shall serve for God’s glory and their own good) to all such as keep this commandment.
+
+@PHP.1.23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [2] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@PHP.2.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [5] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@PHP.2.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q31 [5] — What is effectual calling?
+    Effectual calling is the work of God’s Spirit whereby, convincing us of our sin and misery enlightening our minds in the knowledge of Christ and renewing our wills he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.
+
+@PHP.3.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q33 [4] — What is justification?
+    Justification is an act of God’s free grace, wherein he pardoneth all our sins and accepteth us as righteous in his sight only for the righteousness of Christ imputed to us and received by faith alone.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q86 [2] — What is faith in Jesus Christ?
+    Faith in Jesus Christ is a saving grace, whereby we receive and rest upon him alone for salvation, as he is offered to us in the gospel.
+
+@PHP.4.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q98 [5] — What is prayer?
+    Prayer is an offering up of our desires unto God, for things agreeable to his will, in the name of Christ, with confession of our sins, and thankful acknowledgement of his mercies.
+
+@COL.2.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q21 [3] — Who is the Redeemer of God’s elect?
+    The only Redeemer of God’s elect is the Lord Jesus Christ who, being the eternal Son of God, became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever.
+
+@COL.2.11-12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q95 [2] — To whom is Baptism to be administered?
+    Baptism is not to be administered to any that are out of the visible church, till they profess their faith in Christ, and obedience to him; but the infants of such as are members of the visible church are to be baptized.
+
+@COL.3.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q10 [1] — How did God create man?
+    God created man male and female, after his own image, in knowledge, righteousness, and holiness, with dominion over the creatures.
+
+@COL.4.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q71 [1] — What is required in the seventh commandment?
+    The seventh commandment requireth the preservation of our own and our neighbour’s chastity, in heart, speech, and behavior.
+
+@1TH.4.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [3] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@1TH.4.17-18
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q38 [4] — What benefits do believers receive from Christ at the resurrection?
+    At the resurrection, believers being raised up in glory shall be openly acknowledged and acquitted in the day of judgment and made perfectly blessed in the full enjoying of God to all eternity.
+
+@2TH.2.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [4] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@2TH.2.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q35 [1] — What is sanctification?
+    Sanctification is the work of God’s free grace whereby we are renewed in the whole man after the image of God and are enabled more and more to die unto sin, and live unto righteousness.
+
+@2TH.2.13-14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q31 [1] — What is effectual calling?
+    Effectual calling is the work of God’s Spirit whereby, convincing us of our sin and misery enlightening our minds in the knowledge of Christ and renewing our wills he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.
+
+@2TH.3.1
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [4] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@1TI.1.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q80 [2] — What is required in the tenth commandment?
+    The tenth commandment requireth full contentment with our own condition, with a right and charitable frame of spirit toward our neighbor, and all that is his.
+
+@1TI.2.1-2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q100 [3] — What doth the preface of the Lord’s Prayer teach us?
+    The preface of the Lord’s Prayer, which is, Our Father which art in heaven, teacheth us to draw near to God with all holy reverence and confidence, as children to a father, able and ready to help us; and that we should pray with and for others.
+
+@1TI.2.5-6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q21 [1] — Who is the Redeemer of God’s elect?
+    The only Redeemer of God’s elect is the Lord Jesus Christ who, being the eternal Son of God, became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever.
+
+@1TI.4.4-5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q104 [2] — What do we pray for in the fourth petition?
+    In the fourth petition, which is, Give us this day our daily bread, we pray, that of God’s free gift we may receive a competent portion of the good things of this life, and enjoy his blessing with them.
+
+@1TI.5.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q74 [1] — What is required in the eighth commandment?
+    The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.
+
+@1TI.6.6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q80 [1] — What is required in the tenth commandment?
+    The tenth commandment requireth full contentment with our own condition, with a right and charitable frame of spirit toward our neighbor, and all that is his.
+
+@2TI.1.9
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q31 [1] — What is effectual calling?
+    Effectual calling is the work of God’s Spirit whereby, convincing us of our sin and misery enlightening our minds in the knowledge of Christ and renewing our wills he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.
+
+@2TI.1.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q3 [1] — What do the Scriptures principally teach?
+    The Scriptures principally teach what man is to believe concerning God, and what duty God requires of man.
+
+@2TI.3.15-17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q89 [1] — How is the Word made effectual to salvation?
+    The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation.
+
+@2TI.3.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q2 [1] — What rule hath God given to direct us how we may glorify and enjoy him?
+    The Word of God, which is contained in the Scriptures of the Old and New Testaments, is the only rule to direct us how we may glorify and enjoy him.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q3 [1] — What do the Scriptures principally teach?
+    The Scriptures principally teach what man is to believe concerning God, and what duty God requires of man.
+
+@TIT.3.5-6
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q29 [2] — How are we made partakers of the redemption purchased by Christ?
+    We are made partakers of the redemption purchased by Christ, by the effectual application of it to us by his Holy Spirit.
+
+@HEB.1.3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q11 [3] — What are God’s works of providence?
+    God’s works of providence are, his most holy wise and powerful preserving and governing all his creatures, and all their actions.
+
+@HEB.2.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [1] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@HEB.2.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [1] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@HEB.2.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q25 [2] — How doth Christ execute the office of a priest?
+    Christ executeth the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice and reconcile us to God and in making continual intercession for us.
+
+@HEB.4.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [4] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@HEB.4.15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [4] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@HEB.5.5-7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@HEB.7.24-25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q21 [3] — Who is the Redeemer of God’s elect?
+    The only Redeemer of God’s elect is the Lord Jesus Christ who, being the eternal Son of God, became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q25 [3] — How doth Christ execute the office of a priest?
+    Christ executeth the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice and reconcile us to God and in making continual intercession for us.
+
+@HEB.7.25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@HEB.7.26
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [4] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@HEB.9.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q25 [1] — How doth Christ execute the office of a priest?
+    Christ executeth the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice and reconcile us to God and in making continual intercession for us.
+
+@HEB.9.28
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q25 [1] — How doth Christ execute the office of a priest?
+    Christ executeth the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice and reconcile us to God and in making continual intercession for us.
+
+@HEB.10.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q22 [1] — How did Christ, being the Son of God, become man?
+    Christ, the Son of God, became man, by taking to himself a true body and a reasonable soul being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin.
+
+@HEB.10.39
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q86 [1] — What is faith in Jesus Christ?
+    Faith in Jesus Christ is a saving grace, whereby we receive and rest upon him alone for salvation, as he is offered to us in the gospel.
+
+@HEB.11.3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q9 [1] — What is the work of creation?
+    The work of creation is, God’s making all things of nothing, by the word of his power, in the space of six days, and all very good.
+
+@HEB.12.2-3
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q27 [3] — Wherein did Christ’s humiliation consist?
+    Christ’s humiliation consisted in his being born, and that in a low condition made under the law undergoing the miseries of this life the wrath of God and the cursed death of the cross in being buried and continuing under the power of death for a time.
+
+@HEB.12.23
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q37 [1] — What benefits do believers receive from Christ at death?
+    The souls of believers are at their death made perfect in holiness and do immediately pass into glory and their bodies, being still united to Christ do rest in their graves till the resurrection.
+
+@HEB.12.25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q23 [1] — What offices doth Christ execute as our Redeemer?
+    Christ, as our Redeemer, executeth the offices of a prophet, of a priest, and of a king, both in his estate of humiliation and exaltation.
+
+@HEB.13.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q80 [1] — What is required in the tenth commandment?
+    The tenth commandment requireth full contentment with our own condition, with a right and charitable frame of spirit toward our neighbor, and all that is his.
+
+@JAS.1.14-15
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q18 [1] — Wherein consists the sinfulness of that estate whereinto man fell?
+    The sinfulness of that estate whereinto man fell, consists in the guilt of Adam’s first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin; together with all actual transgressions which proceed from it.
+
+@JAS.1.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [4] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@JAS.1.25
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [6] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@JAS.3.2-13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [2] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@JAS.3.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [2] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@JAS.3.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q81 [2] — What is forbidden in the tenth commandment?
+    The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.
+
+@1PE.1.5
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q36 [4] — What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?
+    The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God’s love, peace of conscience joy in the Holy Ghost increase of grace and perseverance therein to the end.
+
+@1PE.1.10-12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q24 [1] — How doth Christ execute the office of a prophet?
+    Christ executeth the office of a prophet, in revealing to us, by his Word and Spirit the will of God for our salvation.
+
+@1PE.1.15-19
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q44 [1] — What doth the preface to the ten commandments teach us?
+    The preface to the ten commandments teacheth us, That because God is the Lord, and our God, and Redeemer, therefore we are bound to keep all his commandments.
+
+@1PE.2.1-2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q90 [2] — How is the Word to be read and heard, that it may become effectual to salvation?
+    That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.
+
+@1PE.2.17
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q64 [2] — What is required in the fifth commandment?
+    The fifth commandment requireth the preserving the honor, and performing the duties, belonging to every one in their several places and relations, as superiors, inferiors, or equals.
+
+@1PE.3.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q71 [1] — What is required in the seventh commandment?
+    The seventh commandment requireth the preservation of our own and our neighbour’s chastity, in heart, speech, and behavior.
+
+@1PE.3.21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q91 [1] — How do the sacraments become effectual means of salvation?
+    The sacraments become effectual means of salvation, not from any virtue in them, or in him that doth administer them; but only by the blessing of Christ, and the working of his Spirit in them that by faith receive them.
+
+@1JN.1.3-4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q2 [2] — What rule hath God given to direct us how we may glorify and enjoy him?
+    The Word of God, which is contained in the Scriptures of the Old and New Testaments, is the only rule to direct us how we may glorify and enjoy him.
+
+@1JN.1.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [1] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@1JN.1.10
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q82 [1] — Is any man able perfectly to keep the commandments of God?
+    No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed.
+
+@1JN.3.1
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q34 [1] — What is adoption?
+    Adoption is an act of God’s free grace whereby we are received into the number, and have a right to all the privileges, of the sons of God.
+
+@1JN.3.2
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q38 [3] — What benefits do believers receive from Christ at the resurrection?
+    At the resurrection, believers being raised up in glory shall be openly acknowledged and acquitted in the day of judgment and made perfectly blessed in the full enjoying of God to all eternity.
+
+@1JN.3.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q14 [1] — What is sin?
+    Sin is any want of conformity unto, or transgression of, the law of God.
+
+@1JN.5.7
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q6 [1] — How many persons are there in the Godhead?
+    There are three persons in the Godhead; the Father, the Son, and the Holy Ghost; and these three are one God, the same in substance, equal in power and glory.
+
+@1JN.5.13
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q36 [4] — What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?
+    The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God’s love, peace of conscience joy in the Holy Ghost increase of grace and perseverance therein to the end.
+
+@1JN.5.14
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q98 [2] — What is prayer?
+    Prayer is an offering up of our desires unto God, for things agreeable to his will, in the name of Christ, with confession of our sins, and thankful acknowledgement of his mercies.
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q99 [1] — What rule hath God given for our direction in prayer?
+    The whole Word of God is of use to direct us in prayer; but the special rule of direction is that form of prayer which Christ taught his disciples, commonly called The Lord’s Prayer.
+
+@1JN.5.16
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q83 [1] — Are all transgressions of the law equally heinous?
+    Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.
+
+@3JN.1.12
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q77 [2] — What is required in the ninth commandment?
+    The ninth commandment requireth the maintaining and promoting of truth between man and man, and of our own and our neighbour’s good name, especially in witness bearing.
+
+@REV.4.8
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [7] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@REV.12.10-11
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [3] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@REV.15.3-4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q54 [3] — What is required in the third commandment?
+    The third commandment requireth the holy and reverend use of God’s names, titles, attributes, ordinances, Word, and works.
+
+@REV.15.4
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q4 [8] — What is God?
+    God is a Spirit infinite eternal and unchangeable in his being wisdom power holiness justice, goodness, and truth.
+
+@REV.22.20
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q102 [5] — What do we pray for in the second petition?
+    In the second petition, which is, Thy kingdom come, we pray, that Satan’s kingdom may be destroyed; and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it; and that the kingdom of glory may be hastened.
+
+@REV.22.20-21
+  note: #doctrine #wsc
+    Westminster Shorter Catechism Q107 [4] — What doth the conclusion of the Lord’s Prayer teach us?
+    The conclusion of the Lord’s Prayer, which is, For thine is the kingdom, and the power, and the glory, for ever. Amen, teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him, ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.
+
+chain "Westminster Shorter Catechism Q1 [1]"
+  1CO.10.31 -> ROM.11.36
+
+chain "Westminster Shorter Catechism Q10 [1]"
+  GEN.1.26-28 -> COL.3.10 -> EPH.4.24
+
+chain "Westminster Shorter Catechism Q100 [2]"
+  ROM.8.15 -> LUK.11.13
+
+chain "Westminster Shorter Catechism Q100 [3]"
+  ACT.12.5 -> 1TI.2.1-2
+
+chain "Westminster Shorter Catechism Q102 [2]"
+  PSA.68.1 -> PSA.68.18
+
+chain "Westminster Shorter Catechism Q102 [4]"
+  2TH.3.1 -> ROM.10.1 -> JHN.17.9 -> JHN.17.20
+
+chain "Westminster Shorter Catechism Q103 [2]"
+  PSA.67 -> PSA.119.36 -> MAT.26.39 -> 2SA.15.25 -> JOB.1.21
+
+chain "Westminster Shorter Catechism Q104 [2]"
+  PRO.30.8-9 -> GEN.28.20 -> 1TI.4.4-5
+
+chain "Westminster Shorter Catechism Q105 [2]"
+  PSA.51.1-2 -> PSA.51.7 -> PSA.51.9 -> DAN.9.17-19
+
+chain "Westminster Shorter Catechism Q105 [3]"
+  LUK.11.4 -> MAT.18.35
+
+chain "Westminster Shorter Catechism Q107 [2]"
+  DAN.9.4 -> DAN.9.7-9 -> DAN.9.16-19
+
+chain "Westminster Shorter Catechism Q107 [4]"
+  1CO.14.16 -> REV.22.20-21
+
+chain "Westminster Shorter Catechism Q11 [2]"
+  PSA.104.24 -> ISA.28.29
+
+chain "Westminster Shorter Catechism Q11 [4]"
+  PSA.103.19 -> MAT.10.29-31
+
+chain "Westminster Shorter Catechism Q12 [1]"
+  GAL.3.12 -> GEN.2.17
+
+chain "Westminster Shorter Catechism Q13 [1]"
+  GEN.3.6-8 -> GEN.3.13 -> ECC.7.29
+
+chain "Westminster Shorter Catechism Q15 [1]"
+  GEN.3.6 -> GEN.3.12
+
+chain "Westminster Shorter Catechism Q16 [1]"
+  GEN.2.16-17 -> ROM.5.12 -> 1CO.15.21-22
+
+chain "Westminster Shorter Catechism Q18 [1]"
+  ROM.5.12 -> ROM.5.19 -> ROM.5.10-20 -> EPH.2.1-3 -> JAS.1.14-15 -> MAT.15.19
+
+chain "Westminster Shorter Catechism Q19 [1]"
+  GEN.3.8 -> GEN.3.10 -> GEN.3.24
+
+chain "Westminster Shorter Catechism Q19 [2]"
+  EPH.2.2-3 -> GAL.3.10
+
+chain "Westminster Shorter Catechism Q19 [3]"
+  LAM.3.39 -> ROM.6.23 -> MAT.25.41 -> MAT.25.46
+
+chain "Westminster Shorter Catechism Q2 [1]"
+  2TI.3.16 -> EPH.2.20
+
+chain "Westminster Shorter Catechism Q20 [2]"
+  ROM.3.20-22 -> GAL.3.21-22
+
+chain "Westminster Shorter Catechism Q21 [2]"
+  JHN.1.14 -> GAL.4.4
+
+chain "Westminster Shorter Catechism Q21 [3]"
+  ROM.9.5 -> LUK.1.35 -> COL.2.9 -> HEB.7.24-25
+
+chain "Westminster Shorter Catechism Q22 [1]"
+  HEB.2.14 -> HEB.2.16 -> HEB.10.5
+
+chain "Westminster Shorter Catechism Q22 [3]"
+  LUK.1.27 -> LUK.1.31 -> LUK.1.35 -> LUK.1.42 -> GAL.4.4
+
+chain "Westminster Shorter Catechism Q22 [4]"
+  HEB.4.15 -> HEB.7.26
+
+chain "Westminster Shorter Catechism Q23 [1]"
+  ACT.3.21-22 -> HEB.12.25 -> 2CO.13.3 -> HEB.5.5-7 -> HEB.7.25 -> PSA.2.6 -> ISA.9.6-7 -> MAT.21.5 -> PSA.2.8-11
+
+chain "Westminster Shorter Catechism Q24 [1]"
+  JHN.1.18 -> 1PE.1.10-12 -> JHN.15.15 -> JHN.20.31
+
+chain "Westminster Shorter Catechism Q25 [1]"
+  HEB.9.14 -> HEB.9.28
+
+chain "Westminster Shorter Catechism Q26 [4]"
+  1CO.15.25 -> PSA.110
+
+chain "Westminster Shorter Catechism Q27 [3]"
+  HEB.12.2-3 -> ISA.53.2-3
+
+chain "Westminster Shorter Catechism Q27 [4]"
+  LUK.22.44 -> MAT.27.46
+
+chain "Westminster Shorter Catechism Q27 [7]"
+  ACT.2.24-27 -> ACT.2.31
+
+chain "Westminster Shorter Catechism Q28 [4]"
+  ACT.1.11 -> ACT.17.31
+
+chain "Westminster Shorter Catechism Q3 [1]"
+  2TI.1.13 -> 2TI.3.16
+
+chain "Westminster Shorter Catechism Q30 [1]"
+  EPH.1.13-14 -> JHN.6.37 -> JHN.6.39 -> EPH.2.8
+
+chain "Westminster Shorter Catechism Q30 [2]"
+  EPH.3.17 -> 1CO.1.9
+
+chain "Westminster Shorter Catechism Q31 [1]"
+  2TI.1.9 -> 2TH.2.13-14
+
+chain "Westminster Shorter Catechism Q31 [5]"
+  JHN.6.44-45 -> PHP.2.13
+
+chain "Westminster Shorter Catechism Q32 [3]"
+  1CO.1.26 -> 1CO.1.30
+
+chain "Westminster Shorter Catechism Q33 [1]"
+  ROM.3.24-25 -> ROM.4.6-8
+
+chain "Westminster Shorter Catechism Q33 [2]"
+  2CO.5.19 -> 2CO.5.21
+
+chain "Westminster Shorter Catechism Q33 [4]"
+  GAL.2.16 -> PHP.3.9
+
+chain "Westminster Shorter Catechism Q34 [2]"
+  JHN.1.12 -> ROM.8.17
+
+chain "Westminster Shorter Catechism Q35 [3]"
+  ROM.6.4 -> ROM.6.6
+
+chain "Westminster Shorter Catechism Q36 [1]"
+  ROM.5.1-2 -> ROM.5.5
+
+chain "Westminster Shorter Catechism Q36 [4]"
+  1JN.5.13 -> 1PE.1.5
+
+chain "Westminster Shorter Catechism Q37 [2]"
+  2CO.5.1 -> 2CO.5.6 -> 2CO.5.8 -> PHP.1.23 -> LUK.23.43
+
+chain "Westminster Shorter Catechism Q38 [2]"
+  MAT.25.23 -> MAT.10.32
+
+chain "Westminster Shorter Catechism Q38 [3]"
+  1JN.3.2 -> 1CO.13.12
+
+chain "Westminster Shorter Catechism Q39 [1]"
+  MIC.6.8 -> 1SA.15.22
+
+chain "Westminster Shorter Catechism Q40 [1]"
+  ROM.2.14-15 -> ROM.10.5
+
+chain "Westminster Shorter Catechism Q44 [1]"
+  LUK.1.74-75 -> 1PE.1.15-19
+
+chain "Westminster Shorter Catechism Q46 [1]"
+  1CH.28.9 -> DEU.26.17
+
+chain "Westminster Shorter Catechism Q46 [2]"
+  MAT.4.10 -> PSA.29.2
+
+chain "Westminster Shorter Catechism Q5 [1]"
+  DEU.6.4 -> JER.10.10
+
+chain "Westminster Shorter Catechism Q50 [1]"
+  DEU.32.46 -> MAT.28.20 -> ACT.2.42
+
+chain "Westminster Shorter Catechism Q51 [1]"
+  DEU.4.15-19 -> EXO.32.5 -> EXO.32.8
+
+chain "Westminster Shorter Catechism Q52 [1]"
+  PSA.95.2-3 -> PSA.95.6
+
+chain "Westminster Shorter Catechism Q54 [1]"
+  MAT.6.9 -> DEU.28.58
+
+chain "Westminster Shorter Catechism Q54 [4]"
+  MAL.1.11 -> MAL.1.14
+
+chain "Westminster Shorter Catechism Q55 [1]"
+  MAL.1.6-7 -> MAL.1.12 -> MAL.2.2 -> MAL.3.14
+
+chain "Westminster Shorter Catechism Q56 [1]"
+  1SA.2.12 -> 1SA.2.17 -> 1SA.2.22 -> 1SA.2.24 -> 1SA.3.13 -> DEU.28.58-59
+
+chain "Westminster Shorter Catechism Q59 [1]"
+  GEN.2.2-3 -> 1CO.16.1-2 -> ACT.20.7
+
+chain "Westminster Shorter Catechism Q6 [1]"
+  1JN.5.7 -> MAT.28.19
+
+chain "Westminster Shorter Catechism Q60 [1]"
+  EXO.20.8 -> EXO.20.10
+
+chain "Westminster Shorter Catechism Q60 [2]"
+  EXO.16.25-28 -> NEH.13.15-19 -> NEH.13.21-22
+
+chain "Westminster Shorter Catechism Q60 [3]"
+  LUK.4.16 -> ACT.20.7 -> PSA.92 -> ISA.66.23
+
+chain "Westminster Shorter Catechism Q61 [1]"
+  EZK.22.26 -> AMO.8.5 -> MAL.1.13
+
+chain "Westminster Shorter Catechism Q61 [2]"
+  ACT.20.7 -> ACT.20.9
+
+chain "Westminster Shorter Catechism Q61 [4]"
+  JER.17.24-26 -> ISA.58.13
+
+chain "Westminster Shorter Catechism Q65 [1]"
+  MAT.15.4-6 -> EZK.34.2-4 -> ROM.13.8
+
+chain "Westminster Shorter Catechism Q66 [1]"
+  DEU.5.16 -> EPH.6.2-3
+
+chain "Westminster Shorter Catechism Q69 [1]"
+  ACT.16.28 -> GEN.9.6
+
+chain "Westminster Shorter Catechism Q7 [1]"
+  EPH.1.4 -> EPH.1.11 -> ROM.9.22-23
+
+chain "Westminster Shorter Catechism Q71 [1]"
+  1CO.7.2-3 -> 1CO.7.5 -> 1CO.7.34 -> 1CO.7.36 -> COL.4.6 -> 1PE.3.2
+
+chain "Westminster Shorter Catechism Q72 [1]"
+  MAT.15.19 -> MAT.5.28 -> EPH.5.3-4
+
+chain "Westminster Shorter Catechism Q74 [1]"
+  GEN.30.30 -> 1TI.5.8 -> LEV.25.35 -> DEU.22.1-5 -> EXO.23.4-5 -> GEN.47.14 -> GEN.47.20
+
+chain "Westminster Shorter Catechism Q75 [1]"
+  PRO.21.17 -> PRO.23.20-21 -> PRO.28.19 -> EPH.4.28
+
+chain "Westminster Shorter Catechism Q77 [3]"
+  PRO.14.5 -> PRO.14.25
+
+chain "Westminster Shorter Catechism Q78 [1]"
+  1SA.17.28 -> LEV.19.16 -> PSA.15.3
+
+chain "Westminster Shorter Catechism Q80 [1]"
+  HEB.13.5 -> 1TI.6.6
+
+chain "Westminster Shorter Catechism Q80 [2]"
+  JOB.31.29 -> ROM.12.15 -> 1TI.1.5 -> 1CO.13.4-7
+
+chain "Westminster Shorter Catechism Q81 [1]"
+  1KI.21.4 -> EST.5.13 -> 1CO.10.10
+
+chain "Westminster Shorter Catechism Q81 [2]"
+  GAL.5.26 -> JAS.3.14 -> JAS.3.16
+
+chain "Westminster Shorter Catechism Q81 [3]"
+  ROM.7.7-8 -> ROM.13.9 -> DEU.5.21
+
+chain "Westminster Shorter Catechism Q82 [1]"
+  ECC.7.20 -> 1JN.1.8 -> 1JN.1.10 -> GAL.5.17
+
+chain "Westminster Shorter Catechism Q82 [2]"
+  GEN.6.5 -> GEN.8.21 -> ROM.3.9-21 -> JAS.3.2-13
+
+chain "Westminster Shorter Catechism Q83 [1]"
+  EZK.8.6 -> EZK.8.13 -> EZK.8.15 -> 1JN.5.16 -> PSA.78.17 -> PSA.78.32 -> PSA.78.56
+
+chain "Westminster Shorter Catechism Q84 [1]"
+  EPH.5.6 -> GAL.3.10 -> LAM.3.39 -> MAT.25.41
+
+chain "Westminster Shorter Catechism Q85 [2]"
+  PRO.2.1-6 -> PRO.8.33-36 -> ISA.55.3
+
+chain "Westminster Shorter Catechism Q86 [2]"
+  JHN.1.12 -> ISA.26.3-4 -> PHP.3.9 -> GAL.2.16
+
+chain "Westminster Shorter Catechism Q87 [3]"
+  JOL.2.12 -> JER.3.22
+
+chain "Westminster Shorter Catechism Q87 [4]"
+  JER.31.18-19 -> EZK.36.31
+
+chain "Westminster Shorter Catechism Q87 [5]"
+  2CO.7.11 -> ISA.1.16-17
+
+chain "Westminster Shorter Catechism Q88 [1]"
+  MAT.28.19-20 -> ACT.2.42 -> ACT.2.46-47
+
+chain "Westminster Shorter Catechism Q89 [1]"
+  NEH.8.8 -> 1CO.14.24-25 -> ACT.26.18 -> PSA.19.8 -> ACT.20.32 -> ROM.15.4 -> 2TI.3.15-17 -> ROM.10.13-17 -> ROM.1.16
+
+chain "Westminster Shorter Catechism Q9 [1]"
+  GEN.1 -> HEB.11.3
+
+chain "Westminster Shorter Catechism Q90 [4]"
+  HEB.4.2 -> 2TH.2.10
+
+chain "Westminster Shorter Catechism Q90 [6]"
+  LUK.8.15 -> JAS.1.25
+
+chain "Westminster Shorter Catechism Q91 [1]"
+  1PE.3.21 -> MAT.3.11 -> 1CO.3.6-7
+
+chain "Westminster Shorter Catechism Q92 [1]"
+  GEN.17.7 -> GEN.17.10 -> EXO.12 -> 1CO.11.23 -> 1CO.11.26
+
+chain "Westminster Shorter Catechism Q94 [2]"
+  ROM.6.4 -> GAL.3.27
+
+chain "Westminster Shorter Catechism Q95 [1]"
+  ACT.8.36-37 -> ACT.2.38
+
+chain "Westminster Shorter Catechism Q95 [2]"
+  ACT.2.38-39 -> GEN.17.10 -> COL.2.11-12 -> 1CO.7.14
+
+chain "Westminster Shorter Catechism Q96 [1]"
+  1CO.11.23-26 -> 1CO.10.16
+
+chain "Westminster Shorter Catechism Q98 [4]"
+  PSA.32.5-6 -> DAN.9.4
+
+chain "Westminster Shorter Catechism Q99 [2]"
+  MAT.6.9-13 -> LUK.11.2-4

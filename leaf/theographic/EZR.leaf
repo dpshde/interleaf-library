@@ -1,0 +1,77 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Ezra
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Ezra"
+v11n eng
+by source:theographic
+
+@EZR.1.1
+  note: #chronology #events
+    Return from Exile (c. 535 BC)
+
+@EZR.1.5-11
+  note: #chronology #events
+    Exiles return with Zerubbabel (c. 535 BC)
+    People: Zerubbabel, Joshua
+    Places: Babylon, Jerusalem
+    Passages: [[EZR.1.5-11]], [[EZR.2.1-70]]
+
+@EZR.3.1-7
+  note: #chronology #events
+    The altar is rebuilt (c. 535 BC)
+    People: Zerubbabel, Joshua
+    Places: Jerusalem
+
+@EZR.3.8-13
+  note: #chronology #events
+    Construction of the Second Temple (c. 534 BC)
+    People: Zerubbabel, Joshua
+    Places: Jerusalem
+    Passages: [[EZR.3.8-13]], [[EZR.4.1-24]], [[EZR.5.1-17]], [[EZR.6.1-15]]
+
+@EZR.4.1-24
+  note: #chronology #events
+    Temple work is stopped (c. 521 BC)
+    People: Rehum, Shimshai, Artaxerxes, Zerubbabel
+    Places: Jerusalem
+
+@EZR.4.24
+  note: #chronology #events
+    Reign of Darius (Ahasuerus) (c. 520 BC)
+    People: Darius, Ahasuerus
+    Places: Susa
+    Passages: [[EZR.4.24]], [[EST.1.1-2]]
+
+@EZR.5.1-17
+  note: #chronology #events
+    Temple work resumes (c. 519 BC)
+    People: Zerubbabel, Joshua, Haggai, Zechariah, Tatnai, Darius
+    Places: Jerusalem
+    Passages: [[EZR.5.1-17]], [[EZR.6.1-12]], [[HAG.1.14-15]]
+
+@EZR.6.13-22
+  note: #chronology #events
+    Second Temple dedicated (c. 515 BC)
+    People: Haggai, Zechariah, Darius
+    Places: Jerusalem
+
+@EZR.7.1
+  note: #chronology #events
+    Reign of Artaxerxes (c. 472 BC)
+    People: Artaxerxes
+    Places: Susa
+    Passages: [[EZR.7.1]], [[NEH.5.14]]
+
+@EZR.7.1-28
+  note: #chronology #events
+    Ezra leads exiles to Jerusalem (c. 466 BC)
+    People: Ezra, Artaxerxes
+    Places: Babylon, Ahava, Jerusalem
+    Passages: [[EZR.7.1-28]], [[EZR.8.1-36]]
+
+@EZR.9.1-15
+  note: #chronology #events
+    Exiles put away their foreign wives (c. 466 BC)
+    People: Ezra, Shechaniah
+    Places: Jerusalem
+    Passages: [[EZR.9.1-15]], [[EZR.10.1-44]]

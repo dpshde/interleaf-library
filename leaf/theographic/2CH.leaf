@@ -1,0 +1,18 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — 2 Chronicles
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — 2 Chronicles"
+v11n eng
+by source:theographic
+
+@2CH.36.20-21
+  note: #chronology #events
+    Babylonian Captivity (c. 605 BC)
+    Passages: [[2CH.36.20-21]], [[JER.25.11-12]], [[JER.29.10]], [[DAN.9.2]]
+
+@2CH.36.22-23
+  note: #chronology #events
+    Cyrus decrees the rebuilding of the Temple (c. 535 BC)
+    People: Cyrus, God
+    Places: Babylon
+    Passages: [[2CH.36.22-23]], [[EZR.1.1-4]]

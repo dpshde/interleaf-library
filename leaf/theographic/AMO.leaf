@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Amos
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Amos"
+v11n eng
+by source:theographic
+
+@AMO.1.1-15
+  note: #chronology #events
+    Prophecies of Amos (c. 787 BC)
+    People: Amos
+    Passages: [[AMO.1.1-15]], [[AMO.2.1-16]], [[AMO.3.1-15]], [[AMO.4.1-13]], [[AMO.5.1-27]], [[AMO.6.1-14]], [[AMO.7.1-17]], [[AMO.8.1-14]]

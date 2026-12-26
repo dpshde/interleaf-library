@@ -1,0 +1,18 @@
+# Source: OpenBible.info Bible Geocoding Data — Philippians
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Philippians"
+v11n eng
+by source:openbible-places
+
+@PHP.1.1
+  note: #geography #places
+    Philippi (settlement · 41.0121°N, 24.2846°E)
+
+@PHP.4.15
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@PHP.4.16
+  note: #geography #places
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)

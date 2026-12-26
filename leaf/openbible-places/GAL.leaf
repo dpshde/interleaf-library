@@ -1,0 +1,51 @@
+# Source: OpenBible.info Bible Geocoding Data — Galatians
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Galatians"
+v11n eng
+by source:openbible-places
+
+@GAL.1.2
+  note: #geography #places
+    Galatia (region · 39.2667°N, 32.9833°E)
+
+@GAL.1.17
+  note: #geography #places
+    Arabia — Arabia Petraea (region · 30.0700°N, 35.3500°E)
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@GAL.1.18
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@GAL.1.21
+  note: #geography #places
+    Cilicia (human)
+    Syria — Syria 2 (human)
+
+@GAL.1.22
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@GAL.2.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@GAL.2.11
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+
+@GAL.4.24
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@GAL.4.25
+  note: #geography #places
+    Arabia — Arabia Petraea (region · 30.0700°N, 35.3500°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@GAL.4.26
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)

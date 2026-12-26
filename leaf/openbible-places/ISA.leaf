@@ -1,0 +1,1473 @@
+# Source: OpenBible.info Bible Geocoding Data — Isaiah
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Isaiah"
+v11n eng
+by source:openbible-places
+
+@ISA.1.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.1.8
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.1.9
+  note: #geography #places
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+
+@ISA.1.10
+  note: #geography #places
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+
+@ISA.1.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.1.26
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.1.27
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.2.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.2.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.2.6
+  note: #geography #places
+    East — region around Rabbah 1 (natural)
+
+@ISA.2.13
+  note: #geography #places
+    Bashan (natural)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@ISA.2.16
+  note: #geography #places
+    Tarshish — not a proper name (a class of trading ships) (special)
+
+@ISA.3.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.3.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.3.9
+  note: #geography #places
+    Sodom — in the Valley of Siddim (human)
+
+@ISA.3.16
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.3.17
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.3.26
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.4.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.4.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.4.5
+  note: #geography #places
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.5.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.5.14
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.5.26
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.7.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Syria — Aram (human)
+
+@ISA.7.2
+  note: #geography #places
+    Syria — Aram (human)
+
+@ISA.7.3
+  note: #geography #places
+    Upper Pool — in Jerusalem (human)
+    Washer’s Field — within 500 m of En-rogel (natural)
+
+@ISA.7.4
+  note: #geography #places
+    Syria — Aram (human)
+
+@ISA.7.5
+  note: #geography #places
+    Syria — Aram (human)
+
+@ISA.7.6
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.7.8
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Syria — Aram (human)
+
+@ISA.7.9
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.7.17
+  note: #geography #places
+    Assyria (human)
+
+@ISA.7.18
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.7.20
+  note: #geography #places
+    Assyria (human)
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+
+@ISA.8.4
+  note: #geography #places
+    Assyria (human)
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.8.6
+  note: #geography #places
+    Shiloah — another name for Siloam (human)
+
+@ISA.8.7
+  note: #geography #places
+    Assyria (human)
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+
+@ISA.8.14
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.8.18
+  note: #geography #places
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.9.1
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@ISA.9.4
+  note: #geography #places
+    Midian (human)
+
+@ISA.9.9
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.9.12
+  note: #geography #places
+    Philistia (human)
+    Syria — Aram (human)
+
+@ISA.10.5
+  note: #geography #places
+    Assyria (human)
+
+@ISA.10.6
+  note: #geography #places
+    Assyria (human)
+
+@ISA.10.7
+  note: #geography #places
+    Assyria (human)
+
+@ISA.10.9
+  note: #geography #places
+    Arpad — Tell Rifat (settlement · 36.4725°N, 37.0947°E)
+    Calneh — Tell Tayinat (settlement · 36.2475°N, 36.3764°E)
+    Carchemish — Jerabis (settlement · 36.8297°N, 38.0150°E)
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.10.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.10.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.10.12
+  note: #geography #places
+    Assyria (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.10.16
+  note: #geography #places
+    Assyria (human)
+
+@ISA.10.17
+  note: #geography #places
+    Assyria (human)
+
+@ISA.10.18
+  note: #geography #places
+    Assyria (human)
+
+@ISA.10.24
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+    Zion — another name for Jerusalem (human)
+
+@ISA.10.26
+  note: #geography #places
+    Egypt (human)
+    Midian (human)
+
+@ISA.10.27
+  note: #geography #places
+    Rimmon — El Jai Cave (cave · 31.8476°N, 35.3051°E)
+
+@ISA.10.28
+  note: #geography #places
+    Aiath — another name for Ai 1 (human)
+    Assyria (human)
+    Michmash — Mukhmas (settlement · 31.8728°N, 35.2769°E)
+    Migron — another name for Migron 1 (human,natural)
+
+@ISA.10.29
+  note: #geography #places
+    Geba — Jaba (settlement · 31.8575°N, 35.2611°E)
+    Gibeah — Tel el Ful (settlement · 31.8231°N, 35.2307°E)
+    Ramah — Al Ram (settlement · 31.8543°N, 35.2316°E)
+
+@ISA.10.30
+  note: #geography #places
+    Anathoth — Ras el Kharruba (settlement · 31.8075°N, 35.2576°E)
+    Gallim — Khirbet Kakul (settlement · 31.8154°N, 35.2508°E)
+    Laishah — Isawiya (settlement · 31.7986°N, 35.2483°E)
+
+@ISA.10.31
+  note: #geography #places
+    Gebim — within 3 km of Anathoth (human)
+    Madmenah — Shufat (settlement · 31.8201°N, 35.2232°E)
+
+@ISA.10.32
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Nob — Ras el Mesharif (mountain · 31.7925°N, 35.2442°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.10.33
+  note: #geography #places
+    Assyria (human)
+
+@ISA.10.34
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@ISA.11.11
+  note: #geography #places
+    Assyria (human)
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+    Elam (human)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Pathros — Upper Egypt (region · 24.1000°N, 32.7000°E)
+    Shinar — another name for Babylonia (natural)
+
+@ISA.11.14
+  note: #geography #places
+    Ammon (human)
+    East — region around Rabbah 1 (natural)
+    Edom (human)
+    Moab — Moab 1 (human)
+    Philistia (human)
+
+@ISA.11.15
+  note: #geography #places
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+    Sea of Egypt — another name for the Red Sea 1 (natural)
+
+@ISA.11.16
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@ISA.12.6
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.13.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.13.2
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.13.12
+  note: #geography #places
+    Ophir — southwestern Arabia (region · 18.2167°N, 42.5000°E)
+
+@ISA.13.14
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.13.17
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.13.19
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+
+@ISA.13.20
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.13.22
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.14.4
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.14.8
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@ISA.14.13
+  note: #geography #places
+    Zaphon — Jebel Aqra (mountain · 35.9525°N, 35.9693°E)
+
+@ISA.14.22
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.14.23
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.14.25
+  note: #geography #places
+    Assyria (human)
+
+@ISA.14.29
+  note: #geography #places
+    Philistia (human)
+
+@ISA.14.31
+  note: #geography #places
+    Philistia (human)
+
+@ISA.14.32
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.15.1
+  note: #geography #places
+    Ar — Khirbet al Balua (settlement · 31.3599°N, 35.7828°E)
+    Kir — another name for Kir-hareseth (human)
+    Moab — Moab 1 (human)
+
+@ISA.15.2
+  note: #geography #places
+    Dibon — Tall Dhiban (settlement · 31.5022°N, 35.7766°E)
+    Medeba — Madaba (settlement · 31.7161°N, 35.7955°E)
+    Moab — Moab 1 (human)
+    Nebo — Khirbet al Mukhayyat (settlement · 31.7491°N, 35.7439°E)
+
+@ISA.15.4
+  note: #geography #places
+    Elealeh — Al ‘Al (settlement · 31.8193°N, 35.8283°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Jahaz — Khirbet el Medeiyineh (settlement · 31.5883°N, 35.9079°E)
+    Moab — Moab 1 (human)
+
+@ISA.15.5
+  note: #geography #places
+    Eglath-shelishiyah — within 10 km of Zoar (human)
+    Horonaim — El Iraq (settlement · 31.0900°N, 35.6419°E)
+    Luhith — Kathrabba (settlement · 31.1379°N, 35.6222°E)
+    Moab — Moab 1 (human)
+    Zoar — Al Safi (settlement · 31.0369°N, 35.4877°E)
+
+@ISA.15.6
+  note: #geography #places
+    Nimrim — Wadi en Numeirah (wadi · 31.1336°N, 35.5267°E)
+
+@ISA.15.7
+  note: #geography #places
+    Brook of the Willows — Wadi al Hasa (wadi · 31.0270°N, 35.4853°E)
+
+@ISA.15.8
+  note: #geography #places
+    Beer-elim — another name for Beer 1 (human)
+    Eglaim — Rujm el Jilimeh (settlement · 31.1808°N, 35.7126°E)
+    Moab — Moab 1 (human)
+
+@ISA.15.9
+  note: #geography #places
+    Dibon — another name for Dibon 1 (human)
+    Moab — Moab 1 (human)
+
+@ISA.16.1
+  note: #geography #places
+    Sela (settlement · 30.7809°N, 35.5745°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.16.2
+  note: #geography #places
+    Arnon — Wadi Mujib (wadi · 31.4658°N, 35.5733°E)
+    Moab — Moab 1 (human)
+
+@ISA.16.3
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.16.4
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.16.6
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.16.7
+  note: #geography #places
+    Kir-hareseth — Kerak (settlement · 31.1806°N, 35.7014°E)
+    Moab — Moab 1 (human)
+
+@ISA.16.8
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Jazer — Khirbet Sara (settlement · 31.9445°N, 35.8301°E)
+    Moab — Moab 1 (human)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+    Sibmah — Qarn al Qubish (settlement · 31.7824°N, 35.7613°E)
+
+@ISA.16.9
+  note: #geography #places
+    Elealeh — Al ‘Al (settlement · 31.8193°N, 35.8283°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Jazer — Khirbet Sara (settlement · 31.9445°N, 35.8301°E)
+    Sibmah — Qarn al Qubish (settlement · 31.7824°N, 35.7613°E)
+
+@ISA.16.11
+  note: #geography #places
+    Kir-hareseth — Kerak (settlement · 31.1806°N, 35.7014°E)
+    Moab — Moab 1 (human)
+
+@ISA.16.12
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.16.13
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.16.14
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.17.1
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ISA.17.2
+  note: #geography #places
+    Aroer — Arair (settlement · 31.4708°N, 35.8194°E)
+
+@ISA.17.3
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Syria — Aram (human)
+
+@ISA.17.5
+  note: #geography #places
+    Valley of Rephaim (valley · 31.7632°N, 35.2191°E)
+
+@ISA.18.1
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.18.2
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.18.7
+  note: #geography #places
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.19.1
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.2
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.3
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.4
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.5
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.19.6
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.19.7
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.19.8
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.19.10
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.11
+  note: #geography #places
+    Egypt (human)
+    Zoan — Tanis (settlement · 30.9769°N, 31.8800°E)
+
+@ISA.19.12
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.13
+  note: #geography #places
+    Egypt (human)
+    Memphis (settlement · 29.8488°N, 31.2530°E)
+    Zoan — Tanis (settlement · 30.9769°N, 31.8800°E)
+
+@ISA.19.14
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.15
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.16
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.17
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.18
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    City of Destruction — another name for Heliopolis (human)
+    Egypt (human)
+
+@ISA.19.19
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.20
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.21
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.22
+  note: #geography #places
+    Egypt (human)
+
+@ISA.19.23
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@ISA.19.24
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@ISA.19.25
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@ISA.20.1
+  note: #geography #places
+    Ashdod — Tel Ashdod (settlement · 31.7572°N, 34.6578°E)
+    Assyria (human)
+
+@ISA.20.3
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+
+@ISA.20.4
+  note: #geography #places
+    Assyria (human)
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+
+@ISA.20.5
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+
+@ISA.20.6
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@ISA.21.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Negeb (natural)
+
+@ISA.21.2
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Elam (human)
+    Media (human)
+
+@ISA.21.9
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.21.11
+  note: #geography #places
+    Dumah — another name for Edom (human)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@ISA.21.13
+  note: #geography #places
+    Arabia — Arabian Peninsula (region · 23.0000°N, 46.0000°E)
+    Dedan — Al Khuraybah (settlement · 26.6500°N, 37.9167°E)
+
+@ISA.21.14
+  note: #geography #places
+    Tema — Tayma (settlement · 27.6297°N, 38.5516°E)
+
+@ISA.21.16
+  note: #geography #places
+    Kedar — Dumat al Jandal (settlement · 29.8114°N, 39.8683°E)
+
+@ISA.21.17
+  note: #geography #places
+    Kedar — Dumat al Jandal (settlement · 29.8114°N, 39.8683°E)
+
+@ISA.22.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.22.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.22.6
+  note: #geography #places
+    Elam (human)
+    Kir — Der (settlement · 33.1236°N, 45.9314°E)
+
+@ISA.22.8
+  note: #geography #places
+    House of the Forest of Lebanon — in Jerusalem (human)
+
+@ISA.22.9
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+    Lower Pool — in Jerusalem (human)
+
+@ISA.22.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.22.11
+  note: #geography #places
+    Old Pool — in Jerusalem (human)
+
+@ISA.22.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.23.1
+  note: #geography #places
+    Cyprus (island · 35.0000°N, 33.0000°E)
+    Tarshish — another name for Tartessos (human)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.23.2
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+
+@ISA.23.3
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+    Shihor — another name for the Shihor 1 (natural)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.23.4
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.23.5
+  note: #geography #places
+    Egypt (human)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.23.6
+  note: #geography #places
+    Tarshish — another name for Tartessos (human)
+
+@ISA.23.8
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.23.10
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+    Tarshish — another name for Tartessos (human)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.23.11
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@ISA.23.12
+  note: #geography #places
+    Cyprus (island · 35.0000°N, 33.0000°E)
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+
+@ISA.23.13
+  note: #geography #places
+    Assyria (human)
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@ISA.23.14
+  note: #geography #places
+    Tarshish — another name for Tartessos (human)
+
+@ISA.23.15
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.23.17
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ISA.24.23
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.25.6
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.25.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Moab — Moab 1 (human)
+
+@ISA.25.11
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.25.12
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@ISA.27.12
+  note: #geography #places
+    Brook of Egypt — Wadi al Arish (wadi · 31.1457°N, 33.8065°E)
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+
+@ISA.27.13
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.28.1
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.28.3
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@ISA.28.14
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.28.16
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.28.21
+  note: #geography #places
+    Mount Perazim — within 250 m of Baal-perazim (natural)
+    Valley of Gibeon (natural)
+
+@ISA.29.1
+  note: #geography #places
+    Ariel — another name for Jerusalem (human)
+    City of David (settlement · 31.7736°N, 35.2356°E)
+
+@ISA.29.2
+  note: #geography #places
+    Ariel — another name for Jerusalem (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.29.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.29.7
+  note: #geography #places
+    Ariel — another name for Jerusalem (human)
+
+@ISA.29.8
+  note: #geography #places
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.29.17
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@ISA.30.2
+  note: #geography #places
+    Egypt (human)
+
+@ISA.30.3
+  note: #geography #places
+    Egypt (human)
+
+@ISA.30.4
+  note: #geography #places
+    Hanes — another name for Heracleopolis Magna (human)
+    Zoan — Tanis (settlement · 30.9769°N, 31.8800°E)
+
+@ISA.30.6
+  note: #geography #places
+    Egypt (human)
+    Negeb (natural)
+
+@ISA.30.7
+  note: #geography #places
+    Egypt (human)
+
+@ISA.30.16
+  note: #geography #places
+    Egypt (human)
+
+@ISA.30.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.30.29
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.30.31
+  note: #geography #places
+    Assyria (human)
+
+@ISA.30.33
+  note: #geography #places
+    Topheth — in the Valley of Hinnom (human)
+
+@ISA.31.1
+  note: #geography #places
+    Egypt (human)
+
+@ISA.31.4
+  note: #geography #places
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.31.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.31.8
+  note: #geography #places
+    Assyria (human)
+
+@ISA.31.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.33.4
+  note: #geography #places
+    Assyria (human)
+
+@ISA.33.5
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.33.6
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.33.9
+  note: #geography #places
+    Arabah (region · 30.4169°N, 35.1514°E)
+    Bashan (natural)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+    Sharon — Sharon Plain (region · 32.4000°N, 34.8830°E)
+
+@ISA.33.14
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.33.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.33.24
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.34.5
+  note: #geography #places
+    Edom (human)
+
+@ISA.34.6
+  note: #geography #places
+    Bozrah — Buseira (settlement · 30.7458°N, 35.6039°E)
+    Edom (human)
+
+@ISA.34.8
+  note: #geography #places
+    Edom (human)
+    Zion — another name for Jerusalem (human)
+
+@ISA.34.9
+  note: #geography #places
+    Edom (human)
+
+@ISA.34.10
+  note: #geography #places
+    Edom (human)
+
+@ISA.34.11
+  note: #geography #places
+    Edom (human)
+
+@ISA.35.2
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+    Sharon — Sharon Plain (region · 32.4000°N, 34.8830°E)
+
+@ISA.35.8
+  note: #geography #places
+    Way of Holiness — within 10 km of Jerusalem (human)
+
+@ISA.35.10
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.36.1
+  note: #geography #places
+    Assyria (human)
+
+@ISA.36.2
+  note: #geography #places
+    Assyria (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Lachish — Tell ed Duweir (settlement · 31.5653°N, 34.8492°E)
+    Upper Pool — in Jerusalem (human)
+    Washer’s Field — within 500 m of En-rogel (natural)
+
+@ISA.36.4
+  note: #geography #places
+    Assyria (human)
+
+@ISA.36.6
+  note: #geography #places
+    Egypt (human)
+
+@ISA.36.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.36.8
+  note: #geography #places
+    Assyria (human)
+
+@ISA.36.9
+  note: #geography #places
+    Egypt (human)
+
+@ISA.36.13
+  note: #geography #places
+    Assyria (human)
+
+@ISA.36.15
+  note: #geography #places
+    Assyria (human)
+
+@ISA.36.16
+  note: #geography #places
+    Assyria (human)
+
+@ISA.36.18
+  note: #geography #places
+    Assyria (human)
+
+@ISA.36.19
+  note: #geography #places
+    Arpad — Tell Rifat (settlement · 36.4725°N, 37.0947°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Sepharvaim — another name for Sibraim (human)
+
+@ISA.36.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.37.4
+  note: #geography #places
+    Assyria (human)
+
+@ISA.37.6
+  note: #geography #places
+    Assyria (human)
+
+@ISA.37.8
+  note: #geography #places
+    Assyria (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Lachish — Tell ed Duweir (settlement · 31.5653°N, 34.8492°E)
+    Libnah — Tell Bornat (settlement · 31.6299°N, 34.8735°E)
+
+@ISA.37.9
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.37.10
+  note: #geography #places
+    Assyria (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.37.11
+  note: #geography #places
+    Assyria (human)
+
+@ISA.37.12
+  note: #geography #places
+    Eden — another name for Beth-eden (human)
+    Gozan — Tell Halaf (settlement · 36.8268°N, 40.0397°E)
+    Haran — Harran (settlement · 36.8644°N, 39.0328°E)
+    Rezeph — Resafa (settlement · 35.6278°N, 38.7564°E)
+    Telassar — Til Barsip (settlement · 36.7014°N, 38.0865°E)
+
+@ISA.37.13
+  note: #geography #places
+    Arpad — Tell Rifat (settlement · 36.4725°N, 37.0947°E)
+    Hamath — Hama (settlement · 35.1365°N, 36.7500°E)
+    Hena — Anah (settlement · 34.3686°N, 41.9819°E)
+    Ivvah — Kafr Aya (settlement · 34.6847°N, 36.6906°E)
+    Sepharvaim — another name for Sibraim (human)
+
+@ISA.37.18
+  note: #geography #places
+    Assyria (human)
+
+@ISA.37.21
+  note: #geography #places
+    Assyria (human)
+
+@ISA.37.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.37.24
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+
+@ISA.37.25
+  note: #geography #places
+    Egypt (human)
+
+@ISA.37.32
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@ISA.37.33
+  note: #geography #places
+    Assyria (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.37.37
+  note: #geography #places
+    Assyria (human)
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@ISA.37.38
+  note: #geography #places
+    Ararat — Urartu (region · 39.7028°N, 44.3004°E)
+    Assyria (human)
+
+@ISA.38.6
+  note: #geography #places
+    Assyria (human)
+
+@ISA.39.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.39.3
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.39.6
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.39.7
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.40.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.40.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.40.16
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@ISA.41.27
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.42.11
+  note: #geography #places
+    Kedar — Dumat al Jandal (settlement · 29.8114°N, 39.8683°E)
+    Sela (settlement · 30.7809°N, 35.5745°E)
+
+@ISA.43.3
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@ISA.43.14
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@ISA.43.17
+  note: #geography #places
+    Egypt (human)
+
+@ISA.44.26
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.44.28
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.45.14
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+
+@ISA.46.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.46.13
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.47.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@ISA.47.5
+  note: #geography #places
+    Chaldea (human)
+
+@ISA.47.6
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ISA.48.14
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@ISA.48.20
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@ISA.49.12
+  note: #geography #places
+    Syene — Aswan (settlement · 24.0889°N, 32.8997°E)
+
+@ISA.49.14
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.49.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.51.3
+  note: #geography #places
+    Eden — unknown location (special)
+    Zion — another name for Jerusalem (human)
+
+@ISA.51.9
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ISA.51.11
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.51.16
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.51.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.52.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.52.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.52.4
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@ISA.52.7
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.52.8
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.52.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.54.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.54.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.56.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.59.20
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.60.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.60.6
+  note: #geography #places
+    Ephah — another name for Midian (human)
+    Midian (human)
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@ISA.60.7
+  note: #geography #places
+    Kedar — Dumat al Jandal (settlement · 29.8114°N, 39.8683°E)
+
+@ISA.60.9
+  note: #geography #places
+    Tarshish — not a proper name (a class of trading ships) (special)
+
+@ISA.60.13
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@ISA.60.14
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.61.3
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.62.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.62.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.62.6
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.62.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.62.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.62.11
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.62.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.63.1
+  note: #geography #places
+    Bozrah — Buseira (settlement · 30.7458°N, 35.6039°E)
+    Edom (human)
+
+@ISA.63.11
+  note: #geography #places
+    Egypt (human)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@ISA.64.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@ISA.65.10
+  note: #geography #places
+    Sharon — Sharon Plain (region · 32.4000°N, 34.8830°E)
+    Valley of Achor — Al Buqay’ah (valley · 31.7167°N, 35.3833°E)
+
+@ISA.65.18
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.65.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.66.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.66.8
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ISA.66.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.66.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.66.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ISA.66.19
+  note: #geography #places
+    Javan — Ionia (region · 38.2000°N, 27.5000°E)
+    Lud — another name for Lydia (human)
+    Meshech — Gordion (settlement · 39.6550°N, 31.9942°E)
+    Put — another name for Libya (human)
+    Tarshish — another name for Tartessos (human)
+    Tubal — Tabal (region · 37.2956°N, 36.2536°E)
+
+@ISA.66.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)

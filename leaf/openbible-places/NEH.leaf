@@ -1,0 +1,530 @@
+# Source: OpenBible.info Bible Geocoding Data — Nehemiah
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Nehemiah"
+v11n eng
+by source:openbible-places
+
+@NEH.1.1
+  note: #geography #places
+    Susa — Shush (settlement · 32.1892°N, 48.2578°E)
+
+@NEH.1.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.1.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.2.7
+  note: #geography #places
+    Beyond the River (human)
+
+@NEH.2.9
+  note: #geography #places
+    Beyond the River (human)
+
+@NEH.2.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.2.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.2.13
+  note: #geography #places
+    Dragon Spring — another name for En-rogel (natural)
+    Dung Gate — in Jerusalem (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Valley Gate — in Jerusalem (human)
+
+@NEH.2.14
+  note: #geography #places
+    Fountain Gate — in Jerusalem (human)
+    Siloam — Pool of Siloam (pool · 31.7706°N, 35.2350°E)
+
+@NEH.2.15
+  note: #geography #places
+    Kidron — Kidron River (river · 31.7803°N, 35.2400°E)
+    Valley Gate — in Jerusalem (human)
+
+@NEH.2.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.2.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.3.1
+  note: #geography #places
+    Sheep Gate — in Jerusalem (human)
+    Tower of Hananel — Antonia Fortress (structure · 31.7801°N, 35.2343°E)
+    Tower of the Hundred — within 500 m of the Tower of Hananel (human)
+
+@NEH.3.2
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+
+@NEH.3.3
+  note: #geography #places
+    Fish Gate — in Jerusalem (human)
+    Senaah — not a place (people group) (special)
+
+@NEH.3.5
+  note: #geography #places
+    Tekoa — Khirbet Teku’a (settlement · 31.6325°N, 35.2105°E)
+
+@NEH.3.6
+  note: #geography #places
+    Gate of Yeshanah — in Jerusalem (human)
+
+@NEH.3.7
+  note: #geography #places
+    Beyond the River (human)
+    Gibeon — El Jib (settlement · 31.8475°N, 35.1834°E)
+    Meronoth — within 6 km of Mizpah 3 (human)
+    Mizpah — Tell en Nasbeh (settlement · 31.8851°N, 35.2164°E)
+
+@NEH.3.8
+  note: #geography #places
+    Broad Wall (wall · 31.7761°N, 35.2319°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.3.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.3.11
+  note: #geography #places
+    Harim — not a place (person) (special)
+    Tower of the Ovens — in Jerusalem (human)
+
+@NEH.3.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.3.13
+  note: #geography #places
+    Dung Gate — in Jerusalem (human)
+    Valley Gate — in Jerusalem (human)
+    Zanoah — Khirbet Zanu (settlement · 31.7194°N, 35.0013°E)
+
+@NEH.3.14
+  note: #geography #places
+    Beth-haccherem — Ramat Rahel (settlement · 31.7399°N, 35.2169°E)
+    Dung Gate — in Jerusalem (human)
+
+@NEH.3.15
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+    Fountain Gate — in Jerusalem (human)
+    Mizpah — Tell en Nasbeh (settlement · 31.8851°N, 35.2164°E)
+    Siloam — Pool of Siloam (pool · 31.7706°N, 35.2350°E)
+
+@NEH.3.16
+  note: #geography #places
+    Beth-zur — Khirbet et Tubeiqa (settlement · 31.5894°N, 35.0942°E)
+
+@NEH.3.17
+  note: #geography #places
+    Keilah — Khirbet Qila (settlement · 31.6137°N, 35.0036°E)
+
+@NEH.3.18
+  note: #geography #places
+    Keilah — Khirbet Qila (settlement · 31.6137°N, 35.0036°E)
+
+@NEH.3.19
+  note: #geography #places
+    Angle — in Jerusalem (human)
+    Mizpah — Tell en Nasbeh (settlement · 31.8851°N, 35.2164°E)
+
+@NEH.3.20
+  note: #geography #places
+    Angle — in Jerusalem (human)
+
+@NEH.3.24
+  note: #geography #places
+    Angle — in Jerusalem (human)
+
+@NEH.3.25
+  note: #geography #places
+    Angle — in Jerusalem (human)
+
+@NEH.3.26
+  note: #geography #places
+    Ophel (hill · 31.7753°N, 35.2362°E)
+    Water Gate — in Jerusalem (human)
+
+@NEH.3.27
+  note: #geography #places
+    Ophel (hill · 31.7753°N, 35.2362°E)
+    Tekoa — Khirbet Teku’a (settlement · 31.6325°N, 35.2105°E)
+
+@NEH.3.28
+  note: #geography #places
+    Horse Gate — in Jerusalem (human)
+
+@NEH.3.29
+  note: #geography #places
+    East Gate — in Jerusalem (human)
+
+@NEH.3.31
+  note: #geography #places
+    Muster Gate — in Jerusalem (human)
+
+@NEH.3.32
+  note: #geography #places
+    Sheep Gate — in Jerusalem (human)
+
+@NEH.4.2
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@NEH.4.7
+  note: #geography #places
+    Ashdod — Tel Ashdod (settlement · 31.7572°N, 34.6578°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.4.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.4.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.6.2
+  note: #geography #places
+    Hakkephirim — within 10 km of Ono (human)
+    Ono — Kafr Ana (settlement · 32.0272°N, 34.8681°E)
+
+@NEH.6.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.7.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.7.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.7.6
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.7.25
+  note: #geography #places
+    Gibeon — El Jib (settlement · 31.8475°N, 35.1834°E)
+
+@NEH.7.26
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+    Netophah — Khirbet Badd Faluh (settlement · 31.6676°N, 35.2210°E)
+
+@NEH.7.27
+  note: #geography #places
+    Anathoth — Ras el Kharruba (settlement · 31.8075°N, 35.2576°E)
+
+@NEH.7.28
+  note: #geography #places
+    Azmaveth — Hizma (settlement · 31.8350°N, 35.2619°E)
+
+@NEH.7.29
+  note: #geography #places
+    Beeroth — Khirbet el Burj (settlement · 31.8238°N, 35.1872°E)
+    Chephirah — Khirbet el Kefireh (settlement · 31.8309°N, 35.1068°E)
+    Kiriath-jearim — Deir el Azar (settlement · 31.8090°N, 35.1038°E)
+
+@NEH.7.30
+  note: #geography #places
+    Geba — Jaba (settlement · 31.8575°N, 35.2611°E)
+    Ramah — Al Ram (settlement · 31.8543°N, 35.2316°E)
+
+@NEH.7.31
+  note: #geography #places
+    Michmash — Mukhmas (settlement · 31.8728°N, 35.2769°E)
+
+@NEH.7.32
+  note: #geography #places
+    Ai — another name for Ai 1 (human)
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@NEH.7.33
+  note: #geography #places
+    Nebo — Nuba (settlement · 31.6072°N, 35.0367°E)
+
+@NEH.7.35
+  note: #geography #places
+    Harim — not a place (person) (special)
+
+@NEH.7.36
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+
+@NEH.7.37
+  note: #geography #places
+    Hadid — Al Haditha (settlement · 31.9633°N, 34.9518°E)
+    Lod (settlement · 31.9500°N, 34.9000°E)
+    Ono — Kafr Ana (settlement · 32.0272°N, 34.8681°E)
+
+@NEH.7.38
+  note: #geography #places
+    Senaah — not a place (people group) (special)
+
+@NEH.7.42
+  note: #geography #places
+    Harim — not a place (person) (special)
+
+@NEH.7.61
+  note: #geography #places
+    Addon — in Babylonia (human)
+    Cherub — in Babylonia (human)
+    Immer — in Babylonia (human)
+    Tel-harsha — Nippur (settlement · 32.1261°N, 45.2308°E)
+    Tel-melah — Nippur (settlement · 32.1261°N, 45.2308°E)
+
+@NEH.7.63
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@NEH.7.73
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.8.1
+  note: #geography #places
+    Water Gate — in Jerusalem (human)
+
+@NEH.8.3
+  note: #geography #places
+    Water Gate — in Jerusalem (human)
+
+@NEH.8.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.8.16
+  note: #geography #places
+    Ephraim Gate — in Jerusalem (human)
+    Water Gate — in Jerusalem (human)
+
+@NEH.9.7
+  note: #geography #places
+    Chaldea (human)
+    Ur — another name for Ur 2 (human)
+
+@NEH.9.9
+  note: #geography #places
+    Egypt (human)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@NEH.9.13
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@NEH.9.17
+  note: #geography #places
+    Egypt (human)
+
+@NEH.9.18
+  note: #geography #places
+    Egypt (human)
+
+@NEH.9.22
+  note: #geography #places
+    Bashan (natural)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@NEH.9.32
+  note: #geography #places
+    Assyria (human)
+
+@NEH.10.27
+  note: #geography #places
+    Harim — not a place (person) (special)
+
+@NEH.11.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.11.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.11.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.11.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.11.6
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.11.9
+  note: #geography #places
+    Second Quarter — in Jerusalem (human)
+
+@NEH.11.21
+  note: #geography #places
+    Ophel (hill · 31.7753°N, 35.2362°E)
+
+@NEH.11.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.11.25
+  note: #geography #places
+    Dibon — another name for Dimonah (human)
+    Hebron — Tel Rumeida (settlement · 31.5251°N, 35.1022°E)
+    Kabzeel — Khirbet Hora (settlement · 31.2862°N, 34.9323°E)
+
+@NEH.11.26
+  note: #geography #places
+    Beth-pelet — Tell es Saqati (settlement · 31.3099°N, 34.9078°E)
+    Jeshua — Tel Yeshua (settlement · 31.2764°N, 34.9903°E)
+    Moladah — Khirbet el Waten (settlement · 31.2573°N, 34.9214°E)
+
+@NEH.11.27
+  note: #geography #places
+    Beersheba — Tel Beer Sheva (settlement · 31.2447°N, 34.8408°E)
+    Hazar-shual — within 10 km of Beersheba 1 (human)
+
+@NEH.11.28
+  note: #geography #places
+    Meconah — another name for Madmannah (human)
+    Ziklag — Tell esh Sharia (settlement · 31.3912°N, 34.6816°E)
+
+@NEH.11.29
+  note: #geography #places
+    En-rimmon — another name for Rimmon 2 (human)
+    Jarmuth — Tel Yarmuth (settlement · 31.7083°N, 34.9750°E)
+    Zorah — Tel Tzora (settlement · 31.7740°N, 34.9853°E)
+
+@NEH.11.30
+  note: #geography #places
+    Adullam — Khirbet esh Sheikh Madhkur (settlement · 31.6517°N, 35.0017°E)
+    Azekah — Tel Azekah (settlement · 31.7002°N, 34.9357°E)
+    Beersheba — Tel Beer Sheva (settlement · 31.2447°N, 34.8408°E)
+    Lachish — Tell ed Duweir (settlement · 31.5653°N, 34.8492°E)
+    Valley of Hinnom — Hinnom Valley (valley · 31.7692°N, 35.2281°E)
+    Zanoah — Khirbet Zanu (settlement · 31.7194°N, 35.0013°E)
+
+@NEH.11.31
+  note: #geography #places
+    Aija — another name for Ai 1 (human)
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+    Geba — Jaba (settlement · 31.8575°N, 35.2611°E)
+    Michmash — Mukhmas (settlement · 31.8728°N, 35.2769°E)
+
+@NEH.11.32
+  note: #geography #places
+    Ananiah — another name for Bethany 1 (human)
+    Anathoth — Ras el Kharruba (settlement · 31.8075°N, 35.2576°E)
+    Nob — Ras el Mesharif (mountain · 31.7925°N, 35.2442°E)
+
+@NEH.11.33
+  note: #geography #places
+    Gittaim — Ras Abu Hamid (settlement · 31.9030°N, 34.8899°E)
+    Hazor — Khirbet Hazzur (settlement · 31.8322°N, 35.1955°E)
+    Ramah — another name for Ramah 1 (human)
+
+@NEH.11.34
+  note: #geography #places
+    Hadid — Al Haditha (settlement · 31.9633°N, 34.9518°E)
+    Neballat — Beit Nabala (settlement · 31.9864°N, 34.9589°E)
+    Zeboim — Khirbet Sabiyeh (settlement · 32.0030°N, 34.8955°E)
+
+@NEH.11.35
+  note: #geography #places
+    Ge-harashim — within 5 km of Lod (natural)
+    Lod (settlement · 31.9500°N, 34.9000°E)
+    Ono — Kafr Ana (settlement · 32.0272°N, 34.8681°E)
+
+@NEH.12.27
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.12.28
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.12.29
+  note: #geography #places
+    Azmaveth — Hizma (settlement · 31.8350°N, 35.2619°E)
+    Beth-gilgal — another name for Gilgal 1 (human)
+    Geba — Jaba (settlement · 31.8575°N, 35.2611°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.12.31
+  note: #geography #places
+    Dung Gate — in Jerusalem (human)
+
+@NEH.12.37
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+    Fountain Gate — in Jerusalem (human)
+    Water Gate — in Jerusalem (human)
+
+@NEH.12.38
+  note: #geography #places
+    Broad Wall (wall · 31.7761°N, 35.2319°E)
+    Tower of the Ovens — in Jerusalem (human)
+
+@NEH.12.39
+  note: #geography #places
+    Ephraim Gate — in Jerusalem (human)
+    Fish Gate — in Jerusalem (human)
+    Gate of the Guard — in Jerusalem (human)
+    Gate of Yeshanah — in Jerusalem (human)
+    Sheep Gate — in Jerusalem (human)
+    Tower of Hananel — Antonia Fortress (structure · 31.7801°N, 35.2343°E)
+    Tower of the Hundred — within 500 m of the Tower of Hananel (human)
+
+@NEH.12.43
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.13.6
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.13.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.13.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.13.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@NEH.13.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.13.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@NEH.13.23
+  note: #geography #places
+    Ammon (human)
+    Ashdod — Tel Ashdod (settlement · 31.7572°N, 34.6578°E)
+    Moab — Moab 1 (human)
+
+@NEH.13.24
+  note: #geography #places
+    Ashdod — Tel Ashdod (settlement · 31.7572°N, 34.6578°E)

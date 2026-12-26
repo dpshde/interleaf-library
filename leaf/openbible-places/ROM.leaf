@@ -1,0 +1,68 @@
+# Source: OpenBible.info Bible Geocoding Data — Romans
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Romans"
+v11n eng
+by source:openbible-places
+
+@ROM.1.7
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ROM.1.15
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ROM.9.29
+  note: #geography #places
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+
+@ROM.9.33
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ROM.11.26
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@ROM.15.19
+  note: #geography #places
+    Illyricum (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ROM.15.24
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+    Spain — Hispania (region · 40.2100°N, 4.3500°W)
+
+@ROM.15.25
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ROM.15.26
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@ROM.15.27
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ROM.15.28
+  note: #geography #places
+    Spain — Hispania (region · 40.2100°N, 4.3500°W)
+
+@ROM.15.31
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@ROM.16.1
+  note: #geography #places
+    Cenchreae — Kechries (settlement · 37.8843°N, 22.9968°E)
+
+@ROM.16.5
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)

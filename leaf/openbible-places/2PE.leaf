@@ -1,0 +1,15 @@
+# Source: OpenBible.info Bible Geocoding Data — 2 Peter
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 2 Peter"
+v11n eng
+by source:openbible-places
+
+@2PE.2.6
+  note: #geography #places
+    Gomorrah — in the Valley of Siddim (human)
+    Sodom — in the Valley of Siddim (human)
+
+@2PE.2.7
+  note: #geography #places
+    Sodom — in the Valley of Siddim (human)

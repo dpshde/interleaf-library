@@ -1,0 +1,57 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Esther
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Esther"
+v11n eng
+by source:theographic
+
+@EST.1.1-22
+  note: #chronology #events
+    Ahasuerus feasts and Vashti is deposed (c. 518 BC)
+    People: Ahasuerus, Vashti, Memucan
+    Places: Susa
+
+@EST.2.1-20
+  note: #chronology #events
+    Esther is made queen (c. 514 BC)
+    People: Esther, Ahasuerus, Mordecai, Hegai
+    Places: Susa
+
+@EST.2.21-23
+  note: #chronology #events
+    Mordecai uncovers a plot against the king (c. 514 BC)
+    People: Mordecai, Bigthana, Teresh, Esther, Ahasuerus
+    Places: Susa
+
+@EST.3.1-15
+  note: #chronology #events
+    Haman plots to destroy the Jews (c. 509 BC)
+    People: Haman, Ahasuerus, Mordecai, Esther
+    Places: Susa
+    Passages: [[EST.3.1-15]], [[EST.4.1-17]]
+
+@EST.5.1-14
+  note: #chronology #events
+    Esther goes before the king (c. 509 BC)
+    People: Esther, Ahasuerus, Haman, Mordecai, Zeresh
+    Places: Susa
+
+@EST.6.1-14
+  note: #chronology #events
+    Ahasuerus honors Mordecai (c. 509 BC)
+    People: Ahasuerus, Mordecai, Haman
+    Places: Susa
+
+@EST.7.1-10
+  note: #chronology #events
+    Haman is hanged (c. 509 BC)
+    People: Haman, Esther, Ahasuerus, Harbonah, Mordecai
+    Places: Susa
+    Passages: [[EST.7.1-10]], [[EST.8.1-2]]
+
+@EST.8.3-17
+  note: #chronology #events
+    The Jews defeat their enemies (c. 508 BC)
+    People: Mordecai, Esther, Ahasuerus
+    Places: Susa
+    Passages: [[EST.8.3-17]], [[EST.9.1-32]], [[EST.10.1-3]]

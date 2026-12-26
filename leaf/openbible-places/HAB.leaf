@@ -1,0 +1,24 @@
+# Source: OpenBible.info Bible Geocoding Data — Habakkuk
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Habakkuk"
+v11n eng
+by source:openbible-places
+
+@HAB.1.6
+  note: #geography #places
+    Chaldea (human)
+
+@HAB.2.17
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@HAB.3.3
+  note: #geography #places
+    Mount Paran — another name for Mount Sinai (natural)
+    Teman — about 30 km around Bozrah 1 (human)
+
+@HAB.3.7
+  note: #geography #places
+    Cushan — another name for Midian (human)
+    Midian (human)

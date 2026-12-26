@@ -1,0 +1,43 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Joshua
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Joshua"
+v11n eng
+by source:theographic
+
+@JOS.1.1-18
+  note: #chronology #events
+    Crossing the Jordan into Canaan (c. 1450 BC)
+    People: Joshua
+    Places: Jordan
+    Passages: [[JOS.1.1-18]], [[JOS.2.1-24]], [[JOS.3.1-17]]
+
+@JOS.4.1-24
+  note: #chronology #events
+    War with Canaanites (c. 1450 BC)
+    People: Joshua, Canaan
+    Passages: [[JOS.4.1-24]], [[JOS.5.1-15]], [[JOS.6.1-27]], [[JOS.7.1-26]], [[JOS.8.1-35]], [[JOS.9.1-27]], [[JOS.10.1-43]], [[JOS.11.1-23]]
+
+@JOS.13.1-33
+  note: #chronology #events
+    Dividing the land (c. 1444 BC)
+    People: Joshua
+    Passages: [[JOS.13.1-33]], [[JOS.14.1-10]]
+
+@JOS.24.29
+  note: #chronology #events
+    Birth of Joshua (c. 1533 BC)
+    People: Joshua, Nun
+    Places: Egypt
+    Passages: [[JOS.24.29]], [[JDG.2.8]]
+  note: #chronology #events
+    Lifetime of Joshua (c. 1533 BC)
+    People: Joshua
+    Passages: [[JOS.24.29]], [[JDG.2.8]]
+
+@JOS.24.29-30
+  note: #chronology #events
+    Death of Joshua (c. 1423 BC)
+    People: Joshua
+    Places: Timnath-serah
+    Passages: [[JOS.24.29-30]], [[JDG.2.8]]

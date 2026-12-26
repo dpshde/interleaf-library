@@ -1,0 +1,1054 @@
+# Source: OpenBible.info Bible Geocoding Data — Numbers
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Numbers"
+v11n eng
+by source:openbible-places
+
+@NUM.1.1
+  note: #geography #places
+    Egypt (human)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.1.19
+  note: #geography #places
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.3.1
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@NUM.3.4
+  note: #geography #places
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.3.13
+  note: #geography #places
+    Egypt (human)
+
+@NUM.3.14
+  note: #geography #places
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.8.17
+  note: #geography #places
+    Egypt (human)
+
+@NUM.9.1
+  note: #geography #places
+    Egypt (human)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.9.5
+  note: #geography #places
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.10.11
+  note: #geography #places
+    Egypt (human)
+
+@NUM.10.12
+  note: #geography #places
+    Paran (region · 30.3032°N, 34.7767°E)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.11.3
+  note: #geography #places
+    Taberah — within 50 km of Kibroth-hattaavah (human)
+
+@NUM.11.4
+  note: #geography #places
+    Egypt (human)
+
+@NUM.11.5
+  note: #geography #places
+    Egypt (human)
+
+@NUM.11.18
+  note: #geography #places
+    Egypt (human)
+
+@NUM.11.20
+  note: #geography #places
+    Egypt (human)
+
+@NUM.11.34
+  note: #geography #places
+    Egypt (human)
+    Kibroth-hattaavah — Erweis el Ebeirig (spring · 28.7887°N, 34.2754°E)
+
+@NUM.11.35
+  note: #geography #places
+    Hazeroth — Ain el Khadra (spring · 28.8969°N, 34.4217°E)
+    Kibroth-hattaavah — Erweis el Ebeirig (spring · 28.7887°N, 34.2754°E)
+
+@NUM.12.1
+  note: #geography #places
+    Hazeroth — Ain el Khadra (spring · 28.8969°N, 34.4217°E)
+
+@NUM.12.16
+  note: #geography #places
+    Hazeroth — Ain el Khadra (spring · 28.8969°N, 34.4217°E)
+    Paran (region · 30.3032°N, 34.7767°E)
+
+@NUM.13.2
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@NUM.13.3
+  note: #geography #places
+    Paran (region · 30.3032°N, 34.7767°E)
+
+@NUM.13.17
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Negeb (natural)
+
+@NUM.13.21
+  note: #geography #places
+    Lebo-hamath — Labweh (settlement · 34.1949°N, 36.3496°E)
+    Rehob — another name for Beth-rehob (human)
+    Zin — Zin Desert (region · 30.9710°N, 35.3250°E)
+
+@NUM.13.22
+  note: #geography #places
+    Egypt (human)
+    Hebron — Tel Rumeida (settlement · 31.5251°N, 35.1022°E)
+    Negeb (natural)
+    Zoan — Tanis (settlement · 30.9769°N, 31.8800°E)
+
+@NUM.13.23
+  note: #geography #places
+    Valley of Eshcol — within 5 km of Hebron (natural)
+
+@NUM.13.24
+  note: #geography #places
+    Valley of Eshcol — within 5 km of Hebron (natural)
+
+@NUM.13.26
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Paran (region · 30.3032°N, 34.7767°E)
+
+@NUM.13.29
+  note: #geography #places
+    Amalek (human)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Negeb (natural)
+
+@NUM.14.2
+  note: #geography #places
+    Egypt (human)
+
+@NUM.14.3
+  note: #geography #places
+    Egypt (human)
+
+@NUM.14.4
+  note: #geography #places
+    Egypt (human)
+
+@NUM.14.13
+  note: #geography #places
+    Egypt (human)
+
+@NUM.14.19
+  note: #geography #places
+    Egypt (human)
+
+@NUM.14.22
+  note: #geography #places
+    Egypt (human)
+
+@NUM.14.25
+  note: #geography #places
+    Way of the Red Sea — road between the Dead Sea and the Gulf of Aqaba (road · 29.7272°N, 34.9983°E)
+
+@NUM.14.45
+  note: #geography #places
+    Hormah — Tel Masos (settlement · 31.2123°N, 34.9583°E)
+
+@NUM.15.41
+  note: #geography #places
+    Egypt (human)
+
+@NUM.16.13
+  note: #geography #places
+    Egypt (human)
+
+@NUM.20.1
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Zin — Zin Desert (region · 30.9710°N, 35.3250°E)
+
+@NUM.20.5
+  note: #geography #places
+    Egypt (human)
+
+@NUM.20.13
+  note: #geography #places
+    Meribah — another name for Kadesh-barnea (human)
+
+@NUM.20.14
+  note: #geography #places
+    Edom (human)
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+
+@NUM.20.15
+  note: #geography #places
+    Egypt (human)
+
+@NUM.20.16
+  note: #geography #places
+    Egypt (human)
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+
+@NUM.20.17
+  note: #geography #places
+    King’s Highway (road · 31.9547°N, 35.9343°E)
+
+@NUM.20.18
+  note: #geography #places
+    Edom (human)
+
+@NUM.20.20
+  note: #geography #places
+    Edom (human)
+
+@NUM.20.21
+  note: #geography #places
+    Edom (human)
+
+@NUM.20.22
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@NUM.20.23
+  note: #geography #places
+    Edom (human)
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@NUM.20.24
+  note: #geography #places
+    Meribah — another name for Kadesh-barnea (human)
+
+@NUM.20.25
+  note: #geography #places
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@NUM.20.27
+  note: #geography #places
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@NUM.21.1
+  note: #geography #places
+    Arad — Tel Arad (settlement · 31.2808°N, 35.1250°E)
+    Atharim — road between Kadesh-barnea and Arad (road · 30.8790°N, 34.7798°E)
+    Negeb (natural)
+
+@NUM.21.3
+  note: #geography #places
+    Hormah — Tel Masos (settlement · 31.2123°N, 34.9583°E)
+
+@NUM.21.4
+  note: #geography #places
+    Edom (human)
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+    Way of the Red Sea — road between the Dead Sea and the Gulf of Aqaba (road · 29.7272°N, 34.9983°E)
+
+@NUM.21.5
+  note: #geography #places
+    Egypt (human)
+
+@NUM.21.10
+  note: #geography #places
+    Oboth — Ein Weibeh (spring · 30.6167°N, 35.1900°E)
+
+@NUM.21.11
+  note: #geography #places
+    Iye-abarim — Medeineh (settlement · 30.9560°N, 35.7795°E)
+    Moab — Moab 1 (human)
+    Oboth — Ein Weibeh (spring · 30.6167°N, 35.1900°E)
+
+@NUM.21.12
+  note: #geography #places
+    Valley of Zered — another name for the Zered (natural)
+
+@NUM.21.13
+  note: #geography #places
+    Arnon — Wadi Mujib (wadi · 31.4658°N, 35.5733°E)
+    Moab — Moab 1 (human)
+
+@NUM.21.14
+  note: #geography #places
+    Arnon — Wadi Mujib (wadi · 31.4658°N, 35.5733°E)
+    Suphah — Sufeh (settlement · 31.6656°N, 35.8175°E)
+    Waheb — within 50 km of Suphah (human)
+
+@NUM.21.15
+  note: #geography #places
+    Ar — Khirbet al Balua (settlement · 31.3599°N, 35.7828°E)
+    Moab — Moab 1 (human)
+
+@NUM.21.16
+  note: #geography #places
+    Beer — another name for Beer-elim (human)
+
+@NUM.21.18
+  note: #geography #places
+    Mattanah — Khirbet el Medeiyineh (settlement · 31.5883°N, 35.9079°E)
+
+@NUM.21.19
+  note: #geography #places
+    Bamoth — Khirbet el Quweiqiyeh (settlement · 31.7318°N, 35.7409°E)
+    Mattanah — Khirbet el Medeiyineh (settlement · 31.5883°N, 35.9079°E)
+    Nahaliel — Wadi Zerqa Main (wadi · 31.6181°N, 35.5672°E)
+
+@NUM.21.20
+  note: #geography #places
+    Bamoth — Khirbet el Quweiqiyeh (settlement · 31.7318°N, 35.7409°E)
+    Jeshimon (natural)
+    Moab — Moab 1 (human)
+    Pisgah — Rujm Siyaghah (mountain · 31.7678°N, 35.7256°E)
+
+@NUM.21.22
+  note: #geography #places
+    King’s Highway (road · 31.9547°N, 35.9343°E)
+
+@NUM.21.23
+  note: #geography #places
+    Jahaz — Khirbet el Medeiyineh (settlement · 31.5883°N, 35.9079°E)
+
+@NUM.21.24
+  note: #geography #places
+    Ammon (human)
+    Arnon — Wadi Mujib (wadi · 31.4658°N, 35.5733°E)
+    Jabbok — Zarqa River (river · 32.1153°N, 35.5431°E)
+    Jazer — Khirbet Sara (settlement · 31.9445°N, 35.8301°E)
+
+@NUM.21.25
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@NUM.21.26
+  note: #geography #places
+    Arnon — Wadi Mujib (wadi · 31.4658°N, 35.5733°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Moab — Moab 1 (human)
+
+@NUM.21.27
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@NUM.21.28
+  note: #geography #places
+    Ar — Khirbet al Balua (settlement · 31.3599°N, 35.7828°E)
+    Arnon — Wadi Mujib (wadi · 31.4658°N, 35.5733°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Moab — Moab 1 (human)
+
+@NUM.21.29
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.21.30
+  note: #geography #places
+    Dibon — Tall Dhiban (settlement · 31.5022°N, 35.7766°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Medeba — Madaba (settlement · 31.7161°N, 35.7955°E)
+    Nophah — in Moab 1 (human)
+
+@NUM.21.32
+  note: #geography #places
+    Jazer — Khirbet Sara (settlement · 31.9445°N, 35.8301°E)
+
+@NUM.21.33
+  note: #geography #places
+    Bashan (natural)
+    Edrei — Daraa (settlement · 32.6253°N, 36.1061°E)
+
+@NUM.21.34
+  note: #geography #places
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+
+@NUM.22.1
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.22.3
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.22.4
+  note: #geography #places
+    Midian (human)
+    Moab — Moab 1 (human)
+
+@NUM.22.5
+  note: #geography #places
+    Amaw — between Aleppo and Carchemish (region · 36.7014°N, 38.0865°E)
+    Egypt (human)
+    Pethor — another name for Pitru (human)
+    River — another name for the Euphrates (natural)
+
+@NUM.22.7
+  note: #geography #places
+    Midian (human)
+    Moab — Moab 1 (human)
+
+@NUM.22.8
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.22.10
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.22.11
+  note: #geography #places
+    Egypt (human)
+
+@NUM.22.14
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.22.21
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.22.36
+  note: #geography #places
+    Arnon — Wadi Mujib (wadi · 31.4658°N, 35.5733°E)
+    Ir-moab — another name for Ar (human)
+
+@NUM.22.39
+  note: #geography #places
+    Kiriath-huzoth — within 10 km of Dibon 1 (human)
+
+@NUM.22.41
+  note: #geography #places
+    Bamoth-baal — another name for Bamoth (human)
+
+@NUM.23.6
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.23.7
+  note: #geography #places
+    Aram (human)
+    East — region around Rabbah 1 (natural)
+    Moab — Moab 1 (human)
+
+@NUM.23.14
+  note: #geography #places
+    Pisgah — Rujm Siyaghah (mountain · 31.7678°N, 35.7256°E)
+    Zophim — Tila as Safa (mountain · 31.7711°N, 35.7339°E)
+
+@NUM.23.17
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.23.22
+  note: #geography #places
+    Egypt (human)
+
+@NUM.23.28
+  note: #geography #places
+    Jeshimon (natural)
+    Peor — within 1 km of Beth-peor (natural)
+
+@NUM.24.8
+  note: #geography #places
+    Egypt (human)
+
+@NUM.24.17
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.24.18
+  note: #geography #places
+    Edom (human)
+    Mount Seir — Jebel esh Shera (mountain · 30.1843°N, 35.3166°E)
+
+@NUM.24.20
+  note: #geography #places
+    Amalek (human)
+
+@NUM.24.22
+  note: #geography #places
+    Asshur — Assur (settlement · 35.4567°N, 43.2625°E)
+    Kain — Khirbet Bani Dar (settlement · 31.4963°N, 35.1515°E)
+
+@NUM.24.24
+  note: #geography #places
+    Amalek (human)
+    Asshur — Assur (settlement · 35.4567°N, 43.2625°E)
+    Kittim — another name for Cyprus (natural)
+
+@NUM.25.1
+  note: #geography #places
+    Moab — Moab 1 (human)
+    Shittim — Tall el Hammam (settlement · 31.8402°N, 35.6737°E)
+
+@NUM.25.2
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@NUM.25.3
+  note: #geography #places
+    Peor — within 1 km of Beth-peor (natural)
+
+@NUM.25.5
+  note: #geography #places
+    Peor — within 1 km of Beth-peor (natural)
+
+@NUM.25.15
+  note: #geography #places
+    Midian (human)
+
+@NUM.25.18
+  note: #geography #places
+    Midian (human)
+    Peor — within 1 km of Beth-peor (natural)
+
+@NUM.26.3
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.26.4
+  note: #geography #places
+    Egypt (human)
+
+@NUM.26.19
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@NUM.26.59
+  note: #geography #places
+    Egypt (human)
+
+@NUM.26.63
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.26.64
+  note: #geography #places
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.27.12
+  note: #geography #places
+    Abarim (mountain range · 31.7539°N, 35.7152°E)
+
+@NUM.27.14
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Meribah — another name for Kadesh-barnea (human)
+    Zin — Zin Desert (region · 30.9710°N, 35.3250°E)
+
+@NUM.28.6
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@NUM.28.7
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@NUM.31.3
+  note: #geography #places
+    Midian (human)
+
+@NUM.31.7
+  note: #geography #places
+    Midian (human)
+
+@NUM.31.8
+  note: #geography #places
+    Midian (human)
+
+@NUM.31.9
+  note: #geography #places
+    Midian (human)
+
+@NUM.31.12
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.31.16
+  note: #geography #places
+    Peor — within 1 km of Beth-peor (natural)
+
+@NUM.32.1
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+    Jazer — Khirbet Sara (settlement · 31.9445°N, 35.8301°E)
+
+@NUM.32.3
+  note: #geography #places
+    Ataroth — Khirbet Ataruz (settlement · 31.5753°N, 35.6659°E)
+    Beon — another name for Baal-meon (human)
+    Dibon — Tall Dhiban (settlement · 31.5022°N, 35.7766°E)
+    Elealeh — Al ‘Al (settlement · 31.8193°N, 35.8283°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Jazer — Khirbet Sara (settlement · 31.9445°N, 35.8301°E)
+    Nebo — Khirbet al Mukhayyat (settlement · 31.7491°N, 35.7439°E)
+    Nimrah — another name for Beth-nimrah (human)
+    Sibmah — Qarn al Qubish (settlement · 31.7824°N, 35.7613°E)
+
+@NUM.32.5
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.32.8
+  note: #geography #places
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+
+@NUM.32.9
+  note: #geography #places
+    Valley of Eshcol — within 5 km of Hebron (natural)
+
+@NUM.32.11
+  note: #geography #places
+    Egypt (human)
+
+@NUM.32.19
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.32.21
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.32.22
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.32.26
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@NUM.32.29
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.32.30
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@NUM.32.32
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.32.33
+  note: #geography #places
+    Bashan (natural)
+
+@NUM.32.34
+  note: #geography #places
+    Aroer — Arair (settlement · 31.4708°N, 35.8194°E)
+    Ataroth — Khirbet Ataruz (settlement · 31.5753°N, 35.6659°E)
+    Dibon — Tall Dhiban (settlement · 31.5022°N, 35.7766°E)
+
+@NUM.32.35
+  note: #geography #places
+    Atroth-shophan — Rujm Ataruz (settlement · 31.5913°N, 35.6874°E)
+    Jazer — Khirbet Sara (settlement · 31.9445°N, 35.8301°E)
+    Jogbehah — Khirbet Jubeiha (settlement · 32.0135°N, 35.8558°E)
+
+@NUM.32.36
+  note: #geography #places
+    Beth-haram — Tall Iktanu (settlement · 31.8193°N, 35.6719°E)
+    Beth-nimrah — Tall Bleibel (settlement · 31.9091°N, 35.6387°E)
+
+@NUM.32.37
+  note: #geography #places
+    Elealeh — Al ‘Al (settlement · 31.8193°N, 35.8283°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Kiriathaim — Khirbet al Mukhayyat (settlement · 31.7491°N, 35.7439°E)
+
+@NUM.32.38
+  note: #geography #places
+    Baal-meon — Ma‘in (settlement · 31.6795°N, 35.7353°E)
+    Nebo — Khirbet al Mukhayyat (settlement · 31.7491°N, 35.7439°E)
+    Sibmah — Qarn al Qubish (settlement · 31.7824°N, 35.7613°E)
+
+@NUM.32.39
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@NUM.32.40
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@NUM.32.41
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+    Havvoth-jair (human)
+
+@NUM.32.42
+  note: #geography #places
+    Kenath — Qanawat (settlement · 32.7562°N, 36.6190°E)
+    Nobah — another name for Kenath (human)
+
+@NUM.33.1
+  note: #geography #places
+    Egypt (human)
+
+@NUM.33.3
+  note: #geography #places
+    Rameses — Qantir (settlement · 30.7994°N, 31.8342°E)
+
+@NUM.33.4
+  note: #geography #places
+    Egypt (human)
+
+@NUM.33.5
+  note: #geography #places
+    Rameses — Qantir (settlement · 30.7994°N, 31.8342°E)
+    Succoth — Tell el Maskhuta (settlement · 30.5527°N, 32.0990°E)
+
+@NUM.33.6
+  note: #geography #places
+    Etham — another name for Pithom (human)
+    Succoth — Tell el Maskhuta (settlement · 30.5527°N, 32.0990°E)
+
+@NUM.33.7
+  note: #geography #places
+    Baal-zephon — Tell Defenneh (settlement · 30.8606°N, 32.1714°E)
+    Etham — another name for Pithom (human)
+    Migdol — Tell el Herr (settlement · 30.9648°N, 32.4929°E)
+    Pi-hahiroth — within 1 km of Baal-zephon (natural)
+
+@NUM.33.8
+  note: #geography #places
+    Etham — another name for Pithom (human)
+    Marah — Ain Hawarah (spring · 29.3460°N, 32.9428°E)
+    Pi-hahiroth — within 1 km of Baal-zephon (natural)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@NUM.33.9
+  note: #geography #places
+    Elim — Wadi Gharandal (wadi · 29.2547°N, 32.9158°E)
+    Marah — Ain Hawarah (spring · 29.3460°N, 32.9428°E)
+
+@NUM.33.10
+  note: #geography #places
+    Elim — Wadi Gharandal (wadi · 29.2547°N, 32.9158°E)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@NUM.33.11
+  note: #geography #places
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+    Sin — Debbet er Ramleh (region · 29.1478°N, 33.5367°E)
+
+@NUM.33.12
+  note: #geography #places
+    Dophkah — Serabit el Khadim (settlement · 29.0367°N, 33.4594°E)
+    Sin — Debbet er Ramleh (region · 29.1478°N, 33.5367°E)
+
+@NUM.33.13
+  note: #geography #places
+    Alush — Wadi el Esh (wadi · 28.7703°N, 33.7675°E)
+    Dophkah — Serabit el Khadim (settlement · 29.0367°N, 33.4594°E)
+
+@NUM.33.14
+  note: #geography #places
+    Alush — Wadi el Esh (wadi · 28.7703°N, 33.7675°E)
+    Rephidim — Wadi Rufaiyil (wadi · 28.6231°N, 33.8803°E)
+
+@NUM.33.15
+  note: #geography #places
+    Rephidim — Wadi Rufaiyil (wadi · 28.6231°N, 33.8803°E)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.33.16
+  note: #geography #places
+    Kibroth-hattaavah — Erweis el Ebeirig (spring · 28.7887°N, 34.2754°E)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@NUM.33.17
+  note: #geography #places
+    Hazeroth — Ain el Khadra (spring · 28.8969°N, 34.4217°E)
+    Kibroth-hattaavah — Erweis el Ebeirig (spring · 28.7887°N, 34.2754°E)
+
+@NUM.33.18
+  note: #geography #places
+    Hazeroth — Ain el Khadra (spring · 28.8969°N, 34.4217°E)
+    Rithmah — Wadi Ratamah (wadi · 29.0337°N, 34.1255°E)
+
+@NUM.33.19
+  note: #geography #places
+    Rimmon-perez — Naqb al Biyar (wadi · 29.5402°N, 34.6543°E)
+    Rithmah — Wadi Ratamah (wadi · 29.0337°N, 34.1255°E)
+
+@NUM.33.20
+  note: #geography #places
+    Libnah — Wadi el Beidha (wadi · 29.9932°N, 34.7040°E)
+    Rimmon-perez — Naqb al Biyar (wadi · 29.5402°N, 34.6543°E)
+
+@NUM.33.21
+  note: #geography #places
+    Libnah — Wadi el Beidha (wadi · 29.9932°N, 34.7040°E)
+    Rissah — Sharma (settlement · 28.0260°N, 35.2480°E)
+
+@NUM.33.22
+  note: #geography #places
+    Kehelathah — another name for Makheloth (human)
+    Rissah — Sharma (settlement · 28.0260°N, 35.2480°E)
+
+@NUM.33.23
+  note: #geography #places
+    Kehelathah — another name for Makheloth (human)
+    Mount Shepher — within 50 km of Haradah (natural)
+
+@NUM.33.24
+  note: #geography #places
+    Haradah — Wadi Lussan (wadi · 30.5066°N, 34.3036°E)
+    Mount Shepher — within 50 km of Haradah (natural)
+
+@NUM.33.25
+  note: #geography #places
+    Haradah — Wadi Lussan (wadi · 30.5066°N, 34.3036°E)
+    Makheloth — Kuntillet Ajrud (settlement · 30.1931°N, 34.4211°E)
+
+@NUM.33.26
+  note: #geography #places
+    Makheloth — Kuntillet Ajrud (settlement · 30.1931°N, 34.4211°E)
+    Tahath — within 50 km of Terah (human)
+
+@NUM.33.27
+  note: #geography #places
+    Tahath — within 50 km of Terah (human)
+    Terah — within 50 km of Mithkah (human)
+
+@NUM.33.28
+  note: #geography #places
+    Mithkah — within 50 km of Hashmonah (human)
+    Terah — within 50 km of Mithkah (human)
+
+@NUM.33.29
+  note: #geography #places
+    Hashmonah — another name for Heshmon (human)
+    Mithkah — within 50 km of Hashmonah (human)
+
+@NUM.33.30
+  note: #geography #places
+    Hashmonah — another name for Heshmon (human)
+    Moseroth — within 50 km of Mount Hor 1 (human)
+
+@NUM.33.31
+  note: #geography #places
+    Bene-jaakan — Birein (settlement · 30.7918°N, 34.4725°E)
+    Moseroth — within 50 km of Mount Hor 1 (human)
+
+@NUM.33.32
+  note: #geography #places
+    Bene-jaakan — Birein (settlement · 30.7918°N, 34.4725°E)
+    Hor-haggidgad — Wadi Khadakhid (wadi · 30.1142°N, 34.7115°E)
+
+@NUM.33.33
+  note: #geography #places
+    Hor-haggidgad — Wadi Khadakhid (wadi · 30.1142°N, 34.7115°E)
+    Jotbathah — Taba (settlement · 29.4925°N, 34.8969°E)
+
+@NUM.33.34
+  note: #geography #places
+    Abronah — another name for Elath (human)
+    Jotbathah — Taba (settlement · 29.4925°N, 34.8969°E)
+
+@NUM.33.35
+  note: #geography #places
+    Abronah — another name for Elath (human)
+    Ezion-geber — Jezirat Faraun (island · 29.4628°N, 34.8601°E)
+
+@NUM.33.36
+  note: #geography #places
+    Ezion-geber — Jezirat Faraun (island · 29.4628°N, 34.8601°E)
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Zin — Zin Desert (region · 30.9710°N, 35.3250°E)
+
+@NUM.33.37
+  note: #geography #places
+    Edom (human)
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@NUM.33.38
+  note: #geography #places
+    Egypt (human)
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@NUM.33.39
+  note: #geography #places
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+
+@NUM.33.40
+  note: #geography #places
+    Arad — Tel Arad (settlement · 31.2808°N, 35.1250°E)
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Negeb (natural)
+
+@NUM.33.41
+  note: #geography #places
+    Mount Hor — Har Zin (mountain · 30.8321°N, 35.0569°E)
+    Zalmonah — Wadi es Salmaneh (wadi · 30.8122°N, 35.3734°E)
+
+@NUM.33.42
+  note: #geography #places
+    Punon — Khirbet Faynan (settlement · 30.6277°N, 35.4936°E)
+    Zalmonah — Wadi es Salmaneh (wadi · 30.8122°N, 35.3734°E)
+
+@NUM.33.43
+  note: #geography #places
+    Oboth — Ein Weibeh (spring · 30.6167°N, 35.1900°E)
+    Punon — Khirbet Faynan (settlement · 30.6277°N, 35.4936°E)
+
+@NUM.33.44
+  note: #geography #places
+    Iye-abarim — Medeineh (settlement · 30.9560°N, 35.7795°E)
+    Moab — Moab 1 (human)
+    Oboth — Ein Weibeh (spring · 30.6167°N, 35.1900°E)
+
+@NUM.33.45
+  note: #geography #places
+    Dibon — Tall Dhiban (settlement · 31.5022°N, 35.7766°E)
+    Iye-abarim — Medeineh (settlement · 30.9560°N, 35.7795°E)
+
+@NUM.33.46
+  note: #geography #places
+    Almon-diblathaim — another name for Beth-diblathaim (human)
+    Dibon — Tall Dhiban (settlement · 31.5022°N, 35.7766°E)
+
+@NUM.33.47
+  note: #geography #places
+    Abarim (mountain range · 31.7539°N, 35.7152°E)
+    Almon-diblathaim — another name for Beth-diblathaim (human)
+    Nebo — Khirbet al Mukhayyat (settlement · 31.7491°N, 35.7439°E)
+
+@NUM.33.48
+  note: #geography #places
+    Abarim (mountain range · 31.7539°N, 35.7152°E)
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.33.49
+  note: #geography #places
+    Abel-shittim — another name for Shittim (human)
+    Beth-jeshimoth — Tell Azeimeh (settlement · 31.7826°N, 35.6213°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.33.50
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.33.51
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.34.2
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@NUM.34.3
+  note: #geography #places
+    Edom (human)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+    Zin — Zin Desert (region · 30.9710°N, 35.3250°E)
+
+@NUM.34.4
+  note: #geography #places
+    Akrabbim — Ma’ale Akrabbim (mountain pass · 30.9066°N, 35.1313°E)
+    Azmon — Ain Muweileh (spring · 30.6875°N, 34.3333°E)
+    Hazar-addar — Ein Qedeis (spring · 30.5834°N, 34.4841°E)
+    Kadesh-barnea — Ain el Qudeirat (spring · 30.6483°N, 34.4222°E)
+    Zin — another name for Zin 1 (natural)
+
+@NUM.34.5
+  note: #geography #places
+    Azmon — Ain Muweileh (spring · 30.6875°N, 34.3333°E)
+    Brook of Egypt — Wadi al Arish (wadi · 31.1457°N, 33.8065°E)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+
+@NUM.34.6
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+
+@NUM.34.7
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Mount Hor — another name for Mount Hermon (natural)
+
+@NUM.34.8
+  note: #geography #places
+    Lebo-hamath — Labweh (settlement · 34.1949°N, 36.3496°E)
+    Mount Hor — another name for Mount Hermon (natural)
+    Zedad — Sadad (settlement · 34.3135°N, 36.9242°E)
+
+@NUM.34.9
+  note: #geography #places
+    Hazar-enan — Al Qaryatayn (settlement · 34.2294°N, 37.2406°E)
+    Ziphron — Huwwarin (settlement · 34.2667°N, 37.0667°E)
+
+@NUM.34.10
+  note: #geography #places
+    Hazar-enan — Al Qaryatayn (settlement · 34.2294°N, 37.2406°E)
+    Shepham — within 100 km of Riblah 2 (human)
+
+@NUM.34.11
+  note: #geography #places
+    Ain — Khirbet Ayun (settlement · 32.7186°N, 35.6679°E)
+    Riblah — Arbin (settlement · 33.5369°N, 36.3661°E)
+    Sea of Galilee (body of water · 32.8189°N, 35.5900°E)
+    Shepham — within 100 km of Riblah 2 (human)
+
+@NUM.34.12
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Salt Sea — Dead Sea (body of water · 31.5000°N, 35.5000°E)
+
+@NUM.34.15
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.34.29
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@NUM.35.1
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)
+
+@NUM.35.10
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.35.14
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@NUM.36.13
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Moab — Moab 2 (human)

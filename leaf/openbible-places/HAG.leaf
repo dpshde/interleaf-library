@@ -1,0 +1,10 @@
+# Source: OpenBible.info Bible Geocoding Data — Haggai
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Haggai"
+v11n eng
+by source:openbible-places
+
+@HAG.2.5
+  note: #geography #places
+    Egypt (human)

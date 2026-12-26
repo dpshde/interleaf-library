@@ -1,0 +1,451 @@
+# Source: OpenBible.info Bible Geocoding Data — Ezra
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Ezra"
+v11n eng
+by source:openbible-places
+
+@EZR.1.1
+  note: #geography #places
+    Persia (human)
+
+@EZR.1.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Persia (human)
+
+@EZR.1.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.1.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.1.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.1.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.1.8
+  note: #geography #places
+    Persia (human)
+
+@EZR.1.11
+  note: #geography #places
+    Babylonia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.2.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Babylonia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.2.20
+  note: #geography #places
+    Gibbar — not a place (person) (special)
+
+@EZR.2.21
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+
+@EZR.2.22
+  note: #geography #places
+    Netophah — Khirbet Badd Faluh (settlement · 31.6676°N, 35.2210°E)
+
+@EZR.2.23
+  note: #geography #places
+    Anathoth — Ras el Kharruba (settlement · 31.8075°N, 35.2576°E)
+
+@EZR.2.24
+  note: #geography #places
+    Azmaveth — Hizma (settlement · 31.8350°N, 35.2619°E)
+
+@EZR.2.25
+  note: #geography #places
+    Beeroth — Khirbet el Burj (settlement · 31.8238°N, 35.1872°E)
+    Chephirah — Khirbet el Kefireh (settlement · 31.8309°N, 35.1068°E)
+    Kiriath-jearim — Deir el Azar (settlement · 31.8090°N, 35.1038°E)
+
+@EZR.2.26
+  note: #geography #places
+    Geba — Jaba (settlement · 31.8575°N, 35.2611°E)
+    Ramah — Al Ram (settlement · 31.8543°N, 35.2316°E)
+
+@EZR.2.27
+  note: #geography #places
+    Michmash — Mukhmas (settlement · 31.8728°N, 35.2769°E)
+
+@EZR.2.28
+  note: #geography #places
+    Ai — another name for Ai 1 (human)
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@EZR.2.29
+  note: #geography #places
+    Nebo — Nuba (settlement · 31.6072°N, 35.0367°E)
+
+@EZR.2.30
+  note: #geography #places
+    Magbish — Khirbet el Makhbiyeh (settlement · 31.6382°N, 34.9532°E)
+
+@EZR.2.32
+  note: #geography #places
+    Harim — not a place (person) (special)
+
+@EZR.2.33
+  note: #geography #places
+    Hadid — Al Haditha (settlement · 31.9633°N, 34.9518°E)
+    Lod (settlement · 31.9500°N, 34.9000°E)
+    Ono — Kafr Ana (settlement · 32.0272°N, 34.8681°E)
+
+@EZR.2.34
+  note: #geography #places
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+
+@EZR.2.35
+  note: #geography #places
+    Senaah — not a place (people group) (special)
+
+@EZR.2.39
+  note: #geography #places
+    Harim — not a place (person) (special)
+
+@EZR.2.59
+  note: #geography #places
+    Addon — in Babylonia (human)
+    Cherub — in Babylonia (human)
+    Immer — in Babylonia (human)
+    Tel-harsha — Nippur (settlement · 32.1261°N, 45.2308°E)
+    Tel-melah — Nippur (settlement · 32.1261°N, 45.2308°E)
+
+@EZR.2.61
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@EZR.2.68
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.2.70
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.3.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.3.7
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Persia (human)
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@EZR.3.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.4.2
+  note: #geography #places
+    Assyria (human)
+
+@EZR.4.3
+  note: #geography #places
+    Persia (human)
+
+@EZR.4.5
+  note: #geography #places
+    Persia (human)
+
+@EZR.4.6
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.4.7
+  note: #geography #places
+    Persia (human)
+
+@EZR.4.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.4.9
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Elam (human)
+    Erech — Uruk (settlement · 31.3222°N, 45.6361°E)
+    Persia (human)
+    Susa — Shush (settlement · 32.1892°N, 48.2578°E)
+
+@EZR.4.10
+  note: #geography #places
+    Beyond the River (human)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@EZR.4.11
+  note: #geography #places
+    Beyond the River (human)
+
+@EZR.4.12
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.4.16
+  note: #geography #places
+    Beyond the River (human)
+
+@EZR.4.17
+  note: #geography #places
+    Beyond the River (human)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@EZR.4.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.4.20
+  note: #geography #places
+    Beyond the River (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.4.23
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.4.24
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Persia (human)
+
+@EZR.5.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.5.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.5.3
+  note: #geography #places
+    Beyond the River (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.5.6
+  note: #geography #places
+    Beyond the River (human)
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+
+@EZR.5.8
+  note: #geography #places
+    Judea — Judea 2 (human)
+
+@EZR.5.12
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Babylonia (human)
+
+@EZR.5.13
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@EZR.5.14
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.5.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.5.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.5.17
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.6.1
+  note: #geography #places
+    Babylonia (human)
+
+@EZR.6.2
+  note: #geography #places
+    Ecbatana — Tell Hagmatana (settlement · 34.8065°N, 48.5162°E)
+    Media (human)
+
+@EZR.6.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.6.5
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.6.6
+  note: #geography #places
+    Beyond the River (human)
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+
+@EZR.6.8
+  note: #geography #places
+    Beyond the River (human)
+
+@EZR.6.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.6.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.6.13
+  note: #geography #places
+    Beyond the River (human)
+
+@EZR.6.14
+  note: #geography #places
+    Persia (human)
+
+@EZR.6.18
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.6.22
+  note: #geography #places
+    Assyria (human)
+
+@EZR.7.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Persia (human)
+
+@EZR.7.6
+  note: #geography #places
+    Babylonia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.9
+  note: #geography #places
+    Babylonia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.14
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.16
+  note: #geography #places
+    Babylonia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.21
+  note: #geography #places
+    Beyond the River (human)
+
+@EZR.7.25
+  note: #geography #places
+    Beyond the River (human)
+
+@EZR.7.27
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.7.28
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.8.1
+  note: #geography #places
+    Babylonia (human)
+
+@EZR.8.15
+  note: #geography #places
+    Ahava — within 250 km of Babylon 1 (human)
+
+@EZR.8.17
+  note: #geography #places
+    Casiphia — in Babylonia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.8.21
+  note: #geography #places
+    Ahava — within 250 km of Babylon 1 (human)
+
+@EZR.8.29
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.8.30
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.8.31
+  note: #geography #places
+    Ahava — within 250 km of Babylon 1 (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.8.32
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.8.36
+  note: #geography #places
+    Beyond the River (human)
+
+@EZR.9.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 2 (human)
+    Persia (human)
+
+@EZR.10.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.10.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@EZR.10.31
+  note: #geography #places
+    Harim — not a place (person) (special)
+
+@EZR.10.43
+  note: #geography #places
+    Nebo — not a place (person) (special)

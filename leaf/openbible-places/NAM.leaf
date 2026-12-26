@@ -1,0 +1,93 @@
+# Source: OpenBible.info Bible Geocoding Data — Nahum
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Nahum"
+v11n eng
+by source:openbible-places
+
+@NAM.1.1
+  note: #geography #places
+    Elkosh — El Kauzeh (settlement · 33.1214°N, 35.3383°E)
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.1.4
+  note: #geography #places
+    Bashan (natural)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+
+@NAM.1.8
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.1.11
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.1.13
+  note: #geography #places
+    Assyria (human)
+
+@NAM.1.14
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.2.1
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.2.5
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.2.7
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.2.8
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.2.9
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.2.11
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.3.1
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.3.4
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.3.7
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.3.8
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+    Thebes (settlement · 25.7206°N, 32.6103°E)
+
+@NAM.3.9
+  note: #geography #places
+    Cush — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Egypt (human)
+    Libya (human)
+    Put — another name for Libya (human)
+
+@NAM.3.10
+  note: #geography #places
+    Thebes (settlement · 25.7206°N, 32.6103°E)
+
+@NAM.3.11
+  note: #geography #places
+    Nineveh (settlement · 36.3594°N, 43.1528°E)
+
+@NAM.3.18
+  note: #geography #places
+    Assyria (human)

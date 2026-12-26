@@ -1,0 +1,360 @@
+# Source: Augsburg Confession (1530) (symbolics.dev CC0)
+# Upstream: https://symbolics.dev/api/v1/documents/augsburg1530
+# License: CC0 1.0 / Public Domain (https://creativecommons.org/publicdomain/zero/1.0/)
+title "Augsburg Confession (1530)"
+v11n eng
+by source:augsburg-confession
+
+@GEN.1.28
+  note: #augsburg-confession #doctrine #of-the-marriage-of-priests
+    Augsburg Confession 23.1 [3] — Of the Marriage of Priests
+    Nor is it in man’s power, without a special gift and work of God, to alter his creation.
+
+@GEN.2.18
+  note: #augsburg-confession #doctrine #of-monastic-vows
+    Augsburg Confession 27.2 [2] — Of Monastic Vows
+    They therefore that are obedient to this commandment and ordinance of God, do not sin.
+
+@EXO.20.7
+  note: #augsburg-confession #doctrine #of-the-mass
+    Augsburg Confession 24.2 [2] — Of the Mass
+    And from the beginning of the world, there neither was nor is any divine thing, which seems so to have been employed for gain, as the Mass.
+
+@PSA.19.12
+  note: #augsburg-confession #doctrine #of-confession
+    Augsburg Confession 25.4 [1] — Of Confession
+    But of Confession our Churches teach, that the enumeration of sins is not necessary, nor are consciences to be burdened with the care of enumerating all sins, inasmuch as it is impossible to recount all sins, as the Psalm (19:31) testifies: “Who can understand his errors?” So also Jeremiah (17:9): “The heart is deceitful above all things, and desperately wicked.
+
+@JER.17.9
+  note: #augsburg-confession #doctrine #of-confession
+    Augsburg Confession 25.4 [2] — Of Confession
+    Who can know it?” But if no sins were remitted except what were recounted, consciences could never find peace, because very many sins they can neither see nor remember.
+
+@MAT.7.15
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.5 [2] — Of Ecclesiastical Power
+    “If an angel from heaven preach any other Gospel, let him be accursed:” Gal.
+
+@MAT.15.9
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.4 [1] — Of the Distinction of Meats, and of Traditions
+    Christ therefore exacteth no unprofitable service.
+  note: #augsburg-confession #doctrine #of-monastic-vows
+    Augsburg Confession 27.7 [1] — Of Monastic Vows
+    And Paul doth everywhere teach, that righteousness is not to be sought of our own observances, and services which are devised by men; but that it cometh by faith to those that believe that they are received into favor by God for Christ’s sake.
+
+@MAT.15.11
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.4 [2] — Of the Distinction of Meats, and of Traditions
+    So also Paul: “The kingdom of God is not meat and drink:” Rom.
+
+@MAT.15.13
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [6] — Of Ecclesiastical Power
+    If bishops have authority to burden the Churches with innumerable traditions, and to snare men’s consciences, why doth the Scripture so oft forbid to make and to listen to traditions?
+
+@MAT.15.14
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [5] — Of Ecclesiastical Power
+    And he condemneth such services: “Every plant which my heavenly Father hath not planted, shall be rooted up:” ver.
+
+@MAT.17.21
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.5 [2] — Of the Distinction of Meats, and of Traditions
+    And Paul saith, “I keep under my body, and bring it into subjection:” 1 Cor.
+
+@MAT.19.11
+  note: #augsburg-confession #doctrine #of-the-marriage-of-priests
+    Augsburg Confession 23.1 [2] — Of the Marriage of Priests
+    19:11; where he showeth that all men are not fit for a single life, because that God created mankind, male and female: Gen.
+
+@MAT.26.27
+  note: #augsburg-confession #doctrine #of-both-kinds-in-the-lord-s-supper
+    Augsburg Confession 22.1 [1] — Of both Kinds [in the Lord’s Supper]
+    26:27; where Christ doth manifestly command concerning the cup, that all should drink.
+
+@MRK.16.15
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.2 [2] — Of Ecclesiastical Power
+    This power is put in execution, only by teaching or preaching the Gospel, and administering the Sacraments, either to many, or to single individuals, in accordance with their call.
+
+@LUK.10.16
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.5 [1] — Of Ecclesiastical Power
+    But when they teach or determine anything contrary to the Gospel, then have the Churches a commandment of God, which forbiddeth obedience to them: “Beware of false prophets:” Matt.
+
+@LUK.12.14
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.3 [2] — Of Ecclesiastical Power
+    And Paul saith, “Our conversation [citizenship] is in heaven:” Phil.
+
+@LUK.21.34
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.5 [1] — Of the Distinction of Meats, and of Traditions
+    Again, “This kind (of devils) goeth not out but by prayer and fasting:” Matt.
+
+@LUK.22.19
+  note: #augsburg-confession #doctrine #of-the-mass
+    Augsburg Confession 24.3 [2] — Of the Mass
+    But Christ commandeth us “to do it in remembrance of himself:” Luke 22:19, therefore the Mass has been instituted, that faith, in them which use the Sacrament, may remember what benefits it receiveth by Christ, and that it may raise and comfort the fearful conscience.
+
+@JHN.8.44
+  note: #augsburg-confession #doctrine #of-the-cause-of-sin
+    Augsburg Confession 19.1 [1] — Of the Cause of Sin
+    Touching the cause of sin, they teach, that although God doth create and preserve nature, yet the cause of sin is the will of the wicked; to wit, of the devil, and ungodly men; which will, God not aiding, turneth itself from God, as Christ saith, “When he speaketh a lie, he speaketh of his own.” John 8:44.
+
+@JHN.14.6
+  note: #augsburg-confession #doctrine #of-good-works
+    Augsburg Confession 20.3 [1] — Of Good Works
+    First, that our works cannot reconcile God, or deserve remission of sins, grace, and justification at his hands, but that these we obtain by faith only, when we believe that we are received into favor for Christ’s sake; who alone is appointed the Mediator and Propitiatory, by whom the Father is reconciled. He, therefore, that trusteth by his works to merit grace, doth despise the merit and grace of Christ, and seeketh by his own power, without Christ, to come unto the Father: whereas Christ hath said expressly of himself, “I am the way, the truth, and the life.” John 14:6.
+
+@JHN.15.5
+  note: #augsburg-confession #doctrine #of-good-works
+    Augsburg Confession 20.10 [1] — Of Good Works
+    Wherefore also Christ saith, “Without me ye can do nothing,” John 15:5, and the Church singeth, “Without thy power is naught in man, naught that is innocent.
+
+@JHN.16.12-13
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.7 [1] — Of Ecclesiastical Power
+    They allege also the examples of the Apostles, who commanded to abstain from blood, and that which was strangled: Acts 15:29.
+
+@JHN.18.36
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.3 [1] — Of Ecclesiastical Power
+    Again, “Who made me a judge or a divider over you?
+
+@JHN.20.21-23
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.2 [1] — Of Ecclesiastical Power
+    “Go, and preach the Gospel to every creature,” &c.
+
+@ACT.5.29
+  note: #augsburg-confession #doctrine #of-civil-affairs
+    Augsburg Confession 16.1 [1] — Of Civil Affairs
+    Concerning civil affairs, they teach that such civil ordinances as are lawful, are good works of God; that Christians may lawfully bear civil office, sit in judgments, determine matters by the imperial laws, and other laws in present force, appoint just punishments, engage in just war, act as soldiers, make legal bargains and contracts, hold property, take an oath when the magistrates require it, marry a wife, or be given in marriage. They condemn the Anabaptists, who forbid Christians these civil offices. They condemn also those that place the perfection of the Gospel, not in the fear of God, and in faith, but in forsaking civil offices, inasmuch as the Gospel teacheth an everlasting righteousness of the heart. In the meantime, it doth not disallow order and government of commonwealths or families, but requireth especially the preservation and maintenance thereof, as of God’s own ordinances, and that in such ordinances we should exercise love. Christians, therefore, must necessarily obey their magistrates and laws, save only then, when they command any sin; for then they must rather obey God than men. Acts 5:29.
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.16 [1] — Of Ecclesiastical Power
+    Peter forbiddeth bishops to be lords, and to be imperious over the Churches: 1 Pet.
+
+@ACT.15.10
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [1] — Of Ecclesiastical Power
+    Why, therefore, do they increase sins by these traditions?
+
+@ACT.15.10-11
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.4 [6] — Of the Distinction of Meats, and of Traditions
+    Here Peter forbiddeth to burden the consciences with many rites, whether they be of Moses’, or of any others’, appointing.
+
+@ACT.15.29
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.15 [1] — Of Ecclesiastical Power
+    Who observeth that nowadays?
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.7 [2] — Of Ecclesiastical Power
+    They allege the change of the Sabbath into the Lord’s day, contrary, as it seemeth, to the Decalogue; and they have no example more in their mouths, than the change of the Sabbath.
+
+@ROM.1.16
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.2 [3] — Of Ecclesiastical Power
+    Seeing then that the Ecclesiastical power concerneth things eternal, and is exercised only by the ministry of the word, it hindereth not the political government, any more than the art of singing hinders political government.
+
+@ROM.3
+  note: #augsburg-confession #doctrine #of-justification
+    Augsburg Confession 4.1 [1] — Of Justification
+    Also they teach, that men cannot be justified [obtain forgiveness of sins and righteousness] before God by their own powers, merits, or works: but are justified freely [of grace] for Christ’s sake through faith, when they believe that they are received into favor, and their sins forgiven for Christ’s sake, who by his death hath satisfied for our sins. This faith doth God impute for righteousness before Him, Rom. iii. and iv.
+
+@ROM.4
+  note: #augsburg-confession #doctrine #of-justification
+    Augsburg Confession 4.1 [1] — Of Justification
+    Also they teach, that men cannot be justified [obtain forgiveness of sins and righteousness] before God by their own powers, merits, or works: but are justified freely [of grace] for Christ’s sake through faith, when they believe that they are received into favor, and their sins forgiven for Christ’s sake, who by his death hath satisfied for our sins. This faith doth God impute for righteousness before Him, Rom. iii. and iv.
+
+@ROM.5.1
+  note: #augsburg-confession #doctrine #of-good-works
+    Augsburg Confession 20.5 [1] — Of Good Works
+    This doctrine doth wholly belong to the conflict of a troubled conscience; and cannot be understood, but where the conscience hath felt that conflict.
+
+@ROM.14.17
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.4 [3] — Of the Distinction of Meats, and of Traditions
+    “Let no man judge you in meat or drink, or in respect of the Sabbath-days, or of a holiday:” Col.
+
+@1CO.2.14
+  note: #augsburg-confession #doctrine #of-free-will
+    Augsburg Confession 18.1 [1] — Of Free Will
+    But this is wrought in the heart when men do receive the Spirit of God through the word.
+
+@1CO.7.2
+  note: #augsburg-confession #doctrine #of-the-marriage-of-priests
+    Augsburg Confession 23.1 [1] — Of the Marriage of Priests
+    Secondly, Christ saith, “All men cannot receive this word:” Matt.
+  note: #augsburg-confession #doctrine #of-monastic-vows
+    Augsburg Confession 27.2 [1] — Of Monastic Vows
+    And not only the commandment, but also the creation and ordinance of God, compelleth such unto marriage, as without the special work of God are not exempted; according to that saying, “It is not good for man to be alone:” Gen.
+
+@1CO.7.9
+  note: #augsburg-confession #doctrine #of-the-marriage-of-priests
+    Augsburg Confession 23.1 [1] — Of the Marriage of Priests
+    Secondly, Christ saith, “All men cannot receive this word:” Matt.
+
+@1CO.9.27
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.5 [3] — Of the Distinction of Meats, and of Traditions
+    9:27, where he plainly showeth, that he did therefore chastise his body, not that by that discipline he might merit remission of sins, but that his body might be apt and fit for spiritual things and to do his duty, according to his calling.
+
+@1CO.11.6
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.11 [1] — Of Ecclesiastical Power
+    11:6; “that the interpreters of Scripture should be heard in order, in the Church:” 1 Cor.
+
+@1CO.11.27
+  note: #augsburg-confession #doctrine #of-the-mass
+    Augsburg Confession 24.2 [1] — Of the Mass
+    Therefore, when the priests among us were admonished of this sin, private Masses were laid aside among us, seeing that for the most part there were no private Masses, but only for lucre’s sake.
+
+@1CO.11.28
+  note: #augsburg-confession #doctrine #of-both-kinds-in-the-lord-s-supper
+    Augsburg Confession 22.1 [2] — Of both Kinds [in the Lord’s Supper]
+    And this custom remained a long time in the Church; neither is it certain, when, or by what authority, it was changed.
+
+@1CO.11.33
+  note: #augsburg-confession #doctrine #of-the-mass
+    Augsburg Confession 24.3 [3] — Of the Mass
+    11:33, that so there may be a common participation.
+
+@1CO.14.9
+  note: #augsburg-confession #doctrine #of-the-mass
+    Augsburg Confession 24.1 [1] — Of the Mass
+    14:9, but man’s law hath also appointed it.
+
+@1CO.14.27
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.11 [2] — Of Ecclesiastical Power
+    What is then to be thought of the Lord’s day, and of like rites of temples? Hereunto they [ours] answer, that it is lawful for bishops or pastors to make ordinances, whereby things may be done in order in the Church; not that by them we may merit grace, or satisfy for sins, or that men’s consciences should be bound to esteem them as necessary services, and think that they sin when they violate them, without the offence of others. So Paul ordained, “that women should cover their heads in the congregation:” 1 Cor. 11:6; “that the interpreters of Scripture should be heard in order, in the Church:” 1 Cor. 14:27.
+
+@1CO.14.40
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.12 [1] — Of Ecclesiastical Power
+    2:14, but so that consciences be not burdened, so as to account them as things necessary to salvation, and think they sin when they violate them, without offence of others: as no one would say that a woman sins, if she went into public with her head uncovered, provided it were without the offence of men.
+
+@2CO.10.4
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.3 [4] — Of Ecclesiastical Power
+    In this way do our teachers distinguish between the duties of each power one from the other, and do warn all men to honor both powers, and to acknowledge both to be the [highest] gift and blessing of God.
+
+@2CO.13.8
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.5 [4] — Of Ecclesiastical Power
+    Also, “This power is given us to edify, and not to destroy:” 2 Cor.
+
+@2CO.13.10
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.5 [5] — Of Ecclesiastical Power
+    So do the Canons command; ii, quæst.
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [1] — Of Ecclesiastical Power
+    Why, therefore, do they increase sins by these traditions?
+
+@GAL.1.9
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.5 [3] — Of Ecclesiastical Power
+    “We cannot do anything against the truth, but for the truth:” 2 Cor.
+
+@GAL.5.1
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.10 [1] — Of Ecclesiastical Power
+    It is necessary that the chiefest point of all the Gospel should be holden fast, that we do freely obtain grace, by faith in Christ, not because of certain observances, or of services devised by men.
+
+@GAL.5.4
+  note: #augsburg-confession #doctrine #of-monastic-vows
+    Augsburg Confession 27.7 [2] — Of Monastic Vows
+    They therefore who wish to be justified by vows, are made void of Christ, and fall from grace.
+
+@EPH.2.8-9
+  note: #augsburg-confession #doctrine #of-good-works
+    Augsburg Confession 20.4 [1] — Of Good Works
+    And lest any here should cavil, that we bring in a new-found interpretation, this whole cause is sustained by testimonies of the Fathers.
+
+@PHP.2.14
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.12 [1] — Of Ecclesiastical Power
+    2:14, but so that consciences be not burdened, so as to account them as things necessary to salvation, and think they sin when they violate them, without offence of others: as no one would say that a woman sins, if she went into public with her head uncovered, provided it were without the offence of men.
+
+@PHP.3.20
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.3 [3] — Of Ecclesiastical Power
+    “The weapons of our warfare are not carnal, but mighty through God, casting down imaginations,” &c.
+
+@COL.2.16
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.4 [4] — Of the Distinction of Meats, and of Traditions
+    Again: “If ye be dead with Christ from the rudiments of the world, why, as though ye lived in the world, are ye subject to traditions; Touch not, taste not, handle not?
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [2] — Of Ecclesiastical Power
+    Again, “If ye be dead with Christ from the rudiments of the world, why, as though living in the world, are ye subject to ordinances (Touch not, taste not, handle not?
+
+@COL.2.20-21
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.4 [5] — Of the Distinction of Meats, and of Traditions
+    Peter saith, “Why tempt ye God, laying a yoke upon the necks of the disciples, which neither we, nor our fathers, were able to bear?
+
+@COL.2.20-23
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [3] — Of Ecclesiastical Power
+    And to Titus he doth plainly forbid traditions: for he saith, “Not giving heed to Jewish fables, and to commandments of men, that turn from the truth:” Tit.
+
+@1TI.3.2
+  note: #augsburg-confession #doctrine #of-the-marriage-of-priests
+    Augsburg Confession 23.1 [4] — Of the Marriage of Priests
+    And in Germany, not until about four hundred years ago, the priests were by violence compelled to live a single life; who then were so wholly bent against the matter, that the Archbishop of Mentz, being about to publish the Pope of Rome’s decree to that effect, was almost murdered in a tumult by the priests in their anger.
+
+@1TI.4.1
+  note: #augsburg-confession #doctrine #of-the-marriage-of-priests
+    Augsburg Confession 23.2 [1] — Of the Marriage of Priests
+    4:1; which may now very well be seen, since the forbidding of marriage is maintained by such punishments.
+  note: #augsburg-confession #doctrine #of-the-distinction-of-meats-and-of-traditions
+    Augsburg Confession 26.4 [7] — Of the Distinction of Meats, and of Traditions
+    4:1, because that it is against the Gospel, to appoint or do such works, to the end that by them we may merit grace, or justification, or as though Christianity could not exist without such service.
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [7] — Of Ecclesiastical Power
+    Hath the Holy Ghost warned us of them to no purpose?
+
+@TIT.1.14
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.9 [4] — Of Ecclesiastical Power
+    And Christ saith of them, which urge traditions, “Let them alone; they be blind leaders of the blind:” Matt.
+
+@HEB.10.10
+  note: #augsburg-confession #doctrine #of-the-mass
+    Augsburg Confession 24.3 [1] — Of the Mass
+    The Scripture also teacheth, that we are justified before God through faith in Christ, when we believe that our sins are forgiven for Christ’s sake.
+
+@HEB.10.14
+  note: #augsburg-confession #doctrine #of-the-mass
+    Augsburg Confession 24.3 [1] — Of the Mass
+    The Scripture also teacheth, that we are justified before God through faith in Christ, when we believe that our sins are forgiven for Christ’s sake.
+
+@1PE.5.3
+  note: #augsburg-confession #doctrine #of-ecclesiastical-power
+    Augsburg Confession 28.16 [2] — Of Ecclesiastical Power
+    Now our meaning is not to have rule taken from the bishops: but this one thing only is requested at their hands, that they would suffer the Gospel to be purely taught, and that they would relax a few observances, which cannot be held without sin.
+
+@1JN.2.1
+  note: #augsburg-confession #doctrine #of-the-worship-of-saints
+    Augsburg Confession 21.1 [1] — Of the Worship of Saints
+    Touching the worship of saints, they teach, that the memory of saints may be set before us, that we may follow their faith and good works according to our calling; as the Emperor may follow David’s example in making war to drive away the Turks from his country: for each of them is a king. But the Scripture teacheth not to invocate saints, or to ask help of saints, because it propoundeth unto us one Christ the Mediator, Propitiatory, High Priest, and Intercessor. This Christ is to be invocated, and he hath promised that he will hear our prayers, and liketh this worship especially, to wit, that he be invocated in all afflictions. “If any man sin, we have an advocate with God, Jesus Christ the righteous:” 1 John 2:1.
+
+chain "Augsburg Confession 23.1 [1]"
+  1CO.7.2 -> 1CO.7.9
+
+chain "Augsburg Confession 24.3 [1]"
+  HEB.10.10 -> HEB.10.14
+
+chain "Augsburg Confession 28.12 [1]"
+  1CO.14.40 -> PHP.2.14
+
+chain "Augsburg Confession 28.9 [1]"
+  ACT.15.10 -> 2CO.13.10
+
+chain "Augsburg Confession 4.1 [1]"
+  ROM.3 -> ROM.4

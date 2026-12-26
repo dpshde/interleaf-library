@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Habakkuk
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Habakkuk"
+v11n eng
+by source:theographic
+
+@HAB.1.1-17
+  note: #chronology #events
+    Prophecies of Habakkuk (c. 606 BC)
+    People: Habakkuk
+    Passages: [[HAB.1.1-17]], [[HAB.2.1-20]], [[HAB.3.1-19]]

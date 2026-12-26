@@ -1,0 +1,964 @@
+# Source: OpenBible.info Bible Geocoding Data — 1 Kings
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 1 Kings"
+v11n eng
+by source:openbible-places
+
+@1KI.1.3
+  note: #geography #places
+    Shunem — Sulam (settlement · 32.6056°N, 35.3343°E)
+
+@1KI.1.9
+  note: #geography #places
+    En-rogel — Bir Ayub (well · 31.7672°N, 35.2360°E)
+    Serpent’s Stone — within 100 m of En-rogel (natural)
+
+@1KI.1.33
+  note: #geography #places
+    Gihon — Gihon Spring (spring · 31.7729°N, 35.2364°E)
+
+@1KI.1.38
+  note: #geography #places
+    Gihon — Gihon Spring (spring · 31.7729°N, 35.2364°E)
+
+@1KI.1.40
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.1.44
+  note: #geography #places
+    Gihon — Gihon Spring (spring · 31.7729°N, 35.2364°E)
+
+@1KI.1.45
+  note: #geography #places
+    Gihon — Gihon Spring (spring · 31.7729°N, 35.2364°E)
+
+@1KI.2.7
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@1KI.2.8
+  note: #geography #places
+    Bahurim — Ras Tumeim (hill · 31.7912°N, 35.2569°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Mahanaim — Tell edh Dhahab el Gharbi (settlement · 32.1857°N, 35.6867°E)
+
+@1KI.2.10
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+
+@1KI.2.11
+  note: #geography #places
+    Hebron — Tel Rumeida (settlement · 31.5251°N, 35.1022°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.2.17
+  note: #geography #places
+    Shunem — Sulam (settlement · 32.6056°N, 35.3343°E)
+
+@1KI.2.21
+  note: #geography #places
+    Shunem — Sulam (settlement · 32.6056°N, 35.3343°E)
+
+@1KI.2.26
+  note: #geography #places
+    Anathoth — Ras el Kharruba (settlement · 31.8075°N, 35.2576°E)
+
+@1KI.2.27
+  note: #geography #places
+    Shiloh — Khirbet Seilun (settlement · 32.0557°N, 35.2895°E)
+
+@1KI.2.36
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.2.37
+  note: #geography #places
+    Kidron — Kidron River (river · 31.7803°N, 35.2400°E)
+
+@1KI.2.38
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.2.39
+  note: #geography #places
+    Gath — Tell es Safi (settlement · 31.6997°N, 34.8469°E)
+
+@1KI.2.40
+  note: #geography #places
+    Gath — Tell es Safi (settlement · 31.6997°N, 34.8469°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.2.41
+  note: #geography #places
+    Gath — Tell es Safi (settlement · 31.6997°N, 34.8469°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.3.1
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+    Egypt (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.3.4
+  note: #geography #places
+    Gibeon — El Jib (settlement · 31.8475°N, 35.1834°E)
+
+@1KI.3.5
+  note: #geography #places
+    Gibeon — El Jib (settlement · 31.8475°N, 35.1834°E)
+
+@1KI.3.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.4.9
+  note: #geography #places
+    Beth-shemesh — Tel Bet Shemesh (settlement · 31.7506°N, 34.9747°E)
+    Elonbeth-hanan — another name for Elon (human)
+    Makaz — Deir Muheisin (settlement · 31.8270°N, 34.9322°E)
+    Shaalbim — Salbit (settlement · 31.8698°N, 34.9871°E)
+
+@1KI.4.10
+  note: #geography #places
+    Arubboth — Khirbet el Hamam (settlement · 32.4073°N, 35.1336°E)
+    Hepher — Tell el Muhaffar (settlement · 32.4428°N, 35.2177°E)
+    Socoh — Khirbet Shuweikat er Ras (settlement · 32.3421°N, 35.0320°E)
+
+@1KI.4.11
+  note: #geography #places
+    Naphoth-dor — another name for Dor (human)
+
+@1KI.4.12
+  note: #geography #places
+    Abel-meholah — Tell Abu Sus (settlement · 32.3743°N, 35.5609°E)
+    Beth-shan — Tel Bet Shean (settlement · 32.5036°N, 35.5031°E)
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+    Jokmeam — another name for Jokmeam 2 (human)
+    Megiddo — Tel Megiddo (settlement · 32.5853°N, 35.1844°E)
+    Taanach — Tell Ta’anakh (settlement · 32.5215°N, 35.2191°E)
+    Zarethan — Tell es Sa’idiyeh (settlement · 32.2677°N, 35.5772°E)
+
+@1KI.4.13
+  note: #geography #places
+    Argob (region · 32.9695°N, 36.4554°E)
+    Bashan (natural)
+    Gilead — Gilead 1 (natural)
+    Havvoth-jair (human)
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+
+@1KI.4.14
+  note: #geography #places
+    Mahanaim — Tell edh Dhahab el Gharbi (settlement · 32.1857°N, 35.6867°E)
+
+@1KI.4.16
+  note: #geography #places
+    Bealoth — another name for Bealoth 1 (human)
+
+@1KI.4.19
+  note: #geography #places
+    Bashan (natural)
+    Gilead — Gilead 1 (natural)
+
+@1KI.4.21
+  note: #geography #places
+    Egypt (human)
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+
+@1KI.4.24
+  note: #geography #places
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+    Gaza — Tell Harube (settlement · 31.5040°N, 34.4644°E)
+    Tiphsah — another name for Thapsacus (human)
+
+@1KI.4.25
+  note: #geography #places
+    Beersheba — Tel Beer Sheva (settlement · 31.2447°N, 34.8408°E)
+    Dan — Tel Dan (settlement · 33.2490°N, 35.6520°E)
+
+@1KI.4.30
+  note: #geography #places
+    East — region around Rabbah 1 (natural)
+    Egypt (human)
+
+@1KI.4.33
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@1KI.5.1
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@1KI.5.6
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@1KI.5.9
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@1KI.5.14
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@1KI.5.18
+  note: #geography #places
+    Gebal — Byblos (settlement · 34.1192°N, 35.6458°E)
+
+@1KI.6.1
+  note: #geography #places
+    Egypt (human)
+
+@1KI.6.5
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@1KI.6.16
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@1KI.6.17
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@1KI.6.21
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@1KI.6.22
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@1KI.7.2
+  note: #geography #places
+    House of the Forest of Lebanon — in Jerusalem (human)
+
+@1KI.7.6
+  note: #geography #places
+    Hall of Pillars — in the House of the Forest of Lebanon (human)
+
+@1KI.7.7
+  note: #geography #places
+    Hall of Judgment — in the House of the Forest of Lebanon (human)
+    Hall of the Throne — in the House of the Forest of Lebanon (human)
+
+@1KI.7.13
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@1KI.7.14
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@1KI.7.46
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+    Succoth — Tell Deir Alla (settlement · 32.1966°N, 35.6212°E)
+    Zarethan — Tell es Sa’idiyeh (settlement · 32.2677°N, 35.5772°E)
+
+@1KI.7.49
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@1KI.7.50
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@1KI.8.1
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Zion — another name for Jerusalem (human)
+
+@1KI.8.6
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@1KI.8.8
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@1KI.8.9
+  note: #geography #places
+    Egypt (human)
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@1KI.8.10
+  note: #geography #places
+    Holy Place — on Mount Moriah (human)
+
+@1KI.8.16
+  note: #geography #places
+    Egypt (human)
+
+@1KI.8.21
+  note: #geography #places
+    Egypt (human)
+
+@1KI.8.51
+  note: #geography #places
+    Egypt (human)
+
+@1KI.8.53
+  note: #geography #places
+    Egypt (human)
+
+@1KI.8.65
+  note: #geography #places
+    Brook of Egypt — Wadi al Arish (wadi · 31.1457°N, 33.8065°E)
+    Lebo-hamath — Labweh (settlement · 34.1949°N, 36.3496°E)
+
+@1KI.9.2
+  note: #geography #places
+    Gibeon — El Jib (settlement · 31.8475°N, 35.1834°E)
+
+@1KI.9.9
+  note: #geography #places
+    Egypt (human)
+
+@1KI.9.11
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@1KI.9.12
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@1KI.9.13
+  note: #geography #places
+    Cabul — Cabul 2 (human)
+
+@1KI.9.15
+  note: #geography #places
+    Gezer — Tel Gezer (settlement · 31.8592°N, 34.9192°E)
+    Hazor — Tel Hazor (settlement · 33.0183°N, 35.5692°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Megiddo — Tel Megiddo (settlement · 32.5853°N, 35.1844°E)
+    Millo — in Jerusalem (human)
+
+@1KI.9.16
+  note: #geography #places
+    Egypt (human)
+    Gezer — Tel Gezer (settlement · 31.8592°N, 34.9192°E)
+
+@1KI.9.17
+  note: #geography #places
+    Gezer — Tel Gezer (settlement · 31.8592°N, 34.9192°E)
+    Lower Beth-horon — Beit Ur al Tahta (settlement · 31.8950°N, 35.0836°E)
+
+@1KI.9.18
+  note: #geography #places
+    Baalath — another name for Baalath 1 (human)
+    Tamar — another name for Tamar 2 (human)
+
+@1KI.9.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@1KI.9.24
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+    Millo — in Jerusalem (human)
+
+@1KI.9.26
+  note: #geography #places
+    Edom (human)
+    Elath — Aqaba (settlement · 29.5307°N, 35.0000°E)
+    Ezion-geber — Jezirat Faraun (island · 29.4628°N, 34.8601°E)
+    Red Sea — Gulf of Aqaba (body of water · 28.7500°N, 34.7500°E)
+
+@1KI.9.28
+  note: #geography #places
+    Ophir — southwestern Arabia (region · 18.2167°N, 42.5000°E)
+
+@1KI.10.1
+  note: #geography #places
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@1KI.10.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.10.4
+  note: #geography #places
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@1KI.10.10
+  note: #geography #places
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@1KI.10.11
+  note: #geography #places
+    Ophir — southwestern Arabia (region · 18.2167°N, 42.5000°E)
+
+@1KI.10.13
+  note: #geography #places
+    Sheba (region · 15.3483°N, 44.2064°E)
+
+@1KI.10.15
+  note: #geography #places
+    Arabia — Arabian Peninsula (region · 23.0000°N, 46.0000°E)
+
+@1KI.10.17
+  note: #geography #places
+    House of the Forest of Lebanon — in Jerusalem (human)
+
+@1KI.10.21
+  note: #geography #places
+    House of the Forest of Lebanon — in Jerusalem (human)
+
+@1KI.10.22
+  note: #geography #places
+    Tarshish — not a proper name (a class of trading ships) (special)
+
+@1KI.10.26
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.10.27
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Shephelah (region · 31.6917°N, 34.8750°E)
+
+@1KI.10.28
+  note: #geography #places
+    Egypt (human)
+    Kue — Adana (region · 37.0000°N, 35.3250°E)
+
+@1KI.10.29
+  note: #geography #places
+    Egypt (human)
+    Syria — Aram (human)
+
+@1KI.11.1
+  note: #geography #places
+    Ammon (human)
+    Edom (human)
+    Moab — Moab 1 (human)
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+
+@1KI.11.7
+  note: #geography #places
+    Ammon (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Moab — Moab 1 (human)
+    Mount of Olives (hill · 31.7779°N, 35.2457°E)
+
+@1KI.11.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.11.14
+  note: #geography #places
+    Edom (human)
+
+@1KI.11.15
+  note: #geography #places
+    Edom (human)
+
+@1KI.11.16
+  note: #geography #places
+    Edom (human)
+
+@1KI.11.17
+  note: #geography #places
+    Egypt (human)
+
+@1KI.11.18
+  note: #geography #places
+    Egypt (human)
+    Midian (human)
+    Paran (region · 30.3032°N, 34.7767°E)
+
+@1KI.11.21
+  note: #geography #places
+    Egypt (human)
+
+@1KI.11.23
+  note: #geography #places
+    Zobah (human)
+
+@1KI.11.24
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Zobah (human)
+
+@1KI.11.25
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.11.26
+  note: #geography #places
+    Zeredah — Deir Ghassaneh (settlement · 32.0464°N, 35.0972°E)
+
+@1KI.11.27
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+    Millo — in Jerusalem (human)
+
+@1KI.11.29
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Shiloh — Khirbet Seilun (settlement · 32.0557°N, 35.2895°E)
+
+@1KI.11.32
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.11.33
+  note: #geography #places
+    Ammon (human)
+    Moab — Moab 1 (human)
+
+@1KI.11.36
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.11.40
+  note: #geography #places
+    Egypt (human)
+
+@1KI.11.42
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.11.43
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+
+@1KI.12.1
+  note: #geography #places
+    Shechem — Tell Balatah (settlement · 32.2136°N, 35.2819°E)
+
+@1KI.12.2
+  note: #geography #places
+    Egypt (human)
+
+@1KI.12.15
+  note: #geography #places
+    Shiloh — Khirbet Seilun (settlement · 32.0557°N, 35.2895°E)
+
+@1KI.12.18
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.12.20
+  note: #geography #places
+    Egypt (human)
+
+@1KI.12.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.12.25
+  note: #geography #places
+    Penuel — Tell edh Dhahab esh Sherqiyeh (settlement · 32.1870°N, 35.6921°E)
+    Shechem — Tell Balatah (settlement · 32.2136°N, 35.2819°E)
+
+@1KI.12.27
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.12.28
+  note: #geography #places
+    Egypt (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.12.29
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+    Dan — Tel Dan (settlement · 33.2490°N, 35.6520°E)
+
+@1KI.12.30
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+    Dan — Tel Dan (settlement · 33.2490°N, 35.6520°E)
+
+@1KI.12.32
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@1KI.12.33
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@1KI.13.1
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@1KI.13.4
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@1KI.13.10
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@1KI.13.11
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@1KI.13.25
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@1KI.13.32
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.14.2
+  note: #geography #places
+    Shiloh — Khirbet Seilun (settlement · 32.0557°N, 35.2895°E)
+
+@1KI.14.4
+  note: #geography #places
+    Shiloh — Khirbet Seilun (settlement · 32.0557°N, 35.2895°E)
+
+@1KI.14.15
+  note: #geography #places
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+
+@1KI.14.17
+  note: #geography #places
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.14.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.14.25
+  note: #geography #places
+    Egypt (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.14.31
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+
+@1KI.15.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.15.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.15.8
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+
+@1KI.15.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.15.13
+  note: #geography #places
+    Kidron — Kidron River (river · 31.7803°N, 35.2400°E)
+
+@1KI.15.17
+  note: #geography #places
+    Ramah — Al Ram (settlement · 31.8543°N, 35.2316°E)
+
+@1KI.15.18
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Syria — Aram (human)
+
+@1KI.15.20
+  note: #geography #places
+    Abel-beth-maacah — Tel Abel Beth Maacah (settlement · 33.2581°N, 35.5810°E)
+    Chinnereth — Tel Kinrot (settlement · 32.8694°N, 35.5383°E)
+    Dan — Tel Dan (settlement · 33.2490°N, 35.6520°E)
+    Ijon — Tell Dibbine (settlement · 33.3453°N, 35.5900°E)
+
+@1KI.15.21
+  note: #geography #places
+    Ramah — Al Ram (settlement · 31.8543°N, 35.2316°E)
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.15.22
+  note: #geography #places
+    Geba — Jaba (settlement · 31.8575°N, 35.2611°E)
+    Mizpah — Tell en Nasbeh (settlement · 31.8851°N, 35.2164°E)
+    Ramah — Al Ram (settlement · 31.8543°N, 35.2316°E)
+
+@1KI.15.24
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+
+@1KI.15.27
+  note: #geography #places
+    Gibbethon — Tell Melat (settlement · 31.8564°N, 34.8656°E)
+
+@1KI.15.29
+  note: #geography #places
+    Shiloh — Khirbet Seilun (settlement · 32.0557°N, 35.2895°E)
+
+@1KI.15.33
+  note: #geography #places
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.16.6
+  note: #geography #places
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.16.8
+  note: #geography #places
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.16.9
+  note: #geography #places
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.16.15
+  note: #geography #places
+    Gibbethon — Tell Melat (settlement · 31.8564°N, 34.8656°E)
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.16.17
+  note: #geography #places
+    Gibbethon — Tell Melat (settlement · 31.8564°N, 34.8656°E)
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.16.23
+  note: #geography #places
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@1KI.16.24
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.16.28
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.16.29
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.16.32
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.16.34
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+    Jericho — Tell es Sultan (settlement · 31.8717°N, 35.4446°E)
+
+@1KI.17.1
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+    Tishbe — not a place (social class) (special)
+
+@1KI.17.3
+  note: #geography #places
+    Cherith — Wadi al Yabis (wadi · 32.3947°N, 35.5914°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@1KI.17.5
+  note: #geography #places
+    Cherith — Wadi al Yabis (wadi · 32.3947°N, 35.5914°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@1KI.17.9
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Zarephath — Sarepta (settlement · 33.4642°N, 35.2951°E)
+
+@1KI.17.10
+  note: #geography #places
+    Zarephath — Sarepta (settlement · 33.4642°N, 35.2951°E)
+
+@1KI.18.2
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.18.19
+  note: #geography #places
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+
+@1KI.18.20
+  note: #geography #places
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+
+@1KI.18.40
+  note: #geography #places
+    Kishon — Kishon River (river · 32.8167°N, 35.0333°E)
+
+@1KI.18.42
+  note: #geography #places
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+
+@1KI.18.45
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+
+@1KI.18.46
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+
+@1KI.19.3
+  note: #geography #places
+    Beersheba — Tel Beer Sheva (settlement · 31.2447°N, 34.8408°E)
+
+@1KI.19.8
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@1KI.19.15
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Syria — Aram (human)
+
+@1KI.19.16
+  note: #geography #places
+    Abel-meholah — Tell Abu Sus (settlement · 32.3743°N, 35.5609°E)
+
+@1KI.20.1
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Syria — Aram (human)
+
+@1KI.20.10
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.20.17
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.20.20
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.20.21
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.20.22
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.20.23
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.20.26
+  note: #geography #places
+    Aphek — Tel Ein Gev (settlement · 32.7837°N, 35.6373°E)
+    Syria — Aram (human)
+
+@1KI.20.28
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.20.30
+  note: #geography #places
+    Aphek — Tel Ein Gev (settlement · 32.7837°N, 35.6373°E)
+
+@1KI.20.34
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.20.43
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.21.1
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.21.18
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.21.23
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+
+@1KI.22.1
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.22.3
+  note: #geography #places
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+    Syria — Aram (human)
+
+@1KI.22.4
+  note: #geography #places
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+
+@1KI.22.6
+  note: #geography #places
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+
+@1KI.22.10
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.22.11
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.22.12
+  note: #geography #places
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+
+@1KI.22.15
+  note: #geography #places
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+
+@1KI.22.20
+  note: #geography #places
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+
+@1KI.22.29
+  note: #geography #places
+    Ramoth-gilead — Tall er Rumeith (settlement · 32.4999°N, 36.0150°E)
+
+@1KI.22.31
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.22.35
+  note: #geography #places
+    Syria — Aram (human)
+
+@1KI.22.37
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.22.38
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@1KI.22.42
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1KI.22.47
+  note: #geography #places
+    Edom (human)
+
+@1KI.22.48
+  note: #geography #places
+    Ezion-geber — Jezirat Faraun (island · 29.4628°N, 34.8601°E)
+    Ophir — southwestern Arabia (region · 18.2167°N, 42.5000°E)
+    Tarshish — not a proper name (a class of trading ships) (special)
+
+@1KI.22.50
+  note: #geography #places
+    City of David (settlement · 31.7736°N, 35.2356°E)
+
+@1KI.22.51
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)

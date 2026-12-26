@@ -1,0 +1,131 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — John
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — John"
+v11n eng
+by source:theographic
+
+@JHN.1.15-34
+  note: #chronology #events
+    John's Witness (c. AD 27)
+
+@JHN.1.35-51
+  note: #chronology #events
+    First Disciples Gathered (c. AD 27)
+    People: Nathanael, Andrew, Simon Peter, Philip the Apostle, John the Apostle
+
+@JHN.2.1-11
+  note: #chronology #events
+    Water to Wine (c. AD 27)
+    People: Jesus Christ
+    Places: Cana
+
+@JHN.2.12
+  note: #chronology #events
+    Visiting Capernaum (c. AD 27)
+    People: Jesus Christ
+    Places: Capernaum
+
+@JHN.2.13-25
+  note: #chronology #events
+    First Passover and Temple Cleansing (c. AD 27)
+    People: Jesus Christ
+    Places: Jerusalem
+
+@JHN.3.1-21
+  note: #chronology #events
+    Jesus and Nicodemus (c. AD 27)
+    People: Jesus Christ, Nicodemus
+    Places: Jerusalem
+
+@JHN.3.22-36
+  note: #chronology #events
+    John the Baptist Witnesses (c. AD 27)
+    People: John the Baptist
+    Places: Aenon
+
+@JHN.4.5-42
+  note: #chronology #events
+    The Samaritan Woman (c. AD 27)
+    People: Jesus Christ
+    Places: Sychar
+
+@JHN.5.1-47
+  note: #chronology #events
+    Bethesda pool healing (c. AD 28)
+    People: Jesus Christ
+    Places: Bethesda
+
+@JHN.6.22-71
+  note: #chronology #events
+    Bread of Life Sermon (c. AD 29)
+    People: Jesus Christ, Simon Peter
+    Places: Capernaum
+
+@JHN.7.1-52
+  note: #chronology #events
+    Feast of Tabernacles (c. AD 29)
+    People: Jesus Christ, Nicodemus
+    Places: Galilee, Jerusalem
+
+@JHN.7.53
+  note: #chronology #events
+    Woman Caught in Adultery (c. AD 29)
+    People: Jesus Christ
+    Places: Jerusalem
+    Passages: [[JHN.7.53]], [[JHN.8.1-11]]
+
+@JHN.8.12-59
+  note: #chronology #events
+    Light of the World/I am discourse (c. AD 29)
+    People: Jesus Christ
+    Places: Jerusalem
+
+@JHN.9.1-41
+  note: #chronology #events
+    Blind Man Healed (c. AD 29)
+    People: Jesus Christ
+    Places: Siloam
+
+@JHN.10.1-21
+  note: #chronology #events
+    The Good Shepherd Teaching (c. AD 29)
+    People: Jesus Christ
+    Places: Jerusalem
+
+@JHN.10.22-39
+  note: #chronology #events
+    Feast of Dedication (c. AD 29)
+    People: Jesus Christ
+    Places: Jerusalem
+
+@JHN.11.1-46
+  note: #chronology #events
+    Lazarus Raised from the Dead (c. AD 30)
+    People: Jesus Christ, Mary (sister of Lazarus), Lazarus
+    Places: Bethany
+
+@JHN.11.47-53
+  note: #chronology #events
+    Chief Priests Conspire Against Jesus (c. AD 30)
+    People: Caiaphas
+    Places: Jerusalem
+
+@JHN.11.54-57
+  note: #chronology #events
+    Jesus Withdraws to Ephraim (c. AD 30)
+    People: Jesus Christ
+    Places: Ephraim
+
+@JHN.12.1-11
+  note: #chronology #events
+    Mary Anoints Jesus (c. AD 30)
+    People: Jesus Christ, Mary (sister of Lazarus), Martha, Lazarus
+    Places: Bethany
+
+@JHN.13.31-38
+  note: #chronology #events
+    Upper Room Discourse (c. AD 30)
+    People: Jesus Christ
+    Places: Jerusalem
+    Passages: [[JHN.13.31-38]], [[JHN.14.1-31]], [[JHN.15.1-27]], [[JHN.16.1-33]], [[JHN.17.1-26]]

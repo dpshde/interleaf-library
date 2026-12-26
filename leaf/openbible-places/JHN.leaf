@@ -1,0 +1,305 @@
+# Source: OpenBible.info Bible Geocoding Data — John
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — John"
+v11n eng
+by source:openbible-places
+
+@JHN.1.19
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.1.28
+  note: #geography #places
+    Bethany — Al Maghtas (settlement · 31.8371°N, 35.5503°E)
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@JHN.1.43
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.1.44
+  note: #geography #places
+    Bethsaida — At Tell (settlement · 32.9104°N, 35.6310°E)
+
+@JHN.1.45
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@JHN.1.46
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@JHN.2.1
+  note: #geography #places
+    Cana — Horbat Qana (settlement · 32.8222°N, 35.3027°E)
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.2.11
+  note: #geography #places
+    Cana — Horbat Qana (settlement · 32.8222°N, 35.3027°E)
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.2.12
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+
+@JHN.2.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.2.23
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.3.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@JHN.3.23
+  note: #geography #places
+    Aenon — Umm el Umdan (settlement · 32.3815°N, 35.5282°E)
+    Salim — Tel Shalem (settlement · 32.3992°N, 35.5264°E)
+
+@JHN.3.26
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@JHN.4.3
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+
+@JHN.4.4
+  note: #geography #places
+    Samaria — Samaria 2 (human)
+
+@JHN.4.5
+  note: #geography #places
+    Samaria — Samaria 2 (human)
+    Sychar — Askar (settlement · 32.2178°N, 35.2890°E)
+
+@JHN.4.7
+  note: #geography #places
+    Samaria — Samaria 2 (human)
+
+@JHN.4.9
+  note: #geography #places
+    Samaria — Samaria 2 (human)
+
+@JHN.4.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount Gerizim (mountain · 32.1994°N, 35.2728°E)
+
+@JHN.4.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.4.43
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.4.45
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.4.46
+  note: #geography #places
+    Cana — Horbat Qana (settlement · 32.8222°N, 35.3027°E)
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.4.47
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+
+@JHN.4.54
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+
+@JHN.5.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.5.2
+  note: #geography #places
+    Bethesda — Pool of Bethesda (pool · 31.7814°N, 35.2358°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Sheep Gate — in Jerusalem (human)
+
+@JHN.6.1
+  note: #geography #places
+    Sea of Galilee (body of water · 32.8189°N, 35.5900°E)
+
+@JHN.6.17
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+
+@JHN.6.23
+  note: #geography #places
+    Tiberias (settlement · 32.7736°N, 35.5442°E)
+
+@JHN.6.24
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+
+@JHN.6.59
+  note: #geography #places
+    Capernaum — Tell Hum (settlement · 32.8811°N, 35.5750°E)
+
+@JHN.7.1
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+
+@JHN.7.3
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+
+@JHN.7.9
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.7.25
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.7.41
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.7.42
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+
+@JHN.7.52
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.8.1
+  note: #geography #places
+    Mount of Olives (hill · 31.7779°N, 35.2457°E)
+
+@JHN.9.7
+  note: #geography #places
+    Siloam — Pool of Siloam (pool · 31.7706°N, 35.2350°E)
+
+@JHN.9.11
+  note: #geography #places
+    Siloam — Pool of Siloam (pool · 31.7706°N, 35.2350°E)
+
+@JHN.10.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.10.23
+  note: #geography #places
+    Solomon’s Portico — in Jerusalem (human)
+
+@JHN.10.40
+  note: #geography #places
+    Jordan — Jordan River (river · 31.7614°N, 35.5583°E)
+
+@JHN.11.1
+  note: #geography #places
+    Bethany — Al Eizariya (settlement · 31.7717°N, 35.2559°E)
+
+@JHN.11.7
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@JHN.11.8
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@JHN.11.17
+  note: #geography #places
+    Bethany — Al Eizariya (settlement · 31.7717°N, 35.2559°E)
+
+@JHN.11.18
+  note: #geography #places
+    Bethany — Al Eizariya (settlement · 31.7717°N, 35.2559°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.11.54
+  note: #geography #places
+    Ephraim — another name for Ephraim 1 (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@JHN.11.55
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.12.1
+  note: #geography #places
+    Bethany — Al Eizariya (settlement · 31.7717°N, 35.2559°E)
+
+@JHN.12.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.12.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.12.15
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@JHN.12.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.12.21
+  note: #geography #places
+    Bethsaida — At Tell (settlement · 32.9104°N, 35.6310°E)
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@JHN.18.1
+  note: #geography #places
+    Kidron — Kidron River (river · 31.7803°N, 35.2400°E)
+
+@JHN.18.5
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@JHN.18.7
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@JHN.19.13
+  note: #geography #places
+    Gabbatha — within 500 m of Herod’s palace (human)
+
+@JHN.19.17
+  note: #geography #places
+    Golgotha — Church of the Holy Sepulchre (hill · 31.7784°N, 35.2298°E)
+
+@JHN.19.19
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@JHN.19.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@JHN.19.38
+  note: #geography #places
+    Arimathea — Rantis (settlement · 32.0281°N, 35.0194°E)
+
+@JHN.21.1
+  note: #geography #places
+    Sea of Galilee (body of water · 32.8189°N, 35.5900°E)
+
+@JHN.21.2
+  note: #geography #places
+    Cana — Horbat Qana (settlement · 32.8222°N, 35.3027°E)
+    Galilee (region · 32.7600°N, 35.5270°E)

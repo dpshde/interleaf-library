@@ -1,0 +1,628 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Genesis
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Genesis"
+v11n eng
+by source:theographic
+
+@GEN.1.1-31
+  note: #chronology #events
+    Creation of all things (c. 4003 BC)
+    People: God, Jesus Christ, Holy Spirit
+    Passages: [[GEN.1.1-31]], [[GEN.2.1-3]]
+
+@GEN.2.4-25
+  note: #chronology #events
+    Creation of Adam and Eve (c. 4003 BC)
+    People: Adam, Eve, God
+    Places: Eden
+
+@GEN.3.1-24
+  note: #chronology #events
+    The Fall (c. 4003 BC)
+    People: Adam, Eve, God
+    Places: Eden
+
+@GEN.4.1-10
+  note: #chronology #events
+    Cain kills Abel (c. 3874 BC)
+    People: Cain, Abel
+    Places: Eden
+
+@GEN.4.11-16
+  note: #chronology #events
+    God curses Cain (c. 3874 BC)
+    People: Cain, God
+    Places: Eden, Nod
+
+@GEN.4.25
+  note: #chronology #events
+    Birth of Seth (c. 3873 BC)
+    People: Seth, Adam, Eve
+    Places: Eden
+    Passages: [[GEN.4.25]], [[GEN.5.3]], [[1CH.1.1]], [[LUK.3.38]]
+
+@GEN.4.26
+  note: #chronology #events
+    Birth of Enos (c. 3768 BC)
+    People: Enos, Seth
+    Passages: [[GEN.4.26]], [[GEN.5.6]], [[1CH.1.1]]
+
+@GEN.5.3-5
+  note: #chronology #events
+    Lifetime of Adam (c. 4003 BC)
+    People: Adam
+    Places: Eden
+
+@GEN.5.5
+  note: #chronology #events
+    Death of Adam (c. 3073 BC)
+    People: Adam
+    Places: Eden
+
+@GEN.5.6-8
+  note: #chronology #events
+    Lifetime of Seth (c. 3873 BC)
+    People: Seth
+
+@GEN.5.8
+  note: #chronology #events
+    Death of Seth (c. 2961 BC)
+    People: Seth
+
+@GEN.5.9
+  note: #chronology #events
+    Birth of Cainan (c. 3678 BC)
+    People: Cainan (antediluvian patriarch), Enos
+    Passages: [[GEN.5.9]], [[1CH.1.2]], [[LUK.3.37]]
+
+@GEN.5.9-11
+  note: #chronology #events
+    Lifetime of Enos (c. 3768 BC)
+    People: Enos
+
+@GEN.5.11
+  note: #chronology #events
+    Death of Enos (c. 2863 BC)
+    People: Enos
+
+@GEN.5.12
+  note: #chronology #events
+    Birth of Mahlaleel (c. 3608 BC)
+    People: Mahalaleel (line of Seth), Cainan (antediluvian patriarch)
+
+@GEN.5.12-14
+  note: #chronology #events
+    Lifetime of Cainan (c. 3678 BC)
+    People: Cainan (antediluvian patriarch)
+
+@GEN.5.14
+  note: #chronology #events
+    Death of Cainan (c. 2768 BC)
+    People: Cainan (antediluvian patriarch)
+
+@GEN.5.15
+  note: #chronology #events
+    Birth of Jared (c. 3543 BC)
+    People: Jared, Mahalaleel (line of Seth)
+
+@GEN.5.15-17
+  note: #chronology #events
+    Lifetime of Mahlaleel (c. 3608 BC)
+    People: Mahalaleel (line of Seth)
+
+@GEN.5.17
+  note: #chronology #events
+    Death of Mahlaleel (c. 2713 BC)
+    People: Mahalaleel (line of Seth)
+
+@GEN.5.18
+  note: #chronology #events
+    Birth of Enoch (c. 3381 BC)
+    People: Enoch (father of Methuselah), Jared
+
+@GEN.5.18-20
+  note: #chronology #events
+    Lifetime of Jared (c. 3543 BC)
+    People: Jared
+
+@GEN.5.20
+  note: #chronology #events
+    Death of Jared (c. 2581 BC)
+    People: Jared
+
+@GEN.5.21
+  note: #chronology #events
+    Birth of Methuselah (c. 3316 BC)
+    People: Methuselah, Enoch (father of Methuselah)
+
+@GEN.5.21-24
+  note: #chronology #events
+    Lifetime of Enoch (c. 3381 BC)
+    People: Enoch (father of Methuselah)
+
+@GEN.5.24
+  note: #chronology #events
+    Enoch taken up (c. 3016 BC)
+    People: Enoch (father of Methuselah)
+    Passages: [[GEN.5.24]], [[HEB.11.5]]
+
+@GEN.5.25
+  note: #chronology #events
+    Birth of Lamech (c. 3129 BC)
+    People: Lamech (father of Noah), Methuselah
+
+@GEN.5.25-27
+  note: #chronology #events
+    Lifetime of Methuselah (c. 3316 BC)
+    People: Methuselah
+
+@GEN.5.27
+  note: #chronology #events
+    Death of Methuselah (c. 2347 BC)
+    People: Methuselah
+
+@GEN.5.28-29
+  note: #chronology #events
+    Birth of Noah (c. 2947 BC)
+    People: Noah, Lamech (father of Noah)
+
+@GEN.5.28-31
+  note: #chronology #events
+    Lifetime of Lamech (c. 3129 BC)
+    People: Lamech (father of Noah)
+
+@GEN.5.31
+  note: #chronology #events
+    Death of Lamech (c. 2352 BC)
+    People: Lamech (father of Noah)
+
+@GEN.5.32
+  note: #chronology #events
+    Birth of Shem (c. 2445 BC)
+    People: Shem, Noah
+  note: #chronology #events
+    Lifetime of Noah (c. 2947 BC)
+    People: Noah
+    Passages: [[GEN.5.32]], [[GEN.7.6]], [[GEN.9.28-29]]
+
+@GEN.6.1-7
+  note: #chronology #events
+    God decides to destroy every living thing (c. 2467 BC)
+    People: God
+
+@GEN.6.8-22
+  note: #chronology #events
+    God instructs Noah to build the ark (c. 2399 BC)
+    People: Noah, God
+    Passages: [[GEN.6.8-22]], [[GEN.7.1-5]]
+
+@GEN.7.6-17
+  note: #chronology #events
+    The Great Flood begins (c. 2347 BC)
+    People: Noah, Shem, Ham, Japheth
+
+@GEN.7.6-24
+  note: #chronology #events
+    The Great Flood (c. 2347 BC)
+    People: Noah, Shem, Ham, Japheth
+    Places: Ararat
+    Passages: [[GEN.7.6-24]], [[GEN.8.1-19]]
+
+@GEN.7.18-24
+  note: #chronology #events
+    Water covers the earth (c. 2347 BC)
+    People: Noah, Shem, Ham, Japheth
+
+@GEN.8.1-14
+  note: #chronology #events
+    The flood subsides (c. 2346 BC)
+    People: Noah, Shem, Ham, Japheth
+    Places: Ararat
+
+@GEN.8.15-19
+  note: #chronology #events
+    Leaving the Ark (c. 2346 BC)
+    People: Noah, Shem, Ham, Japheth
+    Places: Ararat
+
+@GEN.8.20-22
+  note: #chronology #events
+    God makes a covenant with Noah (c. 2346 BC)
+    People: God, Noah
+    Passages: [[GEN.8.20-22]], [[GEN.9.1-17]]
+
+@GEN.9.20-27
+  note: #chronology #events
+    Noah gets drunk and Canaan is cursed (c. 2345 BC)
+    People: Noah, Shem, Ham, Japheth, Canaan
+
+@GEN.9.29
+  note: #chronology #events
+    Death of Noah (c. 1997 BC)
+    People: Noah
+
+@GEN.10.8-12
+  note: #chronology #events
+    Nimrod's kingdom begins (c. 2181 BC)
+    People: Nimrod
+    Places: Shinar, Assyria, Accad, Babel, Calah, Calneh
+
+@GEN.11.1-9
+  note: #chronology #events
+    Tower of Babel (c. 2245 BC)
+    Places: Babel
+
+@GEN.11.10
+  note: #chronology #events
+    Birth of Arphaxad (c. 2345 BC)
+    People: Arphaxad, Shem
+
+@GEN.11.10-11
+  note: #chronology #events
+    Lifetime of Shem (c. 2445 BC)
+    People: Shem
+
+@GEN.11.11
+  note: #chronology #events
+    Death of Shem (c. 1845 BC)
+    People: Shem
+
+@GEN.11.12
+  note: #chronology #events
+    Birth of Salah (c. 2310 BC)
+    People: Salah, Arphaxad
+
+@GEN.11.12-13
+  note: #chronology #events
+    Lifetime of Arphaxad (c. 2345 BC)
+    People: Arphaxad
+
+@GEN.11.13
+  note: #chronology #events
+    Death of Arphaxad (c. 1907 BC)
+    People: Arphaxad
+
+@GEN.11.14
+  note: #chronology #events
+    Birth of Eber (c. 2280 BC)
+    People: Eber (Heber), Salah
+
+@GEN.11.14-15
+  note: #chronology #events
+    Lifetime of Salah (c. 2310 BC)
+    People: Salah
+
+@GEN.11.15
+  note: #chronology #events
+    Death of Salah (c. 1877 BC)
+    People: Salah
+
+@GEN.11.16
+  note: #chronology #events
+    Birth of Peleg (c. 2246 BC)
+    People: Peleg, Eber (Heber)
+
+@GEN.11.16-17
+  note: #chronology #events
+    Lifetime of Eber (c. 2280 BC)
+    People: Eber (Heber)
+
+@GEN.11.17
+  note: #chronology #events
+    Death of Eber (c. 1816 BC)
+    People: Eber (Heber)
+
+@GEN.11.18
+  note: #chronology #events
+    Birth of Reu (c. 2216 BC)
+    People: Reu, Peleg
+
+@GEN.11.18-19
+  note: #chronology #events
+    Lifetime of Peleg (c. 2246 BC)
+    People: Peleg
+
+@GEN.11.19
+  note: #chronology #events
+    Death of Peleg (c. 2007 BC)
+    People: Peleg
+
+@GEN.11.20
+  note: #chronology #events
+    Birth of Serug (c. 2184 BC)
+    People: Serug, Reu
+
+@GEN.11.20-21
+  note: #chronology #events
+    Lifetime of Reu (c. 2216 BC)
+    People: Reu
+
+@GEN.11.21
+  note: #chronology #events
+    Death of Reu (c. 1977 BC)
+    People: Reu
+
+@GEN.11.22
+  note: #chronology #events
+    Birth of Nahor (c. 2154 BC)
+    People: Nahor (father of Terah), Serug
+
+@GEN.11.22-23
+  note: #chronology #events
+    Lifetime of Serug (c. 2184 BC)
+    People: Serug
+
+@GEN.11.23
+  note: #chronology #events
+    Death of Serug (c. 1954 BC)
+    People: Serug
+
+@GEN.11.24
+  note: #chronology #events
+    Birth of Terah (c. 2125 BC)
+    People: Terah, Nahor (father of Terah)
+
+@GEN.11.24-25
+  note: #chronology #events
+    Lifetime of Nahor (c. 2154 BC)
+    People: Nahor (father of Terah)
+
+@GEN.11.25
+  note: #chronology #events
+    Death of Nahor (c. 2006 BC)
+    People: Nahor (father of Terah)
+
+@GEN.11.26-27
+  note: #chronology #events
+    Birth of Abraham (c. 1995 BC)
+    People: Abraham, Terah
+    Places: Ur of the Chaldees
+
+@GEN.11.26-28
+  note: #chronology #events
+    Lifetime of Terah (c. 2125 BC)
+    People: Terah
+
+@GEN.11.31-32
+  note: #chronology #events
+    Abraham enters Canaan (c. 1920 BC)
+    People: Abraham, Lot, Sarah
+    Places: Canaan, Haran, Shechem, Moreh (Shechem), Ai, Bethel (of Palestine)
+    Passages: [[GEN.11.31-32]], [[GEN.12.1-9]]
+
+@GEN.11.32
+  note: #chronology #events
+    Death of Terah (c. 1920 BC)
+    People: Terah
+    Places: Haran
+
+@GEN.12.1-3
+  note: #chronology #events
+    Abrahamic Covenant (c. 1920 BC)
+    People: Abraham, God
+
+@GEN.12.10-20
+  note: #chronology #events
+    Abraham goes to Egypt (c. 1920 BC)
+    People: Abraham, Sarah, Pharaoh (during Abraham's Journey)
+    Places: Egypt
+
+@GEN.13.1-18
+  note: #chronology #events
+    Abraham and Lot Separate (c. 1919 BC)
+    People: Abraham, Lot
+    Places: Sodom, Plain of Jordan, Canaan, Hebron
+
+@GEN.16.11-16
+  note: #chronology #events
+    Birth of Ishmael (c. 1909 BC)
+    People: Ishmael (Son of Hagar), Abraham, Hagar
+
+@GEN.16.16
+  note: #chronology #events
+    Lifetime of Ishmael (c. 1909 BC)
+    People: Ishmael (Son of Hagar)
+    Passages: [[GEN.16.16]], [[GEN.25.17]]
+
+@GEN.17.19
+  note: #chronology #events
+    Birth of Isaac (c. 1895 BC)
+    People: Isaac, Abraham, Sarah
+    Passages: [[GEN.17.19]], [[GEN.21.3]]
+  note: #chronology #events
+    Lifetime of Isaac (c. 1895 BC)
+    People: Isaac
+    Passages: [[GEN.17.19]], [[GEN.21.3]], [[GEN.35.28]]
+
+@GEN.18.20-33
+  note: #chronology #events
+    Sodom Destroyed (c. 1896 BC)
+    People: Abraham, God, Lot, Daughter of Lot - Younger, Daughter of Lot - Older
+    Places: Sodom, Gomorrah
+    Passages: [[GEN.18.20-33]], [[GEN.19.1-29]]
+
+@GEN.21.5
+  note: #chronology #events
+    Lifetime of Abraham (c. 1995 BC)
+    People: Abraham
+    Passages: [[GEN.21.5]], [[GEN.25.7]]
+
+@GEN.25.7
+  note: #chronology #events
+    Death of Abraham (c. 1820 BC)
+    People: Abraham
+    Places: Machpelah
+
+@GEN.25.17
+  note: #chronology #events
+    Death of Ishmael (c. 1772 BC)
+    People: Ishmael (Son of Hagar)
+
+@GEN.25.20
+  note: #chronology #events
+    Isaac Marries Rebekah (c. 1855 BC)
+    People: Isaac, Rebekah
+
+@GEN.25.24-26
+  note: #chronology #events
+    Birth of Jacob and Esau (c. 1835 BC)
+    People: Esau (Edom), Jacob (Israel), Rebekah, Isaac
+  note: #chronology #events
+    Lifetime of Jacob (c. 1835 BC)
+    People: Jacob (Israel)
+    Passages: [[GEN.25.24-26]], [[GEN.49.33]]
+
+@GEN.29.32
+  note: #chronology #events
+    Birth of Reuben (c. 1757 BC)
+    People: Reuben, Jacob (Israel), Leah
+
+@GEN.29.33
+  note: #chronology #events
+    Birth of Simeon (c. 1756 BC)
+    People: Simeon, Jacob (Israel), Leah
+
+@GEN.29.34
+  note: #chronology #events
+    Birth of Levi (c. 1755 BC)
+    People: Levi (patriarch), Jacob (Israel), Leah
+
+@GEN.29.35
+  note: #chronology #events
+    Birth of Judah (c. 1754 BC)
+    People: Judah (patriarch), Jacob (Israel), Leah
+
+@GEN.30.6
+  note: #chronology #events
+    Birth of Dan (c. 1754 BC)
+    People: Dan, Jacob (Israel), Bilhah
+
+@GEN.30.7-8
+  note: #chronology #events
+    Birth of Naphtali (c. 1753 BC)
+    People: Naphtali, Jacob (Israel), Bilhah
+
+@GEN.30.10-11
+  note: #chronology #events
+    Birth of Gad (c. 1752 BC)
+    People: Gad, Jacob (Israel), Zilpah
+
+@GEN.30.12-13
+  note: #chronology #events
+    Birth of Asher (c. 1751 BC)
+    People: Asher, Jacob (Israel), Zilpah
+
+@GEN.30.17-18
+  note: #chronology #events
+    Birth of Issachar (c. 1751 BC)
+    People: Issachar, Jacob (Israel), Leah
+
+@GEN.30.19-20
+  note: #chronology #events
+    Birth of Zebulon (c. 1750 BC)
+    People: Zebulun, Jacob (Israel), Leah
+
+@GEN.30.21
+  note: #chronology #events
+    Birth of Dinah (c. 1749 BC)
+    People: Dinah, Jacob (Israel), Leah
+
+@GEN.30.23-24
+  note: #chronology #events
+    Birth of Joseph (c. 1744 BC)
+    People: Joseph (son of Jacob), Jacob (Israel), Rachel
+    Places: Egypt
+  note: #chronology #events
+    Lifetime of Joseph (c. 1744 BC)
+    People: Joseph (son of Jacob)
+    Places: Egypt
+    Passages: [[GEN.30.23-24]], [[GEN.50.22]]
+
+@GEN.34.1
+  note: #chronology #events
+    Death of Moses (c. 1450 BC)
+    People: Moses
+    Places: Mount Nebo
+    Passages: [[GEN.34.1]], [[DEU.34.1-12]]
+
+@GEN.35.16-27
+  note: #chronology #events
+    Rachel dies giving birth to Benjamin (c. 1738 BC)
+    People: Jacob (Israel), Rachel, Benjamin (patriarch)
+    Places: Ephrath
+
+@GEN.35.28-29
+  note: #chronology #events
+    Death of Isaac (c. 1715 BC)
+    People: Isaac
+    Places: Mamre
+
+@GEN.37.3-36
+  note: #chronology #events
+    Joseph sold to Egypt (c. 1727 BC)
+    People: Joseph (son of Jacob), Jacob (Israel), Reuben, Zebulun, Simeon, Naphtali, Levi (patriarch), Judah (patriarch), Gad, Dan…
+    Places: Egypt
+
+@GEN.38.29
+  note: #chronology #events
+    Birth of Perez (c. 1720 BC)
+    People: Pharez, Judah (patriarch), Tamar
+
+@GEN.39.20-23
+  note: #chronology #events
+    Joseph imprisoned (c. 1717 BC)
+    People: Joseph (son of Jacob), Jacob (Israel), Reuben, Pharaoh (of Joseph)
+    Places: Egypt
+    Passages: [[GEN.39.20-23]], [[GEN.40.1-23]], [[GEN.41.1-14]]
+
+@GEN.41.37-46
+  note: #chronology #events
+    Joseph Promoted in Egypt (c. 1714 BC)
+    People: Joseph (son of Jacob)
+    Places: Egypt
+
+@GEN.41.47-53
+  note: #chronology #events
+    7 years of plenty (c. 1714 BC)
+    People: Joseph (son of Jacob), Pharaoh (of Joseph)
+    Places: Egypt
+
+@GEN.41.54-57
+  note: #chronology #events
+    7 years of famine (c. 1707 BC)
+    People: Joseph (son of Jacob), Jacob (Israel), Reuben, Zebulun, Simeon, Naphtali, Levi (patriarch), Judah (patriarch), Gad, Dan…
+    Passages: [[GEN.41.54-57]], [[GEN.42.1-38]], [[GEN.43.1-34]]
+
+@GEN.42.1-38
+  note: #chronology #events
+    Joseph's brothers go to Egypt (c. 1706 BC)
+
+@GEN.43.1-34
+  note: #chronology #events
+    Joseph's brothers return to Egypt (c. 1705 BC)
+    People: Joseph (son of Jacob), Jacob (Israel), Reuben, Zebulun, Simeon, Naphtali, Levi (patriarch), Judah (patriarch), Gad, Dan…
+    Places: Egypt
+    Passages: [[GEN.43.1-34]], [[GEN.44.1-34]], [[GEN.45.1-28]]
+
+@GEN.46.13
+  note: #chronology #events
+    Birth of Job (c. 1719 BC)
+    People: Job
+  note: #chronology #events
+    Lifetime of Job (c. 1719 BC)
+    People: Job
+    Passages: [[GEN.46.13]], [[JOB.42.16-17]]
+
+@GEN.47.28
+  note: #chronology #events
+    Death of Jacob (c. 1688 BC)
+    People: Jacob (Israel)
+    Places: Egypt
+    Passages: [[GEN.47.28]], [[GEN.49.28-31]]
+
+@GEN.50.22-26
+  note: #chronology #events
+    Death of Joseph (c. 1634 BC)
+    People: Joseph (son of Jacob)
+    Places: Egypt

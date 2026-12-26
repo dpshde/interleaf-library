@@ -1,0 +1,13 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — 2 Samuel
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — 2 Samuel"
+v11n eng
+by source:theographic
+
+@2SA.2.1-32
+  note: #chronology #events
+    Reign of David (c. 1054 BC)
+    People: David
+    Places: Hebron, Jerusalem
+    Passages: [[2SA.2.1-32]], [[2SA.3.1-39]], [[2SA.4.1-12]], [[2SA.5.1-25]], [[2SA.6.1-23]], [[2SA.7.1-29]], [[2SA.8.1-18]], [[2SA.9.1-13]]

@@ -1,0 +1,1256 @@
+# Source: OpenBible.info Bible Geocoding Data — Acts
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Acts"
+v11n eng
+by source:openbible-places
+
+@ACT.1.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.1.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+    Samaria — Samaria 2 (human)
+
+@ACT.1.11
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@ACT.1.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount of Olives (hill · 31.7779°N, 35.2457°E)
+
+@ACT.1.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.1.19
+  note: #geography #places
+    Akeldama (field · 31.7684°N, 35.2329°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.2.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.2.7
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@ACT.2.9
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+    Cappadocia (region · 38.6706°N, 34.8392°E)
+    Judea — Judea 1 (human)
+    Mesopotamia — Aram-naharaim (natural)
+    Pontus (region · 40.6800°N, 37.8300°E)
+
+@ACT.2.10
+  note: #geography #places
+    Cyrene (settlement · 32.8209°N, 21.8512°E)
+    Egypt (human)
+    Libya (human)
+    Pamphylia (region · 37.0000°N, 31.0000°E)
+    Phrygia (region · 39.0000°N, 31.0000°E)
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.2.14
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@ACT.2.22
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@ACT.3.2
+  note: #geography #places
+    Beautiful Gate — in Jerusalem (human)
+
+@ACT.3.6
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@ACT.3.10
+  note: #geography #places
+    Beautiful Gate — in Jerusalem (human)
+
+@ACT.3.11
+  note: #geography #places
+    Solomon’s Portico — in Jerusalem (human)
+
+@ACT.4.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.4.10
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@ACT.4.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.4.36
+  note: #geography #places
+    Cyprus (island · 35.0000°N, 33.0000°E)
+
+@ACT.5.12
+  note: #geography #places
+    Solomon’s Portico — in Jerusalem (human)
+
+@ACT.5.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.5.28
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.5.37
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+
+@ACT.6.5
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+
+@ACT.6.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.6.9
+  note: #geography #places
+    Alexandria (settlement · 31.1825°N, 29.8965°E)
+    Asia (region · 38.4000°N, 28.3000°E)
+    Cilicia (human)
+    Cyrene (settlement · 32.8209°N, 21.8512°E)
+
+@ACT.6.14
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@ACT.7.2
+  note: #geography #places
+    Haran — Harran (settlement · 36.8644°N, 39.0328°E)
+    Mesopotamia — Aram-naharaim (natural)
+
+@ACT.7.4
+  note: #geography #places
+    Chaldea (human)
+    Haran — Harran (settlement · 36.8644°N, 39.0328°E)
+
+@ACT.7.9
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.10
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.11
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Egypt (human)
+
+@ACT.7.12
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.14
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.15
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.16
+  note: #geography #places
+    Shechem — Tell Balatah (settlement · 32.2136°N, 35.2819°E)
+
+@ACT.7.17
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.18
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.19
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@ACT.7.29
+  note: #geography #places
+    Midian (human)
+
+@ACT.7.30
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@ACT.7.34
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.36
+  note: #geography #places
+    Egypt (human)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@ACT.7.38
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@ACT.7.39
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.40
+  note: #geography #places
+    Egypt (human)
+
+@ACT.7.43
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@ACT.8.1
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+    Samaria — Samaria 2 (human)
+
+@ACT.8.5
+  note: #geography #places
+    Samaria — Samaria 2 (human)
+
+@ACT.8.9
+  note: #geography #places
+    Samaria — Samaria 2 (human)
+
+@ACT.8.14
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Samaria — Samaria 2 (human)
+
+@ACT.8.25
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Samaria — Samaria 2 (human)
+
+@ACT.8.26
+  note: #geography #places
+    Gaza — Tell Harube (settlement · 31.5040°N, 34.4644°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.8.27
+  note: #geography #places
+    Ethiopia — Meroe (settlement · 16.9351°N, 33.7507°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.8.40
+  note: #geography #places
+    Ashdod — Tel Ashdod (settlement · 31.7572°N, 34.6578°E)
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.9.2
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.9.3
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.9.8
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.9.10
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.9.11
+  note: #geography #places
+    Straight Street (road · 33.5092°N, 36.3114°E)
+    Tarsus (settlement · 36.9130°N, 34.8921°E)
+
+@ACT.9.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.9.19
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.9.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.9.22
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.9.26
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.9.27
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.9.28
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.9.30
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+    Tarsus (settlement · 36.9130°N, 34.8921°E)
+
+@ACT.9.31
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+    Samaria — Samaria 2 (human)
+
+@ACT.9.32
+  note: #geography #places
+    Lod (settlement · 31.9500°N, 34.9000°E)
+
+@ACT.9.35
+  note: #geography #places
+    Lod (settlement · 31.9500°N, 34.9000°E)
+    Sharon — Sharon Plain (region · 32.4000°N, 34.8830°E)
+
+@ACT.9.36
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.9.38
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+    Lod (settlement · 31.9500°N, 34.9000°E)
+
+@ACT.9.42
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.9.43
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.10.1
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.10.5
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.10.8
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.10.23
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.10.24
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.10.32
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.10.37
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Judea — Judea 1 (human)
+
+@ACT.10.38
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@ACT.10.39
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@ACT.11.1
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@ACT.11.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.11.5
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.11.11
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.11.13
+  note: #geography #places
+    Joppa — Jaffa (settlement · 32.0545°N, 34.7530°E)
+
+@ACT.11.19
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Cyprus (island · 35.0000°N, 33.0000°E)
+    Phoenicia (human)
+
+@ACT.11.20
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Cyprus (island · 35.0000°N, 33.0000°E)
+    Cyrene (settlement · 32.8209°N, 21.8512°E)
+
+@ACT.11.22
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.11.25
+  note: #geography #places
+    Tarsus (settlement · 36.9130°N, 34.8921°E)
+
+@ACT.11.26
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+
+@ACT.11.27
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.11.29
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Judea — Judea 1 (human)
+
+@ACT.11.30
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.12.19
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+    Judea — Judea 1 (human)
+
+@ACT.12.20
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ACT.12.25
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.13.1
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Cyrene (settlement · 32.8209°N, 21.8512°E)
+
+@ACT.13.4
+  note: #geography #places
+    Cyprus (island · 35.0000°N, 33.0000°E)
+    Seleucia — Seleucia Pieria (settlement · 36.1240°N, 35.9220°E)
+
+@ACT.13.5
+  note: #geography #places
+    Salamis (settlement · 35.1849°N, 33.9019°E)
+
+@ACT.13.6
+  note: #geography #places
+    Paphos — New Paphos (settlement · 34.7557°N, 32.4042°E)
+
+@ACT.13.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Pamphylia (region · 37.0000°N, 31.0000°E)
+    Paphos — New Paphos (settlement · 34.7557°N, 32.4042°E)
+    Perga (settlement · 36.9604°N, 30.8537°E)
+
+@ACT.13.14
+  note: #geography #places
+    Antioch — Antioch in Pisidia (settlement · 38.3061°N, 31.1892°E)
+    Perga (settlement · 36.9604°N, 30.8537°E)
+    Pisidia (human)
+
+@ACT.13.17
+  note: #geography #places
+    Egypt (human)
+
+@ACT.13.19
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@ACT.13.27
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.13.31
+  note: #geography #places
+    Galilee (region · 32.7600°N, 35.5270°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.13.51
+  note: #geography #places
+    Iconium — Konya (settlement · 37.8722°N, 32.4923°E)
+
+@ACT.14.1
+  note: #geography #places
+    Iconium — Konya (settlement · 37.8722°N, 32.4923°E)
+
+@ACT.14.6
+  note: #geography #places
+    Derbe — Kerti Hüyük (settlement · 37.3486°N, 33.3615°E)
+    Lycaonia (region · 38.0000°N, 33.0000°E)
+    Lystra — Tel Lystra (settlement · 37.6017°N, 32.3384°E)
+
+@ACT.14.8
+  note: #geography #places
+    Lystra — Tel Lystra (settlement · 37.6017°N, 32.3384°E)
+
+@ACT.14.11
+  note: #geography #places
+    Lycaonia (region · 38.0000°N, 33.0000°E)
+
+@ACT.14.19
+  note: #geography #places
+    Antioch — Antioch in Pisidia (settlement · 38.3061°N, 31.1892°E)
+    Iconium — Konya (settlement · 37.8722°N, 32.4923°E)
+
+@ACT.14.20
+  note: #geography #places
+    Derbe — Kerti Hüyük (settlement · 37.3486°N, 33.3615°E)
+
+@ACT.14.21
+  note: #geography #places
+    Antioch — Antioch in Pisidia (settlement · 38.3061°N, 31.1892°E)
+    Derbe — Kerti Hüyük (settlement · 37.3486°N, 33.3615°E)
+    Iconium — Konya (settlement · 37.8722°N, 32.4923°E)
+    Lystra — Tel Lystra (settlement · 37.6017°N, 32.3384°E)
+
+@ACT.14.24
+  note: #geography #places
+    Pamphylia (region · 37.0000°N, 31.0000°E)
+    Pisidia (human)
+
+@ACT.14.25
+  note: #geography #places
+    Attalia — Antalya (settlement · 36.8813°N, 30.7036°E)
+    Perga (settlement · 36.9604°N, 30.8537°E)
+
+@ACT.14.26
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Attalia — Antalya (settlement · 36.8813°N, 30.7036°E)
+
+@ACT.14.27
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+
+@ACT.15.1
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Judea — Judea 1 (human)
+
+@ACT.15.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.15.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Phoenicia (human)
+    Samaria — Samaria 2 (human)
+
+@ACT.15.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.15.22
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.15.23
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Cilicia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Syria — Syria 2 (human)
+
+@ACT.15.30
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+
+@ACT.15.33
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.15.35
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+
+@ACT.15.38
+  note: #geography #places
+    Pamphylia (region · 37.0000°N, 31.0000°E)
+
+@ACT.15.39
+  note: #geography #places
+    Cyprus (island · 35.0000°N, 33.0000°E)
+
+@ACT.15.41
+  note: #geography #places
+    Cilicia (human)
+    Syria — Syria 2 (human)
+
+@ACT.16.1
+  note: #geography #places
+    Derbe — Kerti Hüyük (settlement · 37.3486°N, 33.3615°E)
+    Lystra — Tel Lystra (settlement · 37.6017°N, 32.3384°E)
+
+@ACT.16.2
+  note: #geography #places
+    Iconium — Konya (settlement · 37.8722°N, 32.4923°E)
+    Lystra — Tel Lystra (settlement · 37.6017°N, 32.3384°E)
+
+@ACT.16.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.16.6
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+    Galatia (region · 39.2667°N, 32.9833°E)
+    Phrygia (region · 39.0000°N, 31.0000°E)
+
+@ACT.16.7
+  note: #geography #places
+    Bithynia (region · 40.5000°N, 31.0000°E)
+    Mysia (region · 40.0000°N, 28.5000°E)
+
+@ACT.16.8
+  note: #geography #places
+    Mysia (region · 40.0000°N, 28.5000°E)
+    Troas — Alexandria Troas (settlement · 39.7519°N, 26.1586°E)
+
+@ACT.16.9
+  note: #geography #places
+    Greece (human)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@ACT.16.10
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@ACT.16.11
+  note: #geography #places
+    Neapolis — Kavala (settlement · 40.9350°N, 24.4150°E)
+    Samothrace — Samothraki (island · 40.4500°N, 25.5833°E)
+    Troas — Alexandria Troas (settlement · 39.7519°N, 26.1586°E)
+
+@ACT.16.12
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+    Philippi (settlement · 41.0121°N, 24.2846°E)
+
+@ACT.16.14
+  note: #geography #places
+    Thyatira — Akhisar (settlement · 38.9202°N, 27.8365°E)
+
+@ACT.17.1
+  note: #geography #places
+    Amphipolis (settlement · 40.8202°N, 23.8472°E)
+    Apollonia (settlement · 40.6237°N, 23.4697°E)
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)
+
+@ACT.17.10
+  note: #geography #places
+    Berea — Veria (settlement · 40.5183°N, 22.2000°E)
+
+@ACT.17.11
+  note: #geography #places
+    Berea — Veria (settlement · 40.5183°N, 22.2000°E)
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)
+
+@ACT.17.13
+  note: #geography #places
+    Berea — Veria (settlement · 40.5183°N, 22.2000°E)
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)
+
+@ACT.17.14
+  note: #geography #places
+    Berea — Veria (settlement · 40.5183°N, 22.2000°E)
+
+@ACT.17.15
+  note: #geography #places
+    Athens (settlement · 37.9719°N, 23.7267°E)
+    Berea — Veria (settlement · 40.5183°N, 22.2000°E)
+
+@ACT.17.16
+  note: #geography #places
+    Athens (settlement · 37.9719°N, 23.7267°E)
+
+@ACT.17.19
+  note: #geography #places
+    Areopagus (hill · 37.9722°N, 23.7236°E)
+
+@ACT.17.21
+  note: #geography #places
+    Athens (settlement · 37.9719°N, 23.7267°E)
+
+@ACT.17.22
+  note: #geography #places
+    Areopagus (hill · 37.9722°N, 23.7236°E)
+    Athens (settlement · 37.9719°N, 23.7267°E)
+
+@ACT.17.33
+  note: #geography #places
+    Areopagus (hill · 37.9722°N, 23.7236°E)
+
+@ACT.18.1
+  note: #geography #places
+    Athens (settlement · 37.9719°N, 23.7267°E)
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@ACT.18.2
+  note: #geography #places
+    Italy (human)
+    Pontus (region · 40.6800°N, 37.8300°E)
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.18.5
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@ACT.18.8
+  note: #geography #places
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@ACT.18.11
+  note: #geography #places
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@ACT.18.12
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@ACT.18.18
+  note: #geography #places
+    Cenchreae — Kechries (settlement · 37.8843°N, 22.9968°E)
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+    Syria — Syria 2 (human)
+
+@ACT.18.19
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.18.21
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.18.22
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.18.23
+  note: #geography #places
+    Antioch — Antioch on the Orontes (settlement · 36.2267°N, 36.1717°E)
+    Galatia (region · 39.2667°N, 32.9833°E)
+    Phrygia (region · 39.0000°N, 31.0000°E)
+
+@ACT.18.24
+  note: #geography #places
+    Alexandria (settlement · 31.1825°N, 29.8965°E)
+    Egypt (human)
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.18.27
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.19.1
+  note: #geography #places
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.19.10
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@ACT.19.17
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.19.21
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.19.22
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@ACT.19.23
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.19.26
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.19.27
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@ACT.19.29
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@ACT.19.31
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@ACT.19.35
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.19.40
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.20.1
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@ACT.20.2
+  note: #geography #places
+    Greece (human)
+
+@ACT.20.3
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+    Syria — Syria 2 (human)
+
+@ACT.20.4
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+    Berea — Veria (settlement · 40.5183°N, 22.2000°E)
+    Derbe — Kerti Hüyük (settlement · 37.3486°N, 33.3615°E)
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)
+
+@ACT.20.5
+  note: #geography #places
+    Troas — Alexandria Troas (settlement · 39.7519°N, 26.1586°E)
+
+@ACT.20.6
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+    Philippi (settlement · 41.0121°N, 24.2846°E)
+    Troas — Alexandria Troas (settlement · 39.7519°N, 26.1586°E)
+
+@ACT.20.13
+  note: #geography #places
+    Assos (settlement · 39.4906°N, 26.3367°E)
+
+@ACT.20.14
+  note: #geography #places
+    Assos (settlement · 39.4906°N, 26.3367°E)
+    Mitylene — ancient theater at Mitylene (settlement · 39.1105°N, 26.5470°E)
+
+@ACT.20.15
+  note: #geography #places
+    Chios (island · 38.3725°N, 26.1375°E)
+    Miletus (settlement · 37.5311°N, 27.2756°E)
+    Samos (island · 37.7500°N, 26.8333°E)
+    Trogyllium — Cape Mycale (region · 37.6594°N, 27.0033°E)
+
+@ACT.20.16
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.20.17
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+    Miletus (settlement · 37.5311°N, 27.2756°E)
+
+@ACT.20.18
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@ACT.20.22
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.1
+  note: #geography #places
+    Cos — Kos (island · 36.8153°N, 27.1103°E)
+    Patara (settlement · 36.2603°N, 29.3142°E)
+    Rhodes (island · 36.4402°N, 28.2109°E)
+
+@ACT.21.2
+  note: #geography #places
+    Phoenicia (human)
+
+@ACT.21.3
+  note: #geography #places
+    Cyprus (island · 35.0000°N, 33.0000°E)
+    Syria — Syria 2 (human)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ACT.21.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.7
+  note: #geography #places
+    Ptolemais — Acre (settlement · 32.9214°N, 35.0692°E)
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@ACT.21.8
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.21.10
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@ACT.21.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.13
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.16
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+    Cyprus (island · 35.0000°N, 33.0000°E)
+
+@ACT.21.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.18
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.27
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@ACT.21.29
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@ACT.21.31
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.21.39
+  note: #geography #places
+    Cilicia (human)
+    Tarsus (settlement · 36.9130°N, 34.8921°E)
+
+@ACT.22.3
+  note: #geography #places
+    Cilicia (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Tarsus (settlement · 36.9130°N, 34.8921°E)
+
+@ACT.22.5
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.22.6
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.22.8
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@ACT.22.10
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.22.11
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.22.12
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.22.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.22.18
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.23.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.23.23
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.23.31
+  note: #geography #places
+    Aphek — Tell Ras el Ain (settlement · 32.1050°N, 34.9304°E)
+
+@ACT.23.32
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.23.33
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.23.34
+  note: #geography #places
+    Cilicia (human)
+
+@ACT.24.1
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.24.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.24.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.24.18
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)
+
+@ACT.25.1
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.25.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.25.4
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.25.6
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.25.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.25.9
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.25.13
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+
+@ACT.25.15
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.25.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.25.24
+  note: #geography #places
+    Caesarea — Caesarea Maritima (settlement · 32.5000°N, 34.8917°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.25.25
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.25.27
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.26.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.26.9
+  note: #geography #places
+    Nazareth (settlement · 32.7021°N, 35.2977°E)
+
+@ACT.26.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.26.12
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+
+@ACT.26.20
+  note: #geography #places
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Judea — Judea 1 (human)
+
+@ACT.27.1
+  note: #geography #places
+    Italy (human)
+
+@ACT.27.2
+  note: #geography #places
+    Adramyttium — Oren (settlement · 39.5007°N, 26.9327°E)
+    Asia (region · 38.4000°N, 28.3000°E)
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)
+
+@ACT.27.3
+  note: #geography #places
+    Sidon — Sandikli archaeological site in Sidon (settlement · 33.5610°N, 35.3719°E)
+
+@ACT.27.4
+  note: #geography #places
+    Cyprus (island · 35.0000°N, 33.0000°E)
+
+@ACT.27.5
+  note: #geography #places
+    Cilicia (human)
+    Lycia (region · 36.7333°N, 29.9000°E)
+    Myra (settlement · 36.2592°N, 29.9853°E)
+    Pamphylia (region · 37.0000°N, 31.0000°E)
+
+@ACT.27.6
+  note: #geography #places
+    Alexandria (settlement · 31.1825°N, 29.8965°E)
+    Italy (human)
+
+@ACT.27.7
+  note: #geography #places
+    Cnidus (settlement · 36.6858°N, 27.3750°E)
+    Crete (island · 35.3097°N, 24.8933°E)
+    Salmone — Cape Sideros (promontory · 35.3160°N, 26.3116°E)
+
+@ACT.27.8
+  note: #geography #places
+    Crete (island · 35.3097°N, 24.8933°E)
+    Fair Havens — Kaloi Limenes (harbor · 34.9297°N, 24.8003°E)
+    Lasea — Lasaea (settlement · 34.9406°N, 24.8111°E)
+
+@ACT.27.12
+  note: #geography #places
+    Crete (island · 35.3097°N, 24.8933°E)
+    Fair Havens — Kaloi Limenes (harbor · 34.9297°N, 24.8003°E)
+    Phoenix — Finikas (settlement · 35.2000°N, 24.0722°E)
+
+@ACT.27.13
+  note: #geography #places
+    Crete (island · 35.3097°N, 24.8933°E)
+
+@ACT.27.14
+  note: #geography #places
+    Crete (island · 35.3097°N, 24.8933°E)
+
+@ACT.27.16
+  note: #geography #places
+    Cauda — Gavdos (island · 34.8333°N, 24.0833°E)
+
+@ACT.27.17
+  note: #geography #places
+    Syrtis — Sidra (body of water · 31.5000°N, 18.0000°E)
+
+@ACT.27.21
+  note: #geography #places
+    Crete (island · 35.3097°N, 24.8933°E)
+
+@ACT.27.27
+  note: #geography #places
+    Adriatic Sea — Adriatic and Ionian Seas (body of water · 38.0000°N, 19.0000°E)
+
+@ACT.28.1
+  note: #geography #places
+    Malta (island · 35.9335°N, 14.4117°E)
+
+@ACT.28.11
+  note: #geography #places
+    Alexandria (settlement · 31.1825°N, 29.8965°E)
+
+@ACT.28.12
+  note: #geography #places
+    Syracuse (settlement · 37.0639°N, 15.2931°E)
+
+@ACT.28.13
+  note: #geography #places
+    Puteoli — Pozzuoli (settlement · 40.8261°N, 14.1206°E)
+    Rhegium — Reggio Calabria (settlement · 38.1088°N, 15.6441°E)
+
+@ACT.28.14
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.28.15
+  note: #geography #places
+    Forum of Appius — Forum Appii (settlement · 41.4664°N, 12.9975°E)
+    Rome (settlement · 41.8922°N, 12.4852°E)
+    Three Taverns (settlement · 41.5619°N, 12.8739°E)
+
+@ACT.28.16
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)
+
+@ACT.28.17
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@ACT.28.21
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@ACT.28.30
+  note: #geography #places
+    Rome (settlement · 41.8922°N, 12.4852°E)

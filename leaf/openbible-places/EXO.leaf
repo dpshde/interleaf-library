@@ -1,0 +1,838 @@
+# Source: OpenBible.info Bible Geocoding Data — Exodus
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Exodus"
+v11n eng
+by source:openbible-places
+
+@EXO.1.1
+  note: #geography #places
+    Egypt (human)
+
+@EXO.1.5
+  note: #geography #places
+    Egypt (human)
+
+@EXO.1.8
+  note: #geography #places
+    Egypt (human)
+
+@EXO.1.11
+  note: #geography #places
+    Pithom — Tell er Retaba (settlement · 30.5475°N, 31.9636°E)
+    Rameses — Qantir (settlement · 30.7994°N, 31.8342°E)
+
+@EXO.1.15
+  note: #geography #places
+    Egypt (human)
+
+@EXO.1.17
+  note: #geography #places
+    Egypt (human)
+
+@EXO.1.18
+  note: #geography #places
+    Egypt (human)
+
+@EXO.1.22
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.2.3
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.2.5
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.2.15
+  note: #geography #places
+    Midian (human)
+
+@EXO.2.16
+  note: #geography #places
+    Midian (human)
+
+@EXO.2.23
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.1
+  note: #geography #places
+    Midian (human)
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@EXO.3.7
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.8
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.10
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.11
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.12
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.16
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.17
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.18
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.19
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.20
+  note: #geography #places
+    Egypt (human)
+
+@EXO.3.22
+  note: #geography #places
+    Egypt (human)
+
+@EXO.4.9
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.4.18
+  note: #geography #places
+    Egypt (human)
+
+@EXO.4.19
+  note: #geography #places
+    Egypt (human)
+    Midian (human)
+
+@EXO.4.20
+  note: #geography #places
+    Egypt (human)
+
+@EXO.4.21
+  note: #geography #places
+    Egypt (human)
+
+@EXO.4.24
+  note: #geography #places
+    Egypt (human)
+
+@EXO.4.29
+  note: #geography #places
+    Egypt (human)
+
+@EXO.5.4
+  note: #geography #places
+    Egypt (human)
+
+@EXO.5.12
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.4
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@EXO.6.6
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.7
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.11
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.13
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.26
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.27
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.28
+  note: #geography #places
+    Egypt (human)
+
+@EXO.6.29
+  note: #geography #places
+    Egypt (human)
+
+@EXO.7.3
+  note: #geography #places
+    Egypt (human)
+
+@EXO.7.4
+  note: #geography #places
+    Egypt (human)
+
+@EXO.7.5
+  note: #geography #places
+    Egypt (human)
+
+@EXO.7.11
+  note: #geography #places
+    Egypt (human)
+
+@EXO.7.15
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.7.17
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.7.18
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.7.19
+  note: #geography #places
+    Egypt (human)
+
+@EXO.7.20
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.7.21
+  note: #geography #places
+    Egypt (human)
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.7.22
+  note: #geography #places
+    Egypt (human)
+
+@EXO.7.24
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.7.25
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.8.3
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.8.5
+  note: #geography #places
+    Egypt (human)
+
+@EXO.8.6
+  note: #geography #places
+    Egypt (human)
+
+@EXO.8.7
+  note: #geography #places
+    Egypt (human)
+
+@EXO.8.9
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.8.11
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.8.16
+  note: #geography #places
+    Egypt (human)
+
+@EXO.8.17
+  note: #geography #places
+    Egypt (human)
+
+@EXO.8.21
+  note: #geography #places
+    Egypt (human)
+
+@EXO.8.22
+  note: #geography #places
+    Goshen — Goshen 1 (human)
+
+@EXO.8.24
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.4
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.6
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.9
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.18
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.22
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.23
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.24
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.25
+  note: #geography #places
+    Egypt (human)
+
+@EXO.9.26
+  note: #geography #places
+    Goshen — Goshen 1 (human)
+
+@EXO.10.2
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.6
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.7
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.12
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.13
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.14
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.15
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.19
+  note: #geography #places
+    Egypt (human)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@EXO.10.21
+  note: #geography #places
+    Egypt (human)
+
+@EXO.10.22
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.1
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.3
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.4
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.5
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.6
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.7
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.8
+  note: #geography #places
+    Egypt (human)
+
+@EXO.11.9
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.1
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.12
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.13
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.17
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.23
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.27
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.29
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.30
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.36
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.37
+  note: #geography #places
+    Rameses — Qantir (settlement · 30.7994°N, 31.8342°E)
+    Succoth — Tell el Maskhuta (settlement · 30.5527°N, 32.0990°E)
+
+@EXO.12.39
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.40
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.41
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.42
+  note: #geography #places
+    Egypt (human)
+
+@EXO.12.51
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.3
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.8
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.9
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.14
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.15
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.16
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.17
+  note: #geography #places
+    Egypt (human)
+
+@EXO.13.18
+  note: #geography #places
+    Egypt (human)
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@EXO.13.20
+  note: #geography #places
+    Etham — another name for Pithom (human)
+    Succoth — Tell el Maskhuta (settlement · 30.5527°N, 32.0990°E)
+
+@EXO.14.2
+  note: #geography #places
+    Baal-zephon — Tell Defenneh (settlement · 30.8606°N, 32.1714°E)
+    Migdol — Tell el Herr (settlement · 30.9648°N, 32.4929°E)
+    Pi-hahiroth — within 1 km of Baal-zephon (natural)
+
+@EXO.14.5
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.7
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.8
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.9
+  note: #geography #places
+    Baal-zephon — Tell Defenneh (settlement · 30.8606°N, 32.1714°E)
+    Pi-hahiroth — within 1 km of Baal-zephon (natural)
+
+@EXO.14.11
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.12
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.18
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.20
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.25
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.30
+  note: #geography #places
+    Egypt (human)
+
+@EXO.14.31
+  note: #geography #places
+    Egypt (human)
+
+@EXO.15.4
+  note: #geography #places
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+
+@EXO.15.14
+  note: #geography #places
+    Philistia (human)
+
+@EXO.15.15
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Edom (human)
+    Moab — Moab 1 (human)
+
+@EXO.15.22
+  note: #geography #places
+    Red Sea — Gulf of Suez (body of water · 28.7500°N, 33.0000°E)
+    Shur — Ar Ruwaysat (hill · 30.4933°N, 32.9567°E)
+
+@EXO.15.23
+  note: #geography #places
+    Marah — Ain Hawarah (spring · 29.3460°N, 32.9428°E)
+
+@EXO.15.25
+  note: #geography #places
+    Marah — Ain Hawarah (spring · 29.3460°N, 32.9428°E)
+
+@EXO.15.26
+  note: #geography #places
+    Egypt (human)
+
+@EXO.15.27
+  note: #geography #places
+    Elim — Wadi Gharandal (wadi · 29.2547°N, 32.9158°E)
+    Marah — Ain Hawarah (spring · 29.3460°N, 32.9428°E)
+
+@EXO.16.1
+  note: #geography #places
+    Egypt (human)
+    Elim — Wadi Gharandal (wadi · 29.2547°N, 32.9158°E)
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+    Sin — Debbet er Ramleh (region · 29.1478°N, 33.5367°E)
+
+@EXO.16.3
+  note: #geography #places
+    Egypt (human)
+
+@EXO.16.6
+  note: #geography #places
+    Egypt (human)
+
+@EXO.16.32
+  note: #geography #places
+    Egypt (human)
+
+@EXO.16.35
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@EXO.17.1
+  note: #geography #places
+    Rephidim — Wadi Rufaiyil (wadi · 28.6231°N, 33.8803°E)
+    Sin — Debbet er Ramleh (region · 29.1478°N, 33.5367°E)
+
+@EXO.17.3
+  note: #geography #places
+    Egypt (human)
+
+@EXO.17.5
+  note: #geography #places
+    Nile — Nile River (river · 31.4653°N, 30.3667°E)
+
+@EXO.17.6
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@EXO.17.7
+  note: #geography #places
+    Massah — another name for Meribah 2 (human)
+    Meribah — within 500 m of Rephidim (human)
+
+@EXO.17.8
+  note: #geography #places
+    Amalek (human)
+    Rephidim — Wadi Rufaiyil (wadi · 28.6231°N, 33.8803°E)
+
+@EXO.17.9
+  note: #geography #places
+    Amalek (human)
+
+@EXO.17.10
+  note: #geography #places
+    Amalek (human)
+
+@EXO.17.11
+  note: #geography #places
+    Amalek (human)
+
+@EXO.17.13
+  note: #geography #places
+    Amalek (human)
+
+@EXO.17.14
+  note: #geography #places
+    Amalek (human)
+
+@EXO.17.16
+  note: #geography #places
+    Amalek (human)
+
+@EXO.18.1
+  note: #geography #places
+    Egypt (human)
+    Midian (human)
+
+@EXO.18.8
+  note: #geography #places
+    Egypt (human)
+
+@EXO.18.9
+  note: #geography #places
+    Egypt (human)
+
+@EXO.18.10
+  note: #geography #places
+    Egypt (human)
+
+@EXO.19.1
+  note: #geography #places
+    Egypt (human)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@EXO.19.2
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+    Rephidim — Wadi Rufaiyil (wadi · 28.6231°N, 33.8803°E)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@EXO.19.4
+  note: #geography #places
+    Egypt (human)
+
+@EXO.19.11
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.19.18
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.19.20
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.19.23
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.20.2
+  note: #geography #places
+    Egypt (human)
+
+@EXO.22.21
+  note: #geography #places
+    Egypt (human)
+
+@EXO.23.9
+  note: #geography #places
+    Egypt (human)
+
+@EXO.23.15
+  note: #geography #places
+    Egypt (human)
+
+@EXO.23.31
+  note: #geography #places
+    Euphrates — Euphrates River (river · 31.0043°N, 47.4420°E)
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+    Red Sea — Gulf of Aqaba (body of water · 28.7500°N, 34.7500°E)
+
+@EXO.24.16
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.26.33
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+    Most Holy Place — in the Holy Place 1 (special)
+
+@EXO.26.34
+  note: #geography #places
+    Most Holy Place — in the Holy Place 1 (special)
+
+@EXO.28.29
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.28.35
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.28.43
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.29.30
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.29.46
+  note: #geography #places
+    Egypt (human)
+
+@EXO.31.11
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.31.18
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.32.1
+  note: #geography #places
+    Egypt (human)
+
+@EXO.32.4
+  note: #geography #places
+    Egypt (human)
+
+@EXO.32.7
+  note: #geography #places
+    Egypt (human)
+
+@EXO.32.8
+  note: #geography #places
+    Egypt (human)
+
+@EXO.32.11
+  note: #geography #places
+    Egypt (human)
+
+@EXO.32.23
+  note: #geography #places
+    Egypt (human)
+
+@EXO.33.1
+  note: #geography #places
+    Egypt (human)
+
+@EXO.33.6
+  note: #geography #places
+    Mount Horeb — another name for Mount Sinai (natural)
+
+@EXO.34.2
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.34.4
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.34.18
+  note: #geography #places
+    Egypt (human)
+
+@EXO.34.29
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.34.32
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@EXO.35.19
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.39.1
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.39.41
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.40.3
+  note: #geography #places
+    Most Holy Place — in the Holy Place 1 (special)
+
+@EXO.40.22
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.40.24
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@EXO.40.26
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)

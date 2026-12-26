@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Joel
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Joel"
+v11n eng
+by source:theographic
+
+@JOL.1.1-20
+  note: #chronology #events
+    Prophecies of Joel (c. 819 BC)
+    People: Joel
+    Passages: [[JOL.1.1-20]], [[JOL.2.1-32]], [[JOL.3.1-21]]

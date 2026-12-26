@@ -36,6 +36,61 @@ const VALID_CATEGORIES = new Set([
   "xrefs",
 ]);
 
+const VALID_QUALITIES = new Set([
+  "clean",
+  "minor-artifacts",
+  "raw-ocr",
+]);
+
+const ARTIFACT_CHECKS = [
+  { key: "replacementChars", label: "U+FFFD replacement character", re: /\uFFFD/ },
+  { key: "htmlEntities", label: "unescaped HTML entity", re: /&(?:amp|lt|gt|quot|apos|nbsp|#\d+|#x[0-9a-f]+);/i },
+  { key: "xmlTags", label: "raw XML/HTML tag", re: /<\/?[a-z][a-z0-9]*(?:\s[^>]*)?>/i },
+  { key: "badBrackets", label: "triple bracket", re: /\[\[\[|\]\]\]/ },
+  { key: "gluedAttributions", label: "glued attribution/sentence", re: /(?<!\.\.)(?<=[a-z])[.?!][A-Z][a-z]{2,}:/ },
+];
+
+function scanLeafArtifacts(src) {
+  const counts = {
+    replacementChars: 0,
+    htmlEntities: 0,
+    xmlTags: 0,
+    badBrackets: 0,
+    gluedAttributions: 0,
+  };
+  let firstHit = null;
+  const lines = src.split("\n");
+  let inNote = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (line.startsWith("  note:")) {
+      inNote = true;
+      continue;
+    }
+    if (inNote && (line.startsWith("    ") || line === "")) {
+      const trimmed = line.trim();
+      if (!trimmed) continue;
+      for (const chk of ARTIFACT_CHECKS) {
+        if (chk.re.test(trimmed)) {
+          counts[chk.key]++;
+          if (!firstHit) {
+            firstHit = { line: i + 1, label: chk.label, sample: trimmed.slice(0, 96) };
+          }
+        }
+      }
+    } else if (inNote) {
+      inNote = false;
+    }
+  }
+  const total =
+    counts.replacementChars +
+    counts.htmlEntities +
+    counts.xmlTags +
+    counts.badBrackets +
+    counts.gluedAttributions;
+  return { total, counts, firstHit };
+}
+
 const PACK_ID_RE = /^[a-z0-9][a-z0-9_-]{1,48}$/;
 const ACTOR_RE = /^(?:source|human):[a-z0-9][a-z0-9._-]{1,63}$/;
 const SAFE_R2_LEAF_RE = /^[a-z0-9_-]+(?:\/[a-zA-Z0-9._-]+){0,2}\.leaf$/;
@@ -136,6 +191,21 @@ async function main() {
     }
     if (typeof pack.by !== "string" || !ACTOR_RE.test(pack.by)) {
       errors.push(`${tag}: 'by' must match ${ACTOR_RE} (got '${pack.by}')`);
+    }
+    if (typeof pack.quality !== "string" || !VALID_QUALITIES.has(pack.quality)) {
+      errors.push(
+        `${tag}: 'quality' must be one of clean | minor-artifacts | raw-ocr (got '${pack.quality}')`,
+      );
+    }
+    const qualityNote =
+      typeof pack.qualityNote === "string" && pack.qualityNote.trim()
+        ? pack.qualityNote.trim()
+        : null;
+    if (pack.quality && pack.quality !== "clean" && !qualityNote) {
+      errors.push(`${tag}: non-clean quality '${pack.quality}' requires a concise 'qualityNote'`);
+    }
+    if (qualityNote && qualityNote.length > 220) {
+      errors.push(`${tag}: 'qualityNote' must be <= 220 chars (got ${qualityNote.length})`);
     }
     if (typeof pack.license === "string") {
       if (!OPEN_LICENSE_RE.test(pack.license) || FORBIDDEN_LICENSE_RE.test(pack.license)) {
@@ -248,6 +318,15 @@ async function main() {
         errors.push(`${e.rel}: not formatted canonically (run 'interleaf fmt' before committing)`);
       }
 
+      if (pack.quality === "clean") {
+        const audit = scanLeafArtifacts(src);
+        if (audit.total > 0 && audit.firstHit) {
+          errors.push(
+            `${e.rel}: marked quality='clean' but found ${audit.total} hard artifact(s) — first at L${audit.firstHit.line} (${audit.firstHit.label}): ${audit.firstHit.sample}`,
+          );
+        }
+      }
+
       let fNotes = 0;
       let fXrefs = 0;
       const fChains = doc.chains.length;
@@ -293,6 +372,8 @@ async function main() {
       license: pack.license,
       licenseUrl: pack.licenseUrl ?? null,
       publicDomain: pd,
+      quality: pack.quality,
+      ...(qualityNote ? { qualityNote } : {}),
       upstreamUrl: pack.upstreamUrl,
       kind: pack.kind,
       notes: pNotes,
@@ -348,6 +429,7 @@ async function main() {
   const nextTotals = {
     packs: outPacks.length,
     publicDomainPacks: outPacks.filter((p) => p.publicDomain).length,
+    cleanPacks: outPacks.filter((p) => p.quality === "clean").length,
     files: totalFiles,
     notes: totalNotes,
     xrefs: totalXrefs,

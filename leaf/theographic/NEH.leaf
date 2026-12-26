@@ -1,0 +1,50 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Nehemiah
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Nehemiah"
+v11n eng
+by source:theographic
+
+@NEH.1.1-11
+  note: #chronology #events
+    Nehemiah mourns for Jerusalem (c. 454 BC)
+    People: Nehemiah, Hanani
+    Places: Susa
+
+@NEH.2.1-8
+  note: #chronology #events
+    Artaxerxes sends Nehemiah to Jerusalem (c. 453 BC)
+    People: Nehemiah, Artaxerxes
+    Places: Susa
+
+@NEH.2.9-20
+  note: #chronology #events
+    Nehemiah arrives at Jerusalem (c. 453 BC)
+    People: Nehemiah, Sanballat, Tobiah, Geshem
+    Places: Jerusalem
+
+@NEH.3.1-32
+  note: #chronology #events
+    Nehemiah rebuilds the wall of Jerusalem (c. 453 BC)
+    People: Nehemiah, Eliashib, Sanballat, Tobiah, Geshem
+    Places: Jerusalem
+    Passages: [[NEH.3.1-32]], [[NEH.4.1-23]], [[NEH.5.1-19]], [[NEH.6.1-19]], [[NEH.12.27-43]]
+
+@NEH.8.1-18
+  note: #chronology #events
+    Ezra reads the Law (c. 535 BC)
+    People: Ezra, Nehemiah, Jeshua
+    Places: Jerusalem, Water Gate
+    Passages: [[NEH.8.1-18]], [[NEH.9.1-38]], [[NEH.10.1-39]]
+
+@NEH.13.4-7
+  note: #chronology #events
+    Nehemiah goes back to Artaxerxes (c. 441 BC)
+    People: Nehemiah, Artaxerxes, Eliashib, Tobiah
+    Places: Jerusalem, Babylon
+
+@NEH.13.7-31
+  note: #chronology #events
+    Nehemiah's reforms (c. 441 BC)
+    People: Nehemiah, Eliashib, Tobiah, Sanballat
+    Places: Jerusalem

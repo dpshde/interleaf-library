@@ -1,0 +1,17 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Job
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Job"
+v11n eng
+by source:theographic
+
+@JOB.1.1-22
+  note: #chronology #events
+    Job's Trial (c. 1649 BC)
+    People: Job
+    Passages: [[JOB.1.1-22]], [[JOB.2.1-13]], [[JOB.3.1-26]], [[JOB.4.1-21]], [[JOB.5.1-27]], [[JOB.6.1-30]], [[JOB.7.1-21]], [[JOB.8.1-22]]
+
+@JOB.42.16-17
+  note: #chronology #events
+    Death of Job (c. 1579 BC)
+    People: Job

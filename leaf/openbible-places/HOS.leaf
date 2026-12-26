@@ -1,0 +1,213 @@
+# Source: OpenBible.info Bible Geocoding Data — Hosea
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Hosea"
+v11n eng
+by source:openbible-places
+
+@HOS.1.4
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+
+@HOS.1.5
+  note: #geography #places
+    Valley of Jezreel — Jezreel Valley (valley · 32.5964°N, 35.2419°E)
+
+@HOS.1.11
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+
+@HOS.2.15
+  note: #geography #places
+    Egypt (human)
+    Valley of Achor — Al Buqay’ah (valley · 31.7167°N, 35.3833°E)
+
+@HOS.2.22
+  note: #geography #places
+    Jezreel — Tel Yizre’el (settlement · 32.5579°N, 35.3280°E)
+
+@HOS.4.15
+  note: #geography #places
+    Beth-aven — another name for Bethel 1 (human)
+    Gilgal — Khirbet el Mefjir (settlement · 31.8819°N, 35.4600°E)
+
+@HOS.5.1
+  note: #geography #places
+    Mizpah — Jel‘ad (settlement · 32.1185°N, 35.7770°E)
+    Mount Tabor — Jebel et Tur (mountain · 32.6863°N, 35.3929°E)
+
+@HOS.5.2
+  note: #geography #places
+    Shittim — Tall el Hammam (settlement · 31.8402°N, 35.6737°E)
+
+@HOS.5.8
+  note: #geography #places
+    Beth-aven — another name for Bethel 1 (human)
+    Gibeah — Tel el Ful (settlement · 31.8231°N, 35.2307°E)
+    Ramah — Al Ram (settlement · 31.8543°N, 35.2316°E)
+
+@HOS.5.13
+  note: #geography #places
+    Assyria (human)
+
+@HOS.6.8
+  note: #geography #places
+    Gilead — another name for Gilead 1 (natural)
+
+@HOS.6.9
+  note: #geography #places
+    Shechem — Tell Balatah (settlement · 32.2136°N, 35.2819°E)
+
+@HOS.7.1
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@HOS.7.11
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@HOS.7.16
+  note: #geography #places
+    Egypt (human)
+
+@HOS.8.5
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@HOS.8.6
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@HOS.8.9
+  note: #geography #places
+    Assyria (human)
+
+@HOS.8.13
+  note: #geography #places
+    Egypt (human)
+
+@HOS.9.3
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@HOS.9.6
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+    Memphis (settlement · 29.8488°N, 31.2530°E)
+
+@HOS.9.9
+  note: #geography #places
+    Gibeah — Tel el Ful (settlement · 31.8231°N, 35.2307°E)
+
+@HOS.9.10
+  note: #geography #places
+    Baal-peor — another name for Peor (natural)
+
+@HOS.9.13
+  note: #geography #places
+    Tyre (settlement · 33.2708°N, 35.1961°E)
+
+@HOS.9.15
+  note: #geography #places
+    Gilgal — Khirbet el Mefjir (settlement · 31.8819°N, 35.4600°E)
+
+@HOS.10.5
+  note: #geography #places
+    Beth-aven — another name for Bethel 1 (human)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@HOS.10.6
+  note: #geography #places
+    Assyria (human)
+
+@HOS.10.7
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@HOS.10.8
+  note: #geography #places
+    Aven — another name for Beth-aven 2 (human)
+
+@HOS.10.9
+  note: #geography #places
+    Gibeah — Tel el Ful (settlement · 31.8231°N, 35.2307°E)
+
+@HOS.10.14
+  note: #geography #places
+    Beth-arbel — Tall Irbid (settlement · 32.5587°N, 35.8476°E)
+
+@HOS.10.15
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@HOS.11.1
+  note: #geography #places
+    Egypt (human)
+
+@HOS.11.5
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@HOS.11.8
+  note: #geography #places
+    Admah — in the Valley of Siddim (human)
+    Zeboiim — in the Valley of Siddim (human)
+
+@HOS.11.11
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@HOS.12.1
+  note: #geography #places
+    Assyria (human)
+    Egypt (human)
+
+@HOS.12.4
+  note: #geography #places
+    Bethel — Beitin (settlement · 31.9228°N, 35.2414°E)
+
+@HOS.12.9
+  note: #geography #places
+    Egypt (human)
+
+@HOS.12.11
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+    Gilgal — Khirbet el Mefjir (settlement · 31.8819°N, 35.4600°E)
+
+@HOS.12.12
+  note: #geography #places
+    Aram (human)
+
+@HOS.12.13
+  note: #geography #places
+    Egypt (human)
+
+@HOS.13.4
+  note: #geography #places
+    Egypt (human)
+
+@HOS.13.16
+  note: #geography #places
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+
+@HOS.14.3
+  note: #geography #places
+    Assyria (human)
+
+@HOS.14.5
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@HOS.14.6
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@HOS.14.7
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)

@@ -1,0 +1,129 @@
+# Source: OpenBible.info Bible Geocoding Data — Leviticus
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Leviticus"
+v11n eng
+by source:openbible-places
+
+@LEV.6.30
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.7.38
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+    Wilderness of Sinai — about 50 km around Mount Sinai (natural)
+
+@LEV.10.18
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.11.45
+  note: #geography #places
+    Egypt (human)
+
+@LEV.14.34
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@LEV.16.2
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.3
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.8
+  note: #geography #places
+    Azazel — not a place (being, goat, or the idea of removal) (special)
+
+@LEV.16.10
+  note: #geography #places
+    Azazel — not a place (being, goat, or the idea of removal) (special)
+
+@LEV.16.16
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.17
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.20
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.23
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.24
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.26
+  note: #geography #places
+    Azazel — not a place (being, goat, or the idea of removal) (special)
+
+@LEV.16.27
+  note: #geography #places
+    Holy Place — appears in multiple locations (special)
+
+@LEV.16.33
+  note: #geography #places
+    Most Holy Place — in the Holy Place 1 (special)
+
+@LEV.18.3
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Egypt (human)
+
+@LEV.19.34
+  note: #geography #places
+    Egypt (human)
+
+@LEV.19.36
+  note: #geography #places
+    Egypt (human)
+
+@LEV.22.33
+  note: #geography #places
+    Egypt (human)
+
+@LEV.23.43
+  note: #geography #places
+    Egypt (human)
+
+@LEV.25.1
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@LEV.25.38
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Egypt (human)
+
+@LEV.25.42
+  note: #geography #places
+    Egypt (human)
+
+@LEV.25.55
+  note: #geography #places
+    Egypt (human)
+
+@LEV.26.13
+  note: #geography #places
+    Egypt (human)
+
+@LEV.26.45
+  note: #geography #places
+    Egypt (human)
+
+@LEV.26.46
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)
+
+@LEV.27.34
+  note: #geography #places
+    Mount Sinai — Jebel Musa (mountain · 28.5397°N, 33.9733°E)

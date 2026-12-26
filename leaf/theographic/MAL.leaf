@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Malachi
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Malachi"
+v11n eng
+by source:theographic
+
+@MAL.1.1-14
+  note: #chronology #events
+    Prophecies of Malachi (c. 440 BC)
+    People: Malachi
+    Passages: [[MAL.1.1-14]], [[MAL.2.1-17]], [[MAL.3.1-18]], [[MAL.4.1-6]]

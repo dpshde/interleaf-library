@@ -1,0 +1,64 @@
+# Source: OpenBible.info Bible Geocoding Data — Obadiah
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Obadiah"
+v11n eng
+by source:openbible-places
+
+@OBA.1.1
+  note: #geography #places
+    Edom (human)
+
+@OBA.1.2
+  note: #geography #places
+    Edom (human)
+
+@OBA.1.6
+  note: #geography #places
+    Edom (human)
+
+@OBA.1.8
+  note: #geography #places
+    Edom (human)
+    Mount Esau — another name for Mount Seir 1 (natural)
+
+@OBA.1.9
+  note: #geography #places
+    Mount Esau — another name for Mount Seir 1 (natural)
+    Teman — about 30 km around Bozrah 1 (human)
+
+@OBA.1.11
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@OBA.1.17
+  note: #geography #places
+    Mount Zion (hill · 31.7717°N, 35.2286°E)
+
+@OBA.1.18
+  note: #geography #places
+    Edom (human)
+
+@OBA.1.19
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+    Mount Esau — another name for Mount Seir 1 (natural)
+    Negeb (natural)
+    Philistia (human)
+    Samaria (settlement · 32.2761°N, 35.1950°E)
+    Shephelah (region · 31.6917°N, 34.8750°E)
+
+@OBA.1.20
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Halah — about 60 km around Halahha (human)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Negeb (natural)
+    Sepharad — another name for Sardis (human)
+    Zarephath — Sarepta (settlement · 33.4642°N, 35.2951°E)
+
+@OBA.1.21
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Mount Esau — another name for Mount Seir 1 (natural)
+    Mount Zion (hill · 31.7717°N, 35.2286°E)

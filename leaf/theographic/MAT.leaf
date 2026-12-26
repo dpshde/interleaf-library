@@ -1,0 +1,493 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Matthew
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Matthew"
+v11n eng
+by source:theographic
+
+@MAT.1.18
+  note: #chronology #events
+    Espousal of Mary (c. 5 BC)
+    People: Mary (Mother of Jesus), Joseph (Mary's Husband)
+    Places: Nazareth
+    Passages: [[MAT.1.18]], [[LUK.1.27]]
+
+@MAT.1.19-25
+  note: #chronology #events
+    An Angel Speaks to Joseph in a Dream (c. 4 BC)
+    People: Joseph (Mary's Husband)
+    Places: Nazareth
+
+@MAT.2.1-8
+  note: #chronology #events
+    Wise Men Visit Herod (c. 3 BC)
+    People: Herod
+    Places: Jerusalem
+
+@MAT.2.9-12
+  note: #chronology #events
+    Wise Men Visit Jesus (c. 3 BC)
+    Places: Bethlehem
+
+@MAT.2.13-15
+  note: #chronology #events
+    Joseph and Mary Flee to Egypt (c. 3 BC)
+    People: Joseph (Mary's Husband), Mary (Mother of Jesus)
+    Places: Egypt
+
+@MAT.2.16-18
+  note: #chronology #events
+    Herod slays male children (c. 3 BC)
+    People: Herod
+    Places: Bethlehem
+
+@MAT.2.19-22
+  note: #chronology #events
+    Joseph and Mary return from Egypt (c. 3 BC)
+    People: Joseph (Mary's Husband), Mary (Mother of Jesus), Jesus Christ
+    Places: Jerusalem
+
+@MAT.2.22-23
+  note: #chronology #events
+    Joseph and Mary return to Nazareth (c. 3 BC)
+    People: Joseph (Mary's Husband), Mary (Mother of Jesus), Jesus Christ
+    Places: Nazareth
+    Passages: [[MAT.2.22-23]], [[LUK.2.39]]
+
+@MAT.3.1-12
+  note: #chronology #events
+    John the Baptist Begins Ministry (c. AD 26)
+    People: John the Baptist
+    Places: Jordan
+    Passages: [[MAT.3.1-12]], [[MRK.1.1-8]], [[LUK.3.1-18]], [[JHN.1.6-8]]
+
+@MAT.3.13-17
+  note: #chronology #events
+    John Baptizes Jesus (c. AD 26)
+    People: John the Baptist, Jesus Christ
+    Places: Jordan
+    Passages: [[MAT.3.13-17]], [[MRK.1.9-11]], [[LUK.3.21-22]]
+
+@MAT.4.1-11
+  note: #chronology #events
+    Temptations of Jesus (c. AD 26)
+    People: Jesus Christ, Satan
+    Passages: [[MAT.4.1-11]], [[MRK.1.12-13]], [[LUK.4.1-13]]
+
+@MAT.4.12
+  note: #chronology #events
+    Jesus Leaves Judea toward Galilee (c. AD 27)
+    People: Jesus Christ
+    Places: Judea, Galilee
+    Passages: [[MAT.4.12]], [[MRK.1.14]], [[LUK.4.14]], [[JHN.4.1-4]]
+  note: #chronology #events
+    Jesus visits Galilee (c. AD 27)
+    People: Jesus Christ
+    Places: Galilee
+    Passages: [[MAT.4.12]], [[MRK.1.14-15]], [[LUK.4.14-15]], [[JHN.4.43-54]]
+
+@MAT.4.13-17
+  note: #chronology #events
+    Jesus in Capernaum (c. AD 27)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.4.13-17]], [[LUK.4.31]]
+
+@MAT.4.18-22
+  note: #chronology #events
+    Fishers of Men (c. AD 27)
+    People: Jesus Christ, Andrew, Simon Peter, Zebedee, James (Son of Zebedee)
+    Places: Sea of Galilee
+    Passages: [[MAT.4.18-22]], [[MRK.1.16-20]], [[LUK.5.1-11]]
+
+@MAT.4.23-25
+  note: #chronology #events
+    Jesus' 1st Tour of Galilee (c. AD 28)
+    People: Jesus Christ, Simon Peter
+    Places: Galilee
+    Passages: [[MAT.4.23-25]], [[MRK.1.35-39]], [[LUK.4.42-44]]
+
+@MAT.5.1-48
+  note: #chronology #events
+    Sermon on the Mount (c. AD 28)
+    People: Jesus Christ
+    Places: Jerusalem
+    Passages: [[MAT.5.1-48]], [[MAT.6.1-34]], [[MAT.7.1-29]], [[LUK.6.20-49]]
+
+@MAT.8.1-4
+  note: #chronology #events
+    Healing the Leper (c. AD 28)
+    People: Jesus Christ
+    Places: Galilee
+    Passages: [[MAT.8.1-4]], [[MRK.1.40-44]], [[LUK.5.12-14]]
+
+@MAT.8.5-13
+  note: #chronology #events
+    Healing Centurion's Servant (c. AD 28)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.8.5-13]], [[LUK.7.1-10]]
+
+@MAT.8.14-17
+  note: #chronology #events
+    Peter's Mother-in-law and Others Healed (c. AD 27)
+    People: Jesus Christ, Mother of the Wife of Simon
+    Places: Capernaum
+    Passages: [[MAT.8.14-17]], [[MRK.1.29-34]], [[LUK.4.38-41]]
+
+@MAT.8.18-27
+  note: #chronology #events
+    Seaside Parables and Miracle (c. AD 28)
+    People: Jesus Christ
+    Places: Sea of Galilee
+    Passages: [[MAT.8.18-27]], [[MAT.13.1-53]], [[MRK.4.1-41]], [[LUK.8.4-18]], [[LUK.8.22-25]], [[LUK.9.57-62]]
+
+@MAT.8.28-34
+  note: #chronology #events
+    Gadarene Demoniacs (c. AD 28)
+    People: Jesus Christ
+    Places: Country of the Gerasenes
+    Passages: [[MAT.8.28-34]], [[MRK.5.1-20]], [[LUK.8.26-39]]
+
+@MAT.9.1-8
+  note: #chronology #events
+    Healing the Man with Palsy (c. AD 28)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.9.1-8]], [[MRK.1.45]], [[MRK.2.1-12]], [[LUK.5.15-26]]
+
+@MAT.9.9-13
+  note: #chronology #events
+    Jesus Calls Matthew (c. AD 28)
+    People: Jesus Christ, Matthew
+    Places: Capernaum
+    Passages: [[MAT.9.9-13]], [[MRK.2.13-17]], [[LUK.5.27-32]]
+
+@MAT.9.14-15
+  note: #chronology #events
+    Fasting Question (c. AD 28)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.9.14-15]], [[MRK.2.18-20]], [[LUK.5.33-35]]
+
+@MAT.9.16-17
+  note: #chronology #events
+    Parable of the Winseskins (c. AD 28)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.9.16-17]], [[MRK.2.21-22]], [[LUK.5.36-39]]
+
+@MAT.9.18-34
+  note: #chronology #events
+    Capernaum Miracles (c. AD 28)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.9.18-34]], [[MRK.5.21-43]], [[LUK.8.40-48]]
+
+@MAT.9.35-38
+  note: #chronology #events
+    3rd Tour of Galilee (c. AD 29)
+    People: Jesus Christ
+    Places: Galilee
+    Passages: [[MAT.9.35-38]], [[MAT.10.1-42]], [[MAT.11.1]], [[MRK.6.7-13]], [[LUK.9.1-6]]
+
+@MAT.10.2-4
+  note: #chronology #events
+    Apostles Chosen (c. AD 28)
+    People: Simon Peter, Andrew, James (Son of Zebedee), John the Apostle, Philip the Apostle, Bartholomew, Thomas, Matthew, James (Son of Alphaeus), Lebbaeus Thaddaeus…
+    Places: Capernaum
+    Passages: [[MAT.10.2-4]], [[MRK.3.13-18]], [[LUK.6.12-16]]
+
+@MAT.11.2-19
+  note: #chronology #events
+    Jesus' Message on John the Baptist (c. AD 28)
+    People: Jesus Christ, John the Baptist
+    Places: Galilee
+    Passages: [[MAT.11.2-19]], [[LUK.7.18-35]]
+
+@MAT.11.20-30
+  note: #chronology #events
+    Woe to Chorazin and Bethsaida (c. AD 28)
+    People: Jesus Christ
+    Places: Galilee
+
+@MAT.12.1-8
+  note: #chronology #events
+    Corn on the Sabbath (c. AD 28)
+    People: Jesus Christ
+    Places: Galilee
+    Passages: [[MAT.12.1-8]], [[MRK.2.23-28]], [[LUK.6.1-5]]
+
+@MAT.12.9-14
+  note: #chronology #events
+    Healing a Withered Hand (c. AD 28)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.12.9-14]], [[MRK.3.1-6]], [[LUK.6.6-11]]
+
+@MAT.12.15-21
+  note: #chronology #events
+    Healing Multitudes (c. AD 28)
+    People: Jesus Christ
+    Places: Galilee
+    Passages: [[MAT.12.15-21]], [[MRK.3.7-12]], [[LUK.6.17-19]]
+
+@MAT.12.22-50
+  note: #chronology #events
+    Blind and Dumb Demoniac and Following Discourse (c. AD 28)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.12.22-50]], [[MRK.3.19-30]], [[LUK.8.19-21]], [[LUK.11.14-36]]
+
+@MAT.13.54-58
+  note: #chronology #events
+    2nd Rejection at Nazareth (c. AD 29)
+    People: Jesus Christ
+    Places: Nazareth
+    Passages: [[MAT.13.54-58]], [[MRK.6.1-6]]
+
+@MAT.14.1-5
+  note: #chronology #events
+    John the Baptist Imprisoned (c. AD 27)
+    People: Herod Antipas, John the Baptist
+    Passages: [[MAT.14.1-5]], [[MRK.6.14-20]], [[LUK.3.19-20]]
+
+@MAT.14.6-12
+  note: #chronology #events
+    John Beheaded (c. AD 29)
+    People: John the Baptist, Herod Antipas
+    Passages: [[MAT.14.6-12]], [[MRK.6.21-29]], [[LUK.9.7-9]]
+
+@MAT.14.13-21
+  note: #chronology #events
+    Feeding of Five Thousand (c. AD 29)
+    People: Jesus Christ, Andrew, Philip the Apostle
+    Places: Bethsaida
+    Passages: [[MAT.14.13-21]], [[MRK.6.30-44]], [[LUK.9.10-17]], [[JHN.6.1-14]]
+
+@MAT.14.22-33
+  note: #chronology #events
+    Jesus Walks on Water (c. AD 29)
+    People: Jesus Christ, Simon Peter
+    Places: Sea of Galilee
+    Passages: [[MAT.14.22-33]], [[MRK.6.45-52]], [[JHN.6.15-21]]
+
+@MAT.14.34-36
+  note: #chronology #events
+    Healing in Gennesaret (c. AD 29)
+    People: Jesus Christ
+    Places: Gennesaret
+    Passages: [[MAT.14.34-36]], [[MRK.6.53-56]]
+
+@MAT.15.1-20
+  note: #chronology #events
+    Commandments and Tradition Discourse (c. AD 29)
+    People: Jesus Christ, Simon Peter
+    Places: Capernaum
+    Passages: [[MAT.15.1-20]], [[MRK.7.1-23]]
+
+@MAT.15.21-28
+  note: #chronology #events
+    Healing Canaanite Daughter (c. AD 29)
+    People: Jesus Christ
+    Places: Tyre, Sidon
+    Passages: [[MAT.15.21-28]], [[MRK.7.24-30]]
+
+@MAT.15.29-31
+  note: #chronology #events
+    Healing a Crowd near Sea of Galilee (c. AD 29)
+    People: Jesus Christ
+    Places: Decapolis, Sea of Galilee
+    Passages: [[MAT.15.29-31]], [[MRK.7.31-37]]
+
+@MAT.15.32-39
+  note: #chronology #events
+    Feeding of Four Thousand (c. AD 29)
+    People: Jesus Christ
+    Places: Decapolis
+    Passages: [[MAT.15.32-39]], [[MRK.8.1-9]]
+
+@MAT.16.1-12
+  note: #chronology #events
+    Discourse with Pharisees and Sadducees (c. AD 29)
+    People: Jesus Christ
+    Places: Dalmanutha
+    Passages: [[MAT.16.1-12]], [[MRK.8.10-21]]
+
+@MAT.16.13-20
+  note: #chronology #events
+    Peter's Confession "Upon this Rock" (c. AD 29)
+    People: Jesus Christ, Simon Peter
+    Places: Caesarea Philippi
+    Passages: [[MAT.16.13-20]], [[MRK.8.27-30]], [[LUK.9.18-21]]
+
+@MAT.16.21-28
+  note: #chronology #events
+    Foretelling the Death and Resurrection (c. AD 29)
+    People: Jesus Christ, Simon Peter
+    Places: Caesarea Philippi
+    Passages: [[MAT.16.21-28]], [[MRK.8.31-38]], [[MRK.9.1]], [[LUK.9.22-27]]
+
+@MAT.17.1-13
+  note: #chronology #events
+    The Transfiguration (c. AD 29)
+    People: Jesus Christ, Simon Peter, Moses, Elijah, John the Apostle, James (Son of Zebedee)
+    Places: Mount Hermon
+    Passages: [[MAT.17.1-13]], [[MRK.9.2-13]], [[LUK.9.28-36]]
+
+@MAT.17.14-21
+  note: #chronology #events
+    Healing a Boy with a Demon (c. AD 29)
+    People: Jesus Christ
+    Places: Mount Hermon
+    Passages: [[MAT.17.14-21]], [[MRK.9.14-29]], [[LUK.9.37-42]]
+
+@MAT.17.22-23
+  note: #chronology #events
+    Second Foretelling of Death and Resurrection (c. AD 29)
+    People: Jesus Christ
+    Places: Galilee
+    Passages: [[MAT.17.22-23]], [[MRK.9.30-32]], [[LUK.9.43-45]]
+
+@MAT.17.24-27
+  note: #chronology #events
+    Tax Coin in a Fish's Mouth (c. AD 29)
+    People: Jesus Christ, Simon Peter
+    Places: Capernaum
+
+@MAT.18.1-35
+  note: #chronology #events
+    Teachings on Humility/Temptation/Reconciliation (c. AD 29)
+    People: Jesus Christ
+    Places: Capernaum
+    Passages: [[MAT.18.1-35]], [[MRK.9.33-50]], [[LUK.9.46-50]]
+
+@MAT.19.1-30
+  note: #chronology #events
+    Jesus Teaches in Perea (c. AD 30)
+    People: Jesus Christ
+    Passages: [[MAT.19.1-30]], [[MAT.20.1-28]], [[MRK.10.1-45]], [[LUK.18.15-34]]
+
+@MAT.20.29-34
+  note: #chronology #events
+    Healing Blind Bartimaeus (c. AD 30)
+    People: Jesus Christ, Bartimaeus
+    Places: Jericho
+    Passages: [[MAT.20.29-34]], [[MRK.10.46-52]], [[LUK.18.35-43]]
+
+@MAT.21.1-11
+  note: #chronology #events
+    Triumphal Entry (c. AD 30)
+    People: Jesus Christ
+    Places: Jerusalem
+    Passages: [[MAT.21.1-11]], [[MRK.11.1-10]], [[LUK.19.29-44]], [[JHN.12.12-19]]
+
+@MAT.21.1-46
+  note: #chronology #events
+    Holy Week (c. AD 30)
+    Places: Jerusalem
+    Passages: [[MAT.21.1-46]], [[MAT.22.1-46]], [[MAT.23.1-39]], [[MAT.24.1-51]], [[MAT.25.1-46]], [[MAT.26.1-5]], [[MAT.26.14-75]], [[MAT.27.1-66]]
+
+@MAT.21.12-17
+  note: #chronology #events
+    Temple Cleansed (c. AD 30)
+    People: Jesus Christ
+    Places: Jerusalem
+    Passages: [[MAT.21.12-17]], [[MRK.11.15-19]], [[LUK.19.45-48]]
+
+@MAT.21.18-19
+  note: #chronology #events
+    Fig Tree Cursed (c. AD 30)
+    People: Jesus Christ
+    Places: Mount of Olives
+    Passages: [[MAT.21.18-19]], [[MRK.11.11-14]]
+
+@MAT.21.20-22
+  note: #chronology #events
+    Teaching by the Fig Tree (c. AD 30)
+    People: Jesus Christ, Simon Peter
+    Places: Mount of Olives
+    Passages: [[MAT.21.20-22]], [[MRK.11.20-26]]
+
+@MAT.21.23-46
+  note: #chronology #events
+    Debates in the Temple (c. AD 30)
+    People: Jesus Christ
+    Places: Jerusalem
+    Passages: [[MAT.21.23-46]], [[MAT.22.1-46]], [[MAT.23.1-39]], [[MRK.11.27-33]], [[MRK.12.1-44]], [[LUK.20.1-47]], [[LUK.21.1-4]]
+
+@MAT.24.1-51
+  note: #chronology #events
+    Olivet Discourse (c. AD 30)
+    People: Simon Peter, James (Son of Zebedee), John the Apostle, Andrew, Jesus Christ
+    Places: Mount of Olives
+    Passages: [[MAT.24.1-51]], [[MAT.25.1-46]], [[MRK.13.1-37]], [[LUK.21.5-36]]
+
+@MAT.26.1-5
+  note: #chronology #events
+    Sanhedrin Conspiracy (c. AD 30)
+    People: Caiaphas
+    Places: Jerusalem
+    Passages: [[MAT.26.1-5]], [[MRK.14.1-2]], [[LUK.22.1-2]]
+
+@MAT.26.14-16
+  note: #chronology #events
+    Judas Plans Betrayal (c. AD 30)
+    People: Judas Iscariot
+    Places: Jerusalem
+    Passages: [[MAT.26.14-16]], [[MRK.14.10-11]], [[LUK.22.3-6]]
+
+@MAT.26.17-35
+  note: #chronology #events
+    The Last Supper (c. AD 30)
+    People: Jesus Christ
+    Places: Jerusalem
+    Passages: [[MAT.26.17-35]], [[MRK.14.12-31]], [[LUK.22.7-38]], [[JHN.13.1-30]]
+
+@MAT.26.36-56
+  note: #chronology #events
+    Prayer and Betrayal in Gethsemane (c. AD 30)
+    People: Jesus Christ, Judas Iscariot, Simon Peter
+    Places: Gethsemane
+    Passages: [[MAT.26.36-56]], [[MRK.14.32-52]], [[LUK.22.39-53]], [[JHN.18.1-12]]
+
+@MAT.26.57-75
+  note: #chronology #events
+    Jewish Trials (c. AD 30)
+    People: Jesus Christ, Simon Peter, Caiaphas
+    Places: Jerusalem
+    Passages: [[MAT.26.57-75]], [[MAT.27.1-2]], [[MRK.14.53-72]], [[LUK.22.54-71]], [[JHN.18.13-27]]
+
+@MAT.27.3-10
+  note: #chronology #events
+    Judas' Suicide (c. AD 30)
+    People: Jesus Christ, Judas Iscariot
+    Places: Jerusalem
+
+@MAT.27.11-31
+  note: #chronology #events
+    Roman Trials (c. AD 30)
+    People: Jesus Christ, Simon Peter, Pontius Pilate, Barabbas
+    Places: Jerusalem
+    Passages: [[MAT.27.11-31]], [[MRK.15.1-20]], [[LUK.23.1-25]], [[JHN.18.28-40]], [[JHN.19.1-16]]
+
+@MAT.27.32-34
+  note: #chronology #events
+    Bearing Cross to Golgotha (c. AD 30)
+    People: Jesus Christ, Simon
+    Places: Golgotha
+    Passages: [[MAT.27.32-34]], [[MRK.15.21-23]], [[LUK.23.26-32]], [[JHN.19.17]]
+
+@MAT.27.35-66
+  note: #chronology #events
+    Crucifixion and Burial (c. AD 30)
+    People: Jesus Christ, Mary (wife of Cleophas), Mary Magdalene, Mother of Zebedees children, Joseph (of Arimathea), Pontius Pilate, Salome
+    Places: Golgotha
+    Passages: [[MAT.27.35-66]], [[MRK.15.24-47]], [[LUK.23.33-56]], [[JHN.19.18-42]]
+
+@MAT.28.1-20
+  note: #chronology #events
+    Resurrection and Ascension (c. AD 30)
+    People: Jesus Christ, Mary (wife of Cleophas), Mary Magdalene, Salome, Thomas
+    Places: Jerusalem, Mount of Olives, Sea of Galilee
+    Passages: [[MAT.28.1-20]], [[MRK.16.1-20]], [[LUK.24.1-53]], [[JHN.20.1-31]]

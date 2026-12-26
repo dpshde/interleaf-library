@@ -1,0 +1,494 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Acts
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Acts"
+v11n eng
+by source:theographic
+
+@ACT.1.4-5
+  note: #chronology #events
+    The Holy Spirit is promised (c. AD 30)
+    People: Jesus Christ, God, Holy Spirit
+    Places: Mount of Olives
+
+@ACT.1.6-11
+  note: #chronology #events
+    Jesus ascends to Heaven (c. AD 30)
+    People: Jesus Christ, God
+    Places: Mount of Olives
+
+@ACT.1.12-26
+  note: #chronology #events
+    Matthias replaces Judas (c. AD 30)
+    People: Matthias, Barsabas Justus, Mary (Mother of Jesus), Lebbaeus Thaddaeus, Simon Zelotes, Alphaeus, Matthew, Bartholomew, Thomas, Philip the Apostle…
+    Places: Jerusalem
+
+@ACT.2.1-13
+  note: #chronology #events
+    The Holy Spirit comes (c. AD 30)
+    People: God, Holy Spirit
+    Places: Jerusalem
+
+@ACT.2.14-41
+  note: #chronology #events
+    Peter preaches at Pentecost (c. AD 30)
+    People: Simon Peter
+    Places: Jerusalem
+
+@ACT.2.42-47
+  note: #chronology #events
+    The church grows (c. AD 30)
+    Places: Jerusalem
+
+@ACT.3.1-10
+  note: #chronology #events
+    Lame man healed (c. AD 30)
+    People: John the Apostle, Simon Peter
+    Places: Beautiful Gate
+
+@ACT.3.11-26
+  note: #chronology #events
+    Peter preaches in Solomon's Portico (c. AD 30)
+    People: Simon Peter
+    Places: Solomon's Portico
+
+@ACT.4.1-22
+  note: #chronology #events
+    Peter and John's Trial (c. AD 30)
+    People: John the Apostle, Holy Spirit, Simon Peter, Alexander (family of Annas), John (Relative of the High Priest), Caiaphas, Annas
+    Places: Jerusalem
+
+@ACT.4.23-31
+  note: #chronology #events
+    Believers pray for boldness (c. AD 30)
+    People: Holy Spirit, God
+    Places: Jerusalem
+
+@ACT.4.32-37
+  note: #chronology #events
+    Believers share all things (c. AD 30)
+    People: Barnabas
+    Places: Jerusalem
+
+@ACT.5.1-11
+  note: #chronology #events
+    Ananias and Sapphira lie to God (c. AD 30)
+    People: God, Holy Spirit, Satan, Simon Peter, Sapphira, Ananias (Husband of Sapphira)
+    Places: Jerusalem
+
+@ACT.5.12-17
+  note: #chronology #events
+    Apostles work signs and wonders in Solomon's Portico (c. AD 30)
+    People: Simon Peter
+    Places: Solomon's Portico
+
+@ACT.5.18-33
+  note: #chronology #events
+    Apostles arrested, put on trial (c. AD 30)
+    People: Simon Peter
+    Places: Jerusalem
+
+@ACT.5.34-42
+  note: #chronology #events
+    Gamaliel advises the council and Apostles freed (c. AD 30)
+    People: Gamaliel
+    Places: Jerusalem
+
+@ACT.6.1-7
+  note: #chronology #events
+    Seven chosen to serve (c. AD 30)
+    People: Nicolas, Parmenas, Timon, Nicanor, Prochorus, Philip the Evangelist, Stephen, Holy Spirit
+    Places: Jerusalem
+
+@ACT.6.8-15
+  note: #chronology #events
+    Stephen is seized (c. AD 30)
+    People: Stephen
+    Places: Jerusalem
+
+@ACT.7.1-53
+  note: #chronology #events
+    Stephen addresses the council (c. AD 30)
+    People: Stephen
+    Places: Jerusalem
+
+@ACT.7.54-60
+  note: #chronology #events
+    Stephen is stoned (c. AD 31)
+    People: Stephen, Paul
+    Places: Jerusalem
+
+@ACT.8.1-3
+  note: #chronology #events
+    Saul persecutes the church (c. AD 31)
+    People: Paul, Stephen
+    Places: Jerusalem
+
+@ACT.8.4-25
+  note: #chronology #events
+    Philip preaches in Samaria (c. AD 31)
+    People: Holy Spirit, John the Apostle, Simon Peter, Simon the Sorcerer, Philip the Evangelist
+    Places: Samaria
+
+@ACT.8.26-40
+  note: #chronology #events
+    Conversion of Ethiopian Eunuch (c. AD 32)
+    People: Holy Spirit, Candace, Philip the Evangelist
+    Places: Gaza
+
+@ACT.9.1-19
+  note: #chronology #events
+    Saul is converted (c. AD 32)
+    People: Holy Spirit, Ananias (Disciple at Damascus), Paul
+    Places: Straight Gate, Damascus
+
+@ACT.9.20-31
+  note: #chronology #events
+    Saul proclaims Jesus (c. AD 38)
+    People: Holy Spirit, Barnabas, Paul
+    Places: Tarsus, Caesarea, Damascus, Jerusalem
+
+@ACT.9.32-43
+  note: #chronology #events
+    Peter heals Aeneas and Dorcas (c. AD 38)
+    People: Simon the Tanner, Dorcas, Aeneas, Simon Peter
+    Places: Joppa, Saron, Lydda
+
+@ACT.10.1-33
+  note: #chronology #events
+    Peter meets Cornelius (c. AD 38)
+    People: Holy Spirit, Simon the Tanner, Simon Peter, Cornelius
+    Places: Joppa, Caesarea
+
+@ACT.10.34-48
+  note: #chronology #events
+    Peter preaches to gentiles in Caesarea (c. AD 38)
+    People: Holy Spirit, Simon Peter
+    Places: Caesarea
+
+@ACT.11.1-18
+  note: #chronology #events
+    Peter defends Gentile salvation (c. AD 38)
+    People: Simon Peter
+    Places: Jerusalem
+
+@ACT.11.19-30
+  note: #chronology #events
+    Disciples first called Christians (c. AD 40)
+    People: Agabus, Paul, Barnabas
+    Places: Antioch (Syria)
+
+@ACT.12.1-2
+  note: #chronology #events
+    Herod kills James (c. AD 40)
+    People: James (Son of Zebedee), Herod Agrippa I
+    Places: Judea
+
+@ACT.12.3-5
+  note: #chronology #events
+    Herod imprisons Peter (c. AD 40)
+    People: Simon Peter, Herod Agrippa I
+    Places: Judea
+
+@ACT.12.6-19
+  note: #chronology #events
+    An angel rescues Peter from prison (c. AD 40)
+    People: James (Brother of Jesus), Rhoda, Mary (Mother of John Mark), Simon Peter, Herod Agrippa I
+    Places: Judea
+
+@ACT.12.20-23
+  note: #chronology #events
+    Herod dies (c. AD 45)
+    People: Herod Agrippa I
+    Places: Caesarea
+
+@ACT.12.24-25
+  note: #chronology #events
+    First Missionary Journey (c. AD 45)
+    People: Paul, Barnabas, John Mark
+    Places: Antioch (Syria), Perga, Attalia, Pamphylia, Pisidia, Iconium
+    Passages: [[ACT.12.24-25]], [[ACT.13.1-52]], [[ACT.14.1-28]]
+  note: #chronology #events
+    First missionary journey begins (c. AD 45)
+    People: Holy Spirit, Manaen, Lucius, Simeon, John Mark, Paul, Barnabas
+    Places: Antioch (Syria)
+    Passages: [[ACT.12.24-25]], [[ACT.13.1-3]]
+
+@ACT.13.4-12
+  note: #chronology #events
+    Barnabas and Saul go to Cyprus (c. AD 45)
+    People: Elymas, Paul, Barnabas, Sergius Paulus, John Mark
+    Places: Paphos, Salamis, Cyprus, Seleucia
+
+@ACT.13.13-52
+  note: #chronology #events
+    Mission to Antioch in Pisidia (c. AD 45)
+    People: Barnabas, John Mark, Paul
+    Places: Iconium, Antioch (Pisidia), Paphos, Jerusalem, Pamphylia, Perga
+
+@ACT.14.1-5
+  note: #chronology #events
+    Mission to Iconium (c. AD 46)
+    People: Paul, Barnabas
+    Places: Iconium
+
+@ACT.14.6-20
+  note: #chronology #events
+    Mission to Lystra and Derbe (c. AD 46)
+    People: Barnabas, Paul
+    Places: Derbe, Lystra
+
+@ACT.14.21-28
+  note: #chronology #events
+    Return to Antioch in Syria (c. AD 46)
+    People: Barnabas, Paul
+    Places: Antioch (Syria), Perga, Attalia, Pamphylia, Pisidia, Iconium
+
+@ACT.15.1-34
+  note: #chronology #events
+    Jerusalem Council (c. AD 46)
+    People: Silas, Judas Barsabas, James (Brother of Jesus), Simon Peter, Barnabas, Paul
+    Places: Jerusalem
+
+@ACT.15.1-41
+  note: #chronology #events
+    Second Missionary Journey (c. AD 46)
+    People: Simon Peter, Paul, Luke, Silas, Barnabas, Timotheus, John Mark, Aquila, Priscilla, James (Brother of Jesus)…
+    Passages: [[ACT.15.1-41]], [[ACT.16.1-40]], [[ACT.17.1-34]], [[ACT.18.1-23]]
+
+@ACT.15.35-39
+  note: #chronology #events
+    Paul and Barnabas part ways (c. AD 47)
+    People: John Mark, Barnabas, Paul
+    Places: Cyprus, Antioch (Syria)
+
+@ACT.15.40-41
+  note: #chronology #events
+    Second Missionary Journey begins (c. AD 47)
+    People: Silas, Paul
+    Places: Syria, Cilicia, Antioch (Syria)
+
+@ACT.16.1-5
+  note: #chronology #events
+    Timothy Joins Paul and Silas (c. AD 47)
+    People: Paul, Timotheus, Silas
+    Places: Lystra, Derbe
+
+@ACT.16.6-8
+  note: #chronology #events
+    Mission to Phrygia, Galatia and Asia (c. AD 47)
+    People: Timotheus, Paul, Silas, Holy Spirit
+    Places: Troas, Mysia, Asia, Galatia, Phrygia
+
+@ACT.16.9-12
+  note: #chronology #events
+    Call to Macedonia (c. AD 47)
+    People: Paul, Timotheus, Silas, Luke
+    Places: Philippi, Neapolis, Samothrace, Troas, Macedonia
+
+@ACT.16.13-15
+  note: #chronology #events
+    Lydia's Conversion (c. AD 47)
+    People: Paul, Lydia, Timotheus, Silas, Luke
+    Places: Philippi
+
+@ACT.16.16-18
+  note: #chronology #events
+    Paul casts demon out of soothsayer (c. AD 47)
+    People: Paul, Timotheus, Silas, Luke
+    Places: Philippi
+
+@ACT.16.19-34
+  note: #chronology #events
+    Paul and Silas imprisoned (c. AD 47)
+    People: Silas, Paul
+    Places: Philippi
+
+@ACT.16.25-34
+  note: #chronology #events
+    Philippian jailer converted (c. AD 47)
+    People: Silas, Paul
+    Places: Philippi
+
+@ACT.16.35-40
+  note: #chronology #events
+    Paul and Silas released (c. AD 47)
+    People: Lydia, Paul, Silas
+    Places: Philippi
+
+@ACT.17.1-9
+  note: #chronology #events
+    Uproar in Thessalonica (c. AD 48)
+    People: Jason, Silas, Paul
+    Places: Thessalonica
+
+@ACT.17.10-15
+  note: #chronology #events
+    Mission to Berea (c. AD 48)
+    People: Timotheus, Silas, Paul
+    Places: Berea
+
+@ACT.17.16-34
+  note: #chronology #events
+    Paul preaches in Athens (c. AD 48)
+    People: Damaris, Dionysius, Paul
+    Places: Areopagus, Athens
+
+@ACT.18.1-17
+  note: #chronology #events
+    Mission to Corinth, 1&2 Thess Written (c. AD 49)
+    People: Sosthenes, Gallio, Crispus, Justus, Timotheus, Silas, Priscilla, Aquila, Paul
+    Places: Achaia, Corinth
+
+@ACT.18.18-23
+  note: #chronology #events
+    Return from Second Missionary Journey (c. AD 50)
+    People: Aquila, Priscilla, Paul
+    Places: Phrygia, Galatia, Caesarea, Antioch (Syria), Ephesus, Syria
+
+@ACT.18.24-28
+  note: #chronology #events
+    Third Missionary Journey (c. AD 50)
+    People: Paul, Luke, Timotheus, Aristarchus, Aquila, Priscilla, Trophimus, Agabus, Philip the Evangelist
+    Passages: [[ACT.18.24-28]], [[ACT.19.1-41]], [[ACT.20.1-16]]
+  note: #chronology #events
+    Third Missionary Journey Begins (c. AD 50)
+    People: Priscilla, Aquila, Apollos
+    Places: Achaia, Ephesus
+
+@ACT.19.1-22
+  note: #chronology #events
+    Mission to Ephesus/1 Cor Written (c. AD 53)
+    People: Erastus, Timotheus, Sceva, Tyrannus, Paul
+    Places: Asia, Ephesus
+
+@ACT.19.23-41
+  note: #chronology #events
+    Riot in Ephesus (c. AD 53)
+    People: Alexander (Jew of Ephesus), Aristarchus, Gaius (of Macedonia), Paul, Demetrius
+    Places: Asia, Ephesus
+
+@ACT.20.1-6
+  note: #chronology #events
+    Mission to Macedonia and Greece (c. AD 54)
+    People: Trophimus, Tychicus, Timotheus, Gaius (of Derbe), Secundus, Aristarchus, Sopater, Paul, Luke
+    Places: Philippi, Troas, Greece, Macedonia
+
+@ACT.20.7-12
+  note: #chronology #events
+    Eutychus revived (c. AD 54)
+    People: Eutychus, Paul, Luke
+    Places: Troas
+
+@ACT.20.13-16
+  note: #chronology #events
+    Voyage to Miletus (c. AD 54)
+    People: Paul, Luke
+    Places: Asia, Chios, Miletus, Samos, Mitylene, Assos
+
+@ACT.20.17-38
+  note: #chronology #events
+    Paul speaks to Ephesian Elders (c. AD 54)
+    People: Paul, Luke
+    Places: Miletus
+
+@ACT.21.1-17
+  note: #chronology #events
+    Voyage from Miletus to Jerusalem (c. AD 54)
+    People: Mnason, Agabus, Philip the Evangelist, Paul, Luke
+    Places: Judea, Caesarea, Ptolemais, Jerusalem, Tyre, Syria
+
+@ACT.21.18-26
+  note: #chronology #events
+    Paul visits elders in Jerusalem (c. AD 54)
+    People: James (Brother of Jesus), Paul, Luke
+    Places: Jerusalem
+
+@ACT.21.27-36
+  note: #chronology #events
+    Paul arrested in the Temple (c. AD 54)
+    People: Paul, Trophimus
+    Places: Jerusalem
+
+@ACT.21.37-40
+  note: #chronology #events
+    Paul gives his testimony (c. AD 54)
+    People: Paul
+    Places: Jerusalem
+    Passages: [[ACT.21.37-40]], [[ACT.22.1-29]]
+
+@ACT.22.30
+  note: #chronology #events
+    Paul goes before the Council (c. AD 54)
+    People: Ananias (High Priest), Paul
+    Places: Jerusalem
+    Passages: [[ACT.22.30]], [[ACT.23.1-11]]
+
+@ACT.23.12-22
+  note: #chronology #events
+    The conspiracy to kill Paul (c. AD 54)
+    People: Paul
+    Places: Jerusalem
+
+@ACT.23.23-35
+  note: #chronology #events
+    Paul sent to Felix (c. AD 56)
+    People: Portius Festus, Drusilla, Tertullus, Ananias (High Priest), Claudius Lysias, Felix, Paul
+    Places: Antipatris, Caesarea
+    Passages: [[ACT.23.23-35]], [[ACT.24.1-27]]
+
+@ACT.25.1-12
+  note: #chronology #events
+    Paul appeals to Caesar (c. AD 56)
+    People: Paul, Portius Festus
+    Places: Caesarea
+
+@ACT.25.13-21
+  note: #chronology #events
+    Agrippa and Bernice meet Festus (c. AD 56)
+    People: Augustus, Paul, Portius Festus, Bernice, Agrippa
+    Places: Caesarea
+
+@ACT.25.22-27
+  note: #chronology #events
+    Paul goes before Agrippa (c. AD 56)
+    People: Augustus, Paul, Bernice, Portius Festus, Agrippa
+    Places: Caesarea
+    Passages: [[ACT.25.22-27]], [[ACT.26.1-32]]
+
+@ACT.27.1-12
+  note: #chronology #events
+    Journey to Rome begins (c. AD 56)
+    People: Aristarchus, Julius, Paul, Luke
+    Places: Phenice, Lasea, Fair Havens, Crete, Cnidus, Salmone
+
+@ACT.27.1-44
+  note: #chronology #events
+    Paul's Journey to Rome (c. AD 56)
+    People: Paul, Luke, Aristarchus, Julius
+    Places: Phenice, Lasea, Fair Havens, Crete, Cnidus, Salmone
+    Passages: [[ACT.27.1-44]], [[ACT.28.1-31]]
+
+@ACT.27.13-44
+  note: #chronology #events
+    Paul is shipwrecked by a storm (c. AD 57)
+    People: Paul, Julius, Aristarchus, Luke
+    Places: Adria, Syrtis, Clauda, Crete
+
+@ACT.28.1-10
+  note: #chronology #events
+    Paul stays at Malta (c. AD 57)
+    People: Publius, Paul, Julius, Aristarchus, Luke
+    Places: Melita
+
+@ACT.28.11-16
+  note: #chronology #events
+    Paul arrives at Rome (c. AD 57)
+    People: Paul, Julius, Aristarchus, Luke
+    Places: Three Taverns, Appii Forum, Rome, Puteoli, Rhegium, Syracuse
+
+@ACT.28.17-31
+  note: #chronology #events
+    Paul's First Roman imprisonment (c. AD 57)
+    People: Paul, Luke, Demas, Epaphras
+    Places: Rome

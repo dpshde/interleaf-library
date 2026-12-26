@@ -1,0 +1,12 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Zephaniah
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Zephaniah"
+v11n eng
+by source:theographic
+
+@ZEP.1.1-18
+  note: #chronology #events
+    Prophecies of Zephaniah (c. 609 BC)
+    People: Zephaniah
+    Passages: [[ZEP.1.1-18]], [[ZEP.2.1-15]], [[ZEP.3.1-20]]

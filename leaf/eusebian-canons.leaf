@@ -1,0 +1,2472 @@
+# Source: Eusebian Canons (~325 AD) — Ammonian Sections & Gospel Parallel Tables
+# Upstream: https://github.com/adamb924/eusebian-canons
+# License: Public Domain (ancient canon tables of Eusebius of Caesarea, c. 325 AD) (https://creativecommons.org/publicdomain/mark/1.0/)
+title "Eusebian Canons (~325 AD) — Gospel Parallels"
+v11n eng
+by source:eusebius-of-caesarea
+
+@MAT.3.3
+  xref <-> MRK.1.3 [rel parallel]
+
+@LUK.3.3-6
+  xref <-> MAT.3.3, MRK.1.3 [rel parallel]
+
+@JHN.1.23
+  xref <-> LUK.3.3-6, MAT.3.3, MRK.1.3 [rel parallel]
+
+@MAT.3.11
+  xref <-> MRK.1.7-8 [rel parallel]
+
+@LUK.3.16
+  xref <-> MAT.3.11, MRK.1.7-8 [rel parallel]
+
+@JHN.1.15
+  xref <-> LUK.3.16, MAT.3.11, MRK.1.7-8 [rel parallel]
+
+@JHN.1.26-27
+  xref <-> LUK.3.16, MAT.3.11, MRK.1.7-8 [rel parallel]
+
+@JHN.1.30-31
+  xref <-> LUK.3.16, MAT.3.11, MRK.1.7-8 [rel parallel]
+
+@JHN.3.28
+  xref <-> LUK.3.16, MAT.3.11, MRK.1.7-8 [rel parallel]
+
+@MAT.3.16-17
+  xref <-> MRK.1.9-11 [rel parallel]
+
+@LUK.3.21-22
+  xref <-> MAT.3.16-17, MRK.1.9-11 [rel parallel]
+
+@JHN.1.32-34
+  xref <-> LUK.3.21-22, MAT.3.16-17, MRK.1.9-11 [rel parallel]
+
+@MAT.4.23-25
+  xref <-> MRK.3.7-11 [rel parallel]
+
+@LUK.4.14-15
+  xref <-> MAT.4.23-25, MRK.3.7-11 [rel parallel]
+
+@JHN.6.1-2
+  xref <-> LUK.4.14-15, LUK.5.15, LUK.6.17-19, MAT.4.23-25, MRK.3.7-11 [rel parallel]
+
+@LUK.5.15
+  xref <-> MAT.4.23-25, MRK.3.7-11 [rel parallel]
+
+@LUK.6.17-19
+  xref <-> MAT.4.23-25, MRK.3.7-11 [rel parallel]
+
+@MAT.9.1-8
+  xref <-> MRK.2.1-12 [rel parallel]
+
+@LUK.5.18-26
+  xref <-> MAT.9.1-8, MRK.2.1-12 [rel parallel]
+
+@JHN.5.1-10
+  xref <-> LUK.5.18-26, MAT.9.1-8, MRK.2.1-12 [rel parallel]
+
+@MAT.10.17-18
+  xref <-> MRK.13.9 [rel parallel]
+
+@LUK.21.12-13
+  xref <-> MAT.10.17-18, MAT.24.9, MRK.13.9 [rel parallel]
+
+@JHN.15.21
+  xref <-> LUK.10.22, LUK.21.12-13, MAT.10.17-18, MAT.11.27, MAT.24.9, MRK.13.9 [rel parallel]
+
+@JHN.16.2-4
+  xref <-> LUK.21.12-13, MAT.10.17-18, MAT.24.9, MRK.13.9 [rel parallel]
+
+@MAT.10.40
+  xref <-> MRK.9.37 [rel parallel]
+
+@LUK.10.16
+  xref <-> MAT.10.40, MRK.9.37 [rel parallel]
+
+@JHN.5.23
+  xref <-> LUK.10.16, MAT.10.40, MRK.9.37 [rel parallel]
+
+@JHN.12.44-45
+  xref <-> LUK.10.16, MAT.10.40, MRK.9.37 [rel parallel]
+
+@JHN.13.20
+  xref <-> LUK.10.16, MAT.10.40, MRK.9.37 [rel parallel]
+
+@JHN.14.21
+  xref <-> LUK.10.16, MAT.10.40, MRK.9.37 [rel parallel]
+
+@JHN.14.24-25
+  xref <-> LUK.10.16, MAT.10.40, MRK.9.37 [rel parallel]
+
+@JHN.15.23
+  xref <-> LUK.10.16, MAT.10.40, MRK.9.37 [rel parallel]
+
+@MAT.13.13-15
+  xref <-> MRK.4.11-13 [rel parallel]
+
+@LUK.8.10
+  xref <-> MAT.13.13-15, MRK.4.11-13 [rel parallel]
+
+@JHN.12.39-40
+  xref <-> LUK.8.10, MAT.13.13-15, MRK.4.11-13 [rel parallel]
+
+@MAT.13.54-56
+  xref <-> MRK.6.1-3 [rel parallel]
+
+@LUK.4.22
+  xref <-> MAT.13.54-56, MRK.6.1-3 [rel parallel]
+
+@JHN.6.41-42
+  xref <-> LUK.4.22, MAT.13.54-56, MRK.6.1-3 [rel parallel]
+
+@MAT.13.57-58
+  xref <-> MRK.6.4-6 [rel parallel]
+
+@LUK.4.24
+  xref <-> MAT.13.57-58, MRK.6.4-6 [rel parallel]
+
+@JHN.4.44
+  xref <-> LUK.4.24, MAT.13.57-58, MRK.6.4-6 [rel parallel]
+
+@MAT.14.15-21
+  xref <-> MRK.6.35-44 [rel parallel]
+
+@LUK.9.12-17
+  xref <-> MAT.14.15-21, MRK.6.35-44 [rel parallel]
+
+@JHN.6.5-13
+  xref <-> LUK.9.12-17, MAT.14.15-21, MRK.6.35-44 [rel parallel]
+
+@MAT.16.13-16
+  xref <-> MRK.8.27-29 [rel parallel]
+
+@LUK.9.18-20
+  xref <-> MAT.16.13-16, MRK.8.27-29 [rel parallel]
+
+@JHN.6.68-69
+  xref <-> LUK.9.18-20, MAT.16.13-16, MRK.8.27-29 [rel parallel]
+
+@MAT.21.9
+  xref <-> MRK.11.9-10 [rel parallel]
+
+@LUK.19.37-38
+  xref <-> MAT.21.9, MRK.11.9-10 [rel parallel]
+
+@JHN.12.12-13
+  xref <-> LUK.19.37-38, MAT.21.9, MRK.11.9-10 [rel parallel]
+
+@MAT.21.12-13
+  xref <-> MRK.11.15-17 [rel parallel]
+
+@LUK.19.45-46
+  xref <-> MAT.21.12-13, MRK.11.15-17 [rel parallel]
+
+@JHN.2.14-16
+  xref <-> LUK.19.45-46, MAT.21.12-13, MRK.11.15-17 [rel parallel]
+
+@MAT.21.45-46
+  xref <-> MRK.11.18, MRK.12.12 [rel parallel]
+
+@LUK.19.47-48
+  xref <-> MAT.21.45-46, MRK.11.18 [rel parallel]
+
+@JHN.7.30
+  xref <-> LUK.19.47-48, MAT.21.45-46, MRK.11.18 [rel parallel]
+
+@LUK.20.19
+  xref <-> MAT.21.45-46, MRK.12.12 [rel parallel]
+
+@JHN.7.44
+  xref <-> LUK.20.19, MAT.21.45-46, MRK.12.12 [rel parallel]
+
+@LUK.22.2
+  xref <-> MAT.21.45-46, MRK.12.12 [rel parallel]
+
+@JHN.8.2
+  xref <-> LUK.22.2, MAT.21.45-46, MRK.12.12 [rel parallel]
+
+@MAT.24.9
+  xref <-> MRK.13.9 [rel parallel]
+
+@MAT.26.2
+  xref <-> MRK.14.1 [rel parallel]
+
+@LUK.22.1
+  xref <-> MAT.26.2, MRK.14.1 [rel parallel]
+
+@JHN.2.13
+  xref <-> LUK.22.1, MAT.26.2, MRK.14.1 [rel parallel]
+
+@JHN.6.4
+  xref <-> LUK.22.1, MAT.26.2, MRK.14.1 [rel parallel]
+
+@JHN.11.55
+  xref <-> LUK.22.1, MAT.26.2, MRK.14.1 [rel parallel]
+
+@MAT.26.6-11
+  xref <-> MRK.14.3-7 [rel parallel]
+
+@LUK.7.36-50
+  xref <-> MAT.26.6-11, MRK.14.3-7 [rel parallel]
+
+@JHN.12.2-8
+  xref <-> LUK.7.36-50, MAT.26.12-13, MAT.26.6-11, MRK.14.3-7, MRK.14.8-9 [rel parallel]
+
+@MAT.26.22
+  xref <-> MRK.14.19 [rel parallel]
+
+@LUK.22.23
+  xref <-> MAT.26.22, MRK.14.19 [rel parallel]
+
+@JHN.13.22
+  xref <-> LUK.22.23, MAT.26.22, MRK.14.19 [rel parallel]
+
+@MAT.26.26
+  xref <-> MRK.14.22 [rel parallel]
+
+@LUK.22.19
+  xref <-> MAT.26.26, MRK.14.22 [rel parallel]
+
+@JHN.6.35
+  xref <-> LUK.22.19, MAT.26.26, MRK.14.22 [rel parallel]
+
+@JHN.6.48
+  xref <-> LUK.22.19, MAT.26.26, MRK.14.22 [rel parallel]
+
+@JHN.6.51
+  xref <-> LUK.22.19, MAT.26.26, MRK.14.22 [rel parallel]
+
+@JHN.6.55
+  xref <-> LUK.22.19, MAT.26.26, MRK.14.22 [rel parallel]
+
+@MAT.26.33-34
+  xref <-> MRK.14.29-30 [rel parallel]
+
+@LUK.22.33-34
+  xref <-> MAT.26.33-34, MRK.14.29-30 [rel parallel]
+
+@JHN.13.36-38
+  xref <-> LUK.22.33-34, MAT.26.33-34, MRK.14.29-30 [rel parallel]
+
+@MAT.26.36
+  xref <-> MRK.14.32 [rel parallel]
+
+@LUK.22.39
+  xref <-> MAT.26.36, MRK.14.32 [rel parallel]
+
+@JHN.18.1
+  xref <-> LUK.22.39, MAT.26.36, MRK.14.32 [rel parallel]
+
+@MAT.26.39
+  xref <-> MRK.14.35-36, MRK.14.36 [rel parallel]
+
+@LUK.22.41
+  xref <-> MAT.26.39, MRK.14.35-36 [rel parallel]
+
+@JHN.18.11
+  xref <-> LUK.22.41, MAT.26.39, MRK.14.35-36 [rel parallel]
+
+@LUK.22.42
+  xref <-> MAT.26.39, MRK.14.36 [rel parallel]
+
+@JHN.5.30
+  xref <-> LUK.22.42, MAT.26.39, MRK.14.36 [rel parallel]
+
+@JHN.6.38
+  xref <-> LUK.22.42, MAT.26.39, MRK.14.36 [rel parallel]
+
+@MAT.26.47
+  xref <-> MRK.14.43 [rel parallel]
+
+@LUK.22.47
+  xref <-> MAT.26.47, MRK.14.43 [rel parallel]
+
+@JHN.7.32
+  xref <-> LUK.22.47, MAT.26.47, MRK.14.43 [rel parallel]
+
+@JHN.18.3
+  xref <-> LUK.22.47, MAT.26.47, MRK.14.43 [rel parallel]
+
+@MAT.26.51-52
+  xref <-> MRK.14.47 [rel parallel]
+
+@LUK.22.49-50
+  xref <-> MAT.26.51-52, MRK.14.47 [rel parallel]
+
+@JHN.18.10-11
+  xref <-> LUK.22.49-50, MAT.26.51-52, MRK.14.47 [rel parallel]
+
+@MAT.26.55
+  xref <-> MRK.14.48-49 [rel parallel]
+
+@LUK.22.52-53
+  xref <-> MAT.26.55, MRK.14.48-49 [rel parallel]
+
+@JHN.18.20
+  xref <-> LUK.22.52-53, MAT.26.55, MRK.14.48-49 [rel parallel]
+
+@MAT.26.57
+  xref <-> MRK.14.53 [rel parallel]
+
+@LUK.22.54
+  xref <-> MAT.26.57, MRK.14.53 [rel parallel]
+
+@JHN.18.12
+  xref <-> LUK.22.54, MAT.26.57, MRK.14.53 [rel parallel]
+
+@JHN.18.24
+  xref <-> LUK.22.54, MAT.26.57, MRK.14.53 [rel parallel]
+
+@MAT.26.64
+  xref <-> MRK.14.62 [rel parallel]
+
+@LUK.22.69
+  xref <-> MAT.26.64, MRK.14.62 [rel parallel]
+
+@JHN.6.62
+  xref <-> LUK.22.69, MAT.26.64, MRK.14.62 [rel parallel]
+
+@MAT.26.67-68
+  xref <-> MRK.14.65 [rel parallel]
+
+@LUK.22.63-65
+  xref <-> MAT.26.67-68, MRK.14.65 [rel parallel]
+
+@JHN.18.22
+  xref <-> LUK.22.63-65, MAT.26.67-68, MRK.14.65 [rel parallel]
+
+@MAT.26.69-70
+  xref <-> MRK.14.66-68 [rel parallel]
+
+@LUK.22.54-57
+  xref <-> MAT.26.69-70, MRK.14.66-68 [rel parallel]
+
+@JHN.18.16
+  xref <-> LUK.22.54-57, MAT.26.69-70, MRK.14.66-68 [rel parallel]
+
+@JHN.18.17
+  xref <-> LUK.22.54-57, MAT.26.69-70, MRK.14.66-68 [rel parallel]
+
+@MAT.26.71-74
+  xref <-> MRK.14.68-72 [rel parallel]
+
+@LUK.22.58-61
+  xref <-> MAT.26.71-74, MRK.14.68-72 [rel parallel]
+
+@JHN.18.25-27
+  xref <-> LUK.22.58-61, MAT.26.71-74, MRK.14.68-72 [rel parallel]
+
+@MAT.27.2
+  xref <-> MRK.15.1 [rel parallel]
+
+@LUK.23.1
+  xref <-> MAT.27.2, MRK.15.1 [rel parallel]
+
+@JHN.18.28
+  xref <-> LUK.23.1, MAT.27.2, MRK.15.1 [rel parallel]
+
+@MAT.27.11
+  xref <-> MRK.15.2 [rel parallel]
+
+@LUK.23.3
+  xref <-> MAT.27.11, MRK.15.2 [rel parallel]
+
+@JHN.18.33
+  xref <-> LUK.23.3, MAT.27.11, MRK.15.2 [rel parallel]
+
+@JHN.18.37
+  xref <-> LUK.23.3, MAT.27.11, MRK.15.2 [rel parallel]
+
+@MAT.27.20-21
+  xref <-> MRK.15.11 [rel parallel]
+
+@LUK.23.18-19
+  xref <-> MAT.27.20-21, MRK.15.11 [rel parallel]
+
+@JHN.18.40
+  xref <-> LUK.23.18-19, MAT.27.20-21, MRK.15.11 [rel parallel]
+
+@MAT.27.22-23
+  xref <-> MRK.15.12-14 [rel parallel]
+
+@LUK.23.20-21
+  xref <-> MAT.27.22-23, MRK.15.12-14 [rel parallel]
+
+@JHN.19.6
+  xref <-> LUK.23.13-14, LUK.23.20-21, LUK.23.22, LUK.23.4, MAT.27.22-23, MRK.15.12-14 [rel parallel]
+
+@LUK.23.23
+  xref <-> MAT.27.22-23, MRK.15.12-14 [rel parallel]
+
+@JHN.19.15
+  xref <-> LUK.23.23, MAT.27.22-23, MRK.15.12-14 [rel parallel]
+
+@MAT.27.26
+  xref <-> MRK.15.15 [rel parallel]
+
+@LUK.23.24-25
+  xref <-> MAT.27.26, MRK.15.15 [rel parallel]
+
+@JHN.19.16
+  xref <-> LUK.23.24-25, MAT.27.26, MRK.15.15 [rel parallel]
+
+@MAT.27.32
+  xref <-> MRK.15.21 [rel parallel]
+
+@LUK.23.26
+  xref <-> MAT.27.32, MRK.15.21 [rel parallel]
+
+@JHN.19.17-18
+  xref <-> LUK.23.26, LUK.23.33, MAT.27.32, MAT.27.33, MRK.15.21, MRK.15.22 [rel parallel]
+
+@MAT.27.33
+  xref <-> MRK.15.22 [rel parallel]
+
+@LUK.23.33
+  xref <-> MAT.27.33, MAT.27.38, MRK.15.22, MRK.15.27 [rel parallel]
+
+@MAT.27.35-36
+  xref <-> MRK.15.24 [rel parallel]
+
+@LUK.23.34-35
+  xref <-> MAT.27.35-36, MRK.15.24 [rel parallel]
+
+@JHN.19.23-24
+  xref <-> LUK.23.34-35, MAT.27.35-36, MRK.15.24 [rel parallel]
+
+@MAT.27.37
+  xref <-> MRK.15.26 [rel parallel]
+
+@LUK.23.38
+  xref <-> MAT.27.37, MRK.15.26 [rel parallel]
+
+@JHN.19.19
+  xref <-> LUK.23.38, MAT.27.37, MRK.15.26 [rel parallel]
+
+@MAT.27.38
+  xref <-> MRK.15.27 [rel parallel]
+
+@LUK.23.32
+  xref <-> MAT.27.38, MRK.15.27 [rel parallel]
+
+@JHN.19.18
+  xref <-> LUK.23.32, LUK.23.33, MAT.27.38, MRK.15.27 [rel parallel]
+
+@MAT.27.50
+  xref <-> MRK.15.37 [rel parallel]
+
+@LUK.23.46
+  xref <-> MAT.27.50, MRK.15.37 [rel parallel]
+
+@JHN.19.30
+  xref <-> LUK.23.46, MAT.27.50, MRK.15.37 [rel parallel]
+
+@MAT.27.57-58
+  xref <-> MRK.15.42-45 [rel parallel]
+
+@LUK.23.50-52
+  xref <-> MAT.27.57-58, MRK.15.42-45 [rel parallel]
+
+@JHN.19.38
+  xref <-> LUK.23.50-52, MAT.27.57-58, MRK.15.42-45 [rel parallel]
+
+@MAT.27.59-60
+  xref <-> MRK.15.46 [rel parallel]
+
+@LUK.23.53
+  xref <-> MAT.27.59-60, MRK.15.46 [rel parallel]
+
+@JHN.19.40-42
+  xref <-> LUK.23.53, MAT.27.59-60, MRK.15.46 [rel parallel]
+
+@MAT.28.1-4
+  xref <-> MRK.16.2-5 [rel parallel]
+
+@LUK.24.1-4
+  xref <-> MAT.28.1-4, MRK.16.2-5 [rel parallel]
+
+@JHN.20.1
+  xref <-> LUK.24.1-4, MAT.28.1-4, MRK.16.2-5 [rel parallel]
+
+@JHN.20.11-12
+  xref <-> LUK.24.1-4, MAT.28.1-4, MRK.16.2-5 [rel parallel]
+
+@MAT.4.1
+  xref <-> MRK.1.12-13 [rel parallel]
+
+@LUK.4.1-2
+  xref <-> MAT.4.1, MRK.1.12-13 [rel parallel]
+
+@MAT.4.19-20
+  xref <-> MRK.1.17-18 [rel parallel]
+
+@LUK.5.10-11
+  xref <-> MAT.4.19-20, MRK.1.17-18 [rel parallel]
+
+@MAT.5.13
+  xref <-> MRK.9.50 [rel parallel]
+
+@LUK.14.34-35
+  xref <-> MAT.5.13, MRK.9.50 [rel parallel]
+
+@MAT.5.14-16
+  xref <-> MRK.4.21 [rel parallel]
+
+@LUK.8.16
+  xref <-> MAT.5.14-16, MRK.4.21 [rel parallel]
+
+@LUK.11.33
+  xref <-> MAT.5.14-16, MRK.4.21 [rel parallel]
+
+@MAT.7.1-2
+  xref <-> MRK.4.24 [rel parallel]
+
+@LUK.6.36-38
+  xref <-> MAT.7.1-2, MRK.4.24 [rel parallel]
+
+@MAT.7.28-29
+  xref <-> MRK.1.22 [rel parallel]
+
+@LUK.2.47-48
+  xref <-> MAT.7.28-29, MRK.1.22 [rel parallel]
+
+@LUK.4.32
+  xref <-> MAT.7.28-29, MRK.1.22 [rel parallel]
+
+@MAT.8.1-4
+  xref <-> MRK.1.40-44 [rel parallel]
+
+@LUK.5.12-14
+  xref <-> MAT.8.1-4, MRK.1.40-44 [rel parallel]
+
+@MAT.8.14-18
+  xref <-> MRK.1.29-34 [rel parallel]
+
+@LUK.4.38-40
+  xref <-> MAT.8.14-18, MRK.1.29-34 [rel parallel]
+
+@MAT.8.23-34
+  xref <-> MRK.4.35-5.17 [rel parallel]
+
+@LUK.8.22-37
+  xref <-> MAT.8.23-34, MRK.4.35-5.17 [rel parallel]
+
+@MAT.9.9
+  xref <-> MRK.2.13-14 [rel parallel]
+
+@LUK.5.27-28
+  xref <-> MAT.9.9, MRK.2.13-14 [rel parallel]
+
+@MAT.9.10-11
+  xref <-> MRK.2.15-16 [rel parallel]
+
+@LUK.5.29-30
+  xref <-> MAT.9.10-11, MRK.2.15-16 [rel parallel]
+
+@LUK.15.1-2
+  xref <-> MAT.9.10-11, MRK.2.15-16 [rel parallel]
+
+@MAT.9.12-17
+  xref <-> MRK.2.17-22 [rel parallel]
+
+@LUK.5.31-39
+  xref <-> MAT.9.12-17, MRK.2.17-22 [rel parallel]
+
+@MAT.9.18-26
+  xref <-> MRK.5.21-43 [rel parallel]
+
+@LUK.8.40-56
+  xref <-> MAT.9.18-26, MRK.5.21-43 [rel parallel]
+
+@MAT.9.35
+  xref <-> MRK.6.6 [rel parallel]
+
+@LUK.13.22
+  xref <-> MAT.9.35, MRK.6.6 [rel parallel]
+
+@MAT.10.1
+  xref <-> MRK.3.13-16 [rel parallel]
+
+@LUK.9.1-2
+  xref <-> MAT.10.1, MRK.3.13-16 [rel parallel]
+
+@MAT.10.2-4
+  xref <-> MRK.3.16-19 [rel parallel]
+
+@LUK.6.13-16
+  xref <-> MAT.10.2-4, MRK.3.16-19 [rel parallel]
+
+@MAT.10.7-10
+  xref <-> MRK.6.7-9 [rel parallel]
+
+@LUK.9.3-4
+  xref <-> MAT.10.11, MAT.10.7-10, MRK.6.10, MRK.6.7-9 [rel parallel]
+
+@LUK.10.4
+  xref <-> MAT.10.7-10, MRK.6.7-9 [rel parallel]
+
+@MAT.10.11
+  xref <-> MRK.6.10 [rel parallel]
+
+@LUK.10.7
+  xref <-> MAT.10.11, MRK.6.10 [rel parallel]
+
+@MAT.10.14-15
+  xref <-> MRK.6.11 [rel parallel]
+
+@LUK.9.5
+  xref <-> MAT.10.14-15, MRK.6.11 [rel parallel]
+
+@LUK.10.10-12
+  xref <-> MAT.10.14-15, MRK.6.11 [rel parallel]
+
+@MAT.10.19-22
+  xref <-> MRK.13.11-13 [rel parallel]
+
+@LUK.12.11-12
+  xref <-> MAT.10.19-22, MRK.13.11-13 [rel parallel]
+
+@LUK.21.14-19
+  xref <-> MAT.10.19-22, MRK.13.11-13 [rel parallel]
+
+@MAT.10.26
+  xref <-> MRK.4.22-23 [rel parallel]
+
+@LUK.8.17
+  xref <-> MAT.10.26, MRK.4.22-23 [rel parallel]
+
+@MAT.10.33
+  xref <-> MRK.8.38 [rel parallel]
+
+@LUK.9.26
+  xref <-> MAT.10.33, MRK.8.38 [rel parallel]
+
+@LUK.12.9
+  xref <-> MAT.10.33, MRK.8.38 [rel parallel]
+
+@MAT.11.10
+  xref <-> MRK.1.1-2 [rel parallel]
+
+@LUK.7.27
+  xref <-> MAT.11.10, MRK.1.1-2 [rel parallel]
+
+@MAT.12.1-4
+  xref <-> MRK.2.23-26 [rel parallel]
+
+@LUK.6.1-5
+  xref <-> MAT.12.1-4, MRK.2.23-26 [rel parallel]
+
+@MAT.12.9-13
+  xref <-> MRK.2.27-3.5 [rel parallel]
+
+@LUK.6.6-11
+  xref <-> MAT.12.9-13, MRK.2.27-3.5 [rel parallel]
+
+@LUK.13.14-16
+  xref <-> MAT.12.9-13, MRK.2.27-3.5 [rel parallel]
+
+@LUK.14.5-6
+  xref <-> MAT.12.9-13, MRK.2.27-3.5 [rel parallel]
+
+@MAT.12.24
+  xref <-> MRK.3.22 [rel parallel]
+
+@LUK.11.15
+  xref <-> MAT.12.24, MRK.3.22 [rel parallel]
+
+@MAT.12.25-30
+  xref <-> MRK.3.23-27 [rel parallel]
+
+@LUK.11.17-23
+  xref <-> MAT.12.25-30, MRK.3.23-27 [rel parallel]
+
+@MAT.12.31-32
+  xref <-> MRK.3.28-30 [rel parallel]
+
+@LUK.12.10
+  xref <-> MAT.12.31-32, MRK.3.28-30 [rel parallel]
+
+@MAT.12.46-50
+  xref <-> MRK.3.31-35 [rel parallel]
+
+@LUK.8.19-21
+  xref <-> MAT.12.46-50, MRK.3.31-35 [rel parallel]
+
+@MAT.13.1-11
+  xref <-> MRK.4.1-11 [rel parallel]
+
+@LUK.8.4-10
+  xref <-> MAT.13.1-11, MRK.4.1-11 [rel parallel]
+
+@MAT.13.18-23
+  xref <-> MRK.4.14-20 [rel parallel]
+
+@LUK.8.11-15
+  xref <-> MAT.13.18-23, MRK.4.14-20 [rel parallel]
+
+@MAT.13.31-32
+  xref <-> MRK.4.30-32 [rel parallel]
+
+@LUK.13.18-19
+  xref <-> MAT.13.31-32, MRK.4.30-32 [rel parallel]
+
+@MAT.14.1-2
+  xref <-> MRK.6.14 [rel parallel]
+
+@LUK.9.7-9
+  xref <-> MAT.14.1-2, MRK.6.14 [rel parallel]
+
+@MAT.14.3-5
+  xref <-> MRK.6.17 [rel parallel]
+
+@LUK.3.19-20
+  xref <-> MAT.14.3-5, MRK.6.17 [rel parallel]
+
+@MAT.14.23
+  xref <-> MRK.6.46 [rel parallel]
+
+@LUK.5.16
+  xref <-> MAT.14.23, MRK.6.46 [rel parallel]
+
+@LUK.6.12
+  xref <-> MAT.14.23, MRK.6.46 [rel parallel]
+
+@MAT.14.35-36
+  xref <-> MRK.6.54-56 [rel parallel]
+
+@LUK.5.17
+  xref <-> MAT.14.35-36, MRK.6.54-56 [rel parallel]
+
+@MAT.16.5-6
+  xref <-> MRK.8.15 [rel parallel]
+
+@LUK.12.1
+  xref <-> MAT.16.5-6, MRK.8.15 [rel parallel]
+
+@MAT.16.20-21
+  xref <-> MRK.8.29-32 [rel parallel]
+
+@LUK.9.21-22
+  xref <-> MAT.16.20-21, MRK.8.29-32 [rel parallel]
+
+@LUK.17.25
+  xref <-> MAT.16.20-21, MRK.8.29-32 [rel parallel]
+
+@MAT.16.24-26
+  xref <-> MRK.8.34-37 [rel parallel]
+
+@LUK.9.23-25
+  xref <-> MAT.16.24-26, MRK.8.34-37 [rel parallel]
+
+@MAT.16.28-17.9
+  xref <-> MRK.9.1-9 [rel parallel]
+
+@LUK.9.27-36
+  xref <-> MAT.16.28-17.9, MRK.9.1-9 [rel parallel]
+
+@MAT.17.14-18
+  xref <-> MRK.9.17-27 [rel parallel]
+
+@LUK.9.37-42
+  xref <-> MAT.17.14-18, MRK.9.17-27 [rel parallel]
+
+@MAT.17.22-23
+  xref <-> MRK.9.30-32 [rel parallel]
+
+@LUK.9.43-45
+  xref <-> MAT.17.22-23, MRK.9.30-32 [rel parallel]
+
+@MAT.18.1-5
+  xref <-> MRK.9.34-37 [rel parallel]
+
+@LUK.9.46-48
+  xref <-> MAT.18.1-5, MRK.9.34-37 [rel parallel]
+
+@LUK.18.17
+  xref <-> MAT.18.1-5, MRK.9.34-37 [rel parallel]
+
+@MAT.18.6-7
+  xref <-> MRK.9.42 [rel parallel]
+
+@LUK.17.1-2
+  xref <-> MAT.18.6-7, MRK.9.42 [rel parallel]
+
+@MAT.19.9
+  xref <-> MRK.10.11-12 [rel parallel]
+
+@LUK.16.18
+  xref <-> MAT.19.9, MRK.10.11-12 [rel parallel]
+
+@MAT.19.13-15
+  xref <-> MRK.10.13-16 [rel parallel]
+
+@LUK.18.15-16
+  xref <-> MAT.19.13-15, MRK.10.13-16 [rel parallel]
+
+@MAT.19.16-20
+  xref <-> MRK.10.17-21 [rel parallel]
+
+@LUK.10.25-28
+  xref <-> MAT.19.16-20, MRK.10.17-21 [rel parallel]
+
+@LUK.18.18-21
+  xref <-> MAT.19.16-20, MRK.10.17-21 [rel parallel]
+
+@MAT.19.21
+  xref <-> MRK.10.21 [rel parallel]
+
+@LUK.12.33
+  xref <-> MAT.19.21, MRK.10.21 [rel parallel]
+
+@LUK.18.22
+  xref <-> MAT.19.21, MRK.10.21 [rel parallel]
+
+@MAT.19.22-27
+  xref <-> MRK.10.22-28 [rel parallel]
+
+@LUK.18.23-28
+  xref <-> MAT.19.22-27, MRK.10.22-28 [rel parallel]
+
+@MAT.19.29
+  xref <-> MRK.10.29-30 [rel parallel]
+
+@LUK.18.29-30
+  xref <-> MAT.19.29, MRK.10.29-30 [rel parallel]
+
+@MAT.19.30
+  xref <-> MRK.10.31 [rel parallel]
+
+@LUK.13.30
+  xref <-> MAT.19.30, MRK.10.31 [rel parallel]
+
+@MAT.20.17-19
+  xref <-> MRK.10.32-34 [rel parallel]
+
+@LUK.18.31-33
+  xref <-> MAT.20.17-19, MRK.10.32-34 [rel parallel]
+
+@MAT.20.24-27
+  xref <-> MRK.10.41-44 [rel parallel]
+
+@LUK.22.24-26
+  xref <-> MAT.20.24-27, MRK.10.41-44 [rel parallel]
+
+@MAT.20.29-34
+  xref <-> MRK.10.46-52 [rel parallel]
+
+@LUK.18.35-43
+  xref <-> MAT.20.29-34, MRK.10.46-52 [rel parallel]
+
+@MAT.21.1-3
+  xref <-> MRK.11.1-3 [rel parallel]
+
+@LUK.19.28-31
+  xref <-> MAT.21.1-3, MRK.11.1-3 [rel parallel]
+
+@MAT.21.6-8
+  xref <-> MRK.11.4-8 [rel parallel]
+
+@LUK.19.32-36
+  xref <-> MAT.21.6-8, MRK.11.4-8 [rel parallel]
+
+@MAT.21.23-27
+  xref <-> MRK.11.27-33 [rel parallel]
+
+@LUK.20.1-8
+  xref <-> MAT.21.23-27, MRK.11.27-33 [rel parallel]
+
+@MAT.21.33-44
+  xref <-> MRK.12.1-11 [rel parallel]
+
+@LUK.20.9-18
+  xref <-> MAT.21.33-44, MRK.12.1-11 [rel parallel]
+
+@MAT.22.15-33
+  xref <-> MRK.12.13-27 [rel parallel]
+
+@LUK.20.20-39
+  xref <-> MAT.22.15-33, MRK.12.13-27 [rel parallel]
+
+@MAT.22.41-45
+  xref <-> MRK.12.35-37 [rel parallel]
+
+@LUK.20.41-44
+  xref <-> MAT.22.41-45, MRK.12.35-37 [rel parallel]
+
+@MAT.22.46
+  xref <-> MRK.12.34 [rel parallel]
+
+@LUK.20.40
+  xref <-> MAT.22.46, MRK.12.34 [rel parallel]
+
+@MAT.23.5-7
+  xref <-> MRK.12.38-39 [rel parallel]
+
+@LUK.11.43
+  xref <-> MAT.23.5-7, MRK.12.38-39 [rel parallel]
+
+@LUK.20.45-46
+  xref <-> MAT.23.5-7, MRK.12.38-39 [rel parallel]
+
+@MAT.24.1-2
+  xref <-> MRK.13.1-2 [rel parallel]
+
+@LUK.19.44
+  xref <-> MAT.24.1-2, MRK.13.1-2 [rel parallel]
+
+@LUK.21.5-6
+  xref <-> MAT.24.1-2, MRK.13.1-2 [rel parallel]
+
+@MAT.24.3-8
+  xref <-> MRK.13.3-8 [rel parallel]
+
+@LUK.21.7-11
+  xref <-> MAT.24.3-8, MRK.13.3-8 [rel parallel]
+
+@MAT.24.17-18
+  xref <-> MRK.13.14-16 [rel parallel]
+
+@LUK.17.31
+  xref <-> MAT.24.17-18, MRK.13.14-16 [rel parallel]
+
+@LUK.21.21-22
+  xref <-> MAT.24.17-18, MRK.13.14-16 [rel parallel]
+
+@MAT.24.19
+  xref <-> MRK.13.17 [rel parallel]
+
+@LUK.21.23
+  xref <-> MAT.24.19, MAT.24.21, MRK.13.17, MRK.13.19 [rel parallel]
+
+@MAT.24.21
+  xref <-> MRK.13.19 [rel parallel]
+
+@MAT.24.23
+  xref <-> MRK.13.21 [rel parallel]
+
+@LUK.17.23
+  xref <-> MAT.24.23, MRK.13.21 [rel parallel]
+
+@MAT.24.29-30
+  xref <-> MRK.13.24-25 [rel parallel]
+
+@LUK.21.25-26
+  xref <-> MAT.24.29-30, MRK.13.24-25 [rel parallel]
+
+@MAT.24.30-35
+  xref <-> MRK.13.26-31 [rel parallel]
+
+@LUK.21.27-33
+  xref <-> MAT.24.30-35, MRK.13.26-31 [rel parallel]
+
+@MAT.24.43-44
+  xref <-> MRK.13.35-37 [rel parallel]
+
+@LUK.12.39-40
+  xref <-> MAT.24.43-44, MRK.13.35-37 [rel parallel]
+
+@MAT.25.14
+  xref <-> MRK.13.34 [rel parallel]
+
+@LUK.19.12
+  xref <-> MAT.25.14, MRK.13.34 [rel parallel]
+
+@MAT.25.29
+  xref <-> MRK.4.25 [rel parallel]
+
+@LUK.19.26
+  xref <-> MAT.25.29, MRK.4.25 [rel parallel]
+
+@MAT.26.14-19
+  xref <-> MRK.14.10-16 [rel parallel]
+
+@LUK.22.4-13
+  xref <-> MAT.26.14-19, MRK.14.10-16 [rel parallel]
+
+@MAT.26.23-24
+  xref <-> MRK.14.20-21 [rel parallel]
+
+@LUK.22.21-22
+  xref <-> MAT.26.23-24, MRK.14.20-21 [rel parallel]
+
+@MAT.26.27-29
+  xref <-> MRK.14.23-25 [rel parallel]
+
+@LUK.22.16-18
+  xref <-> MAT.26.27-29, MRK.14.23-25 [rel parallel]
+
+@LUK.22.20
+  xref <-> MAT.26.27-29, MRK.14.23-25 [rel parallel]
+
+@MAT.26.40-41
+  xref <-> MRK.14.37-38 [rel parallel]
+
+@LUK.22.40
+  xref <-> MAT.26.40-41, MRK.14.37-38 [rel parallel]
+
+@LUK.22.45-46
+  xref <-> MAT.26.40-41, MRK.14.37-38 [rel parallel]
+
+@MAT.26.48-50
+  xref <-> MRK.14.44-46 [rel parallel]
+
+@LUK.22.47-48
+  xref <-> MAT.26.48-50, MRK.14.44-46 [rel parallel]
+
+@MAT.26.59-60
+  xref <-> MRK.14.55-56 [rel parallel]
+
+@LUK.23.10
+  xref <-> MAT.26.59-60, MRK.14.55-56 [rel parallel]
+
+@MAT.26.65-66
+  xref <-> MRK.14.63-64 [rel parallel]
+
+@LUK.22.71
+  xref <-> MAT.26.65-66, MRK.14.63-64 [rel parallel]
+
+@MAT.26.75
+  xref <-> MRK.14.72 [rel parallel]
+
+@LUK.22.61-62
+  xref <-> MAT.26.75, MRK.14.72 [rel parallel]
+
+@MAT.27.1
+  xref <-> MRK.15.1 [rel parallel]
+
+@LUK.22.66-67
+  xref <-> MAT.27.1, MRK.15.1 [rel parallel]
+
+@MAT.27.15
+  xref <-> MRK.15.6 [rel parallel]
+
+@LUK.23.17
+  xref <-> MAT.27.15, MRK.15.6 [rel parallel]
+
+@MAT.27.41-43
+  xref <-> MRK.15.31-32 [rel parallel]
+
+@LUK.23.35
+  xref <-> MAT.27.41-43, MRK.15.31-32 [rel parallel]
+
+@MAT.27.44
+  xref <-> MRK.15.32 [rel parallel]
+
+@LUK.23.39
+  xref <-> MAT.27.44, MRK.15.32 [rel parallel]
+
+@MAT.27.45
+  xref <-> MRK.15.33 [rel parallel]
+
+@LUK.23.44-45
+  xref <-> MAT.27.45, MRK.15.33 [rel parallel]
+
+@MAT.27.48-49
+  xref <-> MRK.15.36 [rel parallel]
+
+@LUK.23.36-37
+  xref <-> MAT.27.48-49, MRK.15.36 [rel parallel]
+
+@MAT.27.51
+  xref <-> MRK.15.38 [rel parallel]
+
+@LUK.23.45
+  xref <-> MAT.27.51, MRK.15.38 [rel parallel]
+
+@MAT.27.54
+  xref <-> MRK.15.39 [rel parallel]
+
+@LUK.23.47
+  xref <-> MAT.27.54, MRK.15.39 [rel parallel]
+
+@MAT.28.5-7
+  xref <-> MRK.16.6-7 [rel parallel]
+
+@LUK.24.5-8
+  xref <-> MAT.28.5-7, MRK.16.6-7 [rel parallel]
+
+@MAT.28.8
+  xref <-> MRK.16.8 [rel parallel]
+
+@LUK.24.9
+  xref <-> MAT.28.8, MRK.16.8 [rel parallel]
+
+@LUK.3.23-38
+  xref <-> MAT.1.1-16 [rel parallel]
+
+@JHN.1.1-5
+  xref <-> LUK.3.23-38, MAT.1.1-16 [rel parallel]
+
+@JHN.1.9-10
+  xref <-> LUK.3.23-38, MAT.1.1-16 [rel parallel]
+
+@JHN.1.14
+  xref <-> LUK.3.23-38, MAT.1.1-16 [rel parallel]
+
+@LUK.3.1-2
+  xref <-> MAT.3.1-2 [rel parallel]
+
+@JHN.1.6-8
+  xref <-> LUK.3.1-2, MAT.3.1-2 [rel parallel]
+
+@JHN.3.23
+  xref <-> LUK.3.1-2, MAT.3.1-2 [rel parallel]
+
+@LUK.6.46
+  xref <-> MAT.7.21 [rel parallel]
+
+@JHN.13.13
+  xref <-> LUK.6.46, MAT.7.21 [rel parallel]
+
+@LUK.7.1-9
+  xref <-> MAT.8.5-10 [rel parallel]
+
+@JHN.4.46-54
+  xref <-> LUK.7.1-9, MAT.8.5-10 [rel parallel]
+
+@LUK.6.40
+  xref <-> MAT.10.24-25 [rel parallel]
+
+@JHN.13.16-17
+  xref <-> LUK.6.40, MAT.10.24-25 [rel parallel]
+
+@JHN.15.20
+  xref <-> LUK.6.40, MAT.10.24-25 [rel parallel]
+
+@LUK.17.33
+  xref <-> MAT.10.39 [rel parallel]
+
+@JHN.12.25
+  xref <-> LUK.17.33, MAT.10.39 [rel parallel]
+
+@LUK.10.22
+  xref <-> MAT.11.27 [rel parallel]
+
+@JHN.3.35
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.13.3
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.16.15
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.1.18
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.5.37
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.6.46
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.7.28-29
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.8.19
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@JHN.10.15
+  xref <-> LUK.10.22, MAT.11.27, MAT.20.28, MRK.10.45 [rel parallel]
+
+@JHN.17.25
+  xref <-> LUK.10.22, MAT.11.27 [rel parallel]
+
+@LUK.9.10-11
+  xref <-> MAT.14.13-14 [rel parallel]
+
+@JHN.6.3
+  xref <-> LUK.9.10-11, MAT.14.13-14 [rel parallel]
+
+@MAT.4.12
+  xref <-> MRK.1.14 [rel parallel]
+
+@JHN.3.24
+  xref <-> MAT.4.12, MRK.1.14 [rel parallel]
+
+@MAT.12.14
+  xref <-> MRK.3.6-7 [rel parallel]
+
+@JHN.10.39-40
+  xref <-> MAT.12.14, MRK.3.6-7 [rel parallel]
+
+@JHN.11.53-54
+  xref <-> MAT.12.14, MRK.3.6-7 [rel parallel]
+
+@MAT.14.23-27
+  xref <-> MRK.6.47-50 [rel parallel]
+
+@JHN.6.15-21
+  xref <-> MAT.14.23-27, MRK.6.47-50 [rel parallel]
+
+@MAT.16.1
+  xref <-> MRK.8.11 [rel parallel]
+
+@JHN.2.18
+  xref <-> MAT.16.1, MRK.8.11 [rel parallel]
+
+@JHN.6.30
+  xref <-> MAT.16.1, MRK.8.11 [rel parallel]
+
+@MAT.20.28
+  xref <-> MRK.10.45 [rel parallel]
+
+@JHN.15.13
+  xref <-> MAT.20.28, MRK.10.45 [rel parallel]
+
+@MAT.21.22
+  xref <-> MRK.11.24 [rel parallel]
+
+@JHN.14.13-21
+  xref <-> MAT.21.22, MRK.11.24 [rel parallel]
+
+@JHN.15.7
+  xref <-> MAT.21.22, MRK.11.24 [rel parallel]
+
+@JHN.15.16
+  xref <-> MAT.21.22, MRK.11.24 [rel parallel]
+
+@JHN.16.23-24
+  xref <-> MAT.21.22, MRK.11.24 [rel parallel]
+
+@MAT.26.12-13
+  xref <-> MRK.14.8-9 [rel parallel]
+
+@MAT.26.20-21
+  xref <-> MRK.14.17-18 [rel parallel]
+
+@JHN.6.64
+  xref <-> MAT.26.20-21, MRK.14.17-18 [rel parallel]
+
+@JHN.13.21
+  xref <-> MAT.26.20-21, MRK.14.17-18 [rel parallel]
+
+@MAT.26.31
+  xref <-> MRK.14.27 [rel parallel]
+
+@JHN.16.31-32
+  xref <-> MAT.26.31, MRK.14.27 [rel parallel]
+
+@MAT.26.38
+  xref <-> MRK.14.34 [rel parallel]
+
+@JHN.12.26-27
+  xref <-> MAT.26.38, MRK.14.34 [rel parallel]
+
+@MAT.26.41
+  xref <-> MRK.14.38 [rel parallel]
+
+@JHN.6.63
+  xref <-> MAT.26.41, MRK.14.38 [rel parallel]
+
+@MAT.26.45-46
+  xref <-> MRK.14.41-42 [rel parallel]
+
+@JHN.12.23
+  xref <-> MAT.26.45-46, MRK.14.41-42 [rel parallel]
+
+@MAT.26.58
+  xref <-> MRK.14.54 [rel parallel]
+
+@JHN.18.15
+  xref <-> MAT.26.58, MRK.14.54 [rel parallel]
+
+@MAT.27.12-14
+  xref <-> MRK.15.3-5 [rel parallel]
+
+@JHN.19.8-9
+  xref <-> MAT.27.12-14, MRK.15.3-5 [rel parallel]
+
+@MAT.27.16-18
+  xref <-> MRK.15.7-10 [rel parallel]
+
+@JHN.18.39
+  xref <-> MAT.27.16-18, MRK.15.7-10 [rel parallel]
+
+@MAT.27.27-29
+  xref <-> MRK.15.16-19 [rel parallel]
+
+@JHN.19.1-3
+  xref <-> MAT.27.27-29, MRK.15.16-19 [rel parallel]
+
+@JHN.19.5
+  xref <-> MAT.27.27-29, MRK.15.16-19 [rel parallel]
+
+@MAT.27.34
+  xref <-> MRK.15.23 [rel parallel]
+
+@JHN.19.28-30
+  xref <-> MAT.27.34, MRK.15.23 [rel parallel]
+
+@LUK.1.35
+  xref <-> MAT.1.18 [rel parallel]
+
+@LUK.3.7-9
+  xref <-> MAT.3.7-10 [rel parallel]
+
+@LUK.3.17-18
+  xref <-> MAT.3.12 [rel parallel]
+
+@LUK.4.2-13
+  xref <-> MAT.4.2-10 [rel parallel]
+
+@LUK.6.20
+  xref <-> MAT.5.1 [rel parallel]
+
+@LUK.6.21
+  xref <-> MAT.5.4, MAT.5.6 [rel parallel]
+
+@LUK.6.22-23
+  xref <-> MAT.5.11-12 [rel parallel]
+
+@LUK.16.17
+  xref <-> MAT.5.18 [rel parallel]
+
+@LUK.12.58-59
+  xref <-> MAT.5.25-26 [rel parallel]
+
+@LUK.6.29-30
+  xref <-> MAT.5.39-40 [rel parallel]
+
+@LUK.6.27-28
+  xref <-> MAT.5.44-45 [rel parallel]
+
+@LUK.6.32-35
+  xref <-> MAT.5.46-48 [rel parallel]
+
+@LUK.11.1-4
+  xref <-> MAT.6.7-13 [rel parallel]
+
+@LUK.12.33-34
+  xref <-> MAT.6.20-21 [rel parallel]
+
+@LUK.11.34-36
+  xref <-> MAT.6.22-23 [rel parallel]
+
+@LUK.16.13
+  xref <-> MAT.6.24 [rel parallel]
+
+@LUK.12.22-31
+  xref <-> MAT.6.25-34 [rel parallel]
+
+@LUK.6.41-42
+  xref <-> MAT.7.3-5 [rel parallel]
+
+@LUK.11.9-13
+  xref <-> MAT.7.7-11 [rel parallel]
+
+@LUK.6.31
+  xref <-> MAT.7.12 [rel parallel]
+
+@LUK.13.23-24
+  xref <-> MAT.7.13-14 [rel parallel]
+
+@LUK.6.44
+  xref <-> MAT.7.16 [rel parallel]
+
+@LUK.6.43-44
+  xref <-> MAT.7.17-20 [rel parallel]
+
+@LUK.13.25-28
+  xref <-> MAT.7.22-23 [rel parallel]
+
+@LUK.6.47-49
+  xref <-> MAT.7.24-27 [rel parallel]
+
+@LUK.13.28-29
+  xref <-> MAT.8.11-12 [rel parallel]
+
+@LUK.7.10
+  xref <-> MAT.8.13 [rel parallel]
+
+@LUK.9.57-60
+  xref <-> MAT.8.19-22 [rel parallel]
+
+@LUK.10.2
+  xref <-> MAT.9.37-38 [rel parallel]
+
+@LUK.10.5-6
+  xref <-> MAT.10.12-13 [rel parallel]
+
+@LUK.10.3
+  xref <-> MAT.10.16 [rel parallel]
+
+@LUK.12.2-8
+  xref <-> MAT.10.27-32 [rel parallel]
+
+@LUK.12.49-53
+  xref <-> MAT.10.34-36 [rel parallel]
+
+@LUK.14.25-27
+  xref <-> MAT.10.37-38 [rel parallel]
+
+@LUK.14.33
+  xref <-> MAT.10.37-38 [rel parallel]
+
+@LUK.7.18-26
+  xref <-> MAT.11.2-9 [rel parallel]
+
+@LUK.7.28
+  xref <-> MAT.11.11 [rel parallel]
+
+@LUK.16.16
+  xref <-> MAT.11.12-13 [rel parallel]
+
+@LUK.7.31-35
+  xref <-> MAT.11.16-19 [rel parallel]
+
+@LUK.10.13-15
+  xref <-> MAT.11.20-23 [rel parallel]
+
+@LUK.10.21
+  xref <-> MAT.11.25-26 [rel parallel]
+
+@LUK.11.14
+  xref <-> MAT.12.22 [rel parallel]
+
+@LUK.6.45
+  xref <-> MAT.12.35 [rel parallel]
+
+@LUK.11.16
+  xref <-> MAT.12.38 [rel parallel]
+
+@LUK.11.29-32
+  xref <-> MAT.12.39-42 [rel parallel]
+
+@LUK.11.24-26
+  xref <-> MAT.12.43-45 [rel parallel]
+
+@LUK.8.18
+  xref <-> MAT.13.12 [rel parallel]
+
+@LUK.10.23-24
+  xref <-> MAT.13.16-17 [rel parallel]
+
+@LUK.13.20-21
+  xref <-> MAT.13.33 [rel parallel]
+
+@LUK.6.39
+  xref <-> MAT.15.14 [rel parallel]
+
+@LUK.19.10
+  xref <-> MAT.15.24 [rel parallel]
+
+@LUK.12.54-57
+  xref <-> MAT.16.2-3 [rel parallel]
+
+@LUK.17.5-6
+  xref <-> MAT.17.19-21 [rel parallel]
+
+@LUK.15.3-7
+  xref <-> MAT.18.12-14 [rel parallel]
+
+@LUK.15.10
+  xref <-> MAT.18.12-14 [rel parallel]
+
+@LUK.17.3
+  xref <-> MAT.18.15 [rel parallel]
+
+@LUK.17.3-4
+  xref <-> MAT.18.21-22 [rel parallel]
+
+@LUK.22.30
+  xref <-> MAT.19.28 [rel parallel]
+
+@LUK.19.39-40
+  xref <-> MAT.21.15-16 [rel parallel]
+
+@LUK.14.16-24
+  xref <-> MAT.22.1-10 [rel parallel]
+
+@LUK.11.45-46
+  xref <-> MAT.23.4 [rel parallel]
+
+@LUK.14.11
+  xref <-> MAT.23.12 [rel parallel]
+
+@LUK.18.14
+  xref <-> MAT.23.12 [rel parallel]
+
+@LUK.11.52
+  xref <-> MAT.23.13 [rel parallel]
+
+@LUK.11.42
+  xref <-> MAT.23.23 [rel parallel]
+
+@LUK.11.37-41
+  xref <-> MAT.23.25-26 [rel parallel]
+
+@LUK.11.44
+  xref <-> MAT.23.27-28 [rel parallel]
+
+@LUK.11.47-48
+  xref <-> MAT.23.29-32 [rel parallel]
+
+@LUK.11.49-51
+  xref <-> MAT.23.34-36 [rel parallel]
+
+@LUK.13.34-35
+  xref <-> MAT.23.37-39 [rel parallel]
+
+@LUK.17.20-21
+  xref <-> MAT.24.25-26 [rel parallel]
+
+@LUK.17.24
+  xref <-> MAT.24.27 [rel parallel]
+
+@LUK.17.37
+  xref <-> MAT.24.28 [rel parallel]
+
+@LUK.17.26-27
+  xref <-> MAT.24.37-39 [rel parallel]
+
+@LUK.17.34-36
+  xref <-> MAT.24.40-41 [rel parallel]
+
+@LUK.12.41-44
+  xref <-> MAT.24.45, MAT.24.46-47 [rel parallel]
+
+@LUK.12.37-38
+  xref <-> MAT.24.46-47 [rel parallel]
+
+@LUK.12.45-46
+  xref <-> MAT.24.48-51 [rel parallel]
+
+@LUK.19.13-25
+  xref <-> MAT.25.15-28 [rel parallel]
+
+@LUK.19.27
+  xref <-> MAT.25.30 [rel parallel]
+
+@MAT.3.4-6
+  xref <-> MRK.1.4-7 [rel parallel]
+
+@MAT.4.11
+  xref <-> MRK.1.13 [rel parallel]
+
+@MAT.4.17-18
+  xref <-> MRK.1.14-16 [rel parallel]
+
+@MAT.4.21-22
+  xref <-> MRK.1.19-20 [rel parallel]
+
+@MAT.6.14-15
+  xref <-> MRK.11.25-26 [rel parallel]
+
+@MAT.9.36
+  xref <-> MRK.6.32-34 [rel parallel]
+
+@MAT.10.42
+  xref <-> MRK.9.41 [rel parallel]
+
+@MAT.13.34-35
+  xref <-> MRK.4.33-34 [rel parallel]
+
+@MAT.14.6-12
+  xref <-> MRK.6.18-29 [rel parallel]
+
+@MAT.14.22
+  xref <-> MRK.6.45 [rel parallel]
+
+@MAT.14.32-34
+  xref <-> MRK.6.51-53 [rel parallel]
+
+@MAT.15.1-11
+  xref <-> MRK.7.5-15 [rel parallel]
+
+@MAT.15.15-23
+  xref <-> MRK.7.17-26 [rel parallel]
+
+@MAT.15.25-28
+  xref <-> MRK.7.26-30 [rel parallel]
+
+@MAT.15.29-39
+  xref <-> MRK.7.37-8.10 [rel parallel]
+
+@MAT.16.4
+  xref <-> MRK.8.12-14 [rel parallel]
+
+@MAT.16.7-12
+  xref <-> MRK.8.16-21 [rel parallel]
+
+@MAT.16.22-23
+  xref <-> MRK.8.32-33 [rel parallel]
+
+@MAT.17.10-13
+  xref <-> MRK.9.11-13 [rel parallel]
+
+@MAT.18.8-9
+  xref <-> MRK.9.43-47 [rel parallel]
+
+@MAT.19.1-8
+  xref <-> MRK.10.1-9 [rel parallel]
+
+@MAT.20.20-23
+  xref <-> MRK.10.35-40 [rel parallel]
+
+@MAT.21.17-20
+  xref <-> MRK.11.11-15 [rel parallel]
+
+@MAT.21.21
+  xref <-> MRK.11.22-23 [rel parallel]
+
+@MAT.22.34-40
+  xref <-> MRK.12.28-31 [rel parallel]
+
+@MAT.24.14
+  xref <-> MRK.13.10 [rel parallel]
+
+@MAT.24.15-16
+  xref <-> MRK.13.14 [rel parallel]
+
+@MAT.24.20
+  xref <-> MRK.13.18 [rel parallel]
+
+@MAT.24.22
+  xref <-> MRK.13.20 [rel parallel]
+
+@MAT.24.24
+  xref <-> MRK.13.22-23 [rel parallel]
+
+@MAT.24.36
+  xref <-> MRK.13.32 [rel parallel]
+
+@MAT.24.42
+  xref <-> MRK.13.33 [rel parallel]
+
+@MAT.26.3-5
+  xref <-> MRK.14.1-2 [rel parallel]
+
+@MAT.26.24
+  xref <-> MRK.14.21 [rel parallel]
+
+@MAT.26.30
+  xref <-> MRK.14.26-27 [rel parallel]
+
+@MAT.26.31-32
+  xref <-> MRK.14.27-28 [rel parallel]
+
+@MAT.26.35
+  xref <-> MRK.14.31 [rel parallel]
+
+@MAT.26.36-37
+  xref <-> MRK.14.32-33 [rel parallel]
+
+@MAT.26.42-44
+  xref <-> MRK.14.39-40 [rel parallel]
+
+@MAT.26.56
+  xref <-> MRK.14.49-50 [rel parallel]
+
+@MAT.26.60-64
+  xref <-> MRK.14.57-61 [rel parallel]
+
+@MAT.26.65
+  xref <-> MRK.14.63 [rel parallel]
+
+@MAT.27.30-31
+  xref <-> MRK.15.20 [rel parallel]
+
+@MAT.27.39-40
+  xref <-> MRK.15.29-30 [rel parallel]
+
+@MAT.27.46-47
+  xref <-> MRK.15.34-35 [rel parallel]
+
+@MAT.27.55-56
+  xref <-> MRK.15.40-41 [rel parallel]
+
+@MAT.27.61
+  xref <-> MRK.15.47 [rel parallel]
+
+@JHN.7.41-42
+  xref <-> MAT.2.5-6 [rel parallel]
+
+@JHN.2.12
+  xref <-> MAT.4.13-16 [rel parallel]
+
+@JHN.4.3
+  xref <-> MAT.4.13-16 [rel parallel]
+
+@JHN.4.43
+  xref <-> MAT.4.13-16 [rel parallel]
+
+@JHN.7.40-41
+  xref <-> MAT.12.23 [rel parallel]
+
+@JHN.20.23
+  xref <-> MAT.18.18 [rel parallel]
+
+@JHN.12.14-15
+  xref <-> MAT.21.4-5 [rel parallel]
+
+@LUK.4.31
+  xref <-> MRK.1.21 [rel parallel]
+
+@LUK.4.33-37
+  xref <-> MRK.1.23-28 [rel parallel]
+
+@LUK.4.41
+  xref <-> MRK.1.34, MRK.3.11-12 [rel parallel]
+
+@LUK.4.42-44
+  xref <-> MRK.1.35-39 [rel parallel]
+
+@LUK.8.37-39
+  xref <-> MRK.5.18-20 [rel parallel]
+
+@LUK.9.6
+  xref <-> MRK.6.12-13 [rel parallel]
+
+@LUK.9.10
+  xref <-> MRK.6.30 [rel parallel]
+
+@LUK.9.43
+  xref <-> MRK.7.36-37 [rel parallel]
+
+@LUK.9.49-50
+  xref <-> MRK.9.38-40 [rel parallel]
+
+@LUK.20.47-21.4
+  xref <-> MRK.12.40-44 [rel parallel]
+
+@LUK.22.37
+  xref <-> MRK.15.28 [rel parallel]
+
+@LUK.23.56
+  xref <-> MRK.16.1 [rel parallel]
+
+@JHN.21.1-6
+  xref <-> LUK.5.4-7 [rel parallel]
+
+@JHN.21.11
+  xref <-> LUK.5.4-7 [rel parallel]
+
+@JHN.13.2
+  xref <-> LUK.22.3 [rel parallel]
+
+@JHN.13.26-27
+  xref <-> LUK.22.3 [rel parallel]
+
+@JHN.21.15
+  xref <-> LUK.22.32 [rel parallel]
+
+@JHN.21.16
+  xref <-> LUK.22.32 [rel parallel]
+
+@JHN.21.17
+  xref <-> LUK.22.32 [rel parallel]
+
+@JHN.18.38
+  xref <-> LUK.23.13-14, LUK.23.22, LUK.23.4 [rel parallel]
+
+@JHN.19.4
+  xref <-> LUK.23.13-14, LUK.23.22, LUK.23.4 [rel parallel]
+
+@JHN.20.19-20
+  xref <-> LUK.24.36-40 [rel parallel]
+
+@JHN.20.26-27
+  xref <-> LUK.24.36-40 [rel parallel]
+
+@JHN.21.9-10
+  xref <-> LUK.24.41-43 [rel parallel]
+
+@JHN.21.12
+  xref <-> LUK.24.41-43 [rel parallel]
+
+@JHN.21.13
+  xref <-> LUK.24.41-43 [rel parallel]
+
+chain "Eusebian Canon I #1 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.3.3 -> MRK.1.3 -> LUK.3.3-6 -> JHN.1.23
+
+chain "Eusebian Canon I #2 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.3.11 -> MRK.1.7-8 -> LUK.3.16 -> JHN.1.15
+
+chain "Eusebian Canon I #3 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.3.11 -> MRK.1.7-8 -> LUK.3.16 -> JHN.1.26-27
+
+chain "Eusebian Canon I #4 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.3.11 -> MRK.1.7-8 -> LUK.3.16 -> JHN.1.30-31
+
+chain "Eusebian Canon I #5 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.3.11 -> MRK.1.7-8 -> LUK.3.16 -> JHN.3.28
+
+chain "Eusebian Canon I #6 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.3.16-17 -> MRK.1.9-11 -> LUK.3.21-22 -> JHN.1.32-34
+
+chain "Eusebian Canon I #7 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.4.23-25 -> MRK.3.7-11 -> LUK.4.14-15 -> JHN.6.1-2
+
+chain "Eusebian Canon I #8 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.4.23-25 -> MRK.3.7-11 -> LUK.5.15 -> JHN.6.1-2
+
+chain "Eusebian Canon I #9 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.4.23-25 -> MRK.3.7-11 -> LUK.6.17-19 -> JHN.6.1-2
+
+chain "Eusebian Canon I #10 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.9.1-8 -> MRK.2.1-12 -> LUK.5.18-26 -> JHN.5.1-10
+
+chain "Eusebian Canon I #11 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.17-18 -> MRK.13.9 -> LUK.21.12-13 -> JHN.15.21
+
+chain "Eusebian Canon I #12 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.17-18 -> MRK.13.9 -> LUK.21.12-13 -> JHN.16.2-4
+
+chain "Eusebian Canon I #13 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.40 -> MRK.9.37 -> LUK.10.16 -> JHN.5.23
+
+chain "Eusebian Canon I #14 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.40 -> MRK.9.37 -> LUK.10.16 -> JHN.12.44-45
+
+chain "Eusebian Canon I #15 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.40 -> MRK.9.37 -> LUK.10.16 -> JHN.13.20
+
+chain "Eusebian Canon I #16 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.40 -> MRK.9.37 -> LUK.10.16 -> JHN.14.21
+
+chain "Eusebian Canon I #17 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.40 -> MRK.9.37 -> LUK.10.16 -> JHN.14.24-25
+
+chain "Eusebian Canon I #18 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.10.40 -> MRK.9.37 -> LUK.10.16 -> JHN.15.23
+
+chain "Eusebian Canon I #19 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.13.13-15 -> MRK.4.11-13 -> LUK.8.10 -> JHN.12.39-40
+
+chain "Eusebian Canon I #20 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.13.54-56 -> MRK.6.1-3 -> LUK.4.22 -> JHN.6.41-42
+
+chain "Eusebian Canon I #21 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.13.57-58 -> MRK.6.4-6 -> LUK.4.24 -> JHN.4.44
+
+chain "Eusebian Canon I #22 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.14.15-21 -> MRK.6.35-44 -> LUK.9.12-17 -> JHN.6.5-13
+
+chain "Eusebian Canon I #23 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.16.13-16 -> MRK.8.27-29 -> LUK.9.18-20 -> JHN.6.68-69
+
+chain "Eusebian Canon I #24 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.21.9 -> MRK.11.9-10 -> LUK.19.37-38 -> JHN.12.12-13
+
+chain "Eusebian Canon I #25 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.21.12-13 -> MRK.11.15-17 -> LUK.19.45-46 -> JHN.2.14-16
+
+chain "Eusebian Canon I #26 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.21.45-46 -> MRK.11.18 -> LUK.19.47-48 -> JHN.7.30
+
+chain "Eusebian Canon I #27 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.21.45-46 -> MRK.12.12 -> LUK.20.19 -> JHN.7.44
+
+chain "Eusebian Canon I #28 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.21.45-46 -> MRK.12.12 -> LUK.22.2 -> JHN.8.2
+
+chain "Eusebian Canon I #29 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.24.9 -> MRK.13.9 -> LUK.21.12-13 -> JHN.15.21
+
+chain "Eusebian Canon I #30 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.24.9 -> MRK.13.9 -> LUK.21.12-13 -> JHN.16.2-4
+
+chain "Eusebian Canon I #31 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.2 -> MRK.14.1 -> LUK.22.1 -> JHN.2.13
+
+chain "Eusebian Canon I #32 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.2 -> MRK.14.1 -> LUK.22.1 -> JHN.6.4
+
+chain "Eusebian Canon I #33 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.2 -> MRK.14.1 -> LUK.22.1 -> JHN.11.55
+
+chain "Eusebian Canon I #34 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.6-11 -> MRK.14.3-7 -> LUK.7.36-50 -> JHN.12.2-8
+
+chain "Eusebian Canon I #35 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.22 -> MRK.14.19 -> LUK.22.23 -> JHN.13.22
+
+chain "Eusebian Canon I #36 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.26 -> MRK.14.22 -> LUK.22.19 -> JHN.6.35
+
+chain "Eusebian Canon I #37 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.26 -> MRK.14.22 -> LUK.22.19 -> JHN.6.48
+
+chain "Eusebian Canon I #38 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.26 -> MRK.14.22 -> LUK.22.19 -> JHN.6.51
+
+chain "Eusebian Canon I #39 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.26 -> MRK.14.22 -> LUK.22.19 -> JHN.6.55
+
+chain "Eusebian Canon I #40 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.33-34 -> MRK.14.29-30 -> LUK.22.33-34 -> JHN.13.36-38
+
+chain "Eusebian Canon I #41 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.36 -> MRK.14.32 -> LUK.22.39 -> JHN.18.1
+
+chain "Eusebian Canon I #42 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.39 -> MRK.14.35-36 -> LUK.22.41 -> JHN.18.11
+
+chain "Eusebian Canon I #43 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.39 -> MRK.14.36 -> LUK.22.42 -> JHN.5.30
+
+chain "Eusebian Canon I #44 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.39 -> MRK.14.36 -> LUK.22.42 -> JHN.6.38
+
+chain "Eusebian Canon I #45 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.47 -> MRK.14.43 -> LUK.22.47 -> JHN.7.32
+
+chain "Eusebian Canon I #46 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.47 -> MRK.14.43 -> LUK.22.47 -> JHN.18.3
+
+chain "Eusebian Canon I #47 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.51-52 -> MRK.14.47 -> LUK.22.49-50 -> JHN.18.10-11
+
+chain "Eusebian Canon I #48 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.55 -> MRK.14.48-49 -> LUK.22.52-53 -> JHN.18.20
+
+chain "Eusebian Canon I #49 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.57 -> MRK.14.53 -> LUK.22.54 -> JHN.18.12
+
+chain "Eusebian Canon I #50 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.57 -> MRK.14.53 -> LUK.22.54 -> JHN.18.24
+
+chain "Eusebian Canon I #51 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.64 -> MRK.14.62 -> LUK.22.69 -> JHN.6.62
+
+chain "Eusebian Canon I #52 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.67-68 -> MRK.14.65 -> LUK.22.63-65 -> JHN.18.22
+
+chain "Eusebian Canon I #53 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.69-70 -> MRK.14.66-68 -> LUK.22.54-57 -> JHN.18.16
+
+chain "Eusebian Canon I #54 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.69-70 -> MRK.14.66-68 -> LUK.22.54-57 -> JHN.18.17
+
+chain "Eusebian Canon I #55 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.26.71-74 -> MRK.14.68-72 -> LUK.22.58-61 -> JHN.18.25-27
+
+chain "Eusebian Canon I #56 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.2 -> MRK.15.1 -> LUK.23.1 -> JHN.18.28
+
+chain "Eusebian Canon I #57 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.11 -> MRK.15.2 -> LUK.23.3 -> JHN.18.33
+
+chain "Eusebian Canon I #58 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.11 -> MRK.15.2 -> LUK.23.3 -> JHN.18.37
+
+chain "Eusebian Canon I #59 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.20-21 -> MRK.15.11 -> LUK.23.18-19 -> JHN.18.40
+
+chain "Eusebian Canon I #60 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.22-23 -> MRK.15.12-14 -> LUK.23.20-21 -> JHN.19.6
+
+chain "Eusebian Canon I #61 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.22-23 -> MRK.15.12-14 -> LUK.23.23 -> JHN.19.15
+
+chain "Eusebian Canon I #62 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.26 -> MRK.15.15 -> LUK.23.24-25 -> JHN.19.16
+
+chain "Eusebian Canon I #63 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.32 -> MRK.15.21 -> LUK.23.26 -> JHN.19.17-18
+
+chain "Eusebian Canon I #64 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.33 -> MRK.15.22 -> LUK.23.33 -> JHN.19.17-18
+
+chain "Eusebian Canon I #65 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.35-36 -> MRK.15.24 -> LUK.23.34-35 -> JHN.19.23-24
+
+chain "Eusebian Canon I #66 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.37 -> MRK.15.26 -> LUK.23.38 -> JHN.19.19
+
+chain "Eusebian Canon I #67 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.38 -> MRK.15.27 -> LUK.23.32 -> JHN.19.18
+
+chain "Eusebian Canon I #68 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.38 -> MRK.15.27 -> LUK.23.33 -> JHN.19.18
+
+chain "Eusebian Canon I #69 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.50 -> MRK.15.37 -> LUK.23.46 -> JHN.19.30
+
+chain "Eusebian Canon I #70 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.57-58 -> MRK.15.42-45 -> LUK.23.50-52 -> JHN.19.38
+
+chain "Eusebian Canon I #71 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.27.59-60 -> MRK.15.46 -> LUK.23.53 -> JHN.19.40-42
+
+chain "Eusebian Canon I #72 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.28.1-4 -> MRK.16.2-5 -> LUK.24.1-4 -> JHN.20.1
+
+chain "Eusebian Canon I #73 (Four Gospels (Mat, Mrk, Luk, Jhn))" [rel parallel]
+  MAT.28.1-4 -> MRK.16.2-5 -> LUK.24.1-4 -> JHN.20.11-12
+
+chain "Eusebian Canon II #1 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.4.1 -> MRK.1.12-13 -> LUK.4.1-2
+
+chain "Eusebian Canon II #2 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.4.19-20 -> MRK.1.17-18 -> LUK.5.10-11
+
+chain "Eusebian Canon II #3 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.5.13 -> MRK.9.50 -> LUK.14.34-35
+
+chain "Eusebian Canon II #4 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.5.14-16 -> MRK.4.21 -> LUK.8.16
+
+chain "Eusebian Canon II #5 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.5.14-16 -> MRK.4.21 -> LUK.11.33
+
+chain "Eusebian Canon II #6 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.7.1-2 -> MRK.4.24 -> LUK.6.36-38
+
+chain "Eusebian Canon II #7 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.7.28-29 -> MRK.1.22 -> LUK.2.47-48
+
+chain "Eusebian Canon II #8 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.7.28-29 -> MRK.1.22 -> LUK.4.32
+
+chain "Eusebian Canon II #9 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.8.1-4 -> MRK.1.40-44 -> LUK.5.12-14
+
+chain "Eusebian Canon II #10 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.8.14-18 -> MRK.1.29-34 -> LUK.4.38-40
+
+chain "Eusebian Canon II #11 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.8.23-34 -> MRK.4.35-5.17 -> LUK.8.22-37
+
+chain "Eusebian Canon II #12 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.9.9 -> MRK.2.13-14 -> LUK.5.27-28
+
+chain "Eusebian Canon II #13 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.9.10-11 -> MRK.2.15-16 -> LUK.5.29-30
+
+chain "Eusebian Canon II #14 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.9.10-11 -> MRK.2.15-16 -> LUK.15.1-2
+
+chain "Eusebian Canon II #15 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.9.12-17 -> MRK.2.17-22 -> LUK.5.31-39
+
+chain "Eusebian Canon II #16 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.9.18-26 -> MRK.5.21-43 -> LUK.8.40-56
+
+chain "Eusebian Canon II #17 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.9.35 -> MRK.6.6 -> LUK.13.22
+
+chain "Eusebian Canon II #18 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.1 -> MRK.3.13-16 -> LUK.9.1-2
+
+chain "Eusebian Canon II #19 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.2-4 -> MRK.3.16-19 -> LUK.6.13-16
+
+chain "Eusebian Canon II #20 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.7-10 -> MRK.6.7-9 -> LUK.9.3-4
+
+chain "Eusebian Canon II #21 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.7-10 -> MRK.6.7-9 -> LUK.10.4
+
+chain "Eusebian Canon II #22 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.11 -> MRK.6.10 -> LUK.9.3-4
+
+chain "Eusebian Canon II #23 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.11 -> MRK.6.10 -> LUK.10.7
+
+chain "Eusebian Canon II #24 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.14-15 -> MRK.6.11 -> LUK.9.5
+
+chain "Eusebian Canon II #25 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.14-15 -> MRK.6.11 -> LUK.10.10-12
+
+chain "Eusebian Canon II #26 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.19-22 -> MRK.13.11-13 -> LUK.12.11-12
+
+chain "Eusebian Canon II #27 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.19-22 -> MRK.13.11-13 -> LUK.21.14-19
+
+chain "Eusebian Canon II #28 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.26 -> MRK.4.22-23 -> LUK.8.17
+
+chain "Eusebian Canon II #29 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.33 -> MRK.8.38 -> LUK.9.26
+
+chain "Eusebian Canon II #30 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.10.33 -> MRK.8.38 -> LUK.12.9
+
+chain "Eusebian Canon II #31 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.11.10 -> MRK.1.1-2 -> LUK.7.27
+
+chain "Eusebian Canon II #32 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.1-4 -> MRK.2.23-26 -> LUK.6.1-5
+
+chain "Eusebian Canon II #33 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.9-13 -> MRK.2.27-3.5 -> LUK.6.6-11
+
+chain "Eusebian Canon II #34 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.9-13 -> MRK.2.27-3.5 -> LUK.13.14-16
+
+chain "Eusebian Canon II #35 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.9-13 -> MRK.2.27-3.5 -> LUK.14.5-6
+
+chain "Eusebian Canon II #36 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.24 -> MRK.3.22 -> LUK.11.15
+
+chain "Eusebian Canon II #37 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.25-30 -> MRK.3.23-27 -> LUK.11.17-23
+
+chain "Eusebian Canon II #38 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.31-32 -> MRK.3.28-30 -> LUK.12.10
+
+chain "Eusebian Canon II #39 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.12.46-50 -> MRK.3.31-35 -> LUK.8.19-21
+
+chain "Eusebian Canon II #40 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.13.1-11 -> MRK.4.1-11 -> LUK.8.4-10
+
+chain "Eusebian Canon II #41 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.13.18-23 -> MRK.4.14-20 -> LUK.8.11-15
+
+chain "Eusebian Canon II #42 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.13.31-32 -> MRK.4.30-32 -> LUK.13.18-19
+
+chain "Eusebian Canon II #43 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.14.1-2 -> MRK.6.14 -> LUK.9.7-9
+
+chain "Eusebian Canon II #44 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.14.3-5 -> MRK.6.17 -> LUK.3.19-20
+
+chain "Eusebian Canon II #45 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.14.23 -> MRK.6.46 -> LUK.5.16
+
+chain "Eusebian Canon II #46 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.14.23 -> MRK.6.46 -> LUK.6.12
+
+chain "Eusebian Canon II #47 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.14.35-36 -> MRK.6.54-56 -> LUK.5.17
+
+chain "Eusebian Canon II #48 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.16.5-6 -> MRK.8.15 -> LUK.12.1
+
+chain "Eusebian Canon II #49 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.16.20-21 -> MRK.8.29-32 -> LUK.9.21-22
+
+chain "Eusebian Canon II #50 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.16.20-21 -> MRK.8.29-32 -> LUK.17.25
+
+chain "Eusebian Canon II #51 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.16.24-26 -> MRK.8.34-37 -> LUK.9.23-25
+
+chain "Eusebian Canon II #52 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.16.28-17.9 -> MRK.9.1-9 -> LUK.9.27-36
+
+chain "Eusebian Canon II #53 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.17.14-18 -> MRK.9.17-27 -> LUK.9.37-42
+
+chain "Eusebian Canon II #54 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.17.22-23 -> MRK.9.30-32 -> LUK.9.43-45
+
+chain "Eusebian Canon II #55 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.18.1-5 -> MRK.9.34-37 -> LUK.9.46-48
+
+chain "Eusebian Canon II #56 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.18.1-5 -> MRK.9.34-37 -> LUK.18.17
+
+chain "Eusebian Canon II #57 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.18.6-7 -> MRK.9.42 -> LUK.17.1-2
+
+chain "Eusebian Canon II #58 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.9 -> MRK.10.11-12 -> LUK.16.18
+
+chain "Eusebian Canon II #59 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.13-15 -> MRK.10.13-16 -> LUK.18.15-16
+
+chain "Eusebian Canon II #60 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.16-20 -> MRK.10.17-21 -> LUK.10.25-28
+
+chain "Eusebian Canon II #61 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.16-20 -> MRK.10.17-21 -> LUK.18.18-21
+
+chain "Eusebian Canon II #62 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.21 -> MRK.10.21 -> LUK.12.33
+
+chain "Eusebian Canon II #63 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.21 -> MRK.10.21 -> LUK.18.22
+
+chain "Eusebian Canon II #64 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.22-27 -> MRK.10.22-28 -> LUK.18.23-28
+
+chain "Eusebian Canon II #65 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.29 -> MRK.10.29-30 -> LUK.18.29-30
+
+chain "Eusebian Canon II #66 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.19.30 -> MRK.10.31 -> LUK.13.30
+
+chain "Eusebian Canon II #67 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.20.17-19 -> MRK.10.32-34 -> LUK.18.31-33
+
+chain "Eusebian Canon II #68 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.20.24-27 -> MRK.10.41-44 -> LUK.22.24-26
+
+chain "Eusebian Canon II #69 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.20.29-34 -> MRK.10.46-52 -> LUK.18.35-43
+
+chain "Eusebian Canon II #70 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.21.1-3 -> MRK.11.1-3 -> LUK.19.28-31
+
+chain "Eusebian Canon II #71 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.21.6-8 -> MRK.11.4-8 -> LUK.19.32-36
+
+chain "Eusebian Canon II #72 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.21.23-27 -> MRK.11.27-33 -> LUK.20.1-8
+
+chain "Eusebian Canon II #73 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.21.33-44 -> MRK.12.1-11 -> LUK.20.9-18
+
+chain "Eusebian Canon II #74 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.22.15-33 -> MRK.12.13-27 -> LUK.20.20-39
+
+chain "Eusebian Canon II #75 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.22.41-45 -> MRK.12.35-37 -> LUK.20.41-44
+
+chain "Eusebian Canon II #76 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.22.46 -> MRK.12.34 -> LUK.20.40
+
+chain "Eusebian Canon II #77 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.23.5-7 -> MRK.12.38-39 -> LUK.11.43
+
+chain "Eusebian Canon II #78 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.23.5-7 -> MRK.12.38-39 -> LUK.20.45-46
+
+chain "Eusebian Canon II #79 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.1-2 -> MRK.13.1-2 -> LUK.19.44
+
+chain "Eusebian Canon II #80 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.1-2 -> MRK.13.1-2 -> LUK.21.5-6
+
+chain "Eusebian Canon II #81 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.3-8 -> MRK.13.3-8 -> LUK.21.7-11
+
+chain "Eusebian Canon II #82 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.17-18 -> MRK.13.14-16 -> LUK.17.31
+
+chain "Eusebian Canon II #83 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.17-18 -> MRK.13.14-16 -> LUK.21.21-22
+
+chain "Eusebian Canon II #84 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.19 -> MRK.13.17 -> LUK.21.23
+
+chain "Eusebian Canon II #85 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.21 -> MRK.13.19 -> LUK.21.23
+
+chain "Eusebian Canon II #86 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.23 -> MRK.13.21 -> LUK.17.23
+
+chain "Eusebian Canon II #87 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.29-30 -> MRK.13.24-25 -> LUK.21.25-26
+
+chain "Eusebian Canon II #88 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.30-35 -> MRK.13.26-31 -> LUK.21.27-33
+
+chain "Eusebian Canon II #89 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.24.43-44 -> MRK.13.35-37 -> LUK.12.39-40
+
+chain "Eusebian Canon II #90 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.25.14 -> MRK.13.34 -> LUK.19.12
+
+chain "Eusebian Canon II #91 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.25.29 -> MRK.4.25 -> LUK.19.26
+
+chain "Eusebian Canon II #92 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.14-19 -> MRK.14.10-16 -> LUK.22.4-13
+
+chain "Eusebian Canon II #93 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.23-24 -> MRK.14.20-21 -> LUK.22.21-22
+
+chain "Eusebian Canon II #94 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.27-29 -> MRK.14.23-25 -> LUK.22.16-18
+
+chain "Eusebian Canon II #95 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.27-29 -> MRK.14.23-25 -> LUK.22.20
+
+chain "Eusebian Canon II #96 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.40-41 -> MRK.14.37-38 -> LUK.22.40
+
+chain "Eusebian Canon II #97 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.40-41 -> MRK.14.37-38 -> LUK.22.45-46
+
+chain "Eusebian Canon II #98 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.48-50 -> MRK.14.44-46 -> LUK.22.47-48
+
+chain "Eusebian Canon II #99 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.59-60 -> MRK.14.55-56 -> LUK.23.10
+
+chain "Eusebian Canon II #100 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.65-66 -> MRK.14.63-64 -> LUK.22.71
+
+chain "Eusebian Canon II #101 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.26.75 -> MRK.14.72 -> LUK.22.61-62
+
+chain "Eusebian Canon II #102 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.1 -> MRK.15.1 -> LUK.22.66-67
+
+chain "Eusebian Canon II #103 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.15 -> MRK.15.6 -> LUK.23.17
+
+chain "Eusebian Canon II #104 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.41-43 -> MRK.15.31-32 -> LUK.23.35
+
+chain "Eusebian Canon II #105 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.44 -> MRK.15.32 -> LUK.23.39
+
+chain "Eusebian Canon II #106 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.45 -> MRK.15.33 -> LUK.23.44-45
+
+chain "Eusebian Canon II #107 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.48-49 -> MRK.15.36 -> LUK.23.36-37
+
+chain "Eusebian Canon II #108 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.51 -> MRK.15.38 -> LUK.23.45
+
+chain "Eusebian Canon II #109 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.27.54 -> MRK.15.39 -> LUK.23.47
+
+chain "Eusebian Canon II #110 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.28.5-7 -> MRK.16.6-7 -> LUK.24.5-8
+
+chain "Eusebian Canon II #111 (Synoptic Gospels (Mat, Mrk, Luk))" [rel parallel]
+  MAT.28.8 -> MRK.16.8 -> LUK.24.9
+
+chain "Eusebian Canon III #1 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.1.1-16 -> LUK.3.23-38 -> JHN.1.1-5
+
+chain "Eusebian Canon III #2 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.1.1-16 -> LUK.3.23-38 -> JHN.1.9-10
+
+chain "Eusebian Canon III #3 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.1.1-16 -> LUK.3.23-38 -> JHN.1.14
+
+chain "Eusebian Canon III #4 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.3.1-2 -> LUK.3.1-2 -> JHN.1.6-8
+
+chain "Eusebian Canon III #5 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.3.1-2 -> LUK.3.1-2 -> JHN.3.23
+
+chain "Eusebian Canon III #6 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.7.21 -> LUK.6.46 -> JHN.13.13
+
+chain "Eusebian Canon III #7 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.8.5-10 -> LUK.7.1-9 -> JHN.4.46-54
+
+chain "Eusebian Canon III #8 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.10.24-25 -> LUK.6.40 -> JHN.13.16-17
+
+chain "Eusebian Canon III #9 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.10.24-25 -> LUK.6.40 -> JHN.15.20
+
+chain "Eusebian Canon III #10 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.10.39 -> LUK.17.33 -> JHN.12.25
+
+chain "Eusebian Canon III #11 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.3.35
+
+chain "Eusebian Canon III #12 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.13.3
+
+chain "Eusebian Canon III #13 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.16.15
+
+chain "Eusebian Canon III #14 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.1.18
+
+chain "Eusebian Canon III #15 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.5.37
+
+chain "Eusebian Canon III #16 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.6.46
+
+chain "Eusebian Canon III #17 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.7.28-29
+
+chain "Eusebian Canon III #18 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.8.19
+
+chain "Eusebian Canon III #19 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.10.15
+
+chain "Eusebian Canon III #20 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.15.21
+
+chain "Eusebian Canon III #21 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.11.27 -> LUK.10.22 -> JHN.17.25
+
+chain "Eusebian Canon III #22 (Mat, Luk, Jhn)" [rel parallel]
+  MAT.14.13-14 -> LUK.9.10-11 -> JHN.6.3
+
+chain "Eusebian Canon IV #1 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.4.12 -> MRK.1.14 -> JHN.3.24
+
+chain "Eusebian Canon IV #2 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.12.14 -> MRK.3.6-7 -> JHN.10.39-40
+
+chain "Eusebian Canon IV #3 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.12.14 -> MRK.3.6-7 -> JHN.11.53-54
+
+chain "Eusebian Canon IV #4 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.14.23-27 -> MRK.6.47-50 -> JHN.6.15-21
+
+chain "Eusebian Canon IV #5 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.16.1 -> MRK.8.11 -> JHN.2.18
+
+chain "Eusebian Canon IV #6 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.16.1 -> MRK.8.11 -> JHN.6.30
+
+chain "Eusebian Canon IV #7 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.20.28 -> MRK.10.45 -> JHN.10.15
+
+chain "Eusebian Canon IV #8 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.20.28 -> MRK.10.45 -> JHN.15.13
+
+chain "Eusebian Canon IV #9 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.21.22 -> MRK.11.24 -> JHN.14.13-21
+
+chain "Eusebian Canon IV #10 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.21.22 -> MRK.11.24 -> JHN.15.7
+
+chain "Eusebian Canon IV #11 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.21.22 -> MRK.11.24 -> JHN.15.16
+
+chain "Eusebian Canon IV #12 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.21.22 -> MRK.11.24 -> JHN.16.23-24
+
+chain "Eusebian Canon IV #13 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.12-13 -> MRK.14.8-9 -> JHN.12.2-8
+
+chain "Eusebian Canon IV #14 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.20-21 -> MRK.14.17-18 -> JHN.6.64
+
+chain "Eusebian Canon IV #15 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.20-21 -> MRK.14.17-18 -> JHN.13.21
+
+chain "Eusebian Canon IV #16 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.31 -> MRK.14.27 -> JHN.16.31-32
+
+chain "Eusebian Canon IV #17 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.38 -> MRK.14.34 -> JHN.12.26-27
+
+chain "Eusebian Canon IV #18 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.41 -> MRK.14.38 -> JHN.6.63
+
+chain "Eusebian Canon IV #19 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.45-46 -> MRK.14.41-42 -> JHN.12.23
+
+chain "Eusebian Canon IV #20 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.26.58 -> MRK.14.54 -> JHN.18.15
+
+chain "Eusebian Canon IV #21 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.27.12-14 -> MRK.15.3-5 -> JHN.19.8-9
+
+chain "Eusebian Canon IV #22 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.27.16-18 -> MRK.15.7-10 -> JHN.18.39
+
+chain "Eusebian Canon IV #23 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.27.27-29 -> MRK.15.16-19 -> JHN.19.1-3
+
+chain "Eusebian Canon IV #24 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.27.27-29 -> MRK.15.16-19 -> JHN.19.5
+
+chain "Eusebian Canon IV #25 (Mat, Mrk, Jhn)" [rel parallel]
+  MAT.27.34 -> MRK.15.23 -> JHN.19.28-30

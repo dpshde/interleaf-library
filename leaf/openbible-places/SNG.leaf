@@ -1,0 +1,106 @@
+# Source: OpenBible.info Bible Geocoding Data — Song of Solomon
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Song of Solomon"
+v11n eng
+by source:openbible-places
+
+@SNG.1.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Kedar — Dumat al Jandal (settlement · 29.8114°N, 39.8683°E)
+
+@SNG.1.14
+  note: #geography #places
+    Engedi — Ein Gedi (region · 31.4500°N, 35.3833°E)
+
+@SNG.2.1
+  note: #geography #places
+    Sharon — Sharon Plain (region · 32.4000°N, 34.8830°E)
+
+@SNG.2.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@SNG.2.17
+  note: #geography #places
+    Bether — not a place (adjective) (special)
+
+@SNG.3.5
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@SNG.3.9
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@SNG.3.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@SNG.3.11
+  note: #geography #places
+    Zion — another name for Jerusalem (human)
+
+@SNG.4.1
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@SNG.4.8
+  note: #geography #places
+    Amana — Jebel Zabadani (mountain ridge · 33.6889°N, 36.0317°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+    Mount Hermon (mountain · 33.4000°N, 35.8500°E)
+    Senir — another name for Mount Hermon (natural)
+
+@SNG.4.11
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@SNG.4.15
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@SNG.5.8
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@SNG.5.15
+  note: #geography #places
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@SNG.5.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@SNG.6.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+    Tirzah — Tell el Farah (settlement · 32.2874°N, 35.3378°E)
+
+@SNG.6.5
+  note: #geography #places
+    Gilead — Gilead 1 (natural)
+
+@SNG.6.13
+  note: #geography #places
+    Mahanaim — Tell edh Dhahab el Gharbi (settlement · 32.1857°N, 35.6867°E)
+
+@SNG.7.4
+  note: #geography #places
+    Bath-rabbim — in Heshbon (human)
+    Damascus (settlement · 33.5111°N, 36.3064°E)
+    Heshbon — Tell Hesban (settlement · 31.8008°N, 35.8091°E)
+    Lebanon — Jezzine (settlement · 33.5400°N, 35.5836°E)
+
+@SNG.7.5
+  note: #geography #places
+    Mount Carmel (mountain · 32.6725°N, 35.0233°E)
+
+@SNG.8.4
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@SNG.8.11
+  note: #geography #places
+    Baal-hamon — in Jerusalem (human)

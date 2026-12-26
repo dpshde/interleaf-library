@@ -1,0 +1,41 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — 1 Samuel
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — 1 Samuel"
+v11n eng
+by source:theographic
+
+@1SA.4.15-18
+  note: #chronology #events
+    Death of Eli, Ark Captured (c. 1121 BC)
+    People: Eli
+  note: #chronology #events
+    Judgeship of Eli (c. 1161 BC)
+    People: Eli
+    Places: Canaan
+
+@1SA.9.2
+  note: #chronology #events
+    Birth of Saul (c. 1134 BC)
+    People: Saul
+
+@1SA.10.1
+  note: #chronology #events
+    United Kingdom (c. 1094 BC)
+
+@1SA.10.1-27
+  note: #chronology #events
+    Reign of Saul (c. 1094 BC)
+    People: Saul
+    Passages: [[1SA.10.1-27]], [[1SA.11.1-15]], [[1SA.12.1-25]], [[1SA.13.1-23]], [[1SA.14.1-52]], [[1SA.15.1-35]], [[1SA.16.1-23]], [[1SA.17.1-58]]
+
+@1SA.17.1-58
+  note: #chronology #events
+    David Kills Goliath (c. 1066 BC)
+    People: David, Goliath
+
+@1SA.31.3-13
+  note: #chronology #events
+    Death of Saul (c. 1055 BC)
+    People: Saul
+    Places: Mount Gilboa

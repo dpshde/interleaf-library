@@ -1,0 +1,37 @@
+# Source: OpenBible.info Bible Geocoding Data — 1 Thessalonians
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 1 Thessalonians"
+v11n eng
+by source:openbible-places
+
+@1TH.1.1
+  note: #geography #places
+    Thessalonica — Thessaloniki (settlement · 40.6378°N, 22.9458°E)
+
+@1TH.1.7
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Greece (human)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@1TH.1.8
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@1TH.2.2
+  note: #geography #places
+    Philippi (settlement · 41.0121°N, 24.2846°E)
+
+@1TH.2.14
+  note: #geography #places
+    Judea — Judea 1 (human)
+
+@1TH.3.1
+  note: #geography #places
+    Athens (settlement · 37.9719°N, 23.7267°E)
+
+@1TH.4.10
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)

@@ -1,0 +1,152 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — 1 Kings
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — 1 Kings"
+v11n eng
+by source:theographic
+
+@1KI.2.10-11
+  note: #chronology #events
+    Death of David (c. 1014 BC)
+    People: David
+    Places: Jerusalem
+
+@1KI.2.12-46
+  note: #chronology #events
+    Reign of Solomon (c. 1014 BC)
+    People: Solomon
+    Places: Jerusalem
+    Passages: [[1KI.2.12-46]], [[1KI.3.1-28]], [[1KI.4.1-34]], [[1KI.5.1-18]], [[1KI.6.1-38]], [[1KI.7.1-51]], [[1KI.8.1-66]], [[1KI.9.1-28]]
+
+@1KI.5.1-18
+  note: #chronology #events
+    Construction of Solomon's Temple (c. 1011 BC)
+    Places: Jerusalem
+    Passages: [[1KI.5.1-18]], [[1KI.6.1-38]], [[1KI.7.1-51]]
+
+@1KI.11.43
+  note: #chronology #events
+    Death of Solomon (c. 974 BC)
+    People: Solomon
+    Places: Jerusalem
+  note: #chronology #events
+    Southern Kingdom (Judah) (c. 974 BC)
+
+@1KI.12.17-24
+  note: #chronology #events
+    Reign of Rehoboam (c. 974 BC)
+    People: Rehoboam
+    Places: Jerusalem
+
+@1KI.12.20
+  note: #chronology #events
+    Northern Kingdom (Israel) (c. 974 BC)
+  note: #chronology #events
+    Reign of Jeroboam I (c. 974 BC)
+    People: Jeroboam
+    Places: Samaria
+    Passages: [[1KI.12.20]], [[1KI.12.25-33]], [[1KI.13.1-34]], [[1KI.14.1-20]]
+
+@1KI.15.1-8
+  note: #chronology #events
+    Reign of Abijam (c. 957 BC)
+    People: Abijah
+    Places: Jerusalem
+
+@1KI.15.8
+  note: #chronology #events
+    Death of Abijam (c. 955 BC)
+    People: Abijah
+    Places: Jerusalem
+
+@1KI.15.9-24
+  note: #chronology #events
+    Reign of Asa (c. 955 BC)
+    People: Asa
+    Places: Jerusalem
+
+@1KI.15.24
+  note: #chronology #events
+    Death of Asa (c. 913 BC)
+    People: Asa
+    Places: Jerusalem
+
+@1KI.15.25-26
+  note: #chronology #events
+    Reign of Nadab (c. 953 BC)
+    People: Nadab
+    Places: Samaria
+
+@1KI.15.33-34
+  note: #chronology #events
+    Reign of Baasha (c. 952 BC)
+    People: Baasha
+    Places: Samaria
+    Passages: [[1KI.15.33-34]], [[1KI.16.1-5]]
+
+@1KI.16.6-8
+  note: #chronology #events
+    Reign of Elah (c. 929 BC)
+    People: Elah
+    Places: Samaria
+
+@1KI.16.15-16
+  note: #chronology #events
+    Reign of Zimri (c. 928 BC)
+    People: Zimri
+    Places: Samaria
+
+@1KI.16.21-22
+  note: #chronology #events
+    Reign of Tibni (c. 928 BC)
+    People: Tibni
+    Places: Samaria
+
+@1KI.16.22-23
+  note: #chronology #events
+    Death of Tibni (c. 924 BC)
+    People: Tibni, Omri
+    Places: Tirzah
+
+@1KI.16.22-28
+  note: #chronology #events
+    Reign of Omri (c. 928 BC)
+    People: Omri
+    Places: Samaria
+
+@1KI.16.28
+  note: #chronology #events
+    Death of Omri (c. 917 BC)
+    People: Omri
+    Places: Samaria
+
+@1KI.16.28-30
+  note: #chronology #events
+    Reign of Ahab (c. 917 BC)
+    People: Ahab
+    Places: Samaria
+
+@1KI.17.1-24
+  note: #chronology #events
+    Prophecies of Elijah (c. 909 BC)
+    People: Elijah
+    Passages: [[1KI.17.1-24]], [[1KI.18.1-46]], [[1KI.19.1-21]], [[1KI.21.17-29]], [[2KI.1.1-18]], [[2KI.2.1-14]], [[2KI.5.1-27]]
+
+@1KI.22.41-44
+  note: #chronology #events
+    Reign of Jehoshaphat (c. 913 BC)
+    People: Jehoshaphat
+    Places: Jerusalem
+    Passages: [[1KI.22.41-44]], [[1KI.22.46-50]]
+
+@1KI.22.50
+  note: #chronology #events
+    Death of Jehoshaphat (c. 888 BC)
+    People: Jehoshaphat
+    Places: Jerusalem
+
+@1KI.22.51-53
+  note: #chronology #events
+    Reign of Ahaziah (c. 896 BC)
+    People: Ahaziah
+    Places: Samaria

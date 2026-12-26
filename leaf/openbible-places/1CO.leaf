@@ -1,0 +1,39 @@
+# Source: OpenBible.info Bible Geocoding Data — 1 Corinthians
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — 1 Corinthians"
+v11n eng
+by source:openbible-places
+
+@1CO.1.2
+  note: #geography #places
+    Corinth (settlement · 37.9058°N, 22.8787°E)
+
+@1CO.15.32
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@1CO.16.1
+  note: #geography #places
+    Galatia (region · 39.2667°N, 32.9833°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1CO.16.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@1CO.16.5
+  note: #geography #places
+    Macedonia (region · 41.6000°N, 22.5400°E)
+
+@1CO.16.8
+  note: #geography #places
+    Ephesus (settlement · 37.9391°N, 27.3407°E)
+
+@1CO.16.15
+  note: #geography #places
+    Achaia (region · 38.7200°N, 22.5400°E)
+
+@1CO.16.19
+  note: #geography #places
+    Asia (region · 38.4000°N, 28.3000°E)

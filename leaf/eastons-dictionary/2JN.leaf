@@ -1,0 +1,10 @@
+# Source: Easton's Bible Dictionary (1897, via Theographic Metadata) — 2 John
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: Public Domain text; CC BY-SA 4.0 link markup (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Easton's Bible Dictionary (1897) — 2 John"
+v11n eng
+by source:eastons-dictionary
+
+@2JN.1.1
+  note: #dictionary #easton
+    Elect lady — To whom the Second Epistle of John is addressed ([[2JN.1.1]]:1). Some think that the word rendered “lady” is a proper name, and thus that the expression should be “elect Kyria.”

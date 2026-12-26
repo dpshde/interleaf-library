@@ -1,0 +1,57 @@
+# Source: Theographic Bible Metadata (Events, People & Places) — Exodus
+# Upstream: https://github.com/robertrouse/theographic-bible-metadata
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+title "Theographic Bible Events & Chronology — Exodus"
+v11n eng
+by source:theographic
+
+@EXO.2.1-10
+  note: #chronology #events
+    Birth of Moses (c. 1570 BC)
+    People: Moses, Amram, Jochebed
+    Places: Egypt
+
+@EXO.2.2
+  note: #chronology #events
+    Lifetime of Moses (c. 1570 BC)
+    People: Moses
+    Places: Egypt
+    Passages: [[EXO.2.2]], [[DEU.34.7]]
+
+@EXO.2.11-15
+  note: #chronology #events
+    Moses Flees Pharaoh (c. 1530 BC)
+
+@EXO.6.7-30
+  note: #chronology #events
+    Exodus from Egypt (c. 1490 BC)
+    People: Moses, Aaron
+    Places: Egypt
+    Passages: [[EXO.6.7-30]], [[EXO.7.1-25]], [[EXO.8.1-32]], [[EXO.9.1-35]], [[EXO.10.1-29]], [[EXO.11.1-10]], [[EXO.12.1-51]], [[EXO.13.1-17]]
+
+@EXO.12.40
+  note: #chronology #events
+    Sojourn in Canaan and Egypt (c. 1920 BC)
+    People: Abraham, Sarah, Lot, Pharaoh (during Abraham's Journey)
+    Places: Egypt
+    Passages: [[EXO.12.40]], [[GAL.3.17]]
+
+@EXO.13.18-22
+  note: #chronology #events
+    Wilderness Wanderings (c. 1490 BC)
+    People: Moses, Aaron
+    Places: Egypt, Red Sea, Succoth, Etham, Pi-hahiroth, Migdol
+    Passages: [[EXO.13.18-22]], [[EXO.14.1-31]], [[EXO.15.1-27]], [[EXO.16.1-36]], [[EXO.17.1-16]], [[EXO.18.1-27]]
+
+@EXO.19.1-25
+  note: #chronology #events
+    Ten Commandments Given (c. 1490 BC)
+    People: Moses, God
+    Places: Mount Sinai
+    Passages: [[EXO.19.1-25]], [[EXO.20.1-17]]
+
+@EXO.25.1-40
+  note: #chronology #events
+    Tabernacle Built (c. 1489 BC)
+    People: Moses
+    Passages: [[EXO.25.1-40]], [[EXO.26.1-37]], [[EXO.27.1-21]], [[EXO.28.1-43]], [[EXO.29.1-46]], [[EXO.30.1-38]], [[EXO.31.1-18]], [[EXO.32.1-35]]

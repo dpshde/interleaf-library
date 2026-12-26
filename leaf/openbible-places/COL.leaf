@@ -1,0 +1,27 @@
+# Source: OpenBible.info Bible Geocoding Data — Colossians
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Colossians"
+v11n eng
+by source:openbible-places
+
+@COL.1.2
+  note: #geography #places
+    Colossae (settlement · 37.7866°N, 29.2599°E)
+
+@COL.2.1
+  note: #geography #places
+    Laodicea — Laodicea on the Lycus (settlement · 37.8358°N, 29.1075°E)
+
+@COL.4.13
+  note: #geography #places
+    Hierapolis (settlement · 37.9266°N, 29.1274°E)
+    Laodicea — Laodicea on the Lycus (settlement · 37.8358°N, 29.1075°E)
+
+@COL.4.15
+  note: #geography #places
+    Laodicea — Laodicea on the Lycus (settlement · 37.8358°N, 29.1075°E)
+
+@COL.4.16
+  note: #geography #places
+    Laodicea — Laodicea on the Lycus (settlement · 37.8358°N, 29.1075°E)

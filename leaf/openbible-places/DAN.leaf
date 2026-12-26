@@ -1,0 +1,302 @@
+# Source: OpenBible.info Bible Geocoding Data — Daniel
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Daniel"
+v11n eng
+by source:openbible-places
+
+@DAN.1.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.1.2
+  note: #geography #places
+    Shinar — another name for Babylonia (natural)
+
+@DAN.1.3
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.1.4
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.2.2
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.2.4
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.2.5
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.2.10
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.2.12
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.2.14
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.2.18
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.2.24
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.2.48
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.2.49
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.3.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Dura — Tulul Dura (region · 32.3200°N, 44.5017°E)
+
+@DAN.3.8
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.3.12
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.3.30
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.4.6
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.4.7
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.4.29
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.4.30
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.5.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.5.3
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.5.7
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@DAN.5.11
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+    Chaldea (human)
+
+@DAN.6.10
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.7.1
+  note: #geography #places
+    Babylon (settlement · 32.5433°N, 44.4222°E)
+
+@DAN.7.2
+  note: #geography #places
+    Great Sea — Mediterranean Sea (body of water · 31.8048°N, 34.1703°E)
+
+@DAN.8.2
+  note: #geography #places
+    Elam (human)
+    Susa — Shush (settlement · 32.1892°N, 48.2578°E)
+    Ulai — Ulai canal (river · 32.4100°N, 48.1478°E)
+
+@DAN.8.9
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+
+@DAN.8.16
+  note: #geography #places
+    Ulai — Ulai canal (river · 32.4100°N, 48.1478°E)
+
+@DAN.8.20
+  note: #geography #places
+    Media (human)
+    Persia (human)
+
+@DAN.8.21
+  note: #geography #places
+    Greece (human)
+
+@DAN.9.1
+  note: #geography #places
+    Chaldea (human)
+
+@DAN.9.2
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.9.7
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.9.12
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.9.15
+  note: #geography #places
+    Egypt (human)
+
+@DAN.9.16
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.9.20
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.9.24
+  note: #geography #places
+    Most Holy Place — in the Holy Place 2 (human)
+
+@DAN.9.25
+  note: #geography #places
+    Jerusalem (settlement · 31.7767°N, 35.2342°E)
+
+@DAN.10.1
+  note: #geography #places
+    Persia (human)
+
+@DAN.10.4
+  note: #geography #places
+    Tigris — Tigris River (river · 31.0043°N, 47.4421°E)
+
+@DAN.10.5
+  note: #geography #places
+    Uphaz — another name for Ophir (human,natural)
+
+@DAN.10.13
+  note: #geography #places
+    Persia (human)
+
+@DAN.10.20
+  note: #geography #places
+    Greece (human)
+    Persia (human)
+
+@DAN.11.2
+  note: #geography #places
+    Greece (human)
+    Persia (human)
+
+@DAN.11.5
+  note: #geography #places
+    South — South 3 (human)
+
+@DAN.11.6
+  note: #geography #places
+    North (human)
+    South — South 3 (human)
+
+@DAN.11.7
+  note: #geography #places
+    North (human)
+    South — South 3 (human)
+
+@DAN.11.8
+  note: #geography #places
+    Egypt (human)
+    North (human)
+
+@DAN.11.9
+  note: #geography #places
+    North (human)
+    South — South 3 (human)
+
+@DAN.11.11
+  note: #geography #places
+    North (human)
+    South — South 3 (human)
+
+@DAN.11.12
+  note: #geography #places
+    South — South 3 (human)
+
+@DAN.11.13
+  note: #geography #places
+    North (human)
+
+@DAN.11.14
+  note: #geography #places
+    South — South 3 (human)
+
+@DAN.11.15
+  note: #geography #places
+    North (human)
+    South — South 3 (human)
+
+@DAN.11.16
+  note: #geography #places
+    Canaan (region · 32.7667°N, 35.3333°E)
+    North (human)
+
+@DAN.11.17
+  note: #geography #places
+    South — South 3 (human)
+
+@DAN.11.25
+  note: #geography #places
+    South — South 3 (human)
+
+@DAN.11.28
+  note: #geography #places
+    North (human)
+
+@DAN.11.29
+  note: #geography #places
+    South — South 3 (human)
+
+@DAN.11.30
+  note: #geography #places
+    Kittim — another name for Cyprus (natural)
+
+@DAN.11.40
+  note: #geography #places
+    North (human)
+    South — South 3 (human)
+
+@DAN.11.41
+  note: #geography #places
+    Ammon (human)
+    Canaan (region · 32.7667°N, 35.3333°E)
+    Edom (human)
+    Moab — Moab 1 (human)
+
+@DAN.11.42
+  note: #geography #places
+    Egypt (human)
+
+@DAN.11.43
+  note: #geography #places
+    Egypt (human)

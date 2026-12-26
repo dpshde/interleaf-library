@@ -1,0 +1,54 @@
+# Source: OpenBible.info Bible Geocoding Data — Ruth
+# Upstream: https://github.com/openbibleinfo/Bible-Geocoding-Data
+# License: CC BY 4.0 (OpenBible.info) (https://creativecommons.org/licenses/by/4.0/)
+title "OpenBible.info Bible Places & Geography — Ruth"
+v11n eng
+by source:openbible-places
+
+@RUT.1.1
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+    Moab — Moab 1 (human)
+
+@RUT.1.2
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+    Moab — Moab 1 (human)
+
+@RUT.1.4
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@RUT.1.6
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@RUT.1.19
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+
+@RUT.1.22
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+    Moab — Moab 1 (human)
+
+@RUT.2.1
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+
+@RUT.2.4
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+
+@RUT.2.6
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@RUT.4.3
+  note: #geography #places
+    Moab — Moab 1 (human)
+
+@RUT.4.11
+  note: #geography #places
+    Bethlehem (settlement · 31.7043°N, 35.2076°E)
+    Ephrathah — another name for Bethlehem 1 (human)
