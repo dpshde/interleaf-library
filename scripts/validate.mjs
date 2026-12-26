@@ -15,7 +15,7 @@
  *   node scripts/validate.mjs --write                   # validate and rewrite catalog.json + SHA256SUMS.txt
  */
 
-import { execFileSync, spawn } from "node:child_process";
+import { execFileSync, spawn, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -52,13 +52,91 @@ export function isPublicDomain(license) {
   return /(?:public domain|\bcc0\b)/i.test(license) && !/cc[- ]by/i.test(license);
 }
 
+function parseSemver(v) {
+  const m = /^(\d+)\.(\d+)\.(\d+)/.exec(String(v ?? "").replace(/^v/, ""));
+  return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [0, 0, 0];
+}
+
+function cmpSemver(a, b) {
+  const pa = parseSemver(a);
+  const pb = parseSemver(b);
+  for (let i = 0; i < 3; i++) {
+    if (pa[i] !== pb[i]) return pa[i] - pb[i];
+  }
+  return 0;
+}
+
+function findBloodBin() {
+  if (process.env.BLOOD_BIN && fs.existsSync(process.env.BLOOD_BIN)) {
+    return process.env.BLOOD_BIN;
+  }
+  const which = spawnSync("which", ["blood"], { encoding: "utf8" });
+  if (which.status === 0 && which.stdout.trim()) {
+    return which.stdout.trim();
+  }
+  const canaryTc = path.resolve(ROOT, "..", "interleaf-blood", ".toolchain");
+  if (fs.existsSync(canaryTc)) {
+    const dirs = fs
+      .readdirSync(canaryTc, { withFileTypes: true })
+      .filter((d) => d.isDirectory() && /^blood-\d+\.\d+\.\d+/.test(d.name))
+      .map((d) => d.name)
+      .sort((a, b) => cmpSemver(a.slice(6), b.slice(6)));
+    for (let i = dirs.length - 1; i >= 0; i--) {
+      const bin = path.join(canaryTc, dirs[i], "blood");
+      if (fs.existsSync(bin)) return bin;
+    }
+  }
+  return null;
+}
+
 export function findLeafTurboBin() {
   if (process.env.LEAF_TURBO_BIN && fs.existsSync(process.env.LEAF_TURBO_BIN)) {
     return process.env.LEAF_TURBO_BIN;
   }
-  const localBin = path.join(ROOT, "tools/leaf-turbo/leaf-turbo");
-  if (fs.existsSync(localBin)) return localBin;
-  return null;
+  const turboDir = path.join(ROOT, "tools/leaf-turbo");
+  const localBin = path.join(turboDir, "leaf-turbo");
+  const hasBin = fs.existsSync(localBin);
+
+  // On CI cache hits, actions/cache already keyed the binary on source hashes.
+  if (hasBin && process.env.CI) {
+    return localBin;
+  }
+
+  const bloodBin = findBloodBin();
+  if (hasBin) {
+    if (!bloodBin) return localBin;
+    const binMtime = fs.statSync(localBin).mtimeMs;
+    const srcFiles = ["main.blood", "package.blood", "package.lock"].map((f) => path.join(turboDir, f));
+    const stale = srcFiles.some((f) => fs.existsSync(f) && fs.statSync(f).mtimeMs > binMtime);
+    if (!stale) return localBin;
+  }
+
+  // Blood-first auto-rebuild when sources are newer than binary (or binary not built yet locally)
+  if (bloodBin && fs.existsSync(path.join(turboDir, "package.blood"))) {
+    const res = spawnSync(bloodBin, ["build", "leaf_turbo.main", "--release", "--opt", "2", "-o", "leaf-turbo"], {
+      cwd: turboDir,
+      stdio: "pipe",
+      encoding: "utf8",
+    });
+    if (res.status === 0 && fs.existsSync(localBin)) {
+      return localBin;
+    }
+    // Retry once after `blood pkg fetch` if package receipt is missing on a fresh machine
+    if (/pkg fetch/i.test(res.stderr || "")) {
+      const fetched = spawnSync(bloodBin, ["pkg", "fetch"], { cwd: turboDir, stdio: "pipe" });
+      if (fetched.status === 0) {
+        const retry = spawnSync(bloodBin, ["build", "leaf_turbo.main", "--release", "--opt", "2", "-o", "leaf-turbo"], {
+          cwd: turboDir,
+          stdio: "pipe",
+        });
+        if (retry.status === 0 && fs.existsSync(localBin)) {
+          return localBin;
+        }
+      }
+    }
+  }
+
+  return hasBin ? localBin : null;
 }
 
 function walkLeafFiles(dir, out = []) {
