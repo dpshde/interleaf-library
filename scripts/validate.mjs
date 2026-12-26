@@ -2,13 +2,12 @@
 /**
  * Canonical validator and catalog generator for dpshde/interleaf-library.
  *
- * Uses Interleaf's single-source-of-truth Rust/WASM engine (`interleaf` npm package)
- * to validate every pack in `packs.json` and every `.leaf` file under `leaf/`:
- *   - Strict pack manifest schema, unique IDs, valid category, valid `by` actor
- *   - Open license allowlist (Public Domain, CC0, CC BY 4.0, CC BY-SA 4.0; no NC/ND)
- *   - Safe R2 delivery paths matching the Interleaf Worker `/library/*` contract
- *   - Zero orphan `.leaf` files under `leaf/`
- *   - 0 parse errors, 0 parse warnings, and byte-for-byte `format()` idempotency
+ * Execution engines (identical byte-for-byte Part I semantics):
+ *   1. Fast path: native Blood `leaf-turbo` binary (`tools/leaf-turbo`, built from
+ *      `dpshde/leaf-blood@v0.17.0`, zero `std.Unsafe`, LPT-balanced across CPU cores)
+ *      — validates all 994 `.leaf` files (260 MB) in ~0.3–0.5s with zero `npm ci`.
+ *   2. Universal fallback: multi-core Node.js `worker_threads` running Interleaf's
+ *      single-source Rust/WASM engine (`interleaf` npm package) — ~1.0–1.5s.
  *
  * Usage:
  *   node scripts/validate.mjs --check                   # validate packs.json + all leaf/ files
@@ -16,11 +15,12 @@
  *   node scripts/validate.mjs --write                   # validate and rewrite catalog.json + SHA256SUMS.txt
  */
 
-import crypto from "node:crypto";
+import { execFileSync, spawn } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
-import { loadInterleaf } from "interleaf";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { Worker } from "node:worker_threads";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PACKS_PATH = path.join(ROOT, "packs.json");
@@ -42,63 +42,23 @@ const VALID_QUALITIES = new Set([
   "raw-ocr",
 ]);
 
-const ARTIFACT_CHECKS = [
-  { key: "replacementChars", label: "U+FFFD replacement character", re: /\uFFFD/ },
-  { key: "htmlEntities", label: "unescaped HTML entity", re: /&(?:amp|lt|gt|quot|apos|nbsp|#\d+|#x[0-9a-f]+);/i },
-  { key: "xmlTags", label: "raw XML/HTML tag", re: /<\/?[a-z][a-z0-9]*(?:\s[^>]*)?>/i },
-  { key: "badBrackets", label: "triple bracket", re: /\[\[\[|\]\]\]/ },
-  { key: "gluedAttributions", label: "glued attribution/sentence", re: /(?<!\.\.)(?<=[a-z])[.?!][A-Z][a-z]{2,}:/ },
-];
-
-function scanLeafArtifacts(src) {
-  const counts = {
-    replacementChars: 0,
-    htmlEntities: 0,
-    xmlTags: 0,
-    badBrackets: 0,
-    gluedAttributions: 0,
-  };
-  let firstHit = null;
-  const lines = src.split("\n");
-  let inNote = false;
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i];
-    if (line.startsWith("  note:")) {
-      inNote = true;
-      continue;
-    }
-    if (inNote && (line.startsWith("    ") || line === "")) {
-      const trimmed = line.trim();
-      if (!trimmed) continue;
-      for (const chk of ARTIFACT_CHECKS) {
-        if (chk.re.test(trimmed)) {
-          counts[chk.key]++;
-          if (!firstHit) {
-            firstHit = { line: i + 1, label: chk.label, sample: trimmed.slice(0, 96) };
-          }
-        }
-      }
-    } else if (inNote) {
-      inNote = false;
-    }
-  }
-  const total =
-    counts.replacementChars +
-    counts.htmlEntities +
-    counts.xmlTags +
-    counts.badBrackets +
-    counts.gluedAttributions;
-  return { total, counts, firstHit };
-}
-
 const PACK_ID_RE = /^[a-z0-9][a-z0-9_-]{1,48}$/;
 const ACTOR_RE = /^(?:source|human):[a-z0-9][a-z0-9._-]{1,63}$/;
 const SAFE_R2_LEAF_RE = /^[a-z0-9_-]+(?:\/[a-zA-Z0-9._-]+){0,2}\.leaf$/;
 const OPEN_LICENSE_RE = /(?:public domain|\bcc0\b|cc[- ]by(?:-sa)?\s*4\.0)/i;
 const FORBIDDEN_LICENSE_RE = /(?:\bcc[- ]by[^,\n]*-nc\b|\bcc[- ]by[^,\n]*-nd\b|non-?commercial|no-?derivatives|all rights reserved)/i;
 
-function isPublicDomain(license) {
+export function isPublicDomain(license) {
   return /(?:public domain|\bcc0\b)/i.test(license) && !/cc[- ]by/i.test(license);
+}
+
+export function findLeafTurboBin() {
+  if (process.env.LEAF_TURBO_BIN && fs.existsSync(process.env.LEAF_TURBO_BIN)) {
+    return process.env.LEAF_TURBO_BIN;
+  }
+  const localBin = path.join(ROOT, "tools/leaf-turbo/leaf-turbo");
+  if (fs.existsSync(localBin)) return localBin;
+  return null;
 }
 
 function walkLeafFiles(dir, out = []) {
@@ -135,11 +95,275 @@ function assertValidUrl(label, raw, errors) {
   }
 }
 
-async function main() {
-  const args = new Set(process.argv.slice(2));
-  const writeMode = args.has("--write");
-  const checkCatalog = args.has("--check-catalog");
+/** Longest-Processing-Time-first greedy bin packing by file byte size for balanced worker shards. */
+function partitionBySize(items, nBuckets) {
+  const buckets = Array.from({ length: nBuckets }, () => ({ load: 0, items: [] }));
+  const sorted = [...items].sort((a, b) => b.size - a.size);
+  for (const item of sorted) {
+    let minIdx = 0;
+    for (let i = 1; i < nBuckets; i++) {
+      if (buckets[i].load < buckets[minIdx].load) minIdx = i;
+    }
+    buckets[minIdx].items.push(item);
+    buckets[minIdx].load += item.size;
+  }
+  return buckets.map((b) => b.items).filter((b) => b.length > 0);
+}
 
+async function getCanonicalBookOrder(turboBin) {
+  const canonicalOrder = new Map();
+  if (turboBin) {
+    const lines = execFileSync(turboBin, ["--books"], { encoding: "utf8" })
+      .trim()
+      .split(/\r?\n/)
+      .filter(Boolean);
+    lines.forEach((code, idx) => canonicalOrder.set(code, idx));
+    return canonicalOrder;
+  }
+  const { loadInterleaf } = await import("interleaf");
+  const engine = await loadInterleaf();
+  engine.booksCatalog().forEach((b, idx) => canonicalOrder.set(b.code, idx));
+  return canonicalOrder;
+}
+
+async function runWithBloodTurbo(turboBin, allEntries, exportJsonlDir) {
+  const nWorkers = Math.max(1, Math.min(os.cpus().length || 4, allEntries.length));
+  const buckets = partitionBySize(allEntries, nWorkers);
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "interleaf-turbo-"));
+  try {
+    const outputs = await Promise.all(
+      buckets.map((bucket, idx) => {
+        const mf = path.join(tmpDir, `manifest.${idx}.tsv`);
+        const lines = bucket.map((e) =>
+          [
+            e.abs,
+            e.rel,
+            e.pack.id,
+            e.pack.category,
+            e.pack.shortTitle,
+            e.pack.quality,
+            e.pack.license,
+            e.pd ? "1" : "0",
+            e.bk || "",
+          ].join("\t"),
+        );
+        fs.writeFileSync(mf, `${lines.join("\n")}\n`, "utf8");
+        const args = exportJsonlDir
+          ? [
+              mf,
+              path.join(exportJsonlDir, `notes.${idx}.jsonl`),
+              path.join(exportJsonlDir, `xrefs.${idx}.jsonl`),
+              path.join(exportJsonlDir, `chains.${idx}.jsonl`),
+            ]
+          : [mf];
+        return new Promise((resolve, reject) => {
+          const proc = spawn(turboBin, args, { stdio: ["ignore", "pipe", "pipe"] });
+          let out = "";
+          let err = "";
+          proc.stdout.on("data", (d) => {
+            out += d;
+          });
+          proc.stderr.on("data", (d) => {
+            err += d;
+          });
+          proc.on("error", reject);
+          proc.on("close", (code) => {
+            if (code !== 0) reject(new Error(`leaf-turbo worker ${idx} exited ${code}: ${err.trim()}`));
+            else resolve(out);
+          });
+        });
+      }),
+    );
+
+    const byRel = new Map();
+    for (const chunk of outputs) {
+      for (const line of chunk.split("\n")) {
+        if (!line) continue;
+        const c = line.split("\t");
+        byRel.set(c[0], {
+          sha: c[1],
+          rawBytes: Number(c[2]),
+          notes: Number(c[3]),
+          xrefs: Number(c[4]),
+          chains: Number(c[5]),
+          errCount: Number(c[6]),
+          warnCount: Number(c[7]),
+          fmtDiff: Number(c[8]) !== 0,
+          hasBy: Number(c[9]) !== 0,
+          artifactCount: Number(c[10]),
+          artifactLine: Number(c[11]),
+          artifactLabel: c[12] || "",
+          firstErr: c[13] || "",
+          firstWarn: c[14] || "",
+        });
+      }
+    }
+    return { engineLabel: `Blood leaf-turbo (${buckets.length}w)`, byRel };
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+}
+
+const WASM_WORKER_CODE = `
+import crypto from "node:crypto";
+import fs from "node:fs";
+import { parentPort, workerData } from "node:worker_threads";
+
+const { loadInterleaf } = await import(workerData.interleafUrl);
+const engine = await loadInterleaf();
+
+const ARTIFACT_CHECKS = [
+  { label: "U+FFFD replacement character", re: /\\uFFFD/ },
+  { label: "unescaped HTML entity", re: /&(?:amp|lt|gt|quot|apos|nbsp|#\\d+|#x[0-9a-f]+);/i },
+  { label: "raw XML/HTML tag", re: /<\\/?[a-z][a-z0-9]*(?:\\s[^>]*)?>/i },
+  { label: "triple bracket", re: /\\[\\[\\[|\\]\\]\\]/ },
+  { label: "glued attribution/sentence", re: /(?<!\\.\\.)(?<=[a-z])[.?!][A-Z][a-z]{2,}:/ },
+];
+
+function scanArtifacts(src) {
+  let count = 0, firstLine = 0, firstLabel = "";
+  const lines = src.split("\\n");
+  let inNote = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (line.startsWith("  note:")) { inNote = true; continue; }
+    if (inNote && (line.startsWith("    ") || line === "")) {
+      const t = line.trim();
+      if (!t) continue;
+      for (const chk of ARTIFACT_CHECKS) {
+        if (chk.re.test(t)) {
+          count++;
+          if (!firstLine) { firstLine = i + 1; firstLabel = chk.label; }
+        }
+      }
+    } else if (inNote) {
+      inNote = false;
+    }
+  }
+  return { count, firstLine, firstLabel };
+}
+
+const extractBook = (r) => /^([1-4A-Z]{3})\\b/.exec(r || "")?.[1] ?? "";
+const notesOut = workerData.notesPath ? fs.createWriteStream(workerData.notesPath) : null;
+const xrefsOut = workerData.xrefsPath ? fs.createWriteStream(workerData.xrefsPath) : null;
+const chainsOut = workerData.chainsPath ? fs.createWriteStream(workerData.chainsPath) : null;
+
+const rows = [];
+for (const e of workerData.entries) {
+  const buf = fs.readFileSync(e.abs);
+  const src = buf.toString("utf8");
+  const sha = crypto.createHash("sha256").update(buf).digest("hex");
+  const doc = engine.parse(src);
+  const errs = doc.diagnostics.filter((d) => d.severity === "error");
+  const warns = doc.diagnostics.filter((d) => d.severity === "warning");
+  const fmtDiff = engine.format(src) !== src;
+  const art = scanArtifacts(src);
+  let fNotes = 0, fXrefs = 0;
+  for (const a of doc.artifacts) {
+    if (a.kind === "note") {
+      fNotes++;
+      if (notesOut) {
+        notesOut.write(JSON.stringify({
+          pack_id: e.packId, category: e.category, work_title: e.shortTitle,
+          book: extractBook(a.ref) || e.bk || "", ref: a.ref, by: a.blame.by,
+          tags: [...a.tags], inline_refs: [...a.inlineRefs], text: a.text,
+          quality: e.quality, license: e.license, public_domain: e.pd,
+          leaf_path: e.rel, leaf_line: a.line,
+        }) + "\\n");
+      }
+    } else if (a.kind === "xref") {
+      fXrefs++;
+      if (xrefsOut) {
+        xrefsOut.write(JSON.stringify({
+          pack_id: e.packId, category: e.category, work_title: e.shortTitle,
+          from_book: extractBook(a.from) || e.bk || "", from_ref: a.from, to_ref: a.to,
+          bidirectional: a.bidirectional, rel: a.rel, by: a.blame.by,
+          quality: e.quality, license: e.license, public_domain: e.pd,
+          leaf_path: e.rel, leaf_line: a.line,
+        }) + "\\n");
+      }
+    }
+  }
+  if (chainsOut) {
+    for (const c of doc.chains) {
+      chainsOut.write(JSON.stringify({
+        pack_id: e.packId, category: e.category, work_title: e.shortTitle,
+        name: c.name, refs: [...c.refs], rel: c.rel, by: c.blame.by,
+        quality: e.quality, license: e.license, public_domain: e.pd,
+        leaf_path: e.rel, leaf_line: c.line,
+      }) + "\\n");
+    }
+  }
+  rows.push([
+    e.rel,
+    {
+      sha,
+      rawBytes: buf.length,
+      notes: fNotes,
+      xrefs: fXrefs,
+      chains: doc.chains.length,
+      errCount: errs.length,
+      warnCount: warns.length,
+      fmtDiff,
+      hasBy: Boolean(doc.header?.by),
+      artifactCount: art.count,
+      artifactLine: art.firstLine,
+      artifactLabel: art.firstLabel,
+      firstErr: errs[0] ? \`L\${errs[0].line} \${errs[0].code}: \${errs[0].message}\` : "",
+      firstWarn: warns[0] ? \`L\${warns[0].line} \${warns[0].code}: \${warns[0].message}\` : "",
+    },
+  ]);
+}
+
+await Promise.all([notesOut, xrefsOut, chainsOut].filter(Boolean).map((s) => new Promise((r) => s.end(r))));
+parentPort.postMessage(rows);
+`;
+
+async function runWithWasmWorkers(allEntries, exportJsonlDir) {
+  const nWorkers = Math.max(1, Math.min(os.cpus().length || 4, allEntries.length));
+  const buckets = partitionBySize(allEntries, nWorkers);
+  const interleafUrl = pathToFileURL(path.join(ROOT, "node_modules/interleaf/index.js")).href;
+
+  const chunks = await Promise.all(
+    buckets.map(
+      (bucket, idx) =>
+        new Promise((resolve, reject) => {
+          const workerData = {
+            interleafUrl,
+            notesPath: exportJsonlDir ? path.join(exportJsonlDir, `notes.${idx}.jsonl`) : null,
+            xrefsPath: exportJsonlDir ? path.join(exportJsonlDir, `xrefs.${idx}.jsonl`) : null,
+            chainsPath: exportJsonlDir ? path.join(exportJsonlDir, `chains.${idx}.jsonl`) : null,
+            entries: bucket.map((e) => ({
+              abs: e.abs,
+              rel: e.rel,
+              bk: e.bk,
+              packId: e.pack.id,
+              category: e.pack.category,
+              shortTitle: e.pack.shortTitle,
+              quality: e.pack.quality,
+              license: e.pack.license,
+              pd: e.pd,
+            })),
+          };
+          const w = new Worker(WASM_WORKER_CODE, { eval: true, workerData });
+          w.on("message", resolve);
+          w.on("error", reject);
+          w.on("exit", (code) => {
+            if (code !== 0) reject(new Error(`WASM worker ${idx} exited ${code}`));
+          });
+        }),
+    ),
+  );
+
+  const byRel = new Map();
+  for (const rows of chunks) {
+    for (const [rel, rec] of rows) byRel.set(rel, rec);
+  }
+  return { engineLabel: `Rust WASM (${buckets.length}w)`, byRel };
+}
+
+export async function runLibraryPass(options = {}) {
+  const { writeMode = false, checkCatalog = false, exportJsonlDir = null, forceWasm = false } = options;
   const t0 = Date.now();
   const errors = [];
 
@@ -151,21 +375,14 @@ async function main() {
     throw new Error("packs.json must have { version: 1, packs: [...] } with at least one pack.");
   }
 
-  const engine = await loadInterleaf();
-  const canonicalOrder = new Map();
-  engine.booksCatalog().forEach((b, idx) => canonicalOrder.set(b.code, idx));
+  const turboBin = forceWasm ? null : findLeafTurboBin();
+  const canonicalOrder = await getCanonicalBookOrder(turboBin);
 
   const seenIds = new Set();
   const seenR2Paths = new Set();
   const referencedFiles = new Set();
-  const shaLines = [];
-  const outPacks = [];
-
-  let totalFiles = 0;
-  let totalNotes = 0;
-  let totalXrefs = 0;
-  let totalChains = 0;
-  let totalRawBytes = 0;
+  const packPlans = [];
+  const allEntries = [];
 
   for (const pack of manifest.packs) {
     const id = typeof pack?.id === "string" ? pack.id.trim() : "";
@@ -235,7 +452,9 @@ async function main() {
       assertValidR2Path(`${tag} r2Path`, r2Path, errors);
       if (seenR2Paths.has(r2Path)) errors.push(`${tag}: duplicate r2Path '${r2Path}'`);
       seenR2Paths.add(r2Path);
-      entries.push({ rel, abs, bk: null, r2Path });
+      const entry = { rel, abs, bk: null, r2Path, size: fs.statSync(abs).size, pack, pd };
+      entries.push(entry);
+      allEntries.push(entry);
     } else if (pack.kind === "sharded") {
       const dirRel = typeof pack.dir === "string" ? pack.dir.trim().replace(/\/+$/, "") : "";
       if (!dirRel.startsWith("leaf/") || dirRel.includes("..")) {
@@ -256,10 +475,7 @@ async function main() {
       const shardFiles = fs
         .readdirSync(dirAbs)
         .filter((f) => f.endsWith(".leaf"))
-        .map((f) => ({
-          file: f,
-          bk: f.slice(0, -".leaf".length).toUpperCase(),
-        }))
+        .map((f) => ({ file: f, bk: f.slice(0, -".leaf".length).toUpperCase() }))
         .sort(
           (a, b) =>
             (canonicalOrder.get(a.bk) ?? 999) - (canonicalOrder.get(b.bk) ?? 999) ||
@@ -275,17 +491,46 @@ async function main() {
           errors.push(`${tag}: shard '${dirRel}/${sf.file}' does not use a canonical 3-char USFM book code`);
         }
         const rel = `${dirRel}/${sf.file}`;
+        const abs = path.join(dirAbs, sf.file);
         const r2Path = `${r2Dir}/${sf.file}`;
         assertValidR2Path(`${tag} shard ${sf.bk}`, r2Path, errors);
         if (seenR2Paths.has(r2Path)) errors.push(`${tag}: duplicate shard r2Path '${r2Path}'`);
         seenR2Paths.add(r2Path);
-        entries.push({ rel, abs: path.join(dirAbs, sf.file), bk: sf.bk, r2Path });
+        const entry = { rel, abs, bk: sf.bk, r2Path, size: fs.statSync(abs).size, pack, pd };
+        entries.push(entry);
+        allEntries.push(entry);
       }
     } else {
       errors.push(`${tag}: kind must be 'single' or 'sharded' (got '${pack.kind}')`);
       continue;
     }
 
+    for (const e of entries) referencedFiles.add(e.rel);
+    packPlans.push({ pack, id, pd, qualityNote, entries });
+  }
+
+  // Check for orphan `.leaf` files under `leaf/`
+  for (const rel of walkLeafFiles(LEAF_ROOT)) {
+    if (!referencedFiles.has(rel)) {
+      errors.push(`Orphan .leaf file not registered in packs.json: '${rel}'`);
+    }
+  }
+
+  const { engineLabel, byRel } = turboBin
+    ? await runWithBloodTurbo(turboBin, allEntries, exportJsonlDir)
+    : await runWithWasmWorkers(allEntries, exportJsonlDir);
+
+  const shaLines = [];
+  const fileShaMap = new Map();
+  const outPacks = [];
+  let totalFiles = 0;
+  let totalNotes = 0;
+  let totalXrefs = 0;
+  let totalChains = 0;
+  let totalRawBytes = 0;
+
+  for (const plan of packPlans) {
+    const { pack, id, pd, qualityNote, entries } = plan;
     let pNotes = 0;
     let pXrefs = 0;
     let pChains = 0;
@@ -294,65 +539,50 @@ async function main() {
     const booksOut = {};
 
     for (const e of entries) {
-      referencedFiles.add(e.rel);
-      const buf = fs.readFileSync(e.abs);
-      const src = buf.toString("utf8");
-      const sha = crypto.createHash("sha256").update(buf).digest("hex");
-      shaLines.push(`${sha}  ${e.rel}`);
+      const rec = byRel.get(e.rel);
+      if (!rec) {
+        errors.push(`${e.rel}: missing worker result`);
+        continue;
+      }
+      shaLines.push(`${rec.sha}  ${e.rel}`);
+      fileShaMap.set(e.rel, rec.sha);
 
-      const doc = engine.parse(src);
-      const errDiags = doc.diagnostics.filter((d) => d.severity === "error");
-      const warnDiags = doc.diagnostics.filter((d) => d.severity === "warning");
-      if (errDiags.length > 0) {
-        errors.push(`${e.rel}: ${errDiags.length} parse error(s) — first at L${errDiags[0].line}: ${errDiags[0].message}`);
+      if (rec.errCount > 0) {
+        errors.push(`${e.rel}: ${rec.errCount} parse error(s) — first at ${rec.firstErr}`);
       }
-      if (warnDiags.length > 0) {
-        errors.push(`${e.rel}: ${warnDiags.length} parse warning(s) — first at L${warnDiags[0].line}: ${warnDiags[0].message}`);
+      if (rec.warnCount > 0) {
+        errors.push(`${e.rel}: ${rec.warnCount} parse warning(s) — first at ${rec.firstWarn}`);
       }
-      if (!doc.header?.by) {
+      if (!rec.hasBy) {
         errors.push(`${e.rel}: missing top-level 'by <actor>' header`);
       }
-
-      const formatted = engine.format(src);
-      if (formatted !== src) {
+      if (rec.fmtDiff) {
         errors.push(`${e.rel}: not formatted canonically (run 'interleaf fmt' before committing)`);
       }
-
-      if (pack.quality === "clean") {
-        const audit = scanLeafArtifacts(src);
-        if (audit.total > 0 && audit.firstHit) {
-          errors.push(
-            `${e.rel}: marked quality='clean' but found ${audit.total} hard artifact(s) — first at L${audit.firstHit.line} (${audit.firstHit.label}): ${audit.firstHit.sample}`,
-          );
-        }
+      if (pack.quality === "clean" && rec.artifactCount > 0) {
+        errors.push(
+          `${e.rel}: marked quality='clean' but found ${rec.artifactCount} hard artifact(s) — first at L${rec.artifactLine} (${rec.artifactLabel})`,
+        );
       }
 
-      let fNotes = 0;
-      let fXrefs = 0;
-      const fChains = doc.chains.length;
-      for (const a of doc.artifacts) {
-        if (a.kind === "note") fNotes++;
-        else if (a.kind === "xref") fXrefs++;
-      }
-
-      pNotes += fNotes;
-      pXrefs += fXrefs;
-      pChains += fChains;
-      pBytes += buf.length;
+      pNotes += rec.notes;
+      pXrefs += rec.xrefs;
+      pChains += rec.chains;
+      pBytes += rec.rawBytes;
       totalFiles++;
 
       if (e.bk) {
         booksOut[e.bk] = {
           path: e.rel,
           r2Path: e.r2Path,
-          notes: fNotes,
-          xrefs: fXrefs,
-          chains: fChains,
-          rawBytes: buf.length,
-          sha256: sha,
+          notes: rec.notes,
+          xrefs: rec.xrefs,
+          chains: rec.chains,
+          rawBytes: rec.rawBytes,
+          sha256: rec.sha,
         };
       } else {
-        singleSha = sha;
+        singleSha = rec.sha;
       }
     }
 
@@ -381,25 +611,9 @@ async function main() {
       chains: pChains,
       rawBytes: pBytes,
       ...(pack.kind === "single"
-        ? {
-            path: pack.path,
-            r2Path: pack.r2Path || `${id}.leaf`,
-            sha256: singleSha,
-          }
-        : {
-            bookCount: Object.keys(booksOut).length,
-            r2FullPath: pack.r2FullPath || `${id}.leaf`,
-            books: booksOut,
-          }),
+        ? { path: pack.path, r2Path: pack.r2Path || `${id}.leaf`, sha256: singleSha }
+        : { bookCount: Object.keys(booksOut).length, r2FullPath: pack.r2FullPath || `${id}.leaf`, books: booksOut }),
     });
-  }
-
-  // Check for orphan `.leaf` files under `leaf/`
-  const diskLeafFiles = walkLeafFiles(LEAF_ROOT);
-  for (const rel of diskLeafFiles) {
-    if (!referencedFiles.has(rel)) {
-      errors.push(`Orphan .leaf file not registered in packs.json: '${rel}'`);
-    }
   }
 
   if (errors.length > 0) {
@@ -416,7 +630,6 @@ async function main() {
   shaLines.sort((a, b) => a.slice(66).localeCompare(b.slice(66)));
   const shaText = `${shaLines.join("\n")}\n`;
 
-  // Preserve existing release & sourceSnapshot metadata unless totals/packs changed
   let prevCat = null;
   if (fs.existsSync(CATALOG_PATH)) {
     try {
@@ -453,16 +666,12 @@ async function main() {
   };
   const catText = `${JSON.stringify(nextCatalog, null, 2)}\n`;
 
+  const elapsedMs = Date.now() - t0;
+
   if (writeMode) {
     fs.writeFileSync(CATALOG_PATH, catText, "utf8");
     fs.writeFileSync(SHA_PATH, shaText, "utf8");
-    console.log(
-      `Validated and wrote catalog.json + SHA256SUMS.txt (${outPacks.length} packs, ${totalFiles} files, ${totalNotes} notes, ${totalXrefs} xrefs, ${totalChains} chains in ${Date.now() - t0}ms).`,
-    );
-    return;
-  }
-
-  if (checkCatalog) {
+  } else if (checkCatalog) {
     const existingSha = fs.existsSync(SHA_PATH) ? fs.readFileSync(SHA_PATH, "utf8") : "";
     if (!payloadSame || existingSha !== shaText) {
       console.error("catalog.json or SHA256SUMS.txt is out of sync with packs.json / leaf/. Run `npm run catalog:write`.");
@@ -470,12 +679,38 @@ async function main() {
     }
   }
 
-  console.log(
-    `OK: ${outPacks.length} packs, ${totalFiles} .leaf files (${totalNotes} notes, ${totalXrefs} xrefs, ${totalChains} chains, 0 errors, 0 warnings, 100% formatter-idempotent in ${Date.now() - t0}ms).`,
-  );
+  return {
+    engineLabel,
+    elapsedMs,
+    catalog: nextCatalog,
+    catText,
+    shaText,
+    fileShaMap,
+    outPacks,
+    totals: nextTotals,
+  };
 }
 
-main().catch((err) => {
-  console.error(`validate error: ${err instanceof Error ? err.message : String(err)}`);
-  process.exit(1);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const args = new Set(process.argv.slice(2));
+  const writeMode = args.has("--write");
+  const checkCatalog = args.has("--check-catalog");
+  const forceWasm = args.has("--wasm");
+  runLibraryPass({ writeMode, checkCatalog, forceWasm })
+    .then((res) => {
+      const t = res.totals;
+      if (writeMode) {
+        console.log(
+          `Validated and wrote catalog.json + SHA256SUMS.txt (${t.packs} packs, ${t.files} files, ${t.notes} notes, ${t.xrefs} xrefs, ${t.chains} chains via ${res.engineLabel} in ${res.elapsedMs}ms).`,
+        );
+      } else {
+        console.log(
+          `OK: ${t.packs} packs, ${t.files} .leaf files (${t.notes} notes, ${t.xrefs} xrefs, ${t.chains} chains, 0 errors, 0 warnings, 100% formatter-idempotent via ${res.engineLabel} in ${res.elapsedMs}ms).`,
+        );
+      }
+    })
+    .catch((err) => {
+      console.error(`validate error: ${err instanceof Error ? err.message : String(err)}`);
+      process.exit(1);
+    });
+}

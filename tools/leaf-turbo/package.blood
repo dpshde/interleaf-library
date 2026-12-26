@@ -1,0 +1,16 @@
+Package {
+    name: "leaf_turbo"
+    version: "0.1.0"
+    entry: "leaf_turbo.main"
+    caps: [.Fs, .Stdio, .Env]
+    test_caps: []
+    deps: [
+        Dep {
+            name: "interleaf"
+            source: .Git {
+                url: "https://github.com/dpshde/leaf-blood.git"
+                tag: "v0.17.0"
+            }
+        }
+    ]
+}

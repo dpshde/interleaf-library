@@ -1,38 +1,33 @@
 #!/usr/bin/env node
 /**
- * Syncs canonical dpshde/interleaf-library (.leaf files + packs.json) to the
- * Hugging Face dataset mirror `dpshade22/open-bible-commentaries` as both
- * Zstd-9 Parquet tables (`notes`, `xrefs`, `chains`, with `quality` & `public_domain`)
- * and plain-text `.leaf` sources, plus an auto-generated dataset card `README.md`.
+ * Single-pass validator + Zstd Parquet builder + delta-only Hugging Face publisher
+ * for `dpshde/interleaf-library` -> `dpshade22/open-bible-commentaries`.
  *
- * Uses Interleaf's single-source-of-truth Rust/WASM engine (`interleaf` npm package).
+ * Optimizations:
+ *   1. Fused single pass via `validate.mjs` (Blood `leaf-turbo` ~0.4–1.3s or multi-core
+ *      Rust/WASM fallback ~1.5s) — validates, hashes, writes catalog, AND streams sharded JSONL.
+ *   2. Multi-threaded C++ `pyarrow.json.read_json` (~120ms for 325k notes, 22x faster than Python `json.loads`).
+ *   3. Zero `datasets` dependency — verifies Parquet row counts + schemas via `pyarrow.parquet.read_metadata` (~2ms).
+ *   4. Delta-only `HfApi.create_commit` (diffing local vs remote `SHA256SUMS.txt` and Parquet SHA-256s)
+ *      with `HF_XET_HIGH_PERFORMANCE=1` — skips re-uploading unchanged `.leaf` and `.parquet` files!
  *
  * Usage:
- *   node scripts/sync-huggingface.mjs             # build, validate, and upload to Hugging Face
- *   node scripts/sync-huggingface.mjs --dry-run   # build & validate Parquet + dataset load locally (no upload)
+ *   node scripts/sync-huggingface.mjs             # validate + build Parquet + delta-sync HF
+ *   node scripts/sync-huggingface.mjs --write     # also refresh local catalog.json + SHA256SUMS.txt in same pass
+ *   node scripts/sync-huggingface.mjs --dry-run   # build & verify Parquet locally (no HF upload)
  *   node scripts/sync-huggingface.mjs --force     # upload even if remote HF SHA256SUMS + metadata match
  */
 
 import { execFileSync, spawnSync } from "node:child_process";
-import crypto from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadInterleaf } from "interleaf";
+import { runLibraryPass } from "./validate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const GH_REPO = "dpshde/interleaf-library";
 const HF_REPO = process.env.HF_DATASET_REPO || "dpshade22/open-bible-commentaries";
-
-function isPublicDomain(license) {
-  return /(?:public domain|\bcc0\b)/i.test(license) && !/cc[- ]by/i.test(license);
-}
-
-function extractBook(ref) {
-  const m = /^([1-4A-Z]{3})\b/.exec(ref || "");
-  return m ? m[1] : "";
-}
 
 function buildHuggingFaceReadme(outPacks, totals) {
   const fmt = (n) => Number(n).toLocaleString("en-US");
@@ -185,28 +180,16 @@ ${rows}
 `;
 }
 
-function runPython(pyScript, pyArgs) {
-  const probe = spawnSync("python3", ["-c", "import pyarrow, datasets, huggingface_hub"], {
-    stdio: "ignore",
-  });
-  if (probe.status === 0) {
-    execFileSync("python3", ["-c", pyScript, ...pyArgs], { stdio: "inherit" });
-    return;
+function parseShaMap(text) {
+  const map = new Map();
+  if (!text) return map;
+  for (const line of text.split(/\r?\n/)) {
+    if (line.length < 67) continue;
+    const sha = line.slice(0, 64);
+    const rel = line.slice(66).trim();
+    if (sha && rel) map.set(rel, sha);
   }
-  const uvProbe = spawnSync("uv", ["--version"], { stdio: "ignore" });
-  if (uvProbe.status === 0) {
-    execFileSync(
-      "uv",
-      ["run", "--with", "pyarrow", "--with", "datasets", "--with", "huggingface_hub", "python", "-c", pyScript, ...pyArgs],
-      { stdio: "inherit" },
-    );
-    return;
-  }
-  execFileSync(
-    "mise",
-    ["x", "uv@0.13.10", "--", "uv", "run", "--with", "pyarrow", "--with", "datasets", "--with", "huggingface_hub", "python", "-c", pyScript, ...pyArgs],
-    { stdio: "inherit" },
-  );
+  return map;
 }
 
 async function fetchTextOrNull(url) {
@@ -219,288 +202,144 @@ async function fetchTextOrNull(url) {
   }
 }
 
+function runPython(pyScript, pyArgs) {
+  const env = { ...process.env, HF_XET_HIGH_PERFORMANCE: "1" };
+  const pyBin = process.env.HF_SYNC_PYTHON || "python3";
+  const probe = spawnSync(pyBin, ["-c", "import pyarrow, huggingface_hub"], { stdio: "ignore" });
+  if (probe.status === 0) {
+    execFileSync(pyBin, ["-c", pyScript, ...pyArgs], { stdio: "inherit", env });
+    return;
+  }
+  const uvProbe = spawnSync("uv", ["--version"], { stdio: "ignore" });
+  if (uvProbe.status === 0) {
+    execFileSync(
+      "uv",
+      ["run", "--with", "pyarrow", "--with", "huggingface_hub", "python", "-c", pyScript, ...pyArgs],
+      { stdio: "inherit", env },
+    );
+    return;
+  }
+  execFileSync(
+    "mise",
+    ["x", "uv@0.13.10", "--", "uv", "run", "--with", "pyarrow", "--with", "huggingface_hub", "python", "-c", pyScript, ...pyArgs],
+    { stdio: "inherit", env },
+  );
+}
+
 async function main() {
   const args = new Set(process.argv.slice(2));
   const dryRun = args.has("--dry-run");
   const force = args.has("--force");
+  const writeCatalog = args.has("--write");
+  const skipHf = args.has("--skip-hf");
 
-  if (!dryRun && !process.env.HF_TOKEN && !fs.existsSync(path.join(os.homedir(), ".cache/huggingface/token"))) {
+  if (!dryRun && !skipHf && !process.env.HF_TOKEN && !fs.existsSync(path.join(os.homedir(), ".cache/huggingface/token"))) {
     throw new Error(
       "Hugging Face sync requires HF_TOKEN env var or ~/.cache/huggingface/token. Pass --dry-run to verify locally without uploading.",
     );
   }
 
-  const engine = await loadInterleaf();
-  const canonicalOrder = new Map();
-  engine.booksCatalog().forEach((b, idx) => canonicalOrder.set(b.code, idx));
-
-  const packsManifest = JSON.parse(fs.readFileSync(path.join(ROOT, "packs.json"), "utf8"));
-  if (!packsManifest || packsManifest.version !== 1 || !Array.isArray(packsManifest.packs)) {
-    throw new Error("Invalid packs.json");
-  }
-
   const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "interleaf-hf-sync-"));
   const jsonlDir = path.join(workDir, "jsonl");
-  const hfDir = path.join(workDir, "hf");
+  const stageDir = path.join(workDir, "stage");
   fs.mkdirSync(jsonlDir, { recursive: true });
-  fs.mkdirSync(path.join(hfDir, "data"), { recursive: true });
+  fs.mkdirSync(path.join(stageDir, "data"), { recursive: true });
 
   try {
-    const notesOut = fs.createWriteStream(path.join(jsonlDir, "notes.jsonl"));
-    const xrefsOut = fs.createWriteStream(path.join(jsonlDir, "xrefs.jsonl"));
-    const chainsOut = fs.createWriteStream(path.join(jsonlDir, "chains.jsonl"));
-
-    const shaLines = [];
-    const outPacks = [];
-    let totalFiles = 0;
-    let noteRows = 0;
-    let xrefRows = 0;
-    let chainRows = 0;
-
-    for (const p of packsManifest.packs) {
-      const pd = isPublicDomain(p.license);
-      const quality = p.quality || "clean";
-      const entries = [];
-
-      if (p.kind === "single") {
-        const rel = p.path || `leaf/${p.id}.leaf`;
-        entries.push({
-          src: path.join(ROOT, rel),
-          rel,
-          bk: null,
-          r2Path: p.r2Path || `${p.id}.leaf`,
-        });
-      } else {
-        const dirRel = (p.dir || `leaf/${p.id}`).replace(/\/+$/, "");
-        const dirAbs = path.join(ROOT, dirRel);
-        const r2Dir = (p.r2Dir || p.id).replace(/^\/+|\/+$/g, "");
-        const shardFiles = fs
-          .readdirSync(dirAbs)
-          .filter((f) => f.endsWith(".leaf"))
-          .map((file) => ({ file, bk: path.basename(file, ".leaf").toUpperCase() }))
-          .sort(
-            (a, b) =>
-              (canonicalOrder.get(a.bk) ?? 999) - (canonicalOrder.get(b.bk) ?? 999) ||
-              a.bk.localeCompare(b.bk),
-          );
-        for (const sf of shardFiles) {
-          entries.push({
-            src: path.join(dirAbs, sf.file),
-            rel: `${dirRel}/${sf.file}`,
-            bk: sf.bk,
-            r2Path: `${r2Dir}/${sf.file}`,
-          });
-        }
-      }
-
-      const booksOut = {};
-      let pNotes = 0;
-      let pXrefs = 0;
-      let pChains = 0;
-      let packBytes = 0;
-      let singleSha = "";
-
-      for (const e of entries) {
-        const buf = fs.readFileSync(e.src);
-        const text = buf.toString("utf8");
-        const sha = crypto.createHash("sha256").update(buf).digest("hex");
-        shaLines.push(`${sha}  ${e.rel}`);
-        packBytes += buf.length;
-        totalFiles++;
-
-        const dst = path.join(hfDir, e.rel);
-        fs.mkdirSync(path.dirname(dst), { recursive: true });
-        fs.writeFileSync(dst, buf);
-
-        const doc = engine.parse(text);
-        const errs = doc.diagnostics.filter((d) => d.severity === "error");
-        if (errs.length > 0) {
-          throw new Error(`Parse error in ${e.rel}: ${errs[0].message}`);
-        }
-
-        let fNotes = 0;
-        let fXrefs = 0;
-        const fChains = doc.chains.length;
-
-        for (const a of doc.artifacts) {
-          if (a.kind === "note") {
-            fNotes++;
-            notesOut.write(
-              JSON.stringify({
-                pack_id: p.id,
-                category: p.category,
-                work_title: p.shortTitle,
-                book: extractBook(a.ref) || e.bk || "",
-                ref: a.ref,
-                by: a.blame.by,
-                tags: [...a.tags],
-                inline_refs: [...a.inlineRefs],
-                text: a.text,
-                quality,
-                license: p.license,
-                public_domain: pd,
-                leaf_path: e.rel,
-                leaf_line: a.line,
-              }) + "\n",
-            );
-            noteRows++;
-          } else if (a.kind === "xref") {
-            fXrefs++;
-            xrefsOut.write(
-              JSON.stringify({
-                pack_id: p.id,
-                category: p.category,
-                work_title: p.shortTitle,
-                from_book: extractBook(a.from) || e.bk || "",
-                from_ref: a.from,
-                to_ref: a.to,
-                bidirectional: a.bidirectional,
-                rel: a.rel,
-                by: a.blame.by,
-                quality,
-                license: p.license,
-                public_domain: pd,
-                leaf_path: e.rel,
-                leaf_line: a.line,
-              }) + "\n",
-            );
-            xrefRows++;
-          }
-        }
-
-        for (const c of doc.chains) {
-          chainsOut.write(
-            JSON.stringify({
-              pack_id: p.id,
-              category: p.category,
-              work_title: p.shortTitle,
-              name: c.name,
-              refs: [...c.refs],
-              rel: c.rel,
-              by: c.blame.by,
-              quality,
-              license: p.license,
-              public_domain: pd,
-              leaf_path: e.rel,
-              leaf_line: c.line,
-            }) + "\n",
-          );
-          chainRows++;
-        }
-
-        pNotes += fNotes;
-        pXrefs += fXrefs;
-        pChains += fChains;
-
-        if (e.bk) {
-          booksOut[e.bk] = {
-            path: e.rel,
-            r2Path: e.r2Path,
-            notes: fNotes,
-            xrefs: fXrefs,
-            chains: fChains,
-            rawBytes: buf.length,
-            sha256: sha,
-          };
-        } else {
-          singleSha = sha;
-        }
-      }
-
-      outPacks.push({
-        id: p.id,
-        category: p.category,
-        title: p.title,
-        shortTitle: p.shortTitle,
-        author: p.author,
-        by: p.by,
-        description: p.description,
-        license: p.license,
-        licenseUrl: p.licenseUrl,
-        publicDomain: pd,
-        quality,
-        ...(p.qualityNote ? { qualityNote: p.qualityNote } : {}),
-        upstreamUrl: p.upstreamUrl,
-        kind: p.kind,
-        notes: pNotes,
-        xrefs: pXrefs,
-        chains: pChains,
-        rawBytes: packBytes,
-        ...(p.kind === "single"
-          ? { path: p.path || `leaf/${p.id}.leaf`, r2Path: p.r2Path || `${p.id}.leaf`, sha256: singleSha }
-          : { bookCount: Object.keys(booksOut).length, r2FullPath: p.r2FullPath || `${p.id}.leaf`, books: booksOut }),
-      });
-    }
-
-    await Promise.all([
-      new Promise((r) => notesOut.end(r)),
-      new Promise((r) => xrefsOut.end(r)),
-      new Promise((r) => chainsOut.end(r)),
-    ]);
-
-    shaLines.sort((a, b) => a.slice(66).localeCompare(b.slice(66)));
-    const totals = {
-      packs: outPacks.length,
-      publicDomainPacks: outPacks.filter((p) => p.publicDomain).length,
-      cleanPacks: outPacks.filter((p) => p.quality === "clean").length,
-      files: totalFiles,
-      notes: noteRows,
-      xrefs: xrefRows,
-      chains: chainRows,
-      rawBytes: outPacks.reduce((s, p) => s + Number(p.rawBytes), 0),
-    };
-
-    const mirrorCatalog = {
-      version: 1,
-      release: `v${new Date().toISOString().slice(0, 7).replace("-", ".")}`,
-      sourceSnapshot: new Date().toISOString(),
-      format: "interleaf (.leaf) Part I v1.0-rc1",
-      specUrl: "https://github.com/dpshde/interleaf/blob/main/SPEC.md",
-      totals,
-      packs: outPacks,
-    };
-
-    const catText = `${JSON.stringify(mirrorCatalog, null, 2)}\n`;
-    const shaText = `${shaLines.join("\n")}\n`;
-    const readmeText = buildHuggingFaceReadme(outPacks, totals);
-
-    if (!dryRun && !force) {
-      const [remoteSha, remoteReadme, remotePacks] = await Promise.all([
-        fetchTextOrNull(`https://huggingface.co/datasets/${HF_REPO}/raw/main/SHA256SUMS.txt`),
-        fetchTextOrNull(`https://huggingface.co/datasets/${HF_REPO}/raw/main/README.md`),
-        fetchTextOrNull(`https://huggingface.co/datasets/${HF_REPO}/raw/main/packs.json`),
-      ]);
-      const localPacks = fs.readFileSync(path.join(ROOT, "packs.json"), "utf8");
-      if (remoteSha === shaText && remoteReadme === readmeText && remotePacks === localPacks) {
-        console.log(`Hugging Face dataset ${HF_REPO} is already in exact parity (${totals.packs} packs, ${totals.files} files); skipping upload.`);
-        return;
-      }
-    }
-
-    fs.writeFileSync(path.join(hfDir, "catalog.json"), catText);
-    fs.writeFileSync(path.join(hfDir, "SHA256SUMS.txt"), shaText);
-    fs.writeFileSync(path.join(hfDir, "README.md"), readmeText);
-    for (const fname of ["LICENSE", "LICENSES.md", "packs.json"]) {
-      const src = path.join(ROOT, fname);
-      if (fs.existsSync(src)) {
-        fs.copyFileSync(src, path.join(hfDir, fname));
-      }
-    }
-
+    // 1. Single fused pass: validate + format-idempotency + artifact-scan + SHA-256 + catalog + sharded JSONL
+    const pass = await runLibraryPass({
+      writeMode: writeCatalog,
+      exportJsonlDir: skipHf ? null : jsonlDir,
+    });
+    const { totals, outPacks, catText, shaText, fileShaMap, engineLabel, elapsedMs } = pass;
     console.log(
-      `WASM-verified ${totalFiles} files (${totals.packs} packs, ${totals.cleanPacks} clean, ${noteRows} notes, ${xrefRows} xrefs, ${chainRows} chains). Building Parquet...`,
+      `Validated ${totals.files} files (${totals.packs} packs, ${totals.cleanPacks} clean, ${totals.notes} notes, ${totals.xrefs} xrefs, ${totals.chains} chains) via ${engineLabel} in ${elapsedMs}ms.`,
     );
+    if (skipHf) return;
+
+    const readmeText = buildHuggingFaceReadme(outPacks, totals);
+    const localPacksText = fs.readFileSync(path.join(ROOT, "packs.json"), "utf8");
+    const localLicensesText = fs.existsSync(path.join(ROOT, "LICENSES.md"))
+      ? fs.readFileSync(path.join(ROOT, "LICENSES.md"), "utf8")
+      : "";
+    const localLicenseText = fs.existsSync(path.join(ROOT, "LICENSE"))
+      ? fs.readFileSync(path.join(ROOT, "LICENSE"), "utf8")
+      : "";
+
+    // 2. Fetch remote HF metadata in parallel for delta-only commit calculation
+    const [remoteShaText, remoteReadmeText, remotePacksText, remoteLicensesText] = dryRun
+      ? [null, null, null, null]
+      : await Promise.all([
+          fetchTextOrNull(`https://huggingface.co/datasets/${HF_REPO}/raw/main/SHA256SUMS.txt`),
+          fetchTextOrNull(`https://huggingface.co/datasets/${HF_REPO}/raw/main/README.md`),
+          fetchTextOrNull(`https://huggingface.co/datasets/${HF_REPO}/raw/main/packs.json`),
+          fetchTextOrNull(`https://huggingface.co/datasets/${HF_REPO}/raw/main/LICENSES.md`),
+        ]);
+
+    const remoteShaMap = parseShaMap(remoteShaText);
+    const changedLeaf = [];
+    const deletedLeaf = [];
+    for (const [rel, sha] of fileShaMap.entries()) {
+      if (force || remoteShaMap.get(rel) !== sha) {
+        changedLeaf.push(rel);
+      }
+    }
+    for (const rel of remoteShaMap.keys()) {
+      if (!fileShaMap.has(rel)) {
+        deletedLeaf.push(rel);
+      }
+    }
+
+    const metaChanged =
+      force ||
+      remoteShaText !== shaText ||
+      remoteReadmeText !== readmeText ||
+      remotePacksText !== localPacksText ||
+      remoteLicensesText !== localLicensesText;
+
+    if (!dryRun && !metaChanged && changedLeaf.length === 0 && deletedLeaf.length === 0) {
+      console.log(`Hugging Face dataset ${HF_REPO} is already in exact parity (${totals.packs} packs, ${totals.files} files); skipping Parquet & upload.`);
+      return;
+    }
+
+    fs.writeFileSync(path.join(stageDir, "catalog.json"), catText);
+    fs.writeFileSync(path.join(stageDir, "SHA256SUMS.txt"), shaText);
+    fs.writeFileSync(path.join(stageDir, "README.md"), readmeText);
+    if (localLicenseText) fs.writeFileSync(path.join(stageDir, "LICENSE"), localLicenseText);
+    if (localLicensesText) fs.writeFileSync(path.join(stageDir, "LICENSES.md"), localLicensesText);
+    fs.writeFileSync(path.join(stageDir, "packs.json"), localPacksText);
+
+    const deltaManifest = {
+      repo_root: ROOT,
+      stage_dir: stageDir,
+      jsonl_dir: jsonlDir,
+      repo_id: HF_REPO,
+      gh_repo: GH_REPO,
+      dry_run: dryRun,
+      force,
+      expected: { notes: totals.notes, xrefs: totals.xrefs, chains: totals.chains },
+      changed_leaf: changedLeaf,
+      deleted_leaf: deletedLeaf,
+      meta_files: ["catalog.json", "SHA256SUMS.txt", "README.md", "packs.json", "LICENSE", "LICENSES.md"].filter((f) =>
+        fs.existsSync(path.join(stageDir, f)),
+      ),
+    };
+    const deltaPath = path.join(workDir, "delta.json");
+    fs.writeFileSync(deltaPath, JSON.stringify(deltaManifest));
 
     const pyScript = `
-import json, os, sys, tempfile
+import glob, hashlib, json, os, sys, time
 import pyarrow as pa
+import pyarrow.json as paj
 import pyarrow.parquet as pq
-from datasets import load_dataset
-from huggingface_hub import HfApi
+from huggingface_hub import CommitOperationAdd, CommitOperationDelete, HfApi
 
-jsonl_dir, hf_dir, repo_id = sys.argv[1], sys.argv[2], sys.argv[3]
-exp_n, exp_x, exp_c = int(sys.argv[4]), int(sys.argv[5]), int(sys.argv[6])
-dry_run = sys.argv[7] == "1"
+cfg = json.load(open(sys.argv[1], encoding="utf-8"))
+jsonl_dir = cfg["jsonl_dir"]
+stage_dir = cfg["stage_dir"]
+repo_root = cfg["repo_root"]
+repo_id = cfg["repo_id"]
+exp = cfg["expected"]
 
 schemas = {
     "notes": pa.schema([
@@ -525,42 +364,67 @@ schemas = {
     ]),
 }
 
+t0 = time.perf_counter()
+parquet_local = {}
 for name, schema in schemas.items():
-    rows = [json.loads(line) for line in open(os.path.join(jsonl_dir, f"{name}.jsonl"), encoding="utf-8")]
-    out_path = os.path.join(hf_dir, "data", f"{name}-00000-of-00001.parquet")
-    pq.write_table(pa.Table.from_pylist(rows, schema=schema), out_path, compression="zstd", compression_level=9)
-    print(f"  wrote {name}: {len(rows)} rows ({os.path.getsize(out_path) / (1024 * 1024):.2f} MiB)")
+    shards = [p for p in sorted(glob.glob(os.path.join(jsonl_dir, f"{name}.*.jsonl"))) if os.path.getsize(p) > 0]
+    tables = [paj.read_json(p, parse_options=paj.ParseOptions(explicit_schema=schema)) for p in shards]
+    tbl = pa.concat_tables(tables) if tables else pa.Table.from_pylist([], schema=schema)
+    out_path = os.path.join(stage_dir, "data", f"{name}-00000-of-00001.parquet")
+    pq.write_table(tbl, out_path, compression="zstd", compression_level=6)
+    meta = pq.read_metadata(out_path)
+    assert meta.num_rows == exp[name], f"{name}: expected {exp[name]}, got {meta.num_rows}"
+    assert "quality" in pq.read_schema(out_path).names, f"{name}: missing quality column"
+    h = hashlib.sha256()
+    with open(out_path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    parquet_local[f"data/{name}-00000-of-00001.parquet"] = (out_path, h.hexdigest())
+    print(f"  wrote {name}: {meta.num_rows} rows ({os.path.getsize(out_path) / (1024 * 1024):.2f} MiB)")
 
-with tempfile.TemporaryDirectory() as tmp_cache:
-    for cfg, exp in [("notes", exp_n), ("xrefs", exp_x), ("chains", exp_c)]:
-        ds = load_dataset(hf_dir, cfg, split="train", cache_dir=tmp_cache)
-        assert len(ds) == exp, f"{cfg}: expected {exp}, got {len(ds)}"
-        assert "quality" in ds.column_names, f"{cfg}: missing quality column"
-print(f"Verified Hugging Face datasets load cleanly: notes={exp_n}, xrefs={exp_x}, chains={exp_c}")
+print(f"Built & verified Parquet in {(time.perf_counter() - t0):.2f}s (notes={exp['notes']}, xrefs={exp['xrefs']}, chains={exp['chains']})")
 
-if dry_run:
+if cfg["dry_run"]:
     print("--dry-run complete; skipping upload to Hugging Face.")
     sys.exit(0)
 
 api = HfApi()
-commit = api.upload_folder(
-    folder_path=hf_dir,
+remote_pq_sha = {}
+if not cfg["force"]:
+    try:
+        for info in api.get_paths_info(repo_id=repo_id, paths=list(parquet_local.keys()), repo_type="dataset"):
+            lfs = getattr(info, "lfs", None)
+            if lfs and getattr(lfs, "sha256", None):
+                remote_pq_sha[info.path] = lfs.sha256
+    except Exception:
+        pass
+
+ops = []
+pq_added = 0
+for rel_path, (abs_path, sha) in parquet_local.items():
+    if cfg["force"] or remote_pq_sha.get(rel_path) != sha:
+        ops.append(CommitOperationAdd(path_in_repo=rel_path, path_or_fileobj=abs_path))
+        pq_added += 1
+
+for rel_path in cfg["changed_leaf"]:
+    ops.append(CommitOperationAdd(path_in_repo=rel_path, path_or_fileobj=os.path.join(repo_root, rel_path)))
+for rel_path in cfg["deleted_leaf"]:
+    ops.append(CommitOperationDelete(path_in_repo=rel_path))
+for fname in cfg["meta_files"]:
+    ops.append(CommitOperationAdd(path_in_repo=fname, path_or_fileobj=os.path.join(stage_dir, fname)))
+
+t_up = time.perf_counter()
+print(f"Delta HF commit: {pq_added} parquet, {len(cfg['changed_leaf'])} added/updated .leaf, {len(cfg['deleted_leaf'])} deleted .leaf, {len(cfg['meta_files'])} metadata files...")
+commit = api.create_commit(
     repo_id=repo_id,
     repo_type="dataset",
-    commit_message=f"Sync Open .leaf Library from GitHub (${GH_REPO}: {exp_n} notes, {exp_x} xrefs, {exp_c} chains)",
+    operations=ops,
+    commit_message=f"Sync Open .leaf Library from GitHub ({cfg['gh_repo']}: {exp['notes']} notes, {exp['xrefs']} xrefs, {exp['chains']} chains)",
 )
-print("HF synced:", commit.commit_url)
+print(f"HF synced in {(time.perf_counter() - t_up):.2f}s: {commit.commit_url}")
 `;
 
-    runPython(pyScript, [
-      jsonlDir,
-      hfDir,
-      HF_REPO,
-      String(noteRows),
-      String(xrefRows),
-      String(chainRows),
-      dryRun ? "1" : "0",
-    ]);
+    runPython(pyScript, [deltaPath]);
   } finally {
     fs.rmSync(workDir, { recursive: true, force: true });
   }

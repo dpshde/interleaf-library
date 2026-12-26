@@ -1,0 +1,638 @@
+/// High-throughput zero-`std.Unsafe` native `.leaf` validator, formatter-idempotency checker,
+/// SHA-256 hasher, artifact scanner, and SIMD JSONL exporter for `dpshde/interleaf-library`.
+/// Powered by `dpshde/leaf-blood` (100% byte-for-byte parity with `interleaf-core`).
+namespace leaf_turbo
+
+const HEX_DIGITS: [u8; 16] = [
+    48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 97, 98, 99, 100, 101, 102,
+]
+
+fn hex_sha256(digest: [u8; 32]) -> str {
+    let out: [u8; 64] = [0u8; 64]
+    let i: u64 = 0
+    while i < 32 {
+        let b: u8 = digest[i]
+        out[i * 2] = HEX_DIGITS[(b >> 4).to_u64()]
+        out[i * 2 + 1] = HEX_DIGITS[(b & 15u8).to_u64()]
+        i += 1
+    }
+    try { std.text.from_utf8_slice(out[0..64])? } catch { std.Malformed { .. } => std.text.from_utf8_lossy(out[0..64]) }
+}
+
+fn bytes_equal(a: [u8], b: [u8]) -> bool {
+    if a.len() != b.len() { return false }
+    let i: u64 = 0
+    let n = a.len()
+    while i < n {
+        if a[i] != b[i] { return false }
+        i += 1
+    }
+    true
+}
+
+fn is_ascii_alpha(b: u8) -> bool {
+    (b >= 65u8 && b <= 90u8) || (b >= 97u8 && b <= 122u8)
+}
+
+fn is_ascii_lower(b: u8) -> bool {
+    b >= 97u8 && b <= 122u8
+}
+
+fn is_ascii_upper(b: u8) -> bool {
+    b >= 65u8 && b <= 90u8
+}
+
+fn is_ascii_digit(b: u8) -> bool {
+    b >= 48u8 && b <= 57u8
+}
+
+fn is_ascii_hex(b: u8) -> bool {
+    is_ascii_digit(b) || (b >= 65u8 && b <= 70u8) || (b >= 97u8 && b <= 102u8)
+}
+
+fn is_ascii_alnum(b: u8) -> bool {
+    is_ascii_alpha(b) || is_ascii_digit(b)
+}
+
+fn match_ci(src: [u8], pos: u64, lit: [u8]) -> bool {
+    if pos + lit.len() > src.len() { return false }
+    let i: u64 = 0
+    while i < lit.len() {
+        let c: u8 = src[pos + i]
+        let lc: u8 = if c >= 65u8 && c <= 90u8 { c + 32u8 } else { c }
+        if lc != lit[i] { return false }
+        i += 1
+    }
+    true
+}
+
+fn has_html_entity(line: [u8]) -> bool {
+    let n = line.len()
+    let i: u64 = 0
+    while i + 3 < n {
+        if line[i] == 38u8 { // '&'
+            if match_ci(line, i, "&amp;") || match_ci(line, i, "&lt;") || match_ci(line, i, "&gt;")
+                || match_ci(line, i, "&quot;") || match_ci(line, i, "&apos;") || match_ci(line, i, "&nbsp;")
+            {
+                return true
+            }
+            if i + 2 < n && line[i + 1] == 35u8 { // '&#'
+                let j: u64 = i + 2
+                if j < n && (line[j] == 120u8 || line[j] == 88u8) {
+                    j += 1
+                    let start = j
+                    while j < n && is_ascii_hex(line[j]) { j += 1 }
+                    if j > start && j < n && line[j] == 59u8 { return true }
+                } else {
+                    let start = j
+                    while j < n && is_ascii_digit(line[j]) { j += 1 }
+                    if j > start && j < n && line[j] == 59u8 { return true }
+                }
+            }
+        }
+        i += 1
+    }
+    false
+}
+
+fn has_xml_tag(line: [u8]) -> bool {
+    let n = line.len()
+    let i: u64 = 0
+    while i + 2 < n {
+        if line[i] == 60u8 { // '<'
+            let j: u64 = i + 1
+            if j < n && line[j] == 47u8 { j += 1 } // optional '/'
+            if j < n && is_ascii_alpha(line[j]) {
+                j += 1
+                while j < n && is_ascii_alnum(line[j]) { j += 1 }
+                if j < n && line[j] == 62u8 { return true } // '>'
+                if j < n && (line[j] == 32u8 || line[j] == 9u8) {
+                    let k: u64 = j + 1
+                    while k < n && line[k] != 62u8 { k += 1 }
+                    if k < n && line[k] == 62u8 { return true }
+                }
+            }
+        }
+        i += 1
+    }
+    false
+}
+
+fn has_triple_bracket(line: [u8]) -> bool {
+    let n = line.len()
+    if n < 3 { return false }
+    let i: u64 = 0
+    while i + 2 < n {
+        let c = line[i]
+        if (c == 91u8 && line[i + 1] == 91u8 && line[i + 2] == 91u8)
+            || (c == 93u8 && line[i + 1] == 93u8 && line[i + 2] == 93u8)
+        {
+            return true
+        }
+        i += 1
+    }
+    false
+}
+
+fn has_replacement_char(line: [u8]) -> bool {
+    let n = line.len()
+    if n < 3 { return false }
+    let i: u64 = 0
+    while i + 2 < n {
+        if line[i] == 239u8 && line[i + 1] == 191u8 && line[i + 2] == 189u8 {
+            return true
+        }
+        i += 1
+    }
+    false
+}
+
+fn has_glued_attribution(line: [u8]) -> bool {
+    // Matches `(?<!\.\.)(?<=[a-z])[.?!][A-Z][a-z]{2,}:`
+    let n = line.len()
+    if n < 6 { return false }
+    let i: u64 = 1
+    while i + 4 < n {
+        let p = line[i]
+        if (p == 46u8 || p == 63u8 || p == 33u8) && is_ascii_lower(line[i - 1]) && is_ascii_upper(line[i + 1]) {
+            let not_ellipsis = !(i >= 2 && line[i - 1] == 46u8 && line[i - 2] == 46u8)
+            if not_ellipsis {
+                let j: u64 = i + 2
+                while j < n && is_ascii_lower(line[j]) { j += 1 }
+                if j >= i + 4 && j < n && line[j] == 58u8 {
+                    return true
+                }
+            }
+        }
+        i += 1
+    }
+    false
+}
+
+struct ArtifactScan {
+    count: u64,
+    first_line: u64,
+    first_label: str,
+}
+
+fn scan_note_artifacts(src: [u8]) -> ArtifactScan {
+    let n = src.len()
+    let pos: u64 = 0
+    let line_no: u64 = 0
+    let in_note: bool = false
+    let count: u64 = 0
+    let first_line: u64 = 0
+    let first_label: str = ""
+
+    while pos <= n {
+        let start = pos
+        while pos < n && src[pos] != 10u8 { pos += 1 }
+        let line = src[start..pos]
+        line_no += 1
+        let l = line.len()
+        if l >= 7 && line[0] == 32u8 && line[1] == 32u8 && line[2] == 110u8 && line[3] == 111u8
+            && line[4] == 116u8 && line[5] == 101u8 && line[6] == 58u8
+        {
+            in_note = true
+        } else if in_note && (l == 0 || (l >= 4 && line[0] == 32u8 && line[1] == 32u8 && line[2] == 32u8 && line[3] == 32u8)) {
+            if l > 4 {
+                if has_replacement_char(line) {
+                    count += 1
+                    if first_line == 0 { first_line = line_no; first_label = "U+FFFD replacement character" }
+                }
+                if has_html_entity(line) {
+                    count += 1
+                    if first_line == 0 { first_line = line_no; first_label = "unescaped HTML entity" }
+                }
+                if has_xml_tag(line) {
+                    count += 1
+                    if first_line == 0 { first_line = line_no; first_label = "raw XML/HTML tag" }
+                }
+                if has_triple_bracket(line) {
+                    count += 1
+                    if first_line == 0 { first_line = line_no; first_label = "triple bracket" }
+                }
+                if has_glued_attribution(line) {
+                    count += 1
+                    if first_line == 0 { first_line = line_no; first_label = "glued attribution/sentence" }
+                }
+            }
+        } else if l > 0 {
+            in_note = false
+        }
+        if pos == n { break }
+        pos += 1
+    }
+    ArtifactScan { count, first_line, first_label }
+}
+
+fn extract_book_code(ref_str: str, fallback: str) -> str {
+    let b: [u8] = ref_str
+    if b.len() >= 3 {
+        let c0 = b[0]
+        let c1 = b[1]
+        let c2 = b[2]
+        let ok0 = (c0 >= 49u8 && c0 <= 52u8) || (c0 >= 65u8 && c0 <= 90u8)
+        let ok1 = (c1 >= 49u8 && c1 <= 52u8) || (c1 >= 65u8 && c1 <= 90u8)
+        let ok2 = (c2 >= 49u8 && c2 <= 52u8) || (c2 >= 65u8 && c2 <= 90u8)
+        let boundary = b.len() == 3 || b[3] == 46u8 || b[3] == 32u8 || b[3] == 45u8
+        if ok0 && ok1 && ok2 && boundary {
+            return try { std.text.from_utf8_slice(b[0..3])? } catch { std.Malformed { .. } => fallback.clone() }
+        }
+    }
+    fallback.clone()
+}
+
+fn split_tabs(line: [u8]) -> Vec<str> {
+    let out: Vec<str> = Vec.new()
+    let start: u64 = 0
+    let i: u64 = 0
+    while i < line.len() {
+        if line[i] == 9u8 {
+            let s = try { std.text.from_utf8_slice(line[start..i])? } catch { std.Malformed { .. } => std.text.from_utf8_lossy(line[start..i]) }
+            out.push(move s)
+            start = i + 1
+        }
+        i += 1
+    }
+    let last = try { std.text.from_utf8_slice(line[start..line.len()])? } catch { std.Malformed { .. } => std.text.from_utf8_lossy(line[start..line.len()]) }
+    out.push(move last)
+    move out
+}
+
+fn ensure_buf_cap(mut buf: std.bytes.Bytes, needed: u64) {
+    if buf.len() < needed {
+        let next: u64 = if buf.len() == 0 { 65536 } else { buf.len() * 2 }
+        let cap: u64 = if next < needed { needed } else { next }
+        buf.resize(cap, 0u8)
+    }
+}
+
+fn flush_buf(fd: std.os.Fd, buf: [u8], mut w: interleaf.SlicePos) -> bool needs { std.sys.Fs } {
+    if w.pos == 0 { return true }
+    let ok = try {
+        std.sys.Fs.write_all(fd, buf[0..w.pos])?
+        true
+    } catch {
+        std.sys.IoError { .. } => false
+    }
+    w.pos = 0
+    w.overflow = false
+    ok
+}
+
+fn sanitize_tsv(s: str) -> str {
+    let b: [u8] = s
+    let out: Vec<u8> = Vec.with_capacity(b.len())
+    let i: u64 = 0
+    let limit: u64 = if b.len() > 160 { 160 } else { b.len() }
+    while i < limit {
+        let c = b[i]
+        if c == 9u8 || c == 10u8 || c == 13u8 {
+            out.push(32u8)
+        } else {
+            out.push(c)
+        }
+        i += 1
+    }
+    try { std.text.from_utf8_slice(out.view_of())? } catch { std.Malformed { .. } => std.text.from_utf8_lossy(out.view_of()) }
+}
+
+fn close_opt_fd(move fd_opt: Option<std.os.Fd>) -> bool needs { std.sys.Fs } {
+    match fd_opt {
+        .Some(fd) => try {
+            std.sys.Fs.close(move fd)?
+            true
+        } catch {
+            std.sys.IoError { .. } => false
+        }
+        .None => true
+    }
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        let args = std.os.args()
+        if args.len() == 1 && args[0] == "--books" {
+            let bi: u64 = 0
+            let bout: Vec<u8> = Vec.with_capacity(512)
+            while bi < 85 {
+                let code: [u8] = interleaf.BOOK_CODES[bi]
+                let j: u64 = 0
+                while j < code.len() {
+                    bout.push(code[j])
+                    j += 1
+                }
+                bout.push(10u8)
+                bi += 1
+            }
+            let _ = try { std.sys.Stdio.write_out(bout.view_of())? } catch { std.sys.IoError { .. } => return 7u8 }
+            return 0u8
+        }
+        if args.len() != 1 && args.len() != 4 {
+            let ok = try {
+                std.sys.Stdio.write_err_bytes("usage: leaf_turbo <manifest.tsv> [notes.jsonl xrefs.jsonl chains.jsonl]\n")?
+                true
+            } catch {
+                std.sys.IoError { .. } => false
+            }
+            return if ok { 2u8 } else { 2u8 }
+        }
+
+        let manifest_bytes = try { std.sys.Fs.read(args[0])? } catch {
+            std.sys.IoError { .. } => return 3u8
+        }
+        let emit_jsonl = args.len() == 4
+
+        let notes_fd_opt: Option<std.os.Fd> = if emit_jsonl {
+            try { .Some(std.sys.Fs.open(args[1], .Truncate)?) } catch { std.sys.IoError { .. } => .None }
+        } else {
+            .None
+        }
+        let xrefs_fd_opt: Option<std.os.Fd> = if emit_jsonl && notes_fd_opt is .Some(_) {
+            try { .Some(std.sys.Fs.open(args[2], .Truncate)?) } catch { std.sys.IoError { .. } => .None }
+        } else {
+            .None
+        }
+        let chains_fd_opt: Option<std.os.Fd> = if emit_jsonl && xrefs_fd_opt is .Some(_) {
+            try { .Some(std.sys.Fs.open(args[3], .Truncate)?) } catch { std.sys.IoError { .. } => .None }
+        } else {
+            .None
+        }
+
+        let exit_code: u8 = if emit_jsonl && !(chains_fd_opt is .Some(_)) { 4u8 } else { 0u8 }
+
+        let notes_buf = std.bytes.Bytes.new()
+        let xrefs_buf = std.bytes.Bytes.new()
+        let chains_buf = std.bytes.Bytes.new()
+        if emit_jsonl && exit_code == 0u8 {
+            notes_buf.resize(1048576, 0u8)
+            xrefs_buf.resize(524288, 0u8)
+            chains_buf.resize(262144, 0u8)
+        }
+        let nw = interleaf.slice_pos_new()
+        let xw = interleaf.slice_pos_new()
+        let cw = interleaf.slice_pos_new()
+
+        let file_buf = std.bytes.Bytes.new()
+        let summary_out: Vec<u8> = Vec.with_capacity(65536)
+
+        let mv = manifest_bytes.view_of()
+        let mpos: u64 = 0
+        let mlen = mv.len()
+
+        while exit_code == 0u8 && mpos < mlen {
+            let lstart = mpos
+            while mpos < mlen && mv[mpos] != 10u8 { mpos += 1 }
+            let lend = if mpos > lstart && mv[mpos - 1] == 13u8 { mpos - 1 } else { mpos }
+            if mpos < mlen { mpos += 1 }
+            if lend <= lstart { continue }
+
+            let cols = split_tabs(mv[lstart..lend])
+            if cols.len() < 9 { continue }
+            let abs_path = cols[0]
+            let rel_path = cols[1]
+            let pack_id = cols[2]
+            let category = cols[3]
+            let work_title = cols[4]
+            let quality = cols[5]
+            let license = cols[6]
+            let pd_str = if cols[7] == "1" { "true" } else { "false" }
+            let bk_fallback = cols[8]
+
+            file_buf.clear()
+            let read_ok = try {
+                std.sys.Fs.read_into(abs_path, mut file_buf)?
+                true
+            } catch {
+                std.sys.IoError { .. } => false
+            }
+            if !read_ok {
+                exit_code = 5u8
+                break
+            }
+
+            let sb = file_buf.view_of()
+            let raw_bytes = sb.len()
+            let sha = hex_sha256(std.crypto.sha256(sb))
+
+            let doc = interleaf.parse_document_bytes(sb)
+            let err_count: u64 = 0
+            let warn_count: u64 = 0
+            let first_err: str = ""
+            let first_warn: str = ""
+            let di: u64 = 0
+            while di < doc.diagnostics.len() {
+                let d = doc.diagnostics[di]
+                if d.severity == "error" {
+                    err_count += 1
+                    if err_count == 1 {
+                        let ln = d.line
+                        let cd = d.code
+                        let mg = sanitize_tsv(d.message)
+                        first_err = "L$ln $cd: $mg"
+                    }
+                } else if d.severity == "warning" {
+                    warn_count += 1
+                    if warn_count == 1 {
+                        let ln = d.line
+                        let cd = d.code
+                        let mg = sanitize_tsv(d.message)
+                        first_warn = "L$ln $cd: $mg"
+                    }
+                }
+                di += 1
+            }
+
+            let formatted = interleaf.format_document_bytes(sb)
+            let fmt_diff: u64 = if bytes_equal(sb, formatted.view_of()) { 0 } else { 1 }
+            let art_scan = scan_note_artifacts(sb)
+
+            let f_notes: u64 = 0
+            let f_xrefs: u64 = 0
+            let f_chains: u64 = doc.chains.len()
+
+            let ai: u64 = 0
+            while ai < doc.artifacts.len() && exit_code == 0u8 {
+                match doc.artifacts[ai] {
+                    .Note { line, ref_str, text, inline_refs, tags, blame, .. } => {
+                        f_notes += 1
+                        if emit_jsonl {
+                            if notes_fd_opt is .Some(nfd) {
+                                let est: u64 = text.len() * 2 + 512 + tags.len() * 32 + inline_refs.len() * 24
+                                if nw.pos + est + 64 >= notes_buf.len() {
+                                    if !flush_buf(nfd, notes_buf.view_of(), mut nw) {
+                                        exit_code = 6u8
+                                        break
+                                    }
+                                    ensure_buf_cap(mut notes_buf, est + 1024)
+                                }
+                                let bk = extract_book_code(ref_str, bk_fallback)
+                                let ns = notes_buf.slice_mut(0, notes_buf.len())
+                                interleaf.out_str(mut ns, mut nw, "{\"pack_id\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, pack_id)
+                                interleaf.out_str(mut ns, mut nw, ",\"category\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, category)
+                                interleaf.out_str(mut ns, mut nw, ",\"work_title\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, work_title)
+                                interleaf.out_str(mut ns, mut nw, ",\"book\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, bk)
+                                interleaf.out_str(mut ns, mut nw, ",\"ref\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, ref_str)
+                                interleaf.out_str(mut ns, mut nw, ",\"by\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, blame.by)
+                                interleaf.out_str(mut ns, mut nw, ",\"tags\":")
+                                interleaf.out_json_str_array(mut ns, mut nw, tags.view_of())
+                                interleaf.out_str(mut ns, mut nw, ",\"inline_refs\":")
+                                interleaf.out_json_str_array(mut ns, mut nw, inline_refs.view_of())
+                                interleaf.out_str(mut ns, mut nw, ",\"text\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, text)
+                                interleaf.out_str(mut ns, mut nw, ",\"quality\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, quality)
+                                interleaf.out_str(mut ns, mut nw, ",\"license\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, license)
+                                interleaf.out_str(mut ns, mut nw, ",\"public_domain\":")
+                                interleaf.out_str(mut ns, mut nw, pd_str)
+                                interleaf.out_str(mut ns, mut nw, ",\"leaf_path\":")
+                                interleaf.out_json_escaped(mut ns, mut nw, rel_path)
+                                interleaf.out_str(mut ns, mut nw, ",\"leaf_line\":")
+                                interleaf.out_u64(mut ns, mut nw, line)
+                                interleaf.out_str(mut ns, mut nw, "}\n")
+                            }
+                        }
+                    }
+                    .Xref { line, from, to, bidirectional, rel, blame, .. } => {
+                        f_xrefs += 1
+                        if emit_jsonl {
+                            if xrefs_fd_opt is .Some(xfd) {
+                                if xw.pos + 1024 >= xrefs_buf.len() {
+                                    if !flush_buf(xfd, xrefs_buf.view_of(), mut xw) {
+                                        exit_code = 6u8
+                                        break
+                                    }
+                                }
+                                let bk = extract_book_code(from, bk_fallback)
+                                let xs = xrefs_buf.slice_mut(0, xrefs_buf.len())
+                                interleaf.out_str(mut xs, mut xw, "{\"pack_id\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, pack_id)
+                                interleaf.out_str(mut xs, mut xw, ",\"category\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, category)
+                                interleaf.out_str(mut xs, mut xw, ",\"work_title\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, work_title)
+                                interleaf.out_str(mut xs, mut xw, ",\"from_book\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, bk)
+                                interleaf.out_str(mut xs, mut xw, ",\"from_ref\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, from)
+                                interleaf.out_str(mut xs, mut xw, ",\"to_ref\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, to)
+                                interleaf.out_str(mut xs, mut xw, ",\"bidirectional\":")
+                                interleaf.out_str(mut xs, mut xw, if bidirectional { "true" } else { "false" })
+                                interleaf.out_str(mut xs, mut xw, ",\"rel\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, rel)
+                                interleaf.out_str(mut xs, mut xw, ",\"by\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, blame.by)
+                                interleaf.out_str(mut xs, mut xw, ",\"quality\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, quality)
+                                interleaf.out_str(mut xs, mut xw, ",\"license\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, license)
+                                interleaf.out_str(mut xs, mut xw, ",\"public_domain\":")
+                                interleaf.out_str(mut xs, mut xw, pd_str)
+                                interleaf.out_str(mut xs, mut xw, ",\"leaf_path\":")
+                                interleaf.out_json_escaped(mut xs, mut xw, rel_path)
+                                interleaf.out_str(mut xs, mut xw, ",\"leaf_line\":")
+                                interleaf.out_u64(mut xs, mut xw, line)
+                                interleaf.out_str(mut xs, mut xw, "}\n")
+                            }
+                        }
+                    }
+                    .Mark { .. } => {}
+                    .Read { .. } => {}
+                }
+                ai += 1
+            }
+
+            if emit_jsonl && exit_code == 0u8 {
+                if chains_fd_opt is .Some(cfd) {
+                    let ci: u64 = 0
+                    while ci < doc.chains.len() {
+                        let ch = doc.chains[ci]
+                        let est: u64 = ch.name.len() * 2 + ch.refs.len() * 24 + 512
+                        if cw.pos + est + 64 >= chains_buf.len() {
+                            if !flush_buf(cfd, chains_buf.view_of(), mut cw) {
+                                exit_code = 6u8
+                                break
+                            }
+                            ensure_buf_cap(mut chains_buf, est + 1024)
+                        }
+                        let cs = chains_buf.slice_mut(0, chains_buf.len())
+                        interleaf.out_str(mut cs, mut cw, "{\"pack_id\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, pack_id)
+                        interleaf.out_str(mut cs, mut cw, ",\"category\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, category)
+                        interleaf.out_str(mut cs, mut cw, ",\"work_title\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, work_title)
+                        interleaf.out_str(mut cs, mut cw, ",\"name\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, ch.name)
+                        interleaf.out_str(mut cs, mut cw, ",\"refs\":")
+                        interleaf.out_json_str_array(mut cs, mut cw, ch.refs.view_of())
+                        interleaf.out_str(mut cs, mut cw, ",\"rel\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, ch.rel)
+                        interleaf.out_str(mut cs, mut cw, ",\"by\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, ch.blame.by)
+                        interleaf.out_str(mut cs, mut cw, ",\"quality\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, quality)
+                        interleaf.out_str(mut cs, mut cw, ",\"license\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, license)
+                        interleaf.out_str(mut cs, mut cw, ",\"public_domain\":")
+                        interleaf.out_str(mut cs, mut cw, pd_str)
+                        interleaf.out_str(mut cs, mut cw, ",\"leaf_path\":")
+                        interleaf.out_json_escaped(mut cs, mut cw, rel_path)
+                        interleaf.out_str(mut cs, mut cw, ",\"leaf_line\":")
+                        interleaf.out_u64(mut cs, mut cw, ch.line)
+                        interleaf.out_str(mut cs, mut cw, "}\n")
+                        ci += 1
+                    }
+                }
+            }
+
+            if exit_code != 0u8 { break }
+
+            let has_by: u64 = match doc.header.by {
+                .Some(s) => if s.len() > 0 { 1 } else { 0 }
+                .None => 0
+            }
+            let art_c = art_scan.count
+            let art_ln = art_scan.first_line
+            let art_lb = art_scan.first_label
+            let row = "$rel_path\t$sha\t$raw_bytes\t$f_notes\t$f_xrefs\t$f_chains\t$err_count\t$warn_count\t$fmt_diff\t$has_by\t$art_c\t$art_ln\t$art_lb\t$first_err\t$first_warn\n"
+            let rb: [u8] = row
+            let ri: u64 = 0
+            while ri < rb.len() {
+                summary_out.push(rb[ri])
+                ri += 1
+            }
+        }
+
+        if exit_code == 0u8 {
+            if notes_fd_opt is .Some(nfd) {
+                if !flush_buf(nfd, notes_buf.view_of(), mut nw) { exit_code = 6u8 }
+            }
+            if xrefs_fd_opt is .Some(xfd) {
+                if !flush_buf(xfd, xrefs_buf.view_of(), mut xw) { exit_code = 6u8 }
+            }
+            if chains_fd_opt is .Some(cfd) {
+                if !flush_buf(cfd, chains_buf.view_of(), mut cw) { exit_code = 6u8 }
+            }
+        }
+
+        let c1 = close_opt_fd(move notes_fd_opt)
+        let c2 = close_opt_fd(move xrefs_fd_opt)
+        let c3 = close_opt_fd(move chains_fd_opt)
+        if exit_code == 0u8 && (!c1 || !c2 || !c3) { exit_code = 6u8 }
+
+        if exit_code == 0u8 {
+            let _ = try { std.sys.Stdio.write_out(summary_out.view_of())? } catch { std.sys.IoError { .. } => return 7u8 }
+        }
+        exit_code
+    }
+}

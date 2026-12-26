@@ -1,0 +1,12 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "interleaf"
+      url: "https://github.com/dpshde/leaf-blood.git"
+      version: "0.17.0"
+      ref: "refs/tags/v0.17.0"
+      commit: "391071b14941a7700655fe68dc36326cd78f2aab"
+      hash: "blake3:0ed47c114233d52707d8194f7d22b582bedd28a75b44f06f79564e0d9c787624"
+    }
+  ]
+}

@@ -1,46 +1,29 @@
-name: Validate Library
+name: Validate & Sync Library
 
 on:
   pull_request:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      force_hf:
+        description: "Force Hugging Face upload even if remote checksums and metadata match"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: library-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  validate:
-    name: Validate packs.json and all .leaf files (WASM)
+  validate-and-sync:
+    name: Validate (.leaf + Quality) & Sync Mirrors
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version: "22"
-          cache: npm
-
-      - name: Install Interleaf WASM validator
-        run: npm ci
-
-      - name: Validate packs.json, licenses, and all .leaf files
-        run: npm run validate
-
-  refresh-catalog:
-    name: Refresh catalog.json and SHA256SUMS.txt
-    needs: validate
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     permissions:
       contents: write
 
@@ -52,15 +35,90 @@ jobs:
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
-          cache: npm
 
-      - name: Install Interleaf WASM validator
-        run: npm ci
+      - name: Cache compiled Blood leaf-turbo binary (v0.0.23)
+        id: turbo-cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: tools/leaf-turbo/leaf-turbo
+          key: leaf-turbo-v1-blood-0.0.23-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('tools/leaf-turbo/package.blood', 'tools/leaf-turbo/package.lock', 'tools/leaf-turbo/main.blood') }}
 
-      - name: Regenerate catalog.json and SHA256SUMS.txt if changed
+      - name: Build Blood leaf-turbo native binary (cache miss only)
+        if: steps.turbo-cache.outputs.cache-hit != 'true'
         run: |
-          npm run catalog:write
-          if [ -n "$(git status --porcelain catalog.json SHA256SUMS.txt)" ]; then
+          set -euo pipefail
+          BLOOD_VER="0.0.23"
+          BLOOD_SHA="22bc7b4896607dfc0d69dab91db54416b94367b81646e77d12054f682866ec9a"
+          ASSET="blood-${BLOOD_VER}-linux-x86_64.tar.gz"
+          curl -fsSL "https://github.com/anomalyco/blood/releases/download/v${BLOOD_VER}/${ASSET}" -o "/tmp/${ASSET}"
+          echo "${BLOOD_SHA}  /tmp/${ASSET}" | sha256sum -c -
+          mkdir -p /tmp/blood-tc
+          tar -xzf "/tmp/${ASSET}" -C /tmp/blood-tc
+          rm -f "/tmp/${ASSET}"
+          BLOOD_BIN="$(find /tmp/blood-tc -maxdepth 3 -name blood -type f | head -n 1)"
+          (cd tools/leaf-turbo && "$BLOOD_BIN" build leaf_turbo.main --release --opt 2 -o leaf-turbo)
+          rm -rf /tmp/blood-tc
+          ls -lh tools/leaf-turbo/leaf-turbo
+
+      - name: Validate packs.json, quality markers, and all .leaf files (PR)
+        if: github.event_name == 'pull_request'
+        run: node scripts/validate.mjs --check
+
+      - name: Check Hugging Face sync eligibility
+        id: hf
+        if: github.event_name != 'pull_request'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ "${{ github.repository }}" != "dpshde/interleaf-library" ]; then
+            echo "sync=false" >> "$GITHUB_OUTPUT"
+          elif [ -z "$HF_TOKEN" ]; then
+            if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+              echo "::error::HF_TOKEN repository secret is not set."
+              exit 1
+            fi
+            echo "::warning::HF_TOKEN secret is not configured; skipping Hugging Face sync."
+            echo "sync=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "sync=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Python (main sync only)
+        if: steps.hf.outputs.sync == 'true'
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache minimal Python Parquet & HF venv (pyarrow + huggingface_hub)
+        id: py-cache
+        if: steps.hf.outputs.sync == 'true'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: /tmp/hf-sync-venv
+          key: hf-venv-v1-py312-${{ runner.os }}-${{ runner.arch }}-pyarrow-hfhub
+
+      - name: Install minimal Python venv (cache miss only)
+        if: steps.hf.outputs.sync == 'true' && steps.py-cache.outputs.cache-hit != 'true'
+        run: |
+          python3 -m venv /tmp/hf-sync-venv
+          /tmp/hf-sync-venv/bin/pip install --quiet --disable-pip-version-check pyarrow huggingface_hub
+
+      - name: Single-pass validate, refresh catalog, build Parquet & delta-sync Hugging Face
+        if: github.event_name != 'pull_request'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_SYNC_PYTHON: /tmp/hf-sync-venv/bin/python
+          HF_XET_HIGH_PERFORMANCE: "1"
+        run: |
+          set -euo pipefail
+          FLAGS="--write"
+          if [ "${{ steps.hf.outputs.sync }}" != "true" ]; then
+            FLAGS="$FLAGS --skip-hf"
+          elif [ "${{ inputs.force_hf }}" = "true" ]; then
+            FLAGS="$FLAGS --force"
+          fi
+          node scripts/sync-huggingface.mjs $FLAGS
+          if [ "${{ github.ref }}" = "refs/heads/main" ] && [ -n "$(git status --porcelain catalog.json SHA256SUMS.txt)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add catalog.json SHA256SUMS.txt
