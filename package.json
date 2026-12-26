@@ -5,7 +5,8 @@
   "scripts": {
     "validate": "node scripts/validate.mjs --check",
     "validate:strict": "node scripts/validate.mjs --check --check-catalog",
-    "catalog:write": "node scripts/validate.mjs --write"
+    "catalog:write": "node scripts/validate.mjs --write",
+    "sync:hf": "node scripts/sync-huggingface.mjs"
   },
   "dependencies": {
     "interleaf": "^0.15.1"
