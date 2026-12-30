@@ -3,7 +3,7 @@
 # License: Public Domain (ancient canon tables of Eusebius of Caesarea, c. 325 AD) (https://creativecommons.org/publicdomain/mark/1.0/)
 title "Eusebian Canons (~325 AD) — Gospel Parallels"
 v11n eng
-by source:eusebius-of-caesarea
+by source:eusebius
 
 @MAT.3.3
   xref <-> MRK.1.3 [rel parallel]

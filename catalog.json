@@ -1,18 +1,18 @@
 {
   "version": 1,
   "release": "v2026.12.2",
-  "sourceSnapshot": "2026-12-26T04:59:03.628Z",
+  "sourceSnapshot": "2026-12-30T05:25:10.575Z",
   "format": "interleaf (.leaf) Part I v1.0-rc1",
   "specUrl": "https://github.com/dpshde/interleaf/blob/main/SPEC.md",
   "totals": {
-    "packs": 49,
-    "publicDomainPacks": 41,
-    "cleanPacks": 44,
-    "files": 994,
-    "notes": 325305,
-    "xrefs": 406610,
-    "chains": 8526,
-    "rawBytes": 260129354
+    "packs": 52,
+    "publicDomainPacks": 44,
+    "cleanPacks": 47,
+    "files": 1043,
+    "notes": 333976,
+    "xrefs": 407254,
+    "chains": 8571,
+    "rawBytes": 268431295
   },
   "packs": [
     {
@@ -778,13 +778,13 @@
       "quality": "clean",
       "upstreamUrl": "https://github.com/andcross-studio/open-library",
       "kind": "single",
-      "notes": 9422,
+      "notes": 5262,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 2826557,
+      "rawBytes": 1345696,
       "path": "leaf/catechism-refs.leaf",
       "r2Path": "andcross/catechism-refs.leaf",
-      "sha256": "3eb90b40020d17b4ed4a47fd08796d433c6b26c2dcb462670b43a00432f87a0e"
+      "sha256": "708f1008b5c279f9c55cf2f9701069e5b5cfb985fb5fc6b997545f70ea0cbbe2"
     },
     {
       "id": "tyndale",
@@ -800,11 +800,11 @@
       "quality": "clean",
       "upstreamUrl": "https://bible.helloao.org/api/c/tyndale/complete.simple.json",
       "kind": "sharded",
-      "notes": 14955,
+      "notes": 15243,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 5378985,
-      "bookCount": 65,
+      "rawBytes": 5469594,
+      "bookCount": 66,
       "r2FullPath": "helloao/tyndale.leaf",
       "books": {
         "GEN": {
@@ -860,6 +860,15 @@
           "chains": 0,
           "rawBytes": 102377,
           "sha256": "08a6d9f74e65df0df81f911cc1df9144e08e6220846c9be610a50fc5ea78e51c"
+        },
+        "JDG": {
+          "path": "leaf/tyndale/JDG.leaf",
+          "r2Path": "helloao/tyndale/JDG.leaf",
+          "notes": 288,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 90609,
+          "sha256": "67de36775bf02c863144a578ce80e0c4ca8462c0bf7ed68af79f126a97cdd543"
         },
         "RUT": {
           "path": "leaf/tyndale/RUT.leaf",
@@ -3278,10 +3287,10 @@
       "qualityNote": "1859 print edition with inline [N] footnote markers and romanized Greek phrases.",
       "upstreamUrl": "https://github.com/andcross-studio/open-library",
       "kind": "sharded",
-      "notes": 22557,
+      "notes": 22700,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 9657023,
+      "rawBytes": 9937445,
       "bookCount": 77,
       "r2FullPath": "andcross/haydock.leaf",
       "books": {
@@ -3360,11 +3369,11 @@
         "1SA": {
           "path": "leaf/haydock/1SA.leaf",
           "r2Path": "andcross/haydock/1SA.leaf",
-          "notes": 507,
+          "notes": 591,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 245617,
-          "sha256": "0d0d09b674647fbbd4dc53b1269f80af5df816ad61e56dab5a2db4f8087fd012"
+          "rawBytes": 400850,
+          "sha256": "c7d0ea87abe45b07608d0444850cc9eafb751cc0bc83e7ed05944c34a8b77654"
         },
         "2SA": {
           "path": "leaf/haydock/2SA.leaf",
@@ -3486,11 +3495,11 @@
         "ISA": {
           "path": "leaf/haydock/ISA.leaf",
           "r2Path": "andcross/haydock/ISA.leaf",
-          "notes": 911,
+          "notes": 931,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 207911,
-          "sha256": "7a7f1401aa4c1d1e6e5bceb7352db3df8f0d7712b1c69488e581376eefe9872f"
+          "rawBytes": 274695,
+          "sha256": "6f9148fdc2e8c96aced3ba67c2885e412c72ffc8ce90b69c8e510f284cda3b06"
         },
         "JER": {
           "path": "leaf/haydock/JER.leaf",
@@ -3513,11 +3522,11 @@
         "EZK": {
           "path": "leaf/haydock/EZK.leaf",
           "r2Path": "andcross/haydock/EZK.leaf",
-          "notes": 735,
+          "notes": 751,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 215437,
-          "sha256": "25b2e7543005f2bc8a59eb276432795b50523d9074134e52e8725f23b2514ede"
+          "rawBytes": 261441,
+          "sha256": "154a51b554428317fb6c3467832e01c7783e483af5b7b799d0d95304f6d3bd02"
         },
         "DAN": {
           "path": "leaf/haydock/DAN.leaf",
@@ -3585,11 +3594,11 @@
         "NAM": {
           "path": "leaf/haydock/NAM.leaf",
           "r2Path": "andcross/haydock/NAM.leaf",
-          "notes": 5,
+          "notes": 28,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 7004,
-          "sha256": "812a232d3683c670d049dde2382438841755714516667e35d974a283170b130f"
+          "rawBytes": 19405,
+          "sha256": "382cd2517861b4629ccaed57a79e1a3e6f1057f0f4558d731eb4d7403587c567"
         },
         "HAB": {
           "path": "leaf/haydock/HAB.leaf",
@@ -4263,7 +4272,7 @@
       "notes": 4257,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 34737825,
+      "rawBytes": 34737913,
       "bookCount": 66,
       "r2FullPath": "ccel/matthew-henry.leaf",
       "books": {
@@ -4390,8 +4399,8 @@
           "notes": 83,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 452358,
-          "sha256": "32092706436ab940fb02ffe385a3d79b67425ff5eed8f752e236bc958a819b0d"
+          "rawBytes": 452402,
+          "sha256": "f1849a2eccbf175dc92603b465c4299eb1a7d5dbdde84ef741adc13a80ca8be6"
         },
         "EZR": {
           "path": "leaf/matthew-henry/EZR.leaf",
@@ -4444,8 +4453,8 @@
           "notes": 536,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 970350,
-          "sha256": "7badfab592b66f8530f704cbb60e7751d6d72e1612a2bbd5a77979d336a01c4f"
+          "rawBytes": 970365,
+          "sha256": "7fdab497204c0d82edd48f3360af35b690ade5a18f71ce9fb088863dcde53464"
         },
         "ECC": {
           "path": "leaf/matthew-henry/ECC.leaf",
@@ -4471,8 +4480,8 @@
           "notes": 192,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 2002679,
-          "sha256": "00c73cf96640ba8a63d053e6b05f31c9c0e5f84d71374dd69669cc7799674d33"
+          "rawBytes": 2002693,
+          "sha256": "9426573ef7fc514d04dbb5b9990c13aae2e0b7d4cf12a87acb069389e4c2fda8"
         },
         "JER": {
           "path": "leaf/matthew-henry/JER.leaf",
@@ -4660,8 +4669,8 @@
           "notes": 109,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1893783,
-          "sha256": "b1bc33a934a0c210e012d7945a0c2cccd76c570730865b555af58b268e1b7f45"
+          "rawBytes": 1893798,
+          "sha256": "eee8a660325fdad7056a52e7cc7733c81da7c46a088b1c1932754cada7bf8e6a"
         },
         "ROM": {
           "path": "leaf/matthew-henry/ROM.leaf",
@@ -5333,10 +5342,10 @@
       "qualityNote": "Legacy SWORD plaintext; occasional Masoretic Psalm verse offsets and inline brackets.",
       "upstreamUrl": "https://bible.helloao.org/api/c/keil-delitzsch/complete.simple.json",
       "kind": "sharded",
-      "notes": 6551,
+      "notes": 6566,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 23443641,
+      "rawBytes": 23465189,
       "bookCount": 39,
       "r2FullPath": "helloao/keil-delitzsch.leaf",
       "books": {
@@ -5379,11 +5388,11 @@
         "DEU": {
           "path": "leaf/keil-delitzsch/DEU.leaf",
           "r2Path": "helloao/keil-delitzsch/DEU.leaf",
-          "notes": 204,
+          "notes": 205,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 577189,
-          "sha256": "49f8ac11dd330c249eac29de408ce9377a88a1b0512253f8cde28f6b1ca6fa3f"
+          "rawBytes": 577719,
+          "sha256": "66d7b6e16867d06b911ab47eaeae94bd46f47741fc64ccf73780a4daa674229e"
         },
         "JOS": {
           "path": "leaf/keil-delitzsch/JOS.leaf",
@@ -5451,20 +5460,20 @@
         "1CH": {
           "path": "leaf/keil-delitzsch/1CH.leaf",
           "r2Path": "helloao/keil-delitzsch/1CH.leaf",
-          "notes": 412,
+          "notes": 413,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 290993,
-          "sha256": "c38ce47534439b16d973d73228bb90f1a8b6342b67e8666cd4c01cda419c9e9b"
+          "rawBytes": 292710,
+          "sha256": "716d3dad4537b9c159688fe1f2e2fe2aafc9cfacc1b6f5cf887a36749caba4d0"
         },
         "2CH": {
           "path": "leaf/keil-delitzsch/2CH.leaf",
           "r2Path": "helloao/keil-delitzsch/2CH.leaf",
-          "notes": 121,
+          "notes": 134,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 315206,
-          "sha256": "49982117514c60ffae1902747ae4dab95d36498522a2b3dffa2a77dd6a6f0c95"
+          "rawBytes": 334507,
+          "sha256": "f2b0396b0bd7d1adb87afcd751da6e3da42228db9cb8c9ec2d990395988aa0af"
         },
         "EZR": {
           "path": "leaf/keil-delitzsch/EZR.leaf",
@@ -5708,10 +5717,10 @@
       "qualityNote": "Legacy SWORD plaintext; occasional residual footnote markers and dense abbreviations.",
       "upstreamUrl": "https://bible.helloao.org/api/c/jamieson-fausset-brown/complete.simple.json",
       "kind": "sharded",
-      "notes": 17109,
+      "notes": 18457,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 10360225,
+      "rawBytes": 10952400,
       "bookCount": 66,
       "r2FullPath": "helloao/jamieson-fausset-brown.leaf",
       "books": {
@@ -5799,11 +5808,11 @@
         "2SA": {
           "path": "leaf/jamieson-fausset-brown/2SA.leaf",
           "r2Path": "helloao/jamieson-fausset-brown/2SA.leaf",
-          "notes": 210,
+          "notes": 220,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 116810,
-          "sha256": "fa535030cb10f6379f42e1d3181fe7734404b5b21034aaa585ca31ca0db94359"
+          "rawBytes": 125283,
+          "sha256": "ea61b229d4a5a095b2656e9f1bc668d3e081e22dcde54fb18dfd9def0abe0e88"
         },
         "1KI": {
           "path": "leaf/jamieson-fausset-brown/1KI.leaf",
@@ -5835,11 +5844,11 @@
         "2CH": {
           "path": "leaf/jamieson-fausset-brown/2CH.leaf",
           "r2Path": "helloao/jamieson-fausset-brown/2CH.leaf",
-          "notes": 258,
+          "notes": 260,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 166084,
-          "sha256": "816f1dca163d61321ad69541fe9a6cebffdff55748d80c234f49d4fddd3c5c3e"
+          "rawBytes": 166366,
+          "sha256": "42d59e4888ee719ed5956c4d0e9f27b694530f5b3379dde1c4c7b8aaa412fe0c"
         },
         "EZR": {
           "path": "leaf/jamieson-fausset-brown/EZR.leaf",
@@ -5880,11 +5889,11 @@
         "PSA": {
           "path": "leaf/jamieson-fausset-brown/PSA.leaf",
           "r2Path": "helloao/jamieson-fausset-brown/PSA.leaf",
-          "notes": 800,
+          "notes": 1650,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 180287,
-          "sha256": "df50d13df40c1a7a30a15e9e1f2b50b7e95c5cd1228c2c94c30a93d66143f55e"
+          "rawBytes": 385845,
+          "sha256": "e8a5764053512bad9398b64c86e541f2e5a800d7016a943192739867403852ff"
         },
         "PRO": {
           "path": "leaf/jamieson-fausset-brown/PRO.leaf",
@@ -5907,11 +5916,11 @@
         "SNG": {
           "path": "leaf/jamieson-fausset-brown/SNG.leaf",
           "r2Path": "helloao/jamieson-fausset-brown/SNG.leaf",
-          "notes": 1,
+          "notes": 116,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 11570,
-          "sha256": "bb838985796f5425091fb441ca2f145472da45943c7ea3b41e2c7d1de22c91f2"
+          "rawBytes": 120739,
+          "sha256": "a491c8bbe7c4036aa7588cd0b2770266d4507b075fa3dd6e1ac7422505cbc5dd"
         },
         "ISA": {
           "path": "leaf/jamieson-fausset-brown/ISA.leaf",
@@ -6069,20 +6078,20 @@
         "MAT": {
           "path": "leaf/jamieson-fausset-brown/MAT.leaf",
           "r2Path": "helloao/jamieson-fausset-brown/MAT.leaf",
-          "notes": 514,
+          "notes": 558,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 441758,
-          "sha256": "701c157dd7445e1b7950f2713756ed724b5e9ffa71128b33abd100489285e87f"
+          "rawBytes": 474715,
+          "sha256": "d7973ef48ef74ac3964f10a62d7510a7b44bfc300f1cbf9e0bb2816cbbec9466"
         },
         "MRK": {
           "path": "leaf/jamieson-fausset-brown/MRK.leaf",
           "r2Path": "helloao/jamieson-fausset-brown/MRK.leaf",
-          "notes": 47,
+          "notes": 374,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 34196,
-          "sha256": "654f6acf4dc528010aa36d62d78c590947ae5530ea76252272d3847d78569184"
+          "rawBytes": 269932,
+          "sha256": "82acf45e853a3d61d36f996140d1f16a94855f89b373bc1568a67e3262279309"
         },
         "LUK": {
           "path": "leaf/jamieson-fausset-brown/LUK.leaf",
@@ -7057,7 +7066,7 @@
       "notes": 11978,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 6129529,
+      "rawBytes": 6135284,
       "bookCount": 4,
       "r2FullPath": "helloao/catena.leaf",
       "books": {
@@ -7085,8 +7094,8 @@
           "notes": 3357,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1687260,
-          "sha256": "e8366ef28c678085c32865cb120073c0be59ad3b6e95620928e979d4e0dcd86a"
+          "rawBytes": 1689155,
+          "sha256": "a8a1624c5244fce6ecd5c85dda5d43ea62d9178eda501408b98b2fb9166b6f94"
         },
         "JHN": {
           "path": "leaf/catena/JHN.leaf",
@@ -7094,8 +7103,8 @@
           "notes": 2688,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1366915,
-          "sha256": "8bf83295c8aa6f0eb3cce5ad375784d280dfb49b0b6706aac2976ac1ad0b4740"
+          "rawBytes": 1370775,
+          "sha256": "3853f9a245e9a377a4bba61fa327587b9929bb1223491af374120703903b9b94"
         }
       }
     },
@@ -7114,102 +7123,102 @@
       "qualityNote": "Cleaned web patristic anthology; occasional long multi-paragraph extracts and minor punctuation quirks.",
       "upstreamUrl": "https://github.com/neuu-org/bible-commentaries-dataset",
       "kind": "sharded",
-      "notes": 5267,
+      "notes": 4499,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 5057044,
+      "rawBytes": 3452037,
       "bookCount": 10,
       "r2FullPath": "patristic/commentaries.leaf",
       "books": {
         "ROM": {
           "path": "leaf/patristic/ROM.leaf",
           "r2Path": "patristic/ROM.leaf",
-          "notes": 2028,
+          "notes": 1767,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1944229,
-          "sha256": "c858915b02899f1126d7448560a64f1b638f77f69b7157cc84d0af2dbe20dc02"
+          "rawBytes": 867780,
+          "sha256": "92879173dddd1d4b9a9f898c5d0a8a018eb28ec4edc56b7a3df19afcf2741166"
         },
         "GAL": {
           "path": "leaf/patristic/GAL.leaf",
           "r2Path": "patristic/GAL.leaf",
-          "notes": 956,
+          "notes": 758,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 810648,
-          "sha256": "92d8c0dd16bbe2e3a3ecdba598afd558d261b6b93a8da82c5325fb206189ebb5"
+          "rawBytes": 488707,
+          "sha256": "c85389d31a4f3005e327d802d767b01f44d1ddcf7a6576f24cedc503c4cf16a8"
         },
         "EPH": {
           "path": "leaf/patristic/EPH.leaf",
           "r2Path": "patristic/EPH.leaf",
-          "notes": 854,
+          "notes": 775,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 892335,
-          "sha256": "ea38311e6f693b7b3f59da7e777f43a18f08f56694a5aaa725403f981d36268c"
+          "rawBytes": 850427,
+          "sha256": "cd154edf49396dd7323c70c03eec82fe0c6830436a003efac86085de85e0d2f6"
         },
         "PHP": {
           "path": "leaf/patristic/PHP.leaf",
           "r2Path": "patristic/PHP.leaf",
-          "notes": 525,
+          "notes": 475,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 542456,
-          "sha256": "cdb04b91c28ccf754f69720e90550f1d8e529a348d7a8f0aadf08131e4493894"
+          "rawBytes": 517932,
+          "sha256": "927bbe4ea175dad2f4d04ddf0e902697060e55b7d72f6a72cc096413cf25d3fd"
         },
         "COL": {
           "path": "leaf/patristic/COL.leaf",
           "r2Path": "patristic/COL.leaf",
-          "notes": 446,
+          "notes": 405,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 467085,
-          "sha256": "8d08c6ef82d79a0ac327eca3b32f72d03558380145fd8fb8d4fc0694309bdfb4"
+          "rawBytes": 444320,
+          "sha256": "32a6e15ec5a36c52b121bf281b93d30a9c7b06362cdb40f2768570e52ac69015"
         },
         "TIT": {
           "path": "leaf/patristic/TIT.leaf",
           "r2Path": "patristic/TIT.leaf",
-          "notes": 222,
+          "notes": 183,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 208220,
-          "sha256": "f0abc2e94860b60812d5c8f64fd69183ace8e94a9fa3288efe0fee1dd72ebe3b"
+          "rawBytes": 184675,
+          "sha256": "c9b28e4728f2b68e966c23deb4fad6ef66322fa049092817f0aabfe92ebe6a81"
         },
         "PHM": {
           "path": "leaf/patristic/PHM.leaf",
           "r2Path": "patristic/PHM.leaf",
-          "notes": 130,
+          "notes": 97,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 110265,
-          "sha256": "a2fbb99e27a89e6337b2456ecdc1cf1b61a538265ce536fc4e9adf8a632a9ef0"
+          "rawBytes": 83872,
+          "sha256": "dcb62ddcb999446eba4cbc493b5df6e29c5e5032e4694c78e13e4ba85f051850"
         },
         "2JN": {
           "path": "leaf/patristic/2JN.leaf",
           "r2Path": "patristic/2JN.leaf",
-          "notes": 25,
+          "notes": 9,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 29631,
-          "sha256": "9de86797683a4dd4ae2dc6e171fe5dccfd4479e9097380e7ad4cb6d782aca4fb"
+          "rawBytes": 4008,
+          "sha256": "324a6c2906b16c4b5c52cc88f007c38162db87863a6eaf95e2aed9b2b8a25567"
         },
         "3JN": {
           "path": "leaf/patristic/3JN.leaf",
           "r2Path": "patristic/3JN.leaf",
-          "notes": 19,
+          "notes": 4,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 21244,
-          "sha256": "621eefef3515e553ed98288a4c3cff0ba501e80c371bfe5bd4b4d328c2d4cd79"
+          "rawBytes": 1207,
+          "sha256": "c89459ec3de811d2e3e782c833eb07e8c5987be766acaf42ab2d565202b7b226"
         },
         "JUD": {
           "path": "leaf/patristic/JUD.leaf",
           "r2Path": "patristic/JUD.leaf",
-          "notes": 62,
+          "notes": 26,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 30931,
-          "sha256": "60f2cc096ccc1f4de5b121290debab16e8741758fc40840171553d107c2ab902"
+          "rawBytes": 9109,
+          "sha256": "82b15525a67369ea646696550092c4cbfef54a9f45469025c388dd0f5bd67c75"
         }
       }
     },
@@ -7230,10 +7239,10 @@
       "notes": 0,
       "xrefs": 1496,
       "chains": 231,
-      "rawBytes": 62698,
+      "rawBytes": 62686,
       "path": "leaf/eusebian-canons.leaf",
       "r2Path": "xrefs/eusebian-canons.leaf",
-      "sha256": "7e73ab1430473d41b5b85b5275842cac514815eac603230c4372d62450d3ecc1"
+      "sha256": "73cf1ddb47477947d52e0e817d950a28e9f25c69115c5395a08d177079c3eec7"
     },
     {
       "id": "openbible-topics",
@@ -7315,13 +7324,13 @@
       "quality": "clean",
       "upstreamUrl": "https://symbolics.dev/api/v1/documents/augsburg1530",
       "kind": "single",
-      "notes": 71,
-      "xrefs": 5,
-      "chains": 5,
-      "rawBytes": 23693,
+      "notes": 94,
+      "xrefs": 62,
+      "chains": 9,
+      "rawBytes": 78639,
       "path": "leaf/augsburg_confession.leaf",
       "r2Path": "creeds/augsburg_confession.leaf",
-      "sha256": "78be01e3cc0ee069922ec906f66ae6200bd6db79492b2b0c890edfc98fc26989"
+      "sha256": "bdbd358116658a47419cd60c1cbf3baa25e38a7ef2e12169e87a88d82c3ff9b5"
     },
     {
       "id": "spurgeon_catechism",
@@ -9064,21 +9073,21 @@
       "quality": "clean",
       "upstreamUrl": "https://ccel.org/ccel/schaff/npnf107.xml",
       "kind": "sharded",
-      "notes": 134,
+      "notes": 135,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 2433655,
+      "rawBytes": 2455989,
       "bookCount": 2,
       "r2FullPath": "ccel/augustine-john.leaf",
       "books": {
         "JHN": {
           "path": "leaf/augustine-john/JHN.leaf",
           "r2Path": "ccel/augustine-john/JHN.leaf",
-          "notes": 124,
+          "notes": 125,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 2112048,
-          "sha256": "c549d92c28178b04318037cf876e3b163f4ebcf44c2130a5a79b59e1a6bac88a"
+          "rawBytes": 2134382,
+          "sha256": "368ea97de972279adacce3428d310ff67be4036e1c254d813ae1f2408c1dee94"
         },
         "1JN": {
           "path": "leaf/augustine-john/1JN.leaf",
@@ -9105,52 +9114,52 @@
       "quality": "clean",
       "upstreamUrl": "https://ccel.org/ccel/schaff/npnf108.xml",
       "kind": "single",
-      "notes": 1981,
+      "notes": 1994,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 3777591,
+      "rawBytes": 4104599,
       "path": "leaf/augustine-psalms.leaf",
       "r2Path": "ccel/augustine-psalms.leaf",
-      "sha256": "67af0a778dac9367892910b5bdde047cd04a3b22c3c833fc26551745472dba46"
+      "sha256": "e42bfea72388b15d11bdc7b28e9047bbd36b0040edae3aed5833d079ad409c76"
     },
     {
       "id": "chrysostom-homilies",
       "category": "church-fathers",
-      "title": "John Chrysostom — Homilies on Matthew, John, Acts, Romans & Hebrews",
+      "title": "John Chrysostom — Complete New Testament Homilies (17 Books)",
       "shortTitle": "Chrysostom: NT Homilies",
       "author": "St. John Chrysostom",
-      "by": "source:chrysostom",
-      "description": "292 complete patristic homilies across 5 New Testament books from native CCEL Schaff NPNF XML.",
-      "license": "Public Domain (CCEL ThML XML, Schaff NPNF1-10/11/14)",
+      "by": "source:john-chrysostom",
+      "description": "Complete patristic homilies across Matthew, John, Acts, Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon, and Hebrews from native CCEL Schaff NPNF1-10–14 XML.",
+      "license": "Public Domain (CCEL ThML XML, Schaff NPNF1-10–14)",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "publicDomain": true,
       "quality": "clean",
       "upstreamUrl": "https://ccel.org/ccel/schaff/npnf110.xml",
       "kind": "sharded",
-      "notes": 292,
+      "notes": 483,
       "xrefs": 0,
       "chains": 0,
-      "rawBytes": 7164577,
-      "bookCount": 5,
+      "rawBytes": 11971121,
+      "bookCount": 17,
       "r2FullPath": "ccel/chrysostom-homilies.leaf",
       "books": {
         "MAT": {
           "path": "leaf/chrysostom-homilies/MAT.leaf",
           "r2Path": "ccel/chrysostom-homilies/MAT.leaf",
-          "notes": 85,
+          "notes": 86,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 2327789,
-          "sha256": "6198e7eab9963a400a989d6581c77b81a989ec657b4e5ff51c8ade103d945e93"
+          "rawBytes": 2361504,
+          "sha256": "3ce8177a01422c0e7ec4967f67962ae9df9f0fe5844ff2fc9286eeb91ad0acd2"
         },
         "JHN": {
           "path": "leaf/chrysostom-homilies/JHN.leaf",
           "r2Path": "ccel/chrysostom-homilies/JHN.leaf",
-          "notes": 86,
+          "notes": 88,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1608047,
-          "sha256": "000ab69036dcc83a854e43f5f6ac6fcaf6f0aa79b2d047a8dae57b13bd5c6a98"
+          "rawBytes": 1639260,
+          "sha256": "aff0e9ce467402c368beefa1d0814fe619ab43ff1fab60b391b35da8424712f6"
         },
         "ACT": {
           "path": "leaf/chrysostom-homilies/ACT.leaf",
@@ -9158,8 +9167,8 @@
           "notes": 55,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1384817,
-          "sha256": "0fbcc6d75c3abb1ced6bc8c1b13b78cf9b2001f44a935ea51b042cb078c4439c"
+          "rawBytes": 1383894,
+          "sha256": "178e90d6baee47f5d3501743ce827cebe274bb8090f52b26f9af116a6dc674cd"
         },
         "ROM": {
           "path": "leaf/chrysostom-homilies/ROM.leaf",
@@ -9167,8 +9176,116 @@
           "notes": 32,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 1075277,
-          "sha256": "0363d3750b40912e7b908f8920b67bb86abbdfed551c3b269fde3472a9a24fee"
+          "rawBytes": 1076308,
+          "sha256": "6ce79bff7facee07242ece1fd1d2b9d334bb08f0f9d5f5c39b8d6ad3e4113e33"
+        },
+        "1CO": {
+          "path": "leaf/chrysostom-homilies/1CO.leaf",
+          "r2Path": "ccel/chrysostom-homilies/1CO.leaf",
+          "notes": 44,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 1365442,
+          "sha256": "9c4fba161664fe44684b4c489a898819e31c9207963a50f24c2c8ad51f77ad0e"
+        },
+        "2CO": {
+          "path": "leaf/chrysostom-homilies/2CO.leaf",
+          "r2Path": "ccel/chrysostom-homilies/2CO.leaf",
+          "notes": 30,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 737081,
+          "sha256": "c74d05f1a86f1f40ebdac733af7e7b4d99e7c9d046f3a7053e3b8299645578db"
+        },
+        "GAL": {
+          "path": "leaf/chrysostom-homilies/GAL.leaf",
+          "r2Path": "ccel/chrysostom-homilies/GAL.leaf",
+          "notes": 6,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 222475,
+          "sha256": "cc4b3c8bcc72dbf84631a2c629908c61db18ac2668f834552a285cb9594efa97"
+        },
+        "EPH": {
+          "path": "leaf/chrysostom-homilies/EPH.leaf",
+          "r2Path": "ccel/chrysostom-homilies/EPH.leaf",
+          "notes": 25,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 610006,
+          "sha256": "71b318bb217f35826fe05d2008b6b3a70953d3fcb17006349a23dc1242f6a143"
+        },
+        "PHP": {
+          "path": "leaf/chrysostom-homilies/PHP.leaf",
+          "r2Path": "ccel/chrysostom-homilies/PHP.leaf",
+          "notes": 16,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 379400,
+          "sha256": "dcf95dad589de6a351531775598b31f1c288c5a140b8d583a93643b9dd9875c4"
+        },
+        "COL": {
+          "path": "leaf/chrysostom-homilies/COL.leaf",
+          "r2Path": "ccel/chrysostom-homilies/COL.leaf",
+          "notes": 12,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 319470,
+          "sha256": "bced571e62c94f77531001b54fb2a9847d4b0335266dbf69db1622e09f78195f"
+        },
+        "1TH": {
+          "path": "leaf/chrysostom-homilies/1TH.leaf",
+          "r2Path": "ccel/chrysostom-homilies/1TH.leaf",
+          "notes": 11,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 260666,
+          "sha256": "17464a0db133761729331efbdd517f56dce8507f5c58b8e707db1d9a94841bc6"
+        },
+        "2TH": {
+          "path": "leaf/chrysostom-homilies/2TH.leaf",
+          "r2Path": "ccel/chrysostom-homilies/2TH.leaf",
+          "notes": 5,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 108524,
+          "sha256": "7b6f99b5599295e31292a085c1ebe8d28ff5fbabdcf82cee2ba4af1f857f80f2"
+        },
+        "1TI": {
+          "path": "leaf/chrysostom-homilies/1TI.leaf",
+          "r2Path": "ccel/chrysostom-homilies/1TI.leaf",
+          "notes": 19,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 331839,
+          "sha256": "dd6fdd5b9235cfdd0da34d5fc02f955dac89f13878f8f2925a6775f7167c43b2"
+        },
+        "2TI": {
+          "path": "leaf/chrysostom-homilies/2TI.leaf",
+          "r2Path": "ccel/chrysostom-homilies/2TI.leaf",
+          "notes": 10,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 219904,
+          "sha256": "daf0b14809c514b26ceef3e66fe2452a9632189170da4abbc2cf762196464932"
+        },
+        "TIT": {
+          "path": "leaf/chrysostom-homilies/TIT.leaf",
+          "r2Path": "ccel/chrysostom-homilies/TIT.leaf",
+          "notes": 6,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 122935,
+          "sha256": "243bd3f341baee6b8f2ab586487877614a4e1f2a62fc020a99638ac1c1dd962a"
+        },
+        "PHM": {
+          "path": "leaf/chrysostom-homilies/PHM.leaf",
+          "r2Path": "ccel/chrysostom-homilies/PHM.leaf",
+          "notes": 4,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 61760,
+          "sha256": "e77164380e3bac4df29334f8f12a54ddcc70b82e07cd2110e07abc26398c457a"
         },
         "HEB": {
           "path": "leaf/chrysostom-homilies/HEB.leaf",
@@ -9176,8 +9293,8 @@
           "notes": 34,
           "xrefs": 0,
           "chains": 0,
-          "rawBytes": 768647,
-          "sha256": "ddd86ee7c80c99c0bf4bd6afedd93ec23bf06ddc35cd38e13b63dd3d6a239628"
+          "rawBytes": 770653,
+          "sha256": "4bbad1b5ff98fd159249ed67bddd6445a2f553b59eba0d016e7d158697d243ac"
         }
       }
     },
@@ -9812,6 +9929,379 @@
       "path": "leaf/owen-mortification-of-sin.leaf",
       "r2Path": "treatises/owen-mortification-of-sin.leaf",
       "sha256": "1454044c8b740087abe31708593386b9f98f60b553bc54c097bde4dca36ebd97"
+    },
+    {
+      "id": "belgic_confession",
+      "category": "creeds",
+      "title": "Belgic Confession (1561)",
+      "shortTitle": "Belgic Confession",
+      "author": "Guido de Brès (1561 / Synod of Dort 1619)",
+      "by": "source:belgic-confession",
+      "description": "37 articles of the Reformed Belgic Confession anchored to Scripture with proof-text chains (Philip Schaff, Creeds of Christendom Vol. III).",
+      "license": "Public Domain (CCEL ThML XML)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "publicDomain": true,
+      "quality": "clean",
+      "upstreamUrl": "https://ccel.org/ccel/schaff/creeds3.xml",
+      "kind": "single",
+      "notes": 747,
+      "xrefs": 579,
+      "chains": 34,
+      "rawBytes": 652161,
+      "path": "leaf/belgic_confession.leaf",
+      "r2Path": "creeds/belgic_confession.leaf",
+      "sha256": "4416d4d4efed1efd0e54636a387147429519f710020f6c4d06c0b458a7253958"
+    },
+    {
+      "id": "canons_of_dort",
+      "category": "creeds",
+      "title": "Canons of Dort (1619)",
+      "shortTitle": "Canons of Dort",
+      "author": "Synod of Dort (1618–1619)",
+      "by": "source:canons-of-dort",
+      "description": "Five Heads of Doctrine from the National Synod of Dort anchored to Scripture with proof-text chains.",
+      "license": "CC0 1.0 / Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publicDomain": true,
+      "quality": "clean",
+      "upstreamUrl": "https://symbolics.dev/api/v1/documents/dort1619",
+      "kind": "single",
+      "notes": 20,
+      "xrefs": 8,
+      "chains": 7,
+      "rawBytes": 15138,
+      "path": "leaf/canons_of_dort.leaf",
+      "r2Path": "creeds/canons_of_dort.leaf",
+      "sha256": "25fc7001062ed1a8cc31fb14a068ba2488659de7f50492a159f42b0af147b039"
+    },
+    {
+      "id": "rashi-prophets-writings",
+      "category": "commentaries",
+      "title": "Rashi on the Prophets & Writings (Nevi'im & Ketuvim)",
+      "shortTitle": "Rashi: Prophets & Writings",
+      "author": "Rashi (Rabbi Shlomo Yitzchaki, 1040–1105)",
+      "by": "source:rashi",
+      "description": "Classical medieval Jewish commentary across all 34 books of the Prophets and Writings (Joshua through Malachi), completing full 39-book OT Rashi coverage alongside Rashi on the Torah.",
+      "license": "Public Domain / CC0 (Sefaria open translation)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "publicDomain": true,
+      "quality": "clean",
+      "upstreamUrl": "https://www.sefaria.org/texts/Tanakh/Rishonim%20on%20Tanakh/Rashi",
+      "kind": "sharded",
+      "notes": 10810,
+      "xrefs": 0,
+      "chains": 0,
+      "rawBytes": 4519093,
+      "bookCount": 34,
+      "r2FullPath": "rashi-prophets-writings.leaf",
+      "books": {
+        "JOS": {
+          "path": "leaf/rashi-prophets-writings/JOS.leaf",
+          "r2Path": "rashi-prophets-writings/JOS.leaf",
+          "notes": 231,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 121318,
+          "sha256": "12f7df1322ad7009ac51f59d13663bcc0c2d109c875d68b3d4ef8abaa238767f"
+        },
+        "JDG": {
+          "path": "leaf/rashi-prophets-writings/JDG.leaf",
+          "r2Path": "rashi-prophets-writings/JDG.leaf",
+          "notes": 296,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 101019,
+          "sha256": "5b9b7b2b2bb00bdfdf37c2eb036a529bfe67a994bd078bbac1b8f3c45938c629"
+        },
+        "RUT": {
+          "path": "leaf/rashi-prophets-writings/RUT.leaf",
+          "r2Path": "rashi-prophets-writings/RUT.leaf",
+          "notes": 47,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 27904,
+          "sha256": "d34744d2525f2960835c14a9d8111028b67729323545eb1f18f6737fb191a47f"
+        },
+        "1SA": {
+          "path": "leaf/rashi-prophets-writings/1SA.leaf",
+          "r2Path": "rashi-prophets-writings/1SA.leaf",
+          "notes": 394,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 163676,
+          "sha256": "f84b717986632b74c606b70fa3c518d1dca8f6fa55eae426293f471c5200e610"
+        },
+        "2SA": {
+          "path": "leaf/rashi-prophets-writings/2SA.leaf",
+          "r2Path": "rashi-prophets-writings/2SA.leaf",
+          "notes": 315,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 119416,
+          "sha256": "61714ca9dafb0949b1a238e6815deb6d8604b2c871db351b004d1d3b0e31659d"
+        },
+        "1KI": {
+          "path": "leaf/rashi-prophets-writings/1KI.leaf",
+          "r2Path": "rashi-prophets-writings/1KI.leaf",
+          "notes": 371,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 174680,
+          "sha256": "0db545054ca21a6073cd151b7f40af5e304eabd8f283bc80f56cf2ce2e31207f"
+        },
+        "2KI": {
+          "path": "leaf/rashi-prophets-writings/2KI.leaf",
+          "r2Path": "rashi-prophets-writings/2KI.leaf",
+          "notes": 318,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 156023,
+          "sha256": "3d7458b407b4bb2c94ac03f2092c51e253b069e59892ba6d821402eabdf79f3a"
+        },
+        "1CH": {
+          "path": "leaf/rashi-prophets-writings/1CH.leaf",
+          "r2Path": "rashi-prophets-writings/1CH.leaf",
+          "notes": 400,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 193199,
+          "sha256": "31edc2011c7232e40fb1e993432d33cef8802c708f0b7dff656f5e4a0db54389"
+        },
+        "2CH": {
+          "path": "leaf/rashi-prophets-writings/2CH.leaf",
+          "r2Path": "rashi-prophets-writings/2CH.leaf",
+          "notes": 438,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 219563,
+          "sha256": "33d76ae6825a0bcd625aa95a9c03f62d863cc459dce39d7b78c26a99a110990a"
+        },
+        "EZR": {
+          "path": "leaf/rashi-prophets-writings/EZR.leaf",
+          "r2Path": "rashi-prophets-writings/EZR.leaf",
+          "notes": 174,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 68496,
+          "sha256": "c85a3f9477ec334e591cd41f225adc38cf96c852e32ce0ca09afc3a4193d2bd7"
+        },
+        "NEH": {
+          "path": "leaf/rashi-prophets-writings/NEH.leaf",
+          "r2Path": "rashi-prophets-writings/NEH.leaf",
+          "notes": 223,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 65716,
+          "sha256": "bf1c9ea3b8ee60a28c31a4b9f7ae803ea35b2a69cc788d5e83b306a0be9d76fe"
+        },
+        "EST": {
+          "path": "leaf/rashi-prophets-writings/EST.leaf",
+          "r2Path": "rashi-prophets-writings/EST.leaf",
+          "notes": 94,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 41008,
+          "sha256": "332fa14ee2b64e9695a30412770993f1388391c4ab65e68e56752e89222edd48"
+        },
+        "JOB": {
+          "path": "leaf/rashi-prophets-writings/JOB.leaf",
+          "r2Path": "rashi-prophets-writings/JOB.leaf",
+          "notes": 853,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 274678,
+          "sha256": "01b921a94191ce4188fb60d26441c6de47c9ad7ec212d3bbbd86ad1b5e57c04b"
+        },
+        "PSA": {
+          "path": "leaf/rashi-prophets-writings/PSA.leaf",
+          "r2Path": "rashi-prophets-writings/PSA.leaf",
+          "notes": 1584,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 509176,
+          "sha256": "5e7365329664f1ea87887354e48c8b5745888a7bf3a3d967cc6e961d0b688ac6"
+        },
+        "PRO": {
+          "path": "leaf/rashi-prophets-writings/PRO.leaf",
+          "r2Path": "rashi-prophets-writings/PRO.leaf",
+          "notes": 692,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 210795,
+          "sha256": "41e018a4e37dabf563c1f0a0e940c37edc9eebb3c01f614ee535562d5658a8ca"
+        },
+        "ECC": {
+          "path": "leaf/rashi-prophets-writings/ECC.leaf",
+          "r2Path": "rashi-prophets-writings/ECC.leaf",
+          "notes": 211,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 185514,
+          "sha256": "5625b3c29dc788d83411f6257363af2867ec84b218a8f88c6c758df3f55f2e8e"
+        },
+        "SNG": {
+          "path": "leaf/rashi-prophets-writings/SNG.leaf",
+          "r2Path": "rashi-prophets-writings/SNG.leaf",
+          "notes": 113,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 124168,
+          "sha256": "b30701d98fca7eb0477b2ee11cbd4a37c950c067858654ad15e4513acda5bedb"
+        },
+        "ISA": {
+          "path": "leaf/rashi-prophets-writings/ISA.leaf",
+          "r2Path": "rashi-prophets-writings/ISA.leaf",
+          "notes": 1132,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 560710,
+          "sha256": "72c610801971b8b2b9f639d7518ba5925dea435650f0bcaeb77adb84be3712bc"
+        },
+        "JER": {
+          "path": "leaf/rashi-prophets-writings/JER.leaf",
+          "r2Path": "rashi-prophets-writings/JER.leaf",
+          "notes": 778,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 231221,
+          "sha256": "962188fbc28aa7d186e7875702939dfba18aa9f821efb5e4e15aafe6f004902c"
+        },
+        "LAM": {
+          "path": "leaf/rashi-prophets-writings/LAM.leaf",
+          "r2Path": "rashi-prophets-writings/LAM.leaf",
+          "notes": 110,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 61307,
+          "sha256": "433da75086668b506aa0bfa0d31b99bdc84b8c119e3fbfd02c393eecce6ce0ff"
+        },
+        "EZK": {
+          "path": "leaf/rashi-prophets-writings/EZK.leaf",
+          "r2Path": "rashi-prophets-writings/EZK.leaf",
+          "notes": 880,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 398620,
+          "sha256": "cc78500b304de7553acaf7ba8fee2cbf76cdcd61288758c83a41238821e95516"
+        },
+        "DAN": {
+          "path": "leaf/rashi-prophets-writings/DAN.leaf",
+          "r2Path": "rashi-prophets-writings/DAN.leaf",
+          "notes": 301,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 119628,
+          "sha256": "8607cc88140c88fb9b45c44c5bca2b7ef6c3bbd209201b9d5b18c83a573fe428"
+        },
+        "HOS": {
+          "path": "leaf/rashi-prophets-writings/HOS.leaf",
+          "r2Path": "rashi-prophets-writings/HOS.leaf",
+          "notes": 186,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 101910,
+          "sha256": "2b84f2bc54e90cb18f3ae273de952c6c5753a11dd83230a3e9595e6d87031425"
+        },
+        "JOL": {
+          "path": "leaf/rashi-prophets-writings/JOL.leaf",
+          "r2Path": "rashi-prophets-writings/JOL.leaf",
+          "notes": 42,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 12696,
+          "sha256": "26e1bdf8338b4112eda28616750d63d6b199e7313d0717f341795efaa949580a"
+        },
+        "AMO": {
+          "path": "leaf/rashi-prophets-writings/AMO.leaf",
+          "r2Path": "rashi-prophets-writings/AMO.leaf",
+          "notes": 119,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 51747,
+          "sha256": "6d86ca31fea05cb6d43c8d1e0516508bcf14f75109c9704139a080f09f9695f2"
+        },
+        "OBA": {
+          "path": "leaf/rashi-prophets-writings/OBA.leaf",
+          "r2Path": "rashi-prophets-writings/OBA.leaf",
+          "notes": 18,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 7872,
+          "sha256": "7e9e5dbdb613b8acc30bbae69aeab81c203cc4f7ab36091fdbdbcb690841a6fd"
+        },
+        "JON": {
+          "path": "leaf/rashi-prophets-writings/JON.leaf",
+          "r2Path": "rashi-prophets-writings/JON.leaf",
+          "notes": 34,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 11188,
+          "sha256": "e674ecfbb81f8588c60cc05083983d6cbd6a68a517dca28ca26710e58f156d99"
+        },
+        "MIC": {
+          "path": "leaf/rashi-prophets-writings/MIC.leaf",
+          "r2Path": "rashi-prophets-writings/MIC.leaf",
+          "notes": 81,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 39064,
+          "sha256": "8b1f6fb608bfddf1a4e02bda09deeb1fd8727080feaec715bc3fc560af4d6f56"
+        },
+        "NAM": {
+          "path": "leaf/rashi-prophets-writings/NAM.leaf",
+          "r2Path": "rashi-prophets-writings/NAM.leaf",
+          "notes": 46,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 23023,
+          "sha256": "4723921d200e76c4ca1e6ae5b70015cecdec146f648837a6d230b06942ae0836"
+        },
+        "HAB": {
+          "path": "leaf/rashi-prophets-writings/HAB.leaf",
+          "r2Path": "rashi-prophets-writings/HAB.leaf",
+          "notes": 53,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 27580,
+          "sha256": "2c9d3051cc7907e07907965f5f067b351043840830a7b17a19bc3c7331226550"
+        },
+        "ZEP": {
+          "path": "leaf/rashi-prophets-writings/ZEP.leaf",
+          "r2Path": "rashi-prophets-writings/ZEP.leaf",
+          "notes": 40,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 12824,
+          "sha256": "317c932ac9699dbc30759e66bb8e6d6d4ec3d824b9442dfee3438416266d62cd"
+        },
+        "HAG": {
+          "path": "leaf/rashi-prophets-writings/HAG.leaf",
+          "r2Path": "rashi-prophets-writings/HAG.leaf",
+          "notes": 25,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 11170,
+          "sha256": "05900e2930057332acc31fe4092f9b92f05b56c3c5146f9362a0326c234bb454"
+        },
+        "ZEC": {
+          "path": "leaf/rashi-prophets-writings/ZEC.leaf",
+          "r2Path": "rashi-prophets-writings/ZEC.leaf",
+          "notes": 166,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 72058,
+          "sha256": "719b5a4cbbaac3e863c5ffb178bea24dd46d9c5c4d9c7338272b9069feda596f"
+        },
+        "MAL": {
+          "path": "leaf/rashi-prophets-writings/MAL.leaf",
+          "r2Path": "rashi-prophets-writings/MAL.leaf",
+          "notes": 45,
+          "xrefs": 0,
+          "chains": 0,
+          "rawBytes": 20126,
+          "sha256": "fc432b422b60fca0d06ae91daf510b4d89d0c6781f1558b8d35b18d01b186501"
+        }
+      }
     }
   ]
 }
