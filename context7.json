@@ -1,15 +1,16 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "projectTitle": "Open .leaf Library (Bible Commentaries, Church Fathers & TSK Cross-References)",
-  "description": "24 open-licensed Bible commentaries, Church Fathers, study notes, hymns, historic creeds & catechisms, and 341,488 TSK cross-references in validated plain-text .leaf format (301,454 notes, 346,406 xrefs, 1,550 chains, 0 errors).",
+  "projectTitle": "Open .leaf Library (Bible Commentaries, Church Fathers, Creeds & TSK Cross-References)",
+  "description": "49 open-licensed Bible commentaries, Church Fathers, study notes, hymns, historic creeds & catechisms, and whole-Bible cross-reference graphs in validated plain-text .leaf format (325,305 notes, 406,610 xrefs, 8,526 chains, 0 errors), queryable live via Interleaf QL at https://interleaf.bible/v1/library/query and zero-auth MCP at https://interleaf.bible/mcp/public.",
   "branch": "main",
   "excludeFolders": [
     "leaf"
   ],
   "rules": [
-    "Parse .leaf files with zero external dependencies using interleaf-core (pip install interleaf-core / cargo add interleaf-core), interleaf (npm i interleaf), or the offline leaf CLI.",
-    "For Python/ML/RAG pipelines, load pre-built Parquet tables via datasets.load_dataset('dpshade22/open-bible-commentaries', 'notes' | 'xrefs' | 'chains') and filter public_domain == True for zero share-alike terms.",
-    "For commercial or closed-source apps avoiding CC BY-SA, use the 20 Public Domain / CC0 packs (170,026 notes, 4,918 xrefs, 1,550 chains) via the public-domain release tarball.",
-    "Every anchor uses 85-book Paratext v11n: eng USFM coordinates (incl. Deuterocanonical books in Haydock, Early Fathers & Catechisms) and explicit provenance (by source:charles-spurgeon, by source:irenaeus, by source:matthew-henry, by source:tsk)."
+    "For single-passage, multi-pack, Strong's/BSB verse, or cross-reference queries without downloading 260 MB locally, use the keyless edge-cached REST & Interleaf QL API at https://interleaf.bible/v1/library/{catalog,passage,query,lexicon,interlinear} (docs: https://interleaf.bible/docs/automate/library-api, OpenAPI 3.1: https://interleaf.bible/openapi.json) or zero-auth Streamable HTTP MCP at https://interleaf.bible/mcp/public.",
+    "Parse local .leaf files with zero external dependencies using interleaf-core (pip install interleaf-core / cargo add interleaf-core), interleaf (npm i interleaf), or the offline interleaf CLI.",
+    "For Python/ML/RAG pipelines or unbounded 260 MB full-corpus analytics, load pre-built Parquet tables via datasets.load_dataset('dpshade22/open-bible-commentaries', 'notes' | 'xrefs' | 'chains') and filter public_domain == True for zero share-alike terms.",
+    "For commercial or closed-source apps avoiding CC BY-SA, use the 41 Public Domain / CC0 packs via the public-domain release tarball.",
+    "Every anchor uses 85-book Paratext v11n: eng USFM coordinates (incl. Deuterocanonical books in Haydock, Early Fathers & Catechisms) and explicit provenance (by source:john-calvin, by source:irenaeus, by source:matthew-henry, by source:tsk)."
   ]
 }

@@ -110,13 +110,15 @@ configs:
 
 ### Live Zero-Auth HTTP QL API & Public MCP (Zero Download / Zero Login)
 
-Query all ${totals.packs} packs, 13,282 Greek/Hebrew Strong's entries, and word-level BSB/KJV interlinear alignments directly via REST or connect any LLM client to **\`https://interleaf.bible/mcp/public\`** (zero-auth Streamable HTTP MCP):
+Query all ${totals.packs} packs, 31,086 BSB/KJV+Strong's verses, 13,282 Greek/Hebrew Strong's entries, and word-level interlinear alignments directly via REST or connect any LLM client to **\`https://interleaf.bible/mcp/public\`** (zero-auth Streamable HTTP MCP). Full docs: [interleaf.bible/docs/automate/library-api](https://interleaf.bible/docs/automate/library-api) · [OpenAPI 3.1](https://interleaf.bible/openapi.json).
 
 \`\`\`bash
 # Merged commentary, patristics, creeds & TSK on Romans 8:28 (JSON or ?format=leaf)
 curl -sS "https://interleaf.bible/v1/library/passage/ROM.8.28?format=leaf&packs=john-calvin,tsk"
 
-# Full Interleaf QL across all ${totals.packs} packs, whole-Bible chains, and typed NT -> OT xrefs
+# Full Interleaf QL: BSB+Strong's verses, 49-pack commentaries, whole-Bible chains & typed NT -> OT xrefs
+curl -sS --get --data-urlencode 'q=verses where ref in ROM.8 and strongs = G4151' \\
+  "https://interleaf.bible/v1/library/query"
 curl -sS --get --data-urlencode 'q=notes where ref in ROM.8 and text contains "adoption" group by by' \\
   "https://interleaf.bible/v1/library/query"
 curl -sS --get --data-urlencode 'q=xrefs where NT -> OT and rel = fulfills limit 50' \\

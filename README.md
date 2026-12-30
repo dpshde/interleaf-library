@@ -92,11 +92,17 @@ See [`showcase/`](./showcase/README.md) for two pre-merged multi-author `.leaf` 
 
 ### Live Zero-Auth HTTP & Interleaf QL API (No Download Needed)
 
-Query all 49 packs, 13,282 Greek/Hebrew Strong's entries, and word-level BSB/KJV interlinear alignments directly from the Cloudflare edge, or drop **`https://interleaf.bible/mcp/public`** into any MCP client (Claude, Cursor, ChatGPT) with zero login:
+Query all 49 packs, 31,086 BSB/KJV+Strong's verses, 13,282 Greek/Hebrew Strong's entries, and word-level interlinear alignments directly from the Cloudflare edge, or drop **`https://interleaf.bible/mcp/public`** into any MCP client (Claude, Cursor, ChatGPT) with zero login. Full reference: **[Open Library & QL API Docs](https://interleaf.bible/docs/automate/library-api)** · **[OpenAPI 3.1](https://interleaf.bible/openapi.json)**.
 
 ```bash
 # Merged commentaries, Church Fathers, creeds & TSK for Romans 8:28 (JSON or ?format=leaf)
 curl -sS "https://interleaf.bible/v1/library/passage/ROM.8.28?format=leaf&packs=john-calvin,tsk"
+
+# Original-language Strong's verse search & joining 49 commentary packs with Greek G4151 (pneuma)
+curl -sS --get --data-urlencode 'q=verses where ref in ROM.8 and strongs = G4151' \
+  "https://interleaf.bible/v1/library/query"
+curl -sS --get --data-urlencode 'q=notes where ref in ROM.8 and strongs = G4151 group by by' \
+  "https://interleaf.bible/v1/library/query"
 
 # Full Interleaf QL across all 49 packs (grouped by historic voice)
 curl -sS --get --data-urlencode 'q=notes where ref in ROM.8 and text contains "adoption" group by by' \
