@@ -1,18 +1,18 @@
 {
   "version": 1,
   "release": "v2026.12.2",
-  "sourceSnapshot": "2026-12-30T05:25:10.575Z",
+  "sourceSnapshot": "2026-12-30T05:28:50.852Z",
   "format": "interleaf (.leaf) Part I v1.0-rc1",
   "specUrl": "https://github.com/dpshde/interleaf/blob/main/SPEC.md",
   "totals": {
-    "packs": 52,
-    "publicDomainPacks": 44,
-    "cleanPacks": 47,
-    "files": 1043,
-    "notes": 333976,
-    "xrefs": 407254,
-    "chains": 8571,
-    "rawBytes": 268431295
+    "packs": 54,
+    "publicDomainPacks": 46,
+    "cleanPacks": 49,
+    "files": 1045,
+    "notes": 335253,
+    "xrefs": 408022,
+    "chains": 8631,
+    "rawBytes": 269163345
   },
   "packs": [
     {
@@ -10302,6 +10302,50 @@
           "sha256": "fc432b422b60fca0d06ae91daf510b4d89d0c6781f1558b8d35b18d01b186501"
         }
       }
+    },
+    {
+      "id": "thirty_nine_articles",
+      "category": "creeds",
+      "title": "Thirty-Nine Articles of Religion (1571)",
+      "shortTitle": "Thirty-Nine Articles",
+      "author": "Church of England (1571) / Thomas Rogers (1607)",
+      "by": "source:thirty-nine-articles",
+      "description": "All 39 Anglican Articles of Religion anchored to Scripture with Thomas Rogers's (1607) 1,181 proof-texts and 38 doctrinal chains.",
+      "license": "CC0 1.0 / Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publicDomain": true,
+      "quality": "clean",
+      "upstreamUrl": "https://symbolics.dev/api/v1/documents/rogers1607",
+      "kind": "single",
+      "notes": 1181,
+      "xrefs": 694,
+      "chains": 38,
+      "rawBytes": 694324,
+      "path": "leaf/thirty_nine_articles.leaf",
+      "r2Path": "creeds/thirty_nine_articles.leaf",
+      "sha256": "1f5047dd0d6485c952fe55b8404309a0d9b55a112f650ab1d2291b1d3d849d06"
+    },
+    {
+      "id": "ecumenical_creeds",
+      "category": "creeds",
+      "title": "Ecumenical Creeds (Apostles', Nicene, Chalcedonian & Athanasian)",
+      "shortTitle": "Ecumenical Creeds",
+      "author": "Ancient Undivided Church (AD 325–500)",
+      "by": "source:ecumenical-creeds",
+      "description": "The four universal creeds of historic Christianity (Apostles', Nicene-Constantinopolitan 381, Chalcedonian Definition 451, and Athanasian Creed) anchored to Scripture with 22 doctrinal chains.",
+      "license": "CC0 1.0 / Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publicDomain": true,
+      "quality": "clean",
+      "upstreamUrl": "https://symbolics.dev/api/v1/documents/nicene381",
+      "kind": "single",
+      "notes": 96,
+      "xrefs": 74,
+      "chains": 22,
+      "rawBytes": 37726,
+      "path": "leaf/ecumenical_creeds.leaf",
+      "r2Path": "creeds/ecumenical_creeds.leaf",
+      "sha256": "28c0a955d5da8ac8f201b343e01fb0b8840d59190d2eb54ff9792a2a37705c2d"
     }
   ]
 }

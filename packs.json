@@ -856,6 +856,38 @@
       "dir": "leaf/rashi-prophets-writings",
       "r2Dir": "rashi-prophets-writings",
       "r2FullPath": "rashi-prophets-writings.leaf"
+    },
+    {
+      "id": "thirty_nine_articles",
+      "category": "creeds",
+      "title": "Thirty-Nine Articles of Religion (1571)",
+      "shortTitle": "Thirty-Nine Articles",
+      "author": "Church of England (1571) / Thomas Rogers (1607)",
+      "by": "source:thirty-nine-articles",
+      "description": "All 39 Anglican Articles of Religion anchored to Scripture with Thomas Rogers's (1607) 1,181 proof-texts and 38 doctrinal chains.",
+      "license": "CC0 1.0 / Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "quality": "clean",
+      "upstreamUrl": "https://symbolics.dev/api/v1/documents/rogers1607",
+      "kind": "single",
+      "path": "leaf/thirty_nine_articles.leaf",
+      "r2Path": "creeds/thirty_nine_articles.leaf"
+    },
+    {
+      "id": "ecumenical_creeds",
+      "category": "creeds",
+      "title": "Ecumenical Creeds (Apostles', Nicene, Chalcedonian & Athanasian)",
+      "shortTitle": "Ecumenical Creeds",
+      "author": "Ancient Undivided Church (AD 325–500)",
+      "by": "source:ecumenical-creeds",
+      "description": "The four universal creeds of historic Christianity (Apostles', Nicene-Constantinopolitan 381, Chalcedonian Definition 451, and Athanasian Creed) anchored to Scripture with 22 doctrinal chains.",
+      "license": "CC0 1.0 / Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "quality": "clean",
+      "upstreamUrl": "https://symbolics.dev/api/v1/documents/nicene381",
+      "kind": "single",
+      "path": "leaf/ecumenical_creeds.leaf",
+      "r2Path": "creeds/ecumenical_creeds.leaf"
     }
   ]
 }

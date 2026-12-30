@@ -1,8 +1,8 @@
 # Open `.leaf` Library
 
-**52 open-licensed Bible commentaries, Church Fathers, study notes, topical & geographic indexes, theological classics, lectionaries, classic hymns & art, historic creeds & catechisms, and whole-Bible cross-reference graphs** in clean, validated plain-text [`.leaf`](https://github.com/dpshde/interleaf/blob/main/SPEC.md) format.
+**54 open-licensed Bible commentaries, Church Fathers, study notes, topical & geographic indexes, theological classics, lectionaries, classic hymns & art, historic creeds & catechisms, and whole-Bible cross-reference graphs** in clean, validated plain-text [`.leaf`](https://github.com/dpshde/interleaf/blob/main/SPEC.md) format.
 
-- **333,976** verse-anchored notes · **407,254** cross-references · **8,571** chains (creeds, topics, Gospel parallels & Daily Office lectionary) · **1,043** plain UTF-8 files (`256.0 MiB` raw) · **47/52** packs mechanically verified `clean`
+- **335,253** verse-anchored notes · **408,022** cross-references · **8,631** chains (creeds, topics, Gospel parallels & Daily Office lectionary) · **1,045** plain UTF-8 files (`256.7 MiB` raw) · **49/54** packs mechanically verified `clean`
 - **Validated against 85-book Paratext `v11n: eng` bounds:** `0` parse errors, `0` warnings, byte-for-byte formatter idempotent — including **Deuterocanonical coverage** in Haydock (77 books, 11 DC books), Early Church Fathers Citations (76 books, 12 DC books), and Catechism & CCC Index (73 books, 9 DC books)
 - **Clean text, not 1990s SWORD plaintext:** native CCEL ThML XML extraction for Matthew Henry, John Calvin, John Wesley, Luther, and Aquinas (*Catena Aurea*) plus structured CC0/PD works from [`andcross-studio/open-library`](https://github.com/andcross-studio/open-library) with real Unicode Hebrew (`ברא`, `אלהים`) and Greek (`ἀπὸ τότε`), `0` leaked Scripture verse blocks, per-Father `[by source:<father>]` attribution across 59+ Church Fathers, and `315,000+` canonical `[[BOOK.CH.V]]` wikilinks
 - **Zero-dependency parsers ready in 6 languages:** Rust, Python, JS/TS/WASM, Swift, Android/Kotlin, and Go (`leaf` CLI)
@@ -23,7 +23,7 @@ by source:tsk
 
 ## Included Packs
 
-See [`LICENSES.md`](./LICENSES.md) for full upstream attribution and terms. **44 packs** are Public Domain / CC0. Every pack carries a mechanically enforced `quality` marker (`Clean` / `Minor artifacts` / `OCR / Raw`) so readers know immediately whether to expect upstream formatting artifacts.
+See [`LICENSES.md`](./LICENSES.md) for full upstream attribution and terms. **46 packs** are Public Domain / CC0. Every pack carries a mechanically enforced `quality` marker (`Clean` / `Minor artifacts` / `OCR / Raw`) so readers know immediately whether to expect upstream formatting artifacts.
 
 | Pack | Category | Quality | Files | Notes | Xrefs | Chains | Raw Size | License | Path |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
@@ -79,6 +79,8 @@ See [`LICENSES.md`](./LICENSES.md) for full upstream attribution and terms. **44
 | **Belgic Confession** | Creeds | Clean | 1 | 747 | 579 | 34 | 0.62 MB | Public Domain | [`leaf/belgic_confession.leaf`](./leaf/belgic_confession.leaf) |
 | **Canons of Dort** | Creeds | Clean | 1 | 20 | 8 | 7 | 0.01 MB | CC0 / Public Domain | [`leaf/canons_of_dort.leaf`](./leaf/canons_of_dort.leaf) |
 | **Rashi: Prophets & Writings** | Commentary | Clean | 34 | 10,810 | 0 | 0 | 4.3 MB | CC0 / Public Domain | [`leaf/rashi-prophets-writings/`](./leaf/rashi-prophets-writings) |
+| **Thirty-Nine Articles** | Creeds | Clean | 1 | 1,181 | 694 | 38 | 0.66 MB | CC0 / Public Domain | [`leaf/thirty_nine_articles.leaf`](./leaf/thirty_nine_articles.leaf) |
+| **Ecumenical Creeds** | Creeds | Clean | 1 | 96 | 74 | 22 | 0.04 MB | CC0 / Public Domain | [`leaf/ecumenical_creeds.leaf`](./leaf/ecumenical_creeds.leaf) |
 
 ---
 
@@ -95,19 +97,19 @@ See [`showcase/`](./showcase/README.md) for two pre-merged multi-author `.leaf` 
 
 ### Live Zero-Auth HTTP & Interleaf QL API (No Download Needed)
 
-Query all 52 packs, 31,086 BSB/KJV+Strong's verses, 13,282 Greek/Hebrew Strong's entries, and word-level interlinear alignments directly from the Cloudflare edge, or drop **`https://interleaf.bible/mcp/public`** into any MCP client (Claude, Cursor, ChatGPT) with zero login. Try queries live in the **[Interactive QL Workbench](https://interleaf.bible/ql)** · **[Open Library & QL API Docs](https://interleaf.bible/docs/automate/library-api)** · **[OpenAPI 3.1](https://interleaf.bible/openapi.json)**.
+Query all 54 packs, 31,086 BSB/KJV+Strong's verses, 13,282 Greek/Hebrew Strong's entries, and word-level interlinear alignments directly from the Cloudflare edge, or drop **`https://interleaf.bible/mcp/public`** into any MCP client (Claude, Cursor, ChatGPT) with zero login. Try queries live in the **[Interactive QL Workbench](https://interleaf.bible/ql)** · **[Open Library & QL API Docs](https://interleaf.bible/docs/automate/library-api)** · **[OpenAPI 3.1](https://interleaf.bible/openapi.json)**.
 
 ```bash
 # Merged commentaries, Church Fathers, creeds & TSK for Romans 8:28 (JSON or ?format=leaf)
 curl -sS "https://interleaf.bible/v1/library/passage/ROM.8.28?format=leaf&packs=john-calvin,tsk"
 
-# Original-language Strong's verse search & joining 52 commentary packs with Greek G4151 (pneuma)
+# Original-language Strong's verse search & joining 54 commentary packs with Greek G4151 (pneuma)
 curl -sS --get --data-urlencode 'q=verses where ref in ROM.8 and strongs = G4151' \
   "https://interleaf.bible/v1/library/query"
 curl -sS --get --data-urlencode 'q=notes where ref in ROM.8 and strongs = G4151 group by by' \
   "https://interleaf.bible/v1/library/query"
 
-# Full Interleaf QL across all 52 packs (grouped by historic voice)
+# Full Interleaf QL across all 54 packs (grouped by historic voice)
 curl -sS --get --data-urlencode 'q=notes where ref in ROM.8 and text contains "adoption" group by by' \
   "https://interleaf.bible/v1/library/query"
 
@@ -171,11 +173,11 @@ leaf query leaf/ante-nicene-citations/ 'notes where ref in JHN.1 and by = source
 ## Downloads & Mirrors
 
 - **Canonical source:** This repository (`packs.json` + `leaf/`) is the upstream source of truth for Interleaf's Open `.leaf` Library. Pre-compressed edge mirrors (`https://interleaf.bible/library/catalog.json`, Brotli-11 + precomputed Graph Atlases) and Hugging Face Parquet tables are built from here.
-- **Shallow clone (all 1,043 `.leaf` files):** `git clone --depth 1 https://github.com/dpshde/interleaf-library.git`
+- **Shallow clone (all 1,045 `.leaf` files):** `git clone --depth 1 https://github.com/dpshde/interleaf-library.git`
 - **GitHub Releases ([`v2026.12.2`](https://github.com/dpshde/interleaf-library/releases/tag/v2026.12.2)):**
-  - `interleaf-library-all.tar.gz` — all 52 packs (per-book shards + single files)
-  - `interleaf-library-public-domain.tar.gz` — 44 Public Domain / CC0 packs only
-  - `interleaf-library-full-works.tar.gz` — 52 assembled single-file works (one `.leaf` per pack)
+  - `interleaf-library-all.tar.gz` — all 54 packs (per-book shards + single files)
+  - `interleaf-library-public-domain.tar.gz` — 46 Public Domain / CC0 packs only
+  - `interleaf-library-full-works.tar.gz` — 54 assembled single-file works (one `.leaf` per pack)
   - `SHA256SUMS.txt` — checksums for all release tarballs
 - **Hugging Face Datasets (Parquet + raw `.leaf`):** [`dpshade22/open-bible-commentaries`](https://huggingface.co/datasets/dpshade22/open-bible-commentaries) (`load_dataset("dpshade22/open-bible-commentaries", "notes")`)
 - **Live edge cache (Brotli-11 / Gzip-9):** `https://interleaf.bible/library/catalog.json`
