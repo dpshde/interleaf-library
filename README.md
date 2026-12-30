@@ -90,7 +90,34 @@ See [`showcase/`](./showcase/README.md) for two pre-merged multi-author `.leaf` 
 
 ## Quickstart
 
-Every `.leaf` file is readable in any text editor with zero software, or queryable in milliseconds with Interleaf's zero-dependency Rust core.
+### Live Zero-Auth HTTP & Interleaf QL API (No Download Needed)
+
+Query all 49 packs, 13,282 Greek/Hebrew Strong's entries, and word-level BSB/KJV interlinear alignments directly from the Cloudflare edge, or drop **`https://interleaf.bible/mcp/public`** into any MCP client (Claude, Cursor, ChatGPT) with zero login:
+
+```bash
+# Merged commentaries, Church Fathers, creeds & TSK for Romans 8:28 (JSON or ?format=leaf)
+curl -sS "https://interleaf.bible/v1/library/passage/ROM.8.28?format=leaf&packs=john-calvin,tsk"
+
+# Full Interleaf QL across all 49 packs (grouped by historic voice)
+curl -sS --get --data-urlencode 'q=notes where ref in ROM.8 and text contains "adoption" group by by' \
+  "https://interleaf.bible/v1/library/query"
+
+# Whole-Bible typed cross-references (NT -> OT fulfillments) & topical chains
+curl -sS --get --data-urlencode 'q=xrefs where NT -> OT and rel = fulfills limit 50' \
+  "https://interleaf.bible/v1/library/query"
+curl -sS --get --data-urlencode 'q=chains where links in ISA.53 limit 25' \
+  "https://interleaf.bible/v1/library/query"
+
+# Greek/Hebrew Strong's lexicon & word-level BSB/KJV interlinear
+curl -sS "https://interleaf.bible/v1/library/lexicon/G5485"
+curl -sS "https://interleaf.bible/v1/library/interlinear/ROM.8.28"
+
+# Merge your own inline `.leaf` notes with Calvin + Westminster in one POST
+curl -sS -X POST "https://interleaf.bible/v1/library/query" -H "Content-Type: application/json" \
+  -d '{"query":"notes where ref in ROM.8 and text contains \"adoption\" group by by","packs":["john-calvin","westminster_confession_of_faith"],"leaf":"v11n eng\nby human:reader\n@ROM.8.15\n  note: #adoption\n    My note.\n"}'
+```
+
+Every `.leaf` file is also readable in any text editor with zero software, or queryable offline in milliseconds with Interleaf's zero-dependency Rust core.
 
 ### Python (`pip install interleaf-core`)
 
