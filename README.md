@@ -91,6 +91,12 @@ See [`showcase/`](./showcase/README.md) for two pre-merged multi-author `.leaf` 
 - **Romans 8 slice (`557 KiB`, `1,447` artifacts, `67` historic voices):** [`showcase/romans-8-across-1800-years.leaf`](./showcase/romans-8-across-1800-years.leaf) · [Open live in Interleaf](https://interleaf.bible/?follow=https%3A%2F%2Fraw.githubusercontent.com%2Fdpshde%2Finterleaf-library%2Fmain%2Fshowcase%2Fromans-8-across-1800-years.leaf&ref=ROM.8.1)
 - **Full Book of Romans (`4.34 MiB`, `12,186` artifacts, `105` source attributions):** [`showcase/romans-across-1800-years.leaf`](./showcase/romans-across-1800-years.leaf) · [Open live in Interleaf](https://interleaf.bible/?follow=https%3A%2F%2Fraw.githubusercontent.com%2Fdpshde%2Finterleaf-library%2Fmain%2Fshowcase%2Fromans-across-1800-years.leaf&ref=ROM.8.1)
 
+## Modern Media Studies
+
+See [`modern-media/`](./modern-media/README.md) for AI-assisted `.leaf` theological studies of modern films, series, albums, and books grounded via the public Interleaf Library MCP (kept outside `leaf/` and `packs.json` with explicit `by ai:*` provenance):
+
+- **KPop Demon Hunters (2025) — Kintsugi & Redeemed Scars:** [`modern-media/kpop-demon-hunters.leaf`](./modern-media/kpop-demon-hunters.leaf) · [Open live in Interleaf](https://interleaf.bible/?follow=https%3A%2F%2Fraw.githubusercontent.com%2Fdpshde%2Finterleaf-library%2Fmain%2Fmodern-media%2Fkpop-demon-hunters.leaf&ref=PSA.32.3)
+
 ---
 
 ## Quickstart
